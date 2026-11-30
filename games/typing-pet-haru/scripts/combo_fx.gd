@@ -13,6 +13,7 @@ var eye_centers=Vector4(.4,.5,.6,.5)
 var since_input=1.0
 var activity=0.0
 var blush=0.0
+var cheeks=[Vector2(76,112),Vector2(144,112)]
 var clocks={"note":0.0,"sweat":0.0,"steam":0.0,"sparkle":0.0,"tap":0.0}
 var next_side=-1
 var bob_clock=0.0
@@ -36,7 +37,10 @@ func particle_center(p) -> Vector2:
  if p.kind=="tap":
   return Vector2(silhouette.position.x-24 if p.side<0 else silhouette.end.x+24,155-5*ease)
  if p.kind=="steam":
-  return Vector2(silhouette.position.x-13 if p.side<0 else silhouette.end.x+13,maxf(25,silhouette.position.y-14)-4*ease)
+  return Vector2(silhouette.position.x-17 if p.side<0 else silhouette.end.x+17,maxf(49,origin.y+8)-13*ease)
+ if p.kind=="sweat":
+  var cheek=cheeks[0 if p.side<0 else 1]
+  return face_transform*(cheek+Vector2(p.side*12,-14+4*ease))
  if p.kind=="heart":
   var slot=absf(p.offset)/12
   return Vector2(110+p.side*(83+slot*26+ease*(8+slot*3)),maxf(23,origin.y+24-slot*22-12*ease))
@@ -132,8 +136,8 @@ func polygon(points: PackedVector2Array,color: Color,alpha: float,width: float=1
  draw_polyline(edge,Color(Color("6b4a35"),alpha),width,true)
 func _draw():
  if blush>0:
-  draw_circle(face_transform*Vector2(10+eye_centers.x*200-14,eye_centers.y*200+10),7.5,Color(Color("f4a7b0"),blush),true,-1,true)
-  draw_circle(face_transform*Vector2(10+eye_centers.z*200+14,eye_centers.w*200+10),7.5,Color(Color("f4a7b0"),blush),true,-1,true)
+  draw_circle(face_transform*cheeks[0],7.5,Color(Color("f4a7b0"),blush),true,-1,true)
+  draw_circle(face_transform*cheeks[1],7.5,Color(Color("f4a7b0"),blush),true,-1,true)
  for p in particles:
   var t=clampf(p.age/p.life,0,1)
   var ease=1-pow(1-t,2)
@@ -152,16 +156,22 @@ func _draw():
     points.append(center+Vector2(cos(a),sin(a))*(6 if i%2==0 else 1.8))
    polygon(points,Color("f6d98b"),alpha)
   elif p.kind=="sweat":
-   center=origin+Vector2(p.side*65,4*ease)
+   center=particle_center(p)
    points=PackedVector2Array([center+Vector2(0,-6),center+Vector2(4,0),center+Vector2(3,4),center+Vector2(0,6),center+Vector2(-3,4),center+Vector2(-4,0)])
    polygon(points,Color("9fd3f0"),alpha)
   elif p.kind=="steam":
    center=particle_center(p)
-   for i in range(32):
-    var a=TAU*i/32
-    var radius=1.3*(6+.6*cos(3*a))
-    points.append(center+Vector2(cos(a),sin(a)) * radius)
-   polygon(points,Color("fff7ec"),.95*alpha)
+   for i in range(64):
+    var a=TAU*i/64
+    var ray=Vector2(cos(a),sin(a))
+    var radius=0.0
+    for lobe in [Vector3(-3,0,3.5),Vector3(0,-2,4),Vector3(3.5,0,3.5),Vector3(0,1,3)]:
+     var c=Vector2(lobe.x,lobe.y)
+     var along=c.dot(ray)
+     var squared=lobe.z*lobe.z-c.length_squared()+along*along
+     if squared>=0: radius=maxf(radius,along+sqrt(squared))
+    points.append(center+ray*radius*(.65+.65*ease))
+   polygon(points,Color("fff7ec"),.85*alpha*sin(PI*sqrt(t)),.65)
   elif p.kind=="tap":
    center=particle_center(p)
    draw_set_transform(center,deg_to_rad(p.side*8))

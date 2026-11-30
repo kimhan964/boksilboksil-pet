@@ -1,9 +1,11 @@
 extends Window
 const COMBO_REACTIONS := true
 const HEAD_TOP_PX := 132.0 # Regenerated asset silhouette minimum; updated with color audit.
-const HEAD_GAP := 12.0
+const HEAD_GAP := 8.0
+const RIG_TOP_PAD := 32.0
 const WIDGET_WIDTH := 360.0
 var pet_root: Node2D
+var typing_rig
 const TYPING_CYCLE := .24
 const Catalog=preload("res://scripts/catalog.gd")
 const Native=preload("res://scripts/native_mouse.gd")
@@ -141,6 +143,9 @@ func _ready() -> void:
 	sprite.reparent(pet_root)
 	action_sprite.reparent(pet_root)
 	pin.reparent(pet_root)
+	typing_rig=preload("res://scripts/typing_rig.gd").new()
+	pet_root.add_child(typing_rig)
+	pin.z_index=3
 	combo_fx=preload("res://scripts/combo_fx.gd").new()
 	root.add_child(combo_fx)
 	var tray=Panel.new()
@@ -375,11 +380,33 @@ func load_friend() -> void:
 	combo_fx.reset(app.report.tier)
 	pet_root.position=Vector2.ZERO
 	pet_root.scale=Vector2.ONE
+	pin.rotation=0
+	pin.scale=Vector2.ONE
 	index=0
 	age=1
 	pending=false
-	sprite.texture=frames[0]
-	sprite.scale=Vector2.ONE*(200.0/frames[0].get_width())
+	var rig_ready=typing_rig.configure(app.species)
+	sprite.material.set_shader_parameter("puppet",rig_ready)
+	sprite.material.set_shader_parameter("rig_pivot",typing_rig.keyboard_y)
+	sprite.material.set_shader_parameter("ears_droop",app.species in [9,13])
+	sprite.material.set_shader_parameter("rig_palette",typing_rig.available)
+	sprite.material.set_shader_parameter("rig_head_soft",app.species in [3,7,15])
+	var crown_x=Catalog.HATS[app.species].x
+	if rig_ready: crown_x=((typing_rig.eye_bounds[0].get_center().x+typing_rig.eye_bounds[1].get_center().x)*.5-10)/200
+	sprite.material.set_shader_parameter("head_crown",Vector2(crown_x,.32 if app.species==0 else Catalog.HATS[app.species].y))
+	sprite.material.set_shader_parameter("rig_body",Vector2.ZERO)
+	sprite.material.set_shader_parameter("rig_combo",Vector2.ZERO)
+	sprite.material.set_shader_parameter("rig_ears",Vector2.ZERO)
+	var lines=Catalog.RIG_EAR_LINES[app.species]
+	for side in range(2):
+		var e=lines[side]
+		sprite.material.set_shader_parameter("ear_base_l" if side==0 else "ear_base_r",Vector4(e[0],e[1],e[2],e[3]))
+		sprite.material.set_shader_parameter("ear_tip_l" if side==0 else "ear_tip_r",Vector2(e[4],e[5]))
+	sprite.material.set_shader_parameter("ear_left",Catalog.RIG_EARS[app.species][0])
+	sprite.material.set_shader_parameter("ear_right",Catalog.RIG_EARS[app.species][1])
+	sprite.material.set_shader_parameter("tail_region",Catalog.RIG_TAILS[app.species])
+	sprite.texture=typing_rig.base_texture if rig_ready else frames[0]
+	sprite.scale=Vector2.ONE*(200.0/sprite.texture.get_width())
 	pin.position=sprite.position+Catalog.PINS[app.species]*200
 	sprite.material.set_shader_parameter("eye_centers",Catalog.EYES[app.species])
 	expression=Vector2.ZERO
@@ -393,13 +420,14 @@ func apply_cosmetics() -> void:
 	pin.position=sprite.position+Catalog.accessory_anchor(app.species,pin.kind)*200
 	sprite.material.set_shader_parameter("shift",app.collection.TINTS.get(app.collection.selected(app.species,"skin"),Vector3.ZERO))
 	action_sprite.material.set_shader_parameter("shift",app.collection.TINTS.get(app.collection.selected(app.species,"skin"),Vector3.ZERO))
+	typing_rig.cosmetics(Catalog.TONES[app.species],app.collection.TINTS.get(app.collection.selected(app.species,"skin"),Vector3.ZERO))
 	update_input_region()
 func place() -> void:
 	var zoom_=app.scale_factor if app.scale_factor>0 else [.85,1.0,1.2][app.zoom]
 	root.scale=Vector2.ONE*zoom_
-	root.position=Vector2((WIDGET_WIDTH-220)/2,animal_root_y())*zoom_
+	root.position=Vector2((WIDGET_WIDTH-220)/2,animal_root_y()+RIG_TOP_PAD)*zoom_
 	header_root.scale=Vector2.ONE*maxf(1.0,zoom_)
-	size=Vector2i(Vector2(WIDGET_WIDTH,232+animal_root_y())*zoom_)
+	size=Vector2i(Vector2(WIDGET_WIDTH,232+animal_root_y()+RIG_TOP_PAD)*zoom_)
 	var footprint=footprint_for(zoom_)
 	var saved_bounds=Rect2i(app.saved_position,footprint) if app.custom_position else Rect2i()
 	screen_rect=screen_for_bounds(saved_bounds,usable_screens(),DisplayServer.get_primary_screen())
@@ -418,7 +446,7 @@ func place() -> void:
 	sync_positions()
 	update_input_region()
 func sync_positions() -> void:
-	position=anchor_position+Vector2i((footprint_for(root.scale.x).x-size.x)/2,roundi(72*header_root.scale.y))
+	position=anchor_position+Vector2i((footprint_for(root.scale.x).x-size.x)/2,roundi(72*header_root.scale.y-RIG_TOP_PAD*root.scale.y))
 	var width=footprint_for(root.scale.x).x
 	header.position=anchor_position+Vector2i((width-header.size.x)/2,0)
 	footer.position=Vector2i(header.position.x,position.y+size.y-roundi(16*root.scale.y))
@@ -476,7 +504,25 @@ func advance(delta: float,count: int) -> void:
 		age=0
 		side=1-side
 	index=(side+1) if age<cycle*.75 else 0
-	if frames.size()==3 and sprite.texture!=frames[index]: sprite.texture=frames[index]
+	if typing_rig.available:
+		pet_root.position=Vector2.ZERO
+		pet_root.scale=Vector2.ONE
+		typing_rig.combo_lift=lift+combo_fx.bob
+		typing_rig.combo_squash=squash
+		typing_rig.advance(delta,app.bridge.key_delta if count>0 and app.bridge.connected else 0,app.report.tier,app.paused)
+		index=0
+		sprite.texture=typing_rig.base_texture
+		sprite.material.set_shader_parameter("rig_body",Vector2(typing_rig.body_angle,typing_rig.compression))
+		sprite.material.set_shader_parameter("rig_ears",typing_rig.ears)
+		sprite.material.set_shader_parameter("rig_combo",Vector2(typing_rig.combo_lift/200,typing_rig.combo_squash))
+		sprite.material.set_shader_parameter("tail_angle",typing_rig.body_angle*.6)
+		pin.position=typing_rig.body_point(sprite.position+accessory_anchor*200)
+		pin.rotation=typing_rig.body_angle
+		pin.scale=typing_rig.face_transform().get_scale()
+		combo_fx.cheeks=[typing_rig.cheek_bounds[0].get_center(),typing_rig.cheek_bounds[1].get_center()]
+		combo_fx.face_transform=pet_root.transform*typing_rig.face_transform()
+		combo_fx.origin=pet_root.transform*typing_rig.body_point(combo_fx.origin)
+	elif frames.size()==3 and sprite.texture!=frames[index]: sprite.texture=frames[index]
 	advance_action(delta,0,false)
 	for i in range(8): levels[i]=maxf(0,levels[i]-delta/.32)
 	for i in range(mini(app.bridge.key_delta if count>0 else 0,8)):

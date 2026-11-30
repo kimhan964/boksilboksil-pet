@@ -22,7 +22,7 @@ func run():
    app.report.combo=action*100
    app.report.remaining=1
    for tick in range(24): app.widget.advance(1.0/60,1)
-   assert(app.widget.index==1,"Fixed typing cadence independent of tier")
+   assert(app.widget.index==0 if app.widget.typing_rig.available else app.widget.index==1,"Idle puppet or fixed fallback cadence")
    assert(app.widget.action_time==0)
    assert(app.widget.body_offset==Vector2.ZERO)
    assert(app.widget.pet_root.position==Vector2.ZERO)
@@ -56,7 +56,7 @@ func run():
   var number_center=root.position.x+(app.widget.combo_number.position.x+app.widget.combo_number.size.x/2)*app.widget.header_root.scale.x
   assert(abs(animal_center-number_center)<2,"Shared visual center")
   var gauge_bottom=root.position.y+72*app.widget.header_root.scale.y
-  var head_top=app.widget.position.y+(app.widget.animal_root_y()+app.widget.HEAD_TOP_PX*200/1024)*zoom
+  var head_top=app.widget.position.y+(app.widget.animal_root_y()+app.widget.RIG_TOP_PAD+app.widget.HEAD_TOP_PX*200/1024)*zoom
   assert(abs(head_top-gauge_bottom-app.widget.HEAD_GAP*zoom)<1.5,"Head gap stays fixed at all zooms")
   assert(app.widget.footprint_for(zoom).y<ceil(232*zoom+(68+app.widget.footer_height())*maxf(1,zoom)))
  app.report.tier=0
@@ -208,7 +208,7 @@ func verify_particle_render(app):
   fx.bubble_time=0
   app.widget.pet_root.position=Vector2.ZERO
   app.widget.pet_root.scale=Vector2.ONE
-  for frame in app.widget.frames:
+  for frame in ([app.widget.typing_rig.base_texture] if app.widget.typing_rig.available else app.widget.frames):
    app.widget.sprite.texture=frame
    fx.hide()
    await process_frame
@@ -220,6 +220,7 @@ func verify_particle_render(app):
    for side in [-1,1]:
     fx.emit_particle("tap",.8,side)
     fx.emit_particle("steam",1.2,side)
+   for particle in fx.particles: particle.age=.4 if particle.kind=="steam" else .25
    fx.queue_redraw()
    await process_frame
    await RenderingServer.frame_post_draw
