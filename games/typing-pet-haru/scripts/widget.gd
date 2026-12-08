@@ -4,6 +4,10 @@ const HEAD_TOP_PX := 132.0 # Regenerated asset silhouette minimum; updated with 
 const HEAD_GAP := 8.0
 const RIG_TOP_PAD := 32.0
 const WIDGET_WIDTH := 360.0
+const LIGHT_RAISE := 2 * preload("res://scripts/cozy_ui.gd").GRID
+const LIGHT_Y := 201.0 - LIGHT_RAISE
+const LIGHT_TRAY_Y := 196.0 - LIGHT_RAISE
+var lights_layout_visible := true
 var pet_root: Node2D
 var typing_rig
 const TYPING_CYCLE := .24
@@ -150,14 +154,14 @@ func _ready() -> void:
 	root.add_child(combo_fx)
 	var tray=Panel.new()
 	light_tray=tray
-	tray.position=Vector2(20,196)
+	tray.position=Vector2(20,LIGHT_TRAY_Y)
 	tray.size=Vector2(180,28)
 	tray.mouse_filter=Control.MOUSE_FILTER_IGNORE
 	tray.add_theme_stylebox_override("panel",StyleBoxEmpty.new())
 	root.add_child(tray)
 	for i in range(8):
 		var tile=Panel.new()
-		tile.position=Vector2(43.5+i*17,201)
+		tile.position=Vector2(43.5+i*17,LIGHT_Y)
 		tile.size=Vector2(14,12)
 		tile.mouse_filter=Control.MOUSE_FILTER_IGNORE
 		var style=box("fff7ec",3)
@@ -430,11 +434,12 @@ func apply_cosmetics() -> void:
 	typing_rig.cosmetics(Catalog.TONES[app.species],app.collection.TINTS.get(app.collection.selected(app.species,"skin"),Vector3.ZERO))
 	update_input_region()
 func place() -> void:
+	lights_layout_visible=app.show_lights
 	var zoom_=app.scale_factor if app.scale_factor>0 else [.85,1.0,1.2][app.zoom]
 	root.scale=Vector2.ONE*zoom_
 	root.position=Vector2((WIDGET_WIDTH-220)/2,animal_root_y()+RIG_TOP_PAD)*zoom_
 	header_root.scale=Vector2.ONE*maxf(1.0,zoom_)
-	size=Vector2i(Vector2(WIDGET_WIDTH,232+animal_root_y()+RIG_TOP_PAD)*zoom_)
+	size=Vector2i(Vector2(WIDGET_WIDTH,232-LIGHT_RAISE-hidden_light_space()+animal_root_y()+RIG_TOP_PAD)*zoom_)
 	var footprint=footprint_for(zoom_)
 	var saved_bounds=Rect2i(app.saved_position,footprint) if app.custom_position else Rect2i()
 	screen_rect=screen_for_bounds(saved_bounds,usable_screens(),DisplayServer.get_primary_screen())
@@ -475,6 +480,7 @@ func on_input(event: InputEvent) -> void:
 			else:
 				finish_drag()
 func advance(delta: float,count: int) -> void:
+	if lights_layout_visible!=app.show_lights: place()
 	if moving:
 		var footprint=footprint_for(root.scale.x)
 		var pointer=DisplayServer.mouse_get_position()
@@ -537,7 +543,7 @@ func advance(delta: float,count: int) -> void:
 		levels[light_index]=1
 	for i in range(8):
 		var fill=Color("fff7ec").lerp((Color("f7c6c7") if app.collection.light_style.is_empty() else app.collection.light_color()),levels[i])
-		light_nodes[i].position.y=201+2*levels[i]
+		light_nodes[i].position.y=LIGHT_Y+2*levels[i]
 		lights[i].shadow_offset=Vector2(0,2*(1-levels[i]))
 		if lights[i].bg_color!=fill: lights[i].bg_color=fill
 		light_nodes[i].visible=app.show_lights
@@ -618,8 +624,10 @@ func apply_text_size() -> void:
 
 func animal_root_y() -> float:
 	return HEAD_GAP-HEAD_TOP_PX*200.0/1024.0
+func hidden_light_space() -> float:
+	return 0.0 if app.show_lights else LIGHT_RAISE
 func footprint_for(zoom_: float) -> Vector2i:
-	return Vector2i(ceil(maxf(WIDGET_WIDTH*zoom_,header_width()*maxf(1,zoom_))),ceil((216+animal_root_y())*zoom_+(72+footer_height())*maxf(1,zoom_)))
+	return Vector2i(ceil(maxf(WIDGET_WIDTH*zoom_,header_width()*maxf(1,zoom_))),ceil((216-LIGHT_RAISE-hidden_light_space()+animal_root_y())*zoom_+(72+maxf(footer_height(),(footer_height()+38)*.5))*maxf(1,zoom_)))
 func resize_pivot_offset(zoom_: float) -> Vector2:
 	var bounds=Vector2(footprint_for(zoom_))
 	return Vector2(bounds.x/2,bounds.y)

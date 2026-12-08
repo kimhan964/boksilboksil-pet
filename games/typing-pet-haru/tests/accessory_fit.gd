@@ -204,26 +204,35 @@ func run():
     if not before:
      var t=app.widget.typing_rig.face_transform().affine_inverse()*pin.transform
      var m=metrics(samples(pin),t,P.is_hat(kind))
-     if id==0 and P.is_hat(kind) and kind!="headphones":
-      var mean=Vector2.ZERO
-      var bottom=-INF
-      var blocked=0
+     if not P.is_hat(kind) and id in [2,4,5,6,8,10,11,12,14]:
+      # Head contact excludes the ear above the crown arc; basal ear coverage is separately tested in pin_all.
+      var cx=(C.EYES[id].x+C.EYES[id].z)*100+10
+      var ey=(eyes[0].get_center().y+eyes[1].get_center().y)*.5
+      var edge=cx
+      for xx in range(roundi(cx),210):
+       if not opaque(Vector2(xx,ey)): break
+       edge=xx
+      var radius=edge-cx
+      var covered=0
       var points=samples(pin)
-      for point in points:
-       var q=t*point
-       mean+=q
-       bottom=maxf(bottom,q.y)
-       for region in eyes+cheeks:
-        if region.has_point(q): blocked+=1
-      mean/=points.size()
-      var center=(C.EYES[0].x+C.EYES[0].z)*100+10
-      var error=absf(mean.x-center)
-      print("RABBIT_FRONT ",kind," center_error=",error," inset=",bottom-head_surface(center)," face_overlap=",blocked)
-      if error>3.4 or bottom<=head_surface(center)+8 or blocked>0 or absf(t.get_rotation())>.001 or pin.z_index!=3 or pin.material!=null:
+      for p in points:
+       var q=t*p
+       var dx=clampf((q.x-cx)/radius,-.99,.99)
+       var rim=C.HEAD_CROWNS[id].y*200+radius*(1-sqrt(1-dx*dx))
+       if opaque(q) and q.y>=rim: covered+=1
+      m.z=float(covered)/maxi(1,points.size())
+     if id==0 and P.is_hat(kind) and kind!="headphones":
+      var check_=preload("res://tests/rabbit_hat_geometry.gd").metrics(pin,t)
+      var blocked=0
+      for point in samples(pin):
+       for region in eyes+cheeks+[Rect2(77,99,18,14),Rect2(125,99,18,14)]:
+        if region.has_point(t*point): blocked+=1
+      print("RABBIT_CURVE ",kind," ",check_," face_overlap=",blocked)
+      if check_.support<.9 or check_.inset<.12 or check_.inset>.18 or check_.angle_error>6 or blocked>0 or pin.z_index!=3 or pin.material!=null:
        failure=true
-       print("RABBIT_FRONT_FAIL ",kind)
+       print("RABBIT_CURVE_FAIL ",kind)
 
-     if P.is_hat(kind) and id!=0 and m.y>6.1 or not P.is_hat(kind) and (m.y>0 or m.z<.8):
+     if P.is_hat(kind) and id!=0 and m.y>6.1 or not P.is_hat(kind) and (m.y>0 or (m.z<.2 or m.z>.35)):
       failure=true
       print("FIT_FAIL ",C.IDS[id]," ",kind," ",m)
      if not Rect2(Vector2.ZERO,Vector2(app.widget.size)).encloses(pin.get_global_transform()*pin.asset_rect()):
@@ -260,7 +269,9 @@ func run():
        var b=worn_image.get_pixelv(q)
        if maxf(abs(a.r-b.r),maxf(abs(a.g-b.g),abs(a.b-b.b)))>.02: overlap+=1
      var ratio=float(overlap)/maxi(1,total)
-     if ratio>.05:
+     # Rabbit front hats may cover the ear root; the dedicated three-pose
+     # rabbit_hat_right test verifies visible right tips instead of a rear-hat mask.
+     if ratio>.05 and not (id==0 and kind!="headphones"):
       failure=true
       print("EAR_RENDER_FAIL ",C.IDS[id]," ",kind," ",ratio)
      results[-1]["visible_ear_overlap"]=ratio
