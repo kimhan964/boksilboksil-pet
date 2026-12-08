@@ -1,0 +1,27 @@
+{
+  "renderer": "d3d12",
+  "banks": 1,
+  "captures": 513,
+  "failures": [],
+  "results": [
+    {
+      "species": "koala",
+      "stage": "adult",
+      "captures": 513,
+      "seen_frames": 60,
+      "expected_walk_frames": 60,
+      "playback_cycle_seconds": 2.45,
+      "missing": [],
+      "unexpected": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.395999997854233,
+          0.395999997854233
+        ]
+      ],
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "squirrel adult apron; remove upper chest arms; preserve lower walking feet",
+  "jobs": [
+    {
+      "kind": "core",
+      "ref": "C:/Users/rlagk/Documents/바탕화면 친구/design/wardrobe-v3/motion/squirrel/adult/apron-core-generated.png",
+      "prompt": "Edit this existing 4 by 4 game sprite sheet. Keep EXACTLY the same 16 cells, same character positions, sizes, orientation, poses, foot positions, tail positions, face, brown cafe apron, hat, bag, color, line style and solid magenta background. ONLY REMOVE THE TWO UPPER ARMS AND HANDS which sit on the chest / hold the apron straps in EVERY ONE of the 16 cells. Remove the upper side arms too. Reconstruct the uninterrupted apron bib, straps, cream chest and clean body silhouette underneath. In the sleepy face cell remove the upper hand near the mouth. The character should have NO visible upper arms or hands anywhere above the apron hem. KEEP the TWO LOWER WALKING LEGS / FEET exactly as the reference in every cell, including lifted foot and kick poses. Do not remove the feet, tail, bag, clothing or any face features. No new sleeves or paws, no extra limbs. Preserve all pose-specific expression differences. This is a surgical deletion of upper arms, not a character redesign. Maintain all sprite cell registration and spacing. Output the full square 4x4 sheet.",
+      "generated": "C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-f0cf01f3-c61a-43bf-aa16-c83eb98a266d.png"
+    },
+    {
+      "kind": "extras",
+      "ref": "C:/Users/rlagk/Documents/바탕화면 친구/design/wardrobe-v3/motion/squirrel/adult/apron-extras-generated.png",
+      "prompt": "Edit this existing 4 by 4 game sprite sheet. Keep EXACTLY the same 16 cells, same character positions, sizes, orientation, poses, foot positions, tail positions, face, brown cafe apron, hat, bag, color, line style and solid magenta background. ONLY REMOVE THE TWO UPPER ARMS AND HANDS which sit on the chest / hold the apron straps in EVERY ONE of the 16 cells. Remove the upper side arms too. Reconstruct the uninterrupted apron bib, straps, cream chest and clean body silhouette underneath. In the sleepy face cell remove the upper hand near the mouth. The character should have NO visible upper arms or hands anywhere above the apron hem. KEEP the TWO LOWER WALKING LEGS / FEET exactly as the reference in every cell, including lifted foot and kick poses. Do not remove the feet, tail, bag, clothing or any face features. No new sleeves or paws, no extra limbs. Preserve all pose-specific expression differences. This is a surgical deletion of upper arms, not a character redesign. Maintain all sprite cell registration and spacing. Output the full square 4x4 sheet.",
+      "generated": "C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-1c69a28d-07f5-4537-96e0-4473165eb057.png"
+    }
+  ]
+}

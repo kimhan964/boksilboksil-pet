@@ -1,0 +1,417 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "4e1771daf27401cf47db62285b097758935bb9f8b4c05b364431b023e7a7d110",
+  "baseline_sha256": "fca402a85cb47073a414c594804c79a27355336ace1c1a5a06620bf264dc008e",
+  "visual_review": "PASS",
+  "protected_logic": "PASS",
+  "tests": [
+    {
+      "name": "fennec_short13_test",
+      "passed": true,
+      "baseline": false,
+      "log": "fennec_short13_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "fennec_outfits13_test",
+      "passed": true,
+      "baseline": false,
+      "log": "fennec_outfits13_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "fennec_actions12_test",
+      "passed": true,
+      "baseline": false,
+      "log": "fennec_actions12_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "fennec_actions12_previous_test",
+      "passed": true,
+      "baseline": false,
+      "log": "fennec_actions12_previous_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "fennec_actions11_hold_test",
+      "passed": true,
+      "baseline": false,
+      "log": "fennec_actions11_hold_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "fennec_actions10_boundaries_test",
+      "passed": true,
+      "baseline": false,
+      "log": "fennec_actions10_boundaries_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "walk_gait_v1_test",
+      "passed": true,
+      "baseline": false,
+      "log": "walk_gait_v1_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "commerce_access_test",
+      "passed": true,
+      "baseline": false,
+      "log": "commerce_access_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "cozy_furniture_test",
+      "passed": true,
+      "baseline": false,
+      "log": "cozy_furniture_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "furniture_drop_test",
+      "passed": true,
+      "baseline": false,
+      "log": "furniture_drop_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "furniture_placement_test",
+      "passed": false,
+      "baseline": false,
+      "log": "furniture_placement_test.log",
+      "timed_out": true,
+      "returncode": null,
+      "baseline_result": {
+        "name": "furniture_placement_test",
+        "passed": false,
+        "baseline": true,
+        "log": "furniture_placement_test-baseline.log"
+      }
+    },
+    {
+      "name": "furniture_styles_test",
+      "passed": true,
+      "baseline": false,
+      "log": "furniture_styles_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "home_progression_test",
+      "passed": false,
+      "baseline": false,
+      "log": "home_progression_test.log",
+      "timed_out": true,
+      "returncode": null,
+      "baseline_result": {
+        "name": "home_progression_test",
+        "passed": false,
+        "baseline": true,
+        "log": "home_progression_test-baseline.log"
+      }
+    },
+    {
+      "name": "living_space_test",
+      "passed": false,
+      "baseline": false,
+      "log": "living_space_test.log",
+      "timed_out": false,
+      "returncode": 1,
+      "baseline_result": {
+        "name": "living_space_test",
+        "passed": false,
+        "baseline": true,
+        "log": "living_space_test-baseline.log"
+      }
+    },
+    {
+      "name": "toy_play_test",
+      "passed": false,
+      "baseline": false,
+      "log": "toy_play_test.log",
+      "timed_out": true,
+      "returncode": null,
+      "baseline_result": {
+        "name": "toy_play_test",
+        "passed": false,
+        "baseline": true,
+        "log": "toy_play_test-baseline.log"
+      }
+    },
+    {
+      "name": "unlock_progression_test",
+      "passed": false,
+      "baseline": false,
+      "log": "unlock_progression_test.log",
+      "timed_out": false,
+      "returncode": 1,
+      "baseline_result": {
+        "name": "unlock_progression_test",
+        "passed": false,
+        "baseline": true,
+        "log": "unlock_progression_test-baseline.log"
+      }
+    },
+    {
+      "name": "context_reactions_test",
+      "passed": true,
+      "baseline": false,
+      "log": "context_reactions_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "pointer_carry_stability_test",
+      "passed": false,
+      "baseline": false,
+      "log": "pointer_carry_stability_test.log",
+      "timed_out": true,
+      "returncode": null,
+      "baseline_result": {
+        "name": "pointer_carry_stability_test",
+        "passed": false,
+        "baseline": true,
+        "log": "pointer_carry_stability_test-baseline.log"
+      }
+    },
+    {
+      "name": "outfit_current_test",
+      "passed": true,
+      "baseline": false,
+      "log": "outfit_current_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "package_config_test",
+      "passed": true,
+      "baseline": false,
+      "log": "package_config_test.log",
+      "timed_out": false,
+      "returncode": 0
+    },
+    {
+      "name": "menu_organization_test",
+      "passed": false,
+      "baseline": false,
+      "log": "menu_organization_test.log",
+      "timed_out": true,
+      "returncode": null,
+      "baseline_result": {
+        "name": "menu_organization_test",
+        "passed": false,
+        "baseline": true,
+        "log": "menu_organization_test-baseline.log"
+      }
+    }
+  ],
+  "baseline_identical_failures": [
+    {
+      "name": "furniture_placement_test",
+      "status": "baseline_identical_failure",
+      "cause": "window_seat fixture lookup",
+      "signature": [
+        "SCRIPT ERROR: Invalid access to property or key 'window_seat' on a base object of type 'Dictionary'.",
+        "TIMEOUT:70"
+      ],
+      "baseline_log": "furniture_placement_test-baseline.log",
+      "candidate_log": "furniture_placement_test.log"
+    },
+    {
+      "name": "home_progression_test",
+      "status": "baseline_identical_failure",
+      "cause": "retired OpenFurniture button expectation",
+      "signature": [
+        "ERROR: missing prominent furniture button",
+        "SCRIPT ERROR: Invalid access to property or key 'pressed' on a base object of type 'null instance'.",
+        "TIMEOUT:70"
+      ],
+      "baseline_log": "home_progression_test-baseline.log",
+      "candidate_log": "home_progression_test.log"
+    },
+    {
+      "name": "living_space_test",
+      "status": "baseline_identical_failure",
+      "cause": "furniture ground / original layout lost",
+      "signature": [
+        "EXIT:1",
+        "LIVING_SPACE species=16 ages=2 monitors=3 failures=[\"furniture ground\", \"original layout lost\"]"
+      ],
+      "baseline_log": "living_space_test-baseline.log",
+      "candidate_log": "living_space_test.log"
+    },
+    {
+      "name": "toy_play_test",
+      "status": "baseline_identical_failure",
+      "cause": "mouse pursuit / interaction stuck",
+      "signature": [
+        "ERROR: interaction stuck 0toy_mouse",
+        "ERROR: interaction stuck 10toy_mouse",
+        "ERROR: interaction stuck 11toy_mouse",
+        "ERROR: interaction stuck 12toy_mouse",
+        "ERROR: interaction stuck 13toy_mouse",
+        "ERROR: interaction stuck 14toy_mouse",
+        "ERROR: interaction stuck 15toy_mouse",
+        "ERROR: interaction stuck 1toy_mouse",
+        "ERROR: interaction stuck 2toy_mouse",
+        "ERROR: interaction stuck 3toy_mouse",
+        "ERROR: interaction stuck 4toy_mouse",
+        "ERROR: interaction stuck 5toy_mouse",
+        "ERROR: interaction stuck 6toy_mouse",
+        "ERROR: interaction stuck 7toy_mouse",
+        "ERROR: interaction stuck 8toy_mouse",
+        "ERROR: interaction stuck 9toy_mouse",
+        "ERROR: no pursuit 0toy_mouse",
+        "ERROR: no pursuit 10toy_mouse",
+        "ERROR: no pursuit 11toy_mouse",
+        "ERROR: no pursuit 12toy_mouse",
+        "ERROR: no pursuit 13toy_mouse",
+        "ERROR: no pursuit 14toy_mouse",
+        "ERROR: no pursuit 15toy_mouse",
+        "ERROR: no pursuit 1toy_mouse",
+        "ERROR: no pursuit 2toy_mouse",
+        "ERROR: no pursuit 3toy_mouse",
+        "ERROR: no pursuit 4toy_mouse",
+        "ERROR: no pursuit 5toy_mouse",
+        "ERROR: no pursuit 6toy_mouse",
+        "ERROR: no pursuit 7toy_mouse",
+        "ERROR: no pursuit 8toy_mouse",
+        "ERROR: no pursuit 9toy_mouse",
+        "ERROR: user toy did not move independently",
+        "SCRIPT ERROR: Invalid access to property or key 'settled' on a base object of type 'Dictionary'.",
+        "TIMEOUT:70"
+      ],
+      "baseline_log": "toy_play_test-baseline.log",
+      "candidate_log": "toy_play_test.log"
+    },
+    {
+      "name": "unlock_progression_test",
+      "status": "baseline_identical_failure",
+      "cause": "removed ACTION_ROUTES member",
+      "signature": [
+        "EXIT:1",
+        "SCRIPT ERROR: Parse Error: Cannot find member \"ACTION_ROUTES\" in base \"res://scripts/pet_state.gd\".",
+        "SCRIPT ERROR: Parse Error: Cannot find member \"ACTION_ROUTES\" in base \"res://scripts/pet_state.gd\"."
+      ],
+      "baseline_log": "unlock_progression_test-baseline.log",
+      "candidate_log": "unlock_progression_test.log"
+    },
+    {
+      "name": "pointer_carry_stability_test",
+      "status": "baseline_identical_failure",
+      "cause": "headless 70-second timeout",
+      "signature": [
+        "TIMEOUT:70"
+      ],
+      "baseline_log": "pointer_carry_stability_test-baseline.log",
+      "candidate_log": "pointer_carry_stability_test.log"
+    },
+    {
+      "name": "menu_organization_test",
+      "status": "baseline_identical_failure",
+      "cause": "pre-album section button count/index expectation",
+      "signature": [
+        "ERROR: section action count",
+        "SCRIPT ERROR: Invalid access of index '-1' on a base object of type: 'Array'.",
+        "TIMEOUT:70"
+      ],
+      "baseline_log": "menu_organization_test-baseline.log",
+      "candidate_log": "menu_organization_test.log"
+    }
+  ],
+  "new_failures": [],
+  "ui_render_checks": 52,
+  "screens": 17,
+  "artifact_sha256": {
+    "before_after.png": "541933185f3e6fb747c950c19ac58742d7c665c142c45b8d3de4b2b8fcf0c7f6",
+    "after_zoom.png": "6d8742fbd428f9cf4dab35311e68065a3bfd9f7f8dc94c73d4de5e202c71a638",
+    "build/protected-logic.json": "c3a4c2f9790cf7d823faa7542bf7ac21e53216285168c373477bf153c47b4d0b",
+    "build/test-results.json": "85d392a84e9f615d4e994b1fea26d4b23750cead9dba6e92c56653683245012e",
+    "build/baseline-test-results.json": "2c3467216ba444251c451e53e939042fcde21fac6796917281bd1becec52ee24",
+    "build/baseline-failures.json": "7a9e13a643c364eb11ffe79f0954a2a9ca63190ecd7553cfb7715adec07cd923",
+    "build/after/render-records.json": "d7408ea8cbe1ee58323f78f37051db661fe271f42dd32ba5fd2f08b94c4dcd75",
+    "build/after/render.log": "bc64c7e19bccf410014cd9f202db9bb409e0ae5cb24b00735bd0d9b538d2e425",
+    "build/before/render-records.json": "0fd129481a39a39210629a61d5d8cce8efe044db73ccb03049ae5cc0929591bc",
+    "build/before/render.log": "935ac4c1ce2462f53d962eafe41a9cb92f3297b81bf8a50cc2b4560940aa8039",
+    "build/before/account.png": "3df56067a4ec825c8944c13185f537c86b7bf6f1412dfaba8f43a4d32521f2a8",
+    "build/before/activity_space.png": "a3b314b944e0a155928bea57a3bfd604c0c1827adb67b81d1d611ef3d8fd92b6",
+    "build/before/album.png": "1f8c1447410f87158c5b03aa91e1d8100ecc18b18429bd869d1a5873ccca6d61",
+    "build/before/download.png": "094fecebb569f2f596d361ec9951489cbb7c466769c21ace13a22c2aaf69c712",
+    "build/before/friends.png": "1dada3559686bfd22a4fe2e6fad83086d798799a884e6b7c7b567d77c6eca665",
+    "build/before/furniture.png": "5c31cbe619cef7d20fb52b42212a503452bbc15ead62cd11fe8fd18006b2cc2a",
+    "build/before/furniture_size.png": "63d8d65a15ecffa282725fdc264959ebbb95a4758e281b61b749b67647deef2e",
+    "build/before/help.png": "825b874e597bda8f618329d4e9b7591de5bf7c9d61c9f3d75794abf50617f07f",
+    "build/before/meal_groups.png": "8fd1c182bee96630fe6b780e79d9071edf126f3e1bab39fcde40093929ff03fc",
+    "build/before/meal_items.png": "dd7febb9ec4fd9468942dfc2bf02eca9e98f20734927d798cac77cc294e21469",
+    "build/before/menu_0.png": "9cb2449b74e4d1c193d04dff03668bdb7c18c3d2d405ade719ca0988fa068897",
+    "build/before/menu_1.png": "4be9bc87d36de46f9f6ba517c6ca54134e15f5ca9e24d0c4769e6c6d1cf61986",
+    "build/before/menu_2.png": "8deeea517fa1ada175d4fe28f945f4ea87746ed1bc97278842616ebeab00bcc8",
+    "build/before/menu_3.png": "448ad61f4194079fc0aef383071dab64aaad85b761948499606a497f25fba7d2",
+    "build/before/notice.png": "b7ab8156f7cf589c75456a0e0790ca58ac481a329ca62bf73d75d750e012f086",
+    "build/before/toys.png": "442443eb05c536bcb1016ca02320f7319709454fa97ef1dabf25a49a3cac837f",
+    "build/before/wardrobe_existing_hidden_route.png": "1cae782b88e0a0e1e0c5186fdbdb0a5db94ce89f5b102169ac508c63584b8efe",
+    "build/after/account.png": "6fc72c41adf4190cc4e89935c9a69a81f96f67e0dc4086686ae19691fc39b55c",
+    "build/after/activity_space.png": "b72311d9f5266eae62c056c7179248fdb9edcffd9b7f1c32dbcb07dc84f80dd8",
+    "build/after/album.png": "dae3ecbb9186fa2336dd7013b84ddef3d7ea7679d3347dfff2d84d9eb617bafa",
+    "build/after/download.png": "900d38db48aadf93143c0153af6b1c45a5817233d71d1364d9c32763dd773e51",
+    "build/after/friends.png": "d90c7f06e6c2b14e5cea6a92b891fe48c9aa2a0f8348dbbba5f3efcba8cd4ee1",
+    "build/after/furniture.png": "82858de0e548156c29254640922eb3d807285c45f499ba8ca0dbbadeb7e8b06d",
+    "build/after/furniture_size.png": "fbe0d4f12085bc40a8753f6ecd802904c87336c0d21c1353789cd67d1c4268aa",
+    "build/after/help.png": "fa3da93e2f67f7a2015e0a109d565154ad522ec9037128b26383ec8e6157dcef",
+    "build/after/meal_groups.png": "054fdf8835d9369a7b871f56532fbeaa8146f10e6d45c8289f2ebfcd52a5339d",
+    "build/after/meal_items.png": "0b92f4ac4878bb5bdd5f9c9c54f3a138782d8165f7d6360cb5bdc57c51e9082a",
+    "build/after/menu_0.png": "b4cb6877964a49ed7503b3c88d81b20cb3747c67d6e4644c29611b90304d7f91",
+    "build/after/menu_1.png": "c98d94ea5deffca6679eec352f086f109e1e8f7c50381551e602e5eb12a45eba",
+    "build/after/menu_2.png": "8ca35ed47de735a228a49c761ef8003e1feb934ba658768f65b14454dabc73f9",
+    "build/after/menu_3.png": "0551dad8681229ce113934856aa85831d655c71da0ac5bfcad391b4fe04bd16d",
+    "build/after/notice.png": "7ee0ea37c3cf4f25f3c5c4ea4eacff689d0ccf9b7734a38885591fa709cbd034",
+    "build/after/toys.png": "1b79111d947543aa35f0e5baec6182b4ab3d97f6c198992299948e2dfc796d9a",
+    "build/after/wardrobe_existing_hidden_route.png": "105ac1fff0fe6408d5df8ee50b0906830f17986124296719d427e05df92b6642",
+    "build/test-logs/commerce_access_test.log": "05c2d3563536925de2ec523b9dedd04659623f9e555c0daaf3c06d2d7d2f217a",
+    "build/test-logs/context_reactions_test.log": "d37e286256e15700dc85f3670a339cd3d1d481f0a411d7427240734e4bbaa39a",
+    "build/test-logs/cozy_furniture_test.log": "be3e53c580aef3b56392441bb00a3fbf23b6340b7ccdf273734710a4a69c3176",
+    "build/test-logs/fennec_actions10_boundaries_test.log": "b0f77df9a32899c3db37e953a8a93b7dfee3d2f4910ad1d15e73369005407c20",
+    "build/test-logs/fennec_actions11_hold_test.log": "92c8d5b176636b1948187592ed36366fa2b55b70d4bd43c914eb474e3990dcdb",
+    "build/test-logs/fennec_actions12_previous_test.log": "7b4717ff9fbfe98035e5d82d5255394ab540cf4f27b7aa9f8ec64f99f33dcea2",
+    "build/test-logs/fennec_actions12_test.log": "cc46c1172e20e83724a9e444de26b3435957f1ce019e07236df2bd6bb8f9825b",
+    "build/test-logs/fennec_outfits13_test.log": "a66bd98cc627f49bcff7eeeef78421a5eb597591c637a563fc7780725776b1c5",
+    "build/test-logs/fennec_short13_test.log": "3754671cc4af0da195fd5b17906b9cb73c1cd9822cf29ada08783b64f98e0cca",
+    "build/test-logs/furniture_drop_test.log": "512b619c0d1349c62d0cf42bc81a80a10f5f94d7c05095f6e6d14c146c41fb32",
+    "build/test-logs/furniture_placement_test-baseline.log": "a78934b1c9bc9ba5a1b4edb02b52ae645bbe0cbef6ad280db0f706653edf9273",
+    "build/test-logs/furniture_placement_test.log": "a78934b1c9bc9ba5a1b4edb02b52ae645bbe0cbef6ad280db0f706653edf9273",
+    "build/test-logs/furniture_styles_test.log": "f150b74a04eec8a3a3dddece2ac56706d97ea64593146c2cf3395a17a34ec086",
+    "build/test-logs/home_progression_test-baseline.log": "7f3ebe640650018265459daef8a1f27cdfae8696eec79f05a5136fd2957ab44c",
+    "build/test-logs/home_progression_test.log": "7f3ebe640650018265459daef8a1f27cdfae8696eec79f05a5136fd2957ab44c",
+    "build/test-logs/living_space_test-baseline.log": "4932da2b4028d56843dc483502291d433b5a9dfee8993e36addba0f41ff5dbbd",
+    "build/test-logs/living_space_test.log": "4932da2b4028d56843dc483502291d433b5a9dfee8993e36addba0f41ff5dbbd",
+    "build/test-logs/menu_organization_test-baseline.log": "d35ff549747a32a284144d32982707af8c202eac2ba6ebe2253741a9876fef36",
+    "build/test-logs/menu_organization_test.log": "d35ff549747a32a284144d32982707af8c202eac2ba6ebe2253741a9876fef36",
+    "build/test-logs/outfit_current_test.log": "0b4ee5f0015593060d98f85642547fd2ea6a0291b21f9ef4ab0ad2f85cc53106",
+    "build/test-logs/package_config_test.log": "c283e0b40fcf70bba5e00fea3cf570e5d672158f1ce91575adb805658aff773b",
+    "build/test-logs/pointer_carry_stability_test-baseline.log": "f0509d7aead71e12324459f8661449e7d16b8b5b18034707caa269a14ecbc543",
+    "build/test-logs/pointer_carry_stability_test.log": "f0509d7aead71e12324459f8661449e7d16b8b5b18034707caa269a14ecbc543",
+    "build/test-logs/toy_play_test-baseline.log": "a2ebd7236454ab372409d19130e46336439a343ef1b465149b095ff2ff4d8ae8",
+    "build/test-logs/toy_play_test.log": "a2ebd7236454ab372409d19130e46336439a343ef1b465149b095ff2ff4d8ae8",
+    "build/test-logs/unlock_progression_test-baseline.log": "a54482266bdb2c65ccf53f17546e66118d5e6ce416af9b6efb446ae21d1b83e6",
+    "build/test-logs/unlock_progression_test.log": "a54482266bdb2c65ccf53f17546e66118d5e6ce416af9b6efb446ae21d1b83e6",
+    "build/test-logs/walk_gait_v1_test.log": "a4987ae229af9fec7411b02c04a7851c3f0d5e54d5a04014f94e0a35d3ef43dd",
+    "build/installer-tests.log": "2068ede91a6684594b017633c9ff2deb7931770af1926666945057e86f693953",
+    "build/regression-gate-tests.log": "26271a32847b08f3fd50277b545fd6b2d61ca485528257fa7b1f3aa9a83b907d",
+    "build/compact-garland-delta.json": "301490469465226d79e6cb25430f45c667ef21ba2a60124c9f2d7dea23c51512"
+  },
+  "installation_modified": false,
+  "all_other_resources_unchanged": true,
+  "installer_tests": 4,
+  "regression_gate_tests": 6
+}

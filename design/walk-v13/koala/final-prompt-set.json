@@ -1,0 +1,32 @@
+{
+  "method": "VARCO EditImage for initial adult contact; built-in imagegen for targeted whole-character cel repairs and baby conversion; RIFE v4.6 -z for 60 full raster cels. No anatomical parts or runtime rig.",
+  "adult_contact": {
+    "file": "adult/identity-00.png",
+    "workflow": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+    "node": "6d460554-34bb-4246-a0c9-f952d84e9457",
+    "prompt": "Edit the SOURCE finished koala image into ONE whole-body walk cycle key pose. SOURCE is the exact character to preserve. The separate schematic REFERENCE is ONLY a rough pose reference, never its style. Keep source head, ears, eyes, nose, cheek proportions, chubby torso width, scarf, line thickness, shading, grey fur and cream areas EXACTLY consistent. Do not turn it into a different koala; keep the exact camera scale, head size and framing, not a smaller/larger character. The source canvas is 1024x1024. Target pose: Both soles planted. Near/image-left paw at (402,919), far/image-right paw at (688,915). A compact rightward step, not a wide split. Position coordinates are source pixels; preserve short chunky leg anatomy as the feet shift. No crossing or merging legs, both eyes stay visible. Tiny opposing hand swing and subtle chest lean provide whole body weight transfer. Ear tips may follow the body by only 2 pixels. Use the source's original big ears, face and thick dark brown outlines, not thin outline. No palette shift. Keep pure cyan background and no ground shadow. Anatomically coherent natural soft walking, no hopping, high kick, tiptoe, limp or long legs."
+  },
+  "adult_near": {
+    "file": "adult/refined-15.png",
+    "source": "adult/builtin-15.png",
+    "prompt": "Refine this exact animation cel, preserving its character, camera scale, palette, face, ears, scarf and line art. Keep the LEFT-SIDE paw raised at its current height. Move that raised LEFT-SIDE paw a quarter of its width toward the RIGHT, placing it slightly farther forward under the belly's left edge. Move the grounded RIGHT-SIDE paw a quarter of its width toward the LEFT, with its sole still perfectly flat at the same height. Both tiny legs remain separate, short and naturally attached. Do not cross or merge feet. For natural weight transfer, the round torso, shoulders and head rise together only 8 pixels (less than 1% of canvas height), while the supporting RIGHT sole stays on the ground. Head size and shape remain identical, not scaled. Gently counter-swing the hands. Keep the round chubby belly, no skinny or stretched body, no high kick. Same flat cyan background with no shadow. One coherent whole-character drawing; these are small precise corrections, not a redesign."
+  },
+  "adult_narrow": {
+    "file": "adult/narrow-30.png",
+    "source": "adult/builtin-30.png",
+    "prompt": "Edit only the bottom-right paw and its tiny ankle in this exact illustration. Move the paw on the RIGHT SIDE OF THE IMAGE inward to the LEFT by one third of that paw's width. Its sole stays flat and at the SAME vertical height. The resulting gap between the two feet is quite narrow but still clearly visible. The left-side paw and all other pixels of the animal should stay unchanged. Keep both legs short, attached naturally beneath the belly; no crossing, stretching or foot rotation. Do not change the head, face, ears, scarf, body, pose of the arms, colors, shading, image size or framing. Same cyan background, no shadow. This is a minor foot placement correction of the provided image, not a new character or action."
+  },
+  "adult_far": {
+    "file": "adult/final-45.png",
+    "source": "adult/refined-45.png",
+    "prompt": "Tiny precise local correction to the raised RIGHT-SIDE paw only. Shift that raised right-side paw toward the LEFT by one sixth of its width, about 27 pixels on this 1254px canvas. Keep its sole at EXACTLY THE SAME RAISED HEIGHT. The foot must remain clearly airborne, never touching the floor. Preserve its shape, orientation and shading, adjusting the tiny ankle naturally to connect. Keep the grounded LEFT paw exactly unchanged. Preserve the entire rest of the image: head, ears, face, torso, arms, scarf, chubby proportions, palette, line art, scale and framing. Do not lower the lifted foot; do not change any other pose. Same cyan background, no shadows. This is only a small horizontal correction of the raised right paw."
+  },
+  "baby": {
+    "file": "baby/source-sheet.png",
+    "references": [
+      "adult/four-key-reference.png",
+      "../../all-species-v3/masters/koala/baby.png"
+    ],
+    "prompt": "Create the BABY version of the four precise koala animation poses in IMAGE 1. Output the SAME 2x2 equal square cell sheet, cyan background, same fixed camera scale and frame positions. IMAGE 2 is the baby identity: slightly bigger curious glossy eyes, round infant face, soft chubby shorter tummy, larger head-to-body ratio and the sage scarf. Match image 1's exact warm-grey fur, cream ear interiors/belly, pink cheek and sage palette, not different age colors. Crucial: preserve the EXACT leg pose and placement of image 1 in EACH corresponding cell. Top-left both paws in wider compact contact; top-right image-left paw slightly lifted while image-right sole planted; bottom-left both paws in narrower contact; bottom-right image-right paw lifted while left sole planted. Foot locations, leg separation and raised-foot clearance must not change between source and result. Only adapt the character's infant proportions and facial identity coherently. Never cross, merge or elongate legs. Keep head size constant across all 4 baby drawings. Preserve the subtle arm counter-swing, friendly cute expression, full fluffy ears, round baby belly, thick clean brown outlines, gently shaded 2D style. Four whole-character cels with absolutely consistent age appearance. No labels, grid lines, shadows, props or extra characters."
+  }
+}

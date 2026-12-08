@@ -1,0 +1,40 @@
+{
+  "size": [
+    1024,
+    512
+  ],
+  "background": "#FF00FF before JPEG compression",
+  "jpeg_quality": 65,
+  "bytes": 28119,
+  "common_reference_scale": 2.214689265536723,
+  "panels": [
+    {
+      "xy": [
+        69,
+        89
+      ],
+      "wh": [
+        374,
+        363
+      ],
+      "bottom": 452
+    },
+    {
+      "xy": [
+        572,
+        76
+      ],
+      "wh": [
+        392,
+        376
+      ],
+      "bottom": 452
+    }
+  ],
+  "calibration": "Existing installed v1 cel14 and idle, already frozen-cel0 registered256x256; unchanged reference PNGs",
+  "source": "C:\\Users\\rlagk\\Documents\\\ubcf5\uc2ac\ubcf5\uc2ac\ud3ab\\output\\v1-jumpsettle-20261111\\installed-endpoints\\fox\\adult",
+  "reference_hashes": {
+    "adult_original14.png": "82eb0013c79646d987440da6fe8a8d9475e9b2ce2cd2f41b639e419f692b5207",
+    "adult_idle.png": "f6303aff1c1c596c23f92d10e9f6bff30e82e7c05e9c700a08756ca2eccacd17"
+  }
+}

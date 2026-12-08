@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "name": "request21_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "request21_test-candidate.log"
+    },
+    {
+      "name": "request21_policy_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "request21_policy_test-candidate.log"
+    }
+  ]
+}

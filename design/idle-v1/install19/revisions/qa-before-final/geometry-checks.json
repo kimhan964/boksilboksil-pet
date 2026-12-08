@@ -1,0 +1,316 @@
+{
+  "status": "PASS",
+  "banks": {
+    "bear/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 2.0,
+      "max_entry_clamp_correction_px": 0.0004740112053696066,
+      "max_60hz_residual_release_px": 0.296070165729567,
+      "max_clothing_torso_warp_px": 2.000473976135254,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "bear/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.7002803087234497,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.2516414916289188,
+      "max_clothing_torso_warp_px": 1.7002803087234497,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "cat/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.8594624996185303,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.2752004346512179,
+      "max_clothing_torso_warp_px": 1.4998670816421509,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "cat/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.5138940811157227,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.22405633228695487,
+      "max_clothing_torso_warp_px": 1.2998847961425781,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "fox/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.4998670816421509,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.22198032808303836,
+      "max_clothing_torso_warp_px": 1.4998670816421509,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "fox/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.4998670816421509,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.22198032808303836,
+      "max_clothing_torso_warp_px": 1.4998670816421509,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "hamster/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.1998937129974365,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.1775842695236206,
+      "max_clothing_torso_warp_px": 1.1998937129974365,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "hamster/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.0999025106430054,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.16278557157516482,
+      "max_clothing_torso_warp_px": 1.0999025106430054,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "hedgehog/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.3998759984970093,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.20718164777755738,
+      "max_clothing_torso_warp_px": 1.3998759984970093,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "hedgehog/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.1998937129974365,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.1775842695236206,
+      "max_clothing_torso_warp_px": 1.1998937129974365,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "koala/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.599858283996582,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.23677902603149414,
+      "max_clothing_torso_warp_px": 1.599858283996582,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "koala/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.3998759984970093,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.20718164777755738,
+      "max_clothing_torso_warp_px": 1.3998759984970093,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "lamb/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.4998670816421509,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.22198032808303836,
+      "max_clothing_torso_warp_px": 1.4998670816421509,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "lamb/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.2998847961425781,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.1923829498291016,
+      "max_clothing_torso_warp_px": 1.2998847961425781,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "otter/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.7472050189971924,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.2585863427215575,
+      "max_clothing_torso_warp_px": 1.6998493671417236,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "otter/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.7169346809387207,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.25410632385744464,
+      "max_clothing_torso_warp_px": 1.4998670816421509,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "owl/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.599858283996582,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.23677902603149414,
+      "max_clothing_torso_warp_px": 1.599858283996582,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "owl/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.3998759984970093,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.20718164777755738,
+      "max_clothing_torso_warp_px": 1.3998759984970093,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "panda/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.8003430366516113,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.2664507757514685,
+      "max_clothing_torso_warp_px": 1.8003430366516113,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "panda/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.6002200841903687,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.2368325749116865,
+      "max_clothing_torso_warp_px": 1.6002200841903687,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "penguin/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.6998493671417236,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.2515777063369752,
+      "max_clothing_torso_warp_px": 1.6998493671417236,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "penguin/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.4998670816421509,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.22198032808303836,
+      "max_clothing_torso_warp_px": 1.4998670816421509,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "puppy/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.4998670816421509,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.22198032808303836,
+      "max_clothing_torso_warp_px": 1.4998670816421509,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "puppy/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.2998847961425781,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.1923829498291016,
+      "max_clothing_torso_warp_px": 1.2998847961425781,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "rabbit/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.4998670816421509,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.22198032808303836,
+      "max_clothing_torso_warp_px": 1.4998670816421509,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "raccoon/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.7002803087234497,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.2516414916289188,
+      "max_clothing_torso_warp_px": 1.7002803087234497,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "raccoon/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.5001626014709473,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.22202406030476968,
+      "max_clothing_torso_warp_px": 1.5001626014709473,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "red_panda/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.599858283996582,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.23677902603149414,
+      "max_clothing_torso_warp_px": 1.599858283996582,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    },
+    "red_panda/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 1.3998759984970093,
+      "max_entry_clamp_correction_px": 0.0,
+      "max_60hz_residual_release_px": 0.20718164777755738,
+      "max_clothing_torso_warp_px": 1.3998759984970093,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "squirrel/adult": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 2.000000238418579,
+      "max_entry_clamp_correction_px": 0.17435547709465027,
+      "max_60hz_residual_release_px": 0.3218046270683574,
+      "max_clothing_torso_warp_px": 1.4998670816421509,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 1
+    },
+    "squirrel/baby": {
+      "pass_checks": true,
+      "field_float32_exact": true,
+      "max_transition_warp_px": 2.000000238418579,
+      "max_entry_clamp_correction_px": 0.0933673232793808,
+      "max_60hz_residual_release_px": 0.30981836068565,
+      "max_clothing_torso_warp_px": 1.3998759984970093,
+      "foot_motion": 0,
+      "frame0_gpu_max_channel_difference": 0
+    }
+  },
+  "scope": "All 60 outgoing idle phases; added residual deformation <=2 source pixels, not the independent pre-existing authored walk pose difference. Clothing uses identical float32 torso field and frame coefficients; ear/tail excluded while idle."
+}

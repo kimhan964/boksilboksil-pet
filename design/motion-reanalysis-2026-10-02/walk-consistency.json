@@ -1,0 +1,293 @@
+{
+  "method": "alpha silhouette overlap after current whole-cel normalization; no gait rotation; diagnostic only",
+  "rows": [
+    {
+      "species": "bear",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9857788870218445,
+      "odd_frame_aspect_max": 1.022855107804362,
+      "median_silhouette_jump_16": 0.07950817503186963,
+      "median_silhouette_jump_32": 0.05143114205972876,
+      "max_silhouette_jump_32": 0.09808622682707535
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9925641025641025,
+      "odd_frame_aspect_max": 1.0464591334815714,
+      "median_silhouette_jump_16": 0.07905976944494386,
+      "median_silhouette_jump_32": 0.05956015764390449,
+      "max_silhouette_jump_32": 0.14108920404319925
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9898517363431599,
+      "odd_frame_aspect_max": 1.0349253731343284,
+      "median_silhouette_jump_16": 0.0741826457415714,
+      "median_silhouette_jump_32": 0.05668241783970818,
+      "max_silhouette_jump_32": 0.13073541016872725
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9827171540257894,
+      "odd_frame_aspect_max": 1.036920860190374,
+      "median_silhouette_jump_16": 0.0956212780384747,
+      "median_silhouette_jump_32": 0.0718595364443037,
+      "max_silhouette_jump_32": 0.15288835226200803
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9682951354400422,
+      "odd_frame_aspect_max": 1.008225200871067,
+      "median_silhouette_jump_16": 0.16409835226268432,
+      "median_silhouette_jump_32": 0.10520697340723978,
+      "max_silhouette_jump_32": 0.24141402841481152
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9715340807381161,
+      "odd_frame_aspect_max": 1.034190226200733,
+      "median_silhouette_jump_16": 0.07757386228934415,
+      "median_silhouette_jump_32": 0.061726639915157144,
+      "max_silhouette_jump_32": 0.13868816008893825
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9489676062540385,
+      "odd_frame_aspect_max": 1.0261530113944655,
+      "median_silhouette_jump_16": 0.07827737833082576,
+      "median_silhouette_jump_32": 0.060945824681857386,
+      "max_silhouette_jump_32": 0.13488172350857097
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9781769843651034,
+      "odd_frame_aspect_max": 1.022006862601113,
+      "median_silhouette_jump_16": 0.047867754004587426,
+      "median_silhouette_jump_32": 0.03712074272391541,
+      "max_silhouette_jump_32": 0.12783198838504917
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9767884292442085,
+      "odd_frame_aspect_max": 1.048930841841649,
+      "median_silhouette_jump_16": 0.07445940639809334,
+      "median_silhouette_jump_32": 0.056751610319138834,
+      "max_silhouette_jump_32": 0.1289979056476518
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9948819464810328,
+      "odd_frame_aspect_max": 1.0337873532857111,
+      "median_silhouette_jump_16": 0.06429399889757509,
+      "median_silhouette_jump_32": 0.050022623482500195,
+      "max_silhouette_jump_32": 0.08083402375034521
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9899850915024022,
+      "odd_frame_aspect_max": 1.018323323936757,
+      "median_silhouette_jump_16": 0.08674383472954306,
+      "median_silhouette_jump_32": 0.07293854590203502,
+      "max_silhouette_jump_32": 0.11736214605067063
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9922301263716916,
+      "odd_frame_aspect_max": 1.0384243026845987,
+      "median_silhouette_jump_16": 0.055457640623992,
+      "median_silhouette_jump_32": 0.05224391417843843,
+      "max_silhouette_jump_32": 0.08519966015293123
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9916617622938956,
+      "odd_frame_aspect_max": 1.0312476431020723,
+      "median_silhouette_jump_16": 0.07687035197052361,
+      "median_silhouette_jump_32": 0.05493546643939645,
+      "max_silhouette_jump_32": 0.11340923234615807
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "odd_frame_aspect_min": 1.0058408339815375,
+      "odd_frame_aspect_max": 1.0459742465734916,
+      "median_silhouette_jump_16": 0.07980371876170261,
+      "median_silhouette_jump_32": 0.060366183846340515,
+      "max_silhouette_jump_32": 0.1721489213128009
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9828293943251526,
+      "odd_frame_aspect_max": 1.0391959798994974,
+      "median_silhouette_jump_16": 0.118308804141525,
+      "median_silhouette_jump_32": 0.08306397586874575,
+      "max_silhouette_jump_32": 0.15226797970755002
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9798851552163728,
+      "odd_frame_aspect_max": 1.0337478741496602,
+      "median_silhouette_jump_16": 0.07440332872152794,
+      "median_silhouette_jump_32": 0.06874436940939493,
+      "max_silhouette_jump_32": 0.14986816084377064
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9860629019536465,
+      "odd_frame_aspect_max": 1.0350242651771817,
+      "median_silhouette_jump_16": 0.06412397141900489,
+      "median_silhouette_jump_32": 0.06554409166500558,
+      "max_silhouette_jump_32": 0.08813388276848033
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9786206896551725,
+      "odd_frame_aspect_max": 1.0531245018332538,
+      "median_silhouette_jump_16": 0.06482998687506097,
+      "median_silhouette_jump_32": 0.04931837478768725,
+      "max_silhouette_jump_32": 0.1646398503274088
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9763837725419585,
+      "odd_frame_aspect_max": 1.0499469420849576,
+      "median_silhouette_jump_16": 0.12641082745637883,
+      "median_silhouette_jump_32": 0.09107757071572503,
+      "max_silhouette_jump_32": 0.18785533255702447
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "odd_frame_aspect_min": 1.0043470909307475,
+      "odd_frame_aspect_max": 1.0479973811107417,
+      "median_silhouette_jump_16": 0.08270704525053951,
+      "median_silhouette_jump_32": 0.05969942701391501,
+      "max_silhouette_jump_32": 0.16572880156918224
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9731198999344809,
+      "odd_frame_aspect_max": 1.0013447180351522,
+      "median_silhouette_jump_16": 0.0676878354914065,
+      "median_silhouette_jump_32": 0.05377914743187584,
+      "max_silhouette_jump_32": 0.14044922396369597
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.960119278779473,
+      "odd_frame_aspect_max": 1.044587025053924,
+      "median_silhouette_jump_16": 0.09336370088119073,
+      "median_silhouette_jump_32": 0.07064473874939559,
+      "max_silhouette_jump_32": 0.11461148335986382
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9645990291909019,
+      "odd_frame_aspect_max": 1.0302710364178067,
+      "median_silhouette_jump_16": 0.05548520213038782,
+      "median_silhouette_jump_32": 0.0519527103653441,
+      "max_silhouette_jump_32": 0.08020809069027102
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9959346072728819,
+      "odd_frame_aspect_max": 1.02985239039436,
+      "median_silhouette_jump_16": 0.0835925546069855,
+      "median_silhouette_jump_32": 0.07183124992456552,
+      "max_silhouette_jump_32": 0.13634834610353208
+    },
+    {
+      "species": "rabbit",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9846534318923754,
+      "odd_frame_aspect_max": 1.0299471730439749,
+      "median_silhouette_jump_16": 0.10319605470069038,
+      "median_silhouette_jump_32": 0.08072583362397834,
+      "max_silhouette_jump_32": 0.153062775497796
+    },
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.990556097046969,
+      "odd_frame_aspect_max": 1.0160820784647921,
+      "median_silhouette_jump_16": 0.09714631091217701,
+      "median_silhouette_jump_32": 0.07338843789936139,
+      "max_silhouette_jump_32": 0.1529273546113178
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9916800731945404,
+      "odd_frame_aspect_max": 1.0110380785977757,
+      "median_silhouette_jump_16": 0.07919842308390762,
+      "median_silhouette_jump_32": 0.05407532012325922,
+      "max_silhouette_jump_32": 0.1478266789203172
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9838393412413036,
+      "odd_frame_aspect_max": 1.0542902898069864,
+      "median_silhouette_jump_16": 0.12012034112456688,
+      "median_silhouette_jump_32": 0.07995245035965992,
+      "max_silhouette_jump_32": 0.23699474352002903
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9716448084599036,
+      "odd_frame_aspect_max": 1.028878331911927,
+      "median_silhouette_jump_16": 0.12009306479116938,
+      "median_silhouette_jump_32": 0.0905473000975417,
+      "max_silhouette_jump_32": 0.17948814452389916
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9788039867109634,
+      "odd_frame_aspect_max": 1.011028465658077,
+      "median_silhouette_jump_16": 0.1071806214590243,
+      "median_silhouette_jump_32": 0.08598913816575626,
+      "max_silhouette_jump_32": 0.179287221217601
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "odd_frame_aspect_min": 0.9860475838772832,
+      "odd_frame_aspect_max": 1.0247800806966434,
+      "median_silhouette_jump_16": 0.08941875862169585,
+      "median_silhouette_jump_32": 0.07893795682242821,
+      "max_silhouette_jump_32": 0.1102613129381772
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "odd_frame_aspect_min": 0.9832442310015707,
+      "odd_frame_aspect_max": 1.0340200493077134,
+      "median_silhouette_jump_16": 0.08747220271252237,
+      "median_silhouette_jump_32": 0.053747318146009415,
+      "max_silhouette_jump_32": 0.1284920313592698
+    }
+  ]
+}

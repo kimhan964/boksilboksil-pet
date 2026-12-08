@@ -1,0 +1,140 @@
+{
+  "vest/walk": {
+    "count": 60,
+    "distinct": 60,
+    "source_key_count": 8,
+    "phases": [
+      0,
+      8,
+      16,
+      23,
+      30,
+      38,
+      45,
+      53,
+      60
+    ],
+    "source": "design/wardrobe-v3/motion/rabbit/adult/vest-generated.png",
+    "status": "candidate_not_runtime_applied"
+  },
+  "vest/struggle": {
+    "count": 60,
+    "distinct": 60,
+    "source_key_count": 4,
+    "phases": [
+      0,
+      15,
+      30,
+      45,
+      60
+    ],
+    "source": "design/wardrobe-v3/motion/rabbit/adult/vest-generated.png",
+    "status": "candidate_not_runtime_applied"
+  },
+  "vest/idle": {
+    "count": 60,
+    "distinct": 59,
+    "source_key_count": 4,
+    "phases": [
+      0,
+      39,
+      49,
+      59,
+      60
+    ],
+    "source": "design/wardrobe-v3/motion/rabbit/adult/vest-generated.png",
+    "status": "candidate_not_runtime_applied"
+  },
+  "knit/walk": {
+    "count": 60,
+    "distinct": 60,
+    "source_key_count": 8,
+    "phases": [
+      0,
+      8,
+      16,
+      23,
+      30,
+      38,
+      45,
+      53,
+      60
+    ],
+    "source": "design/wardrobe-v3/motion/rabbit/adult/knit-generated.png",
+    "status": "candidate_not_runtime_applied"
+  },
+  "knit/struggle": {
+    "count": 60,
+    "distinct": 60,
+    "source_key_count": 4,
+    "phases": [
+      0,
+      15,
+      30,
+      45,
+      60
+    ],
+    "source": "design/wardrobe-v3/motion/rabbit/adult/knit-generated.png",
+    "status": "candidate_not_runtime_applied"
+  },
+  "knit/idle": {
+    "count": 60,
+    "distinct": 59,
+    "source_key_count": 4,
+    "phases": [
+      0,
+      39,
+      49,
+      59,
+      60
+    ],
+    "source": "design/wardrobe-v3/motion/rabbit/adult/knit-generated.png",
+    "status": "candidate_not_runtime_applied"
+  },
+  "apron/walk": {
+    "count": 60,
+    "distinct": 60,
+    "source_key_count": 8,
+    "phases": [
+      0,
+      8,
+      16,
+      23,
+      30,
+      38,
+      45,
+      53,
+      60
+    ],
+    "source": "design/wardrobe-v3/motion/rabbit/adult/apron-generated.png",
+    "status": "candidate_not_runtime_applied"
+  },
+  "apron/struggle": {
+    "count": 60,
+    "distinct": 60,
+    "source_key_count": 4,
+    "phases": [
+      0,
+      15,
+      30,
+      45,
+      60
+    ],
+    "source": "design/wardrobe-v3/motion/rabbit/adult/apron-generated.png",
+    "status": "candidate_not_runtime_applied"
+  },
+  "apron/idle": {
+    "count": 60,
+    "distinct": 59,
+    "source_key_count": 4,
+    "phases": [
+      0,
+      39,
+      49,
+      59,
+      60
+    ],
+    "source": "design/wardrobe-v3/motion/rabbit/adult/apron-generated.png",
+    "status": "candidate_not_runtime_applied"
+  }
+}

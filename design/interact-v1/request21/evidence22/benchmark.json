@@ -1,0 +1,29 @@
+{
+  "scope": "interaction/request hooks only; excludes motion.advance and rendering; 4 alternating runs, 7 measured batches of 10000 steps each",
+  "results": [
+    {
+      "mode": "inactive",
+      "candidate21_usec": 12.398399999999999,
+      "candidate22_usec": 9.9313,
+      "improvement_percent": 19.89853529487675
+    },
+    {
+      "mode": "blocked_hover",
+      "candidate21_usec": 11.449300000000001,
+      "candidate22_usec": 6.01665,
+      "improvement_percent": 47.4496257413117
+    },
+    {
+      "mode": "stroke",
+      "candidate21_usec": 10.26155,
+      "candidate22_usec": 6.1944,
+      "improvement_percent": 39.63485048555043
+    },
+    {
+      "mode": "five",
+      "candidate21_usec": 8.8961,
+      "candidate22_usec": 7.0268,
+      "improvement_percent": 21.012578545654847
+    }
+  ]
+}

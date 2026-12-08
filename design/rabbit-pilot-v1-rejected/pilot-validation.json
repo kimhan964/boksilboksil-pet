@@ -1,0 +1,30 @@
+{
+  "native_game_windows": true,
+  "seconds": 24,
+  "captures": 286,
+  "stages": {
+    "adult": {
+      "captures": 143,
+      "peak_speed": 37.8440366972477,
+      "fixed_display_scale": 0.504587173461914,
+      "display_scale_range": 0.0,
+      "walk_frames": 48,
+      "planted_contact_samples": 82,
+      "maximum_native_contact_delta_px": 0.7313709259035477,
+      "clipped_frames": [],
+      "face_separate_features": false
+    },
+    "baby": {
+      "captures": 143,
+      "peak_speed": 36.5357142857143,
+      "fixed_display_scale": 0.487142860889435,
+      "display_scale_range": 0.0,
+      "walk_frames": 48,
+      "planted_contact_samples": 81,
+      "maximum_native_contact_delta_px": 0.9917986094953903,
+      "clipped_frames": [],
+      "face_separate_features": false
+    }
+  },
+  "failures": []
+}

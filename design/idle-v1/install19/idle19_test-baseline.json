@@ -1,0 +1,2471 @@
+{
+  "candidate": false,
+  "checks": 0,
+  "failures": [],
+  "species": {
+    "bear/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "f23eec342336fb305720356b4584e66565546c3a00590705bebd8657c0f98c2f",
+          "height": 200.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "6c8835072bce714410ae27bb69550792bdd1a6dc4d395317554e4c4871c0a329",
+          "height": 200.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "79c87d5f2ffa9188c2534b8826d1e732a39067416d18a67c17843a5792343130",
+          "height": 200.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "50f0c472fac382cc4aa5b014b08bfea966f20c81983e9f9c7e25e98d65ec72ae",
+          "height": 200.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "266e8ce67884cdc8160860233b44963508d130dbc70352d0efb1978699f708bd",
+          "height": 200.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "e208dfa7928b428759dcf9b1a65cfb22fa10fae1a1061a273cb4a9dc6e679082",
+          "height": 200.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "9f09e4360ab3339e7bb31708b2341b6f6149d49b6a1a6778ac080dd211579044",
+          "height": 200.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "7eb3aba2b999f9100c796b56a1b491681555a45e2532513c492b0b0e3ba2a4b1",
+          "height": 200.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "74144a9d4fe906f94fa9eee17314151858d06cd1d843faac5820560348df7d26",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "6c8835072bce714410ae27bb69550792bdd1a6dc4d395317554e4c4871c0a329",
+          "height": 200.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "07966319e3957490925fdae27e7daa8232c547da25aa214d33fbd6bc32153454",
+          "height": 200.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "89890c6f1ae8ff01d8ab4cae602664f25ffe790bc754c04b57ac66bc0a1c963b",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "78e103f1fb15552703ee1db0b7b760b3dc3a26d3412e61554ec3cbdafc28ab86"
+    },
+    "bear/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "a3ea07b620f31634256e00b0875d2a1c42dd8414620a6392cce343fba0d67b0a",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "fce510b72be1ff98daa5bdd213fd9b156d079dbf1ea29af1e18e9aea71bd41e4",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "ae9c0ec4d179c479bc22dc3159c7778e0c15f21ca55fae9b4fbd7be1104564e1",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "74a25bae5073e941e37f49059258e7bf43a8dd5af5dac235247df6d186b41c06",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "4db60bbaedcb34673b593e30a3f1b578637db9c939ae81274cd0c02e09cd1622",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "100625b16ebe39c0f4a49725091936c19e40c9b5384206dc63ee9ff80828f102",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "7b4457b5813b04d7d43cf0edebd0a360a7441a8e3870c532c97b5a98dd6eafcb",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "89368a645cee9b8f742b44f6baecbe85a7769d24e9ab32883cd4975760a22f9c",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "a487cd1e963837eafe4dfe587f9413b8e7a2c567c982571b2a85704f17b9aaba",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "fce510b72be1ff98daa5bdd213fd9b156d079dbf1ea29af1e18e9aea71bd41e4",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "d461bcad82667cf2a88b5e9de955290ac3aaae8b3292e34ec4c7e6f49ac10201",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "dd1dec2b251e877beedba54434e68357f770ba547edd3711cebfaae6f91a96e4",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "cac82176c3c0bf60717d311e795cb812f960b1a5ab740ab2448edada50f0d7ed"
+    },
+    "cat/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "926edff979694465b5201fab07f91fc180766dce54335a9456b032d30124a677",
+          "height": 192.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "34b9168c95fcbc34dc6641b3b9e567ae8a676ba7d723185b3db13dcfad7cb00e",
+          "height": 192.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "653d9174fd98a28fcbadb62bce4b1f93b376259653b833f0d7e427eee443a526",
+          "height": 192.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "050b2e6ae30aa7049798e8044530599df62bbe587f920b928f32ac5f4bf082b9",
+          "height": 192.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "af51146f85bdd7e2e4e016b789e14743b9c0f3ff4d0bb7bfa1d5d58dd09a58a5",
+          "height": 192.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "470bc3f3a5a30723b0930c69969558afce53773232f840c68a0f63b62323f081",
+          "height": 192.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "fc655061288517835b8f9d2e3d9afd7faa681554f4a6613ceea675f27a4a2dfc",
+          "height": 192.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "4ac4ec29387f2acd0a2ebd9316e589076ee527e83a9b03523add679fdbf16e60",
+          "height": 192.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "de42797d74771cd6db9ad5d274ae1b0d717907017c957ebb5d1c602992529757",
+          "height": 179.285657886402,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "34b9168c95fcbc34dc6641b3b9e567ae8a676ba7d723185b3db13dcfad7cb00e",
+          "height": 192.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "b6dafcd6e6e484e865ac691d8c4af70a108b64f3d27552daf31a8381389766c3",
+          "height": 192.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "8f881d6be81c67ed4fb6f2716ef8f20e4f8eaa033a14f18f98848289841d044b",
+          "height": 179.285657886402,
+          "index": 13
+        }
+      },
+      "first_sha256": "e3ed29fd969ef56fc211e0d75bfd5989e63b871e8cb7565c10ac80e48c0217c6"
+    },
+    "cat/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "e54f8bfea17547fb44f1dd7a42e664a33ad07f33d888adf87b3c33c54d22046a",
+          "height": 200.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "4a50be6691bd6429cbcfbda07a7fefeda17942aa784095bfbd45bdb4156d010e",
+          "height": 200.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "1904280c25db69ea4a26b92ce31f30547cabccbcb52d2eb543752a2d3c6d716f",
+          "height": 200.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "fdec27350be236c7c8825b7f030847f62584dbbdc9eac254c62645310f82fc78",
+          "height": 200.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "0c81cf766d5d5471e4b1a23454a19ccb40e1a0e2fc6a7eff76e9e84e90cecf6d",
+          "height": 200.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "3f413ade49489e1691c2f887aef02c2f4a0d409932f4e71a729404cef10748bf",
+          "height": 200.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "86fb7e271f45484802ac2572b93f6c4bf6d6b48f9a5c03aa775ef8ab0c3f1256",
+          "height": 200.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "c6212a063c296c9622b35f1eee80cb84012b845a8ca279303a53daa691d12bf4",
+          "height": 200.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "5a4ebe69408c3a4932fd6fcf11de8e431e2f0f5cd84681ae7e857b1657a4151d",
+          "height": 173.019384470745,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "4a50be6691bd6429cbcfbda07a7fefeda17942aa784095bfbd45bdb4156d010e",
+          "height": 200.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "7d1435c593761d221c801ab8a767720d55b80c6221ff0602edbfd2c96de5e5d7",
+          "height": 200.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "8ff96ce21f1dff33337e7357b72c380221639d22d71db8bfe950ac56c143360b",
+          "height": 173.019384470745,
+          "index": 13
+        }
+      },
+      "first_sha256": "c3e61d1d479033eb0e43db8056b4f6795d3fdf93006143b745d58dc304885ea5"
+    },
+    "fox/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "da379a09fb2e80929125cdf0ccae4d9b1453a4ea8d44bafcaf1de91d0b499f83",
+          "height": 197.0,
+          "index": 3
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "affec6eefcdfc79f3499d68b59c6a77eab6a6dda930f588fd6c7cda112c827d2",
+          "height": 197.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "7e556894b5de9da1ef059444d9ab7ab5b1e4ec34fff6607ac4cb04d5dce283d1",
+          "height": 197.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "a1468232be0e97c21d003ca67be479a3d0e7a43d860aed688033db86bb2d7c50",
+          "height": 197.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "e7a74145f9acc194ec58e8e03e49d289bf4235315c4cb3dc923db1aa0de63654",
+          "height": 197.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "b10a8d552a7d081f1f9ee4a215bf0739881a6c694ddeddf716ac113253709a20",
+          "height": 197.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "13acf74ccc95de08d66a299e5cce2d2fd42f680b51e1e225c56703079a0d517e",
+          "height": 197.0,
+          "index": 3
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "c08fdddf676a42c58500353e73217b0c1716eb8a5a530189b08b8ecc7ed1fd71",
+          "height": 197.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "bab3f7c7958112dcb5ab0b5e09d4de458f8c1e9fc2244a19f8b82d0072ea52ee",
+          "height": 197.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "affec6eefcdfc79f3499d68b59c6a77eab6a6dda930f588fd6c7cda112c827d2",
+          "height": 197.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "596238a5067db67475b8e0c7e91b5a500f52296ec7ecafbbe9fb5b2613efc341",
+          "height": 197.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "81c3cf64564a37275fa17ad2a4b34a6b8327bec637bcd9435d9c335c2f3b19f4",
+          "height": 197.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "943d5ff9b6ac166ffc16e7ce54b36fc987e0c945a43586c4f6cb1d47f7502b41"
+    },
+    "fox/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "da379a09fb2e80929125cdf0ccae4d9b1453a4ea8d44bafcaf1de91d0b499f83",
+          "height": 197.0,
+          "index": 3
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "affec6eefcdfc79f3499d68b59c6a77eab6a6dda930f588fd6c7cda112c827d2",
+          "height": 197.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "7e556894b5de9da1ef059444d9ab7ab5b1e4ec34fff6607ac4cb04d5dce283d1",
+          "height": 197.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "a1468232be0e97c21d003ca67be479a3d0e7a43d860aed688033db86bb2d7c50",
+          "height": 197.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "e7a74145f9acc194ec58e8e03e49d289bf4235315c4cb3dc923db1aa0de63654",
+          "height": 197.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "b10a8d552a7d081f1f9ee4a215bf0739881a6c694ddeddf716ac113253709a20",
+          "height": 197.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "13acf74ccc95de08d66a299e5cce2d2fd42f680b51e1e225c56703079a0d517e",
+          "height": 197.0,
+          "index": 3
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "c08fdddf676a42c58500353e73217b0c1716eb8a5a530189b08b8ecc7ed1fd71",
+          "height": 197.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "bab3f7c7958112dcb5ab0b5e09d4de458f8c1e9fc2244a19f8b82d0072ea52ee",
+          "height": 197.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "affec6eefcdfc79f3499d68b59c6a77eab6a6dda930f588fd6c7cda112c827d2",
+          "height": 197.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "596238a5067db67475b8e0c7e91b5a500f52296ec7ecafbbe9fb5b2613efc341",
+          "height": 197.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "81c3cf64564a37275fa17ad2a4b34a6b8327bec637bcd9435d9c335c2f3b19f4",
+          "height": 197.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "943d5ff9b6ac166ffc16e7ce54b36fc987e0c945a43586c4f6cb1d47f7502b41"
+    },
+    "hamster/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "8465fc48f2d63ff2732bf1b6562674449180cc1218497bd8765b3f68977a672c",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "d95af00b3997157974a0ef0cdf278c58a563787522bc289f7c5b0bb42163d76b",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "45182104376d37eb88d06ef62701ce7ff90a3223551e2c8199f5ac1403c0fcd5",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "55f5ff21a38430a568404ec7e71f8377daf6619627f68d142f66d07dd3431e03",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "5ae5e8928e3ebbedce0b58e6a362bd72de77136cbe4fe36ddd129d2c2a51b487",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "fbe0d638d240df90400ab66b25c151cf02fd9c284785271b1045736d92b56a6f",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "48bedbeed51646ba9cfd64c9bac0fff257421f253863a12944de359f05344084",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "39f9501dfe399065c151ec257cc673a7d726e2b9bdd6ae94c95161c312c60d26",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "fecb8e69af537ccf7c601e2c35d6e135f6353090c56de17c6304315965d798cb",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "d95af00b3997157974a0ef0cdf278c58a563787522bc289f7c5b0bb42163d76b",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "6761d65716ee5e8c9d39e1705ababeb0c9b538c3b37e95ed3a215194071b2e49",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "bb12f6325f9bb62d160f0e0d7165fcf753d1c7331076896e574073429c966ce5",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "60ad4aca09b2dd78978e42c7e635883906711e218705e5710ce0d0111d59f9e1"
+    },
+    "hamster/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "f52e0cdf7394a5131f3b2003c0ecf454a88b0e1b7c8cd0fbf4e8b290db5c9c4a",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "121230674cbf265cdf411e0825100d41a8dfa810ce7c496c48222f7a1668dea1",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "92fd4f8fd2915565a7eeea78595f7eae1a334a4003bd96df5da7297c4c4420aa",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "053cc91a481540383b06bb0c26682a24138eb0934eb461825bce708ec7bd23ff",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "de0ea3cff4f16086558e18448ce0a40607732fa4034cfd6d1d5e4b36b5dfa6b7",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "355e9ca1e3c4083e3ed8f103d36822514b1a95fb12ed8936b2871d612c235a42",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "efb50b6b7d6907dc6fbe311862e038b723298bff822b39ad9c123fb01b157195",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "a3c8033e319e2eb332c91ba900b18f83ae5b4da2f52d26fc615e659f213837d2",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "09c244a8f0ecb6e8b3477208fbb7b4e1ace533b4c676be06a53e45bb5ee8162f",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "121230674cbf265cdf411e0825100d41a8dfa810ce7c496c48222f7a1668dea1",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "1337978e030bcb7bcc1e7a7b361bdb7261c2f27a258216650e3307dea354c43b",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "4e332b54e8b4c4d824e1a476bcb771937c62bdcb4a97d5e00894352382233a1a",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "26a36a116d3602f3002fa6afd040d4c45493c7275ba27b625b6965521cd82b80"
+    },
+    "hedgehog/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "4beaafef5741ceba149d0cf0987dd8228e2b634954295ff1c44fd926979a3128",
+          "height": 197.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "33bd38ced156bf2ad82d9aed70dd9f187b4d14955beb4be7d7d577d3e479d8e2",
+          "height": 197.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "bdf8b273b723f877ca4d3ef8b1756062a2047fcc23288d3d4ae20d9b3b91b1a0",
+          "height": 197.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "6b9d6fe0fd7946001662afb14d256e18f918bf3f4e2fc9aadd6cefcc54014f1e",
+          "height": 197.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "7e66e9d50c35d815fd33e838a693de61113bf2eb700def1dca9d7289904150d2",
+          "height": 197.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "57f07ca4f36169edbab821d6070701c47649f0f67bed43e01ffc6d8f8b8d297e",
+          "height": 197.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "340cd3256cc7ac65fc4a153e8f35740e70b7a379468cdc060b1d75baf3793b26",
+          "height": 197.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "dc480efaa83aaf9810177f48b4b3c1cf9d6919c6a4888e59e9a6c8afa1bd104d",
+          "height": 197.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "9742815c0ac25f4450f90cbb6fe04e9dcf093bb38f45c55dd03b863e4dd94ced",
+          "height": 180.332361739562,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "33bd38ced156bf2ad82d9aed70dd9f187b4d14955beb4be7d7d577d3e479d8e2",
+          "height": 197.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "b6c59b7348fa81a392ebea61b9f810e73c7b8f1bf9e0863b8a8c4520b3fb1fac",
+          "height": 197.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "965211f05eea126eb752c2ad930124b2d2103a18d726f0feb22a2b6edfd7e337",
+          "height": 180.332361739562,
+          "index": 13
+        }
+      },
+      "first_sha256": "e9e29ccf3de615ce5a1256db83540c50d62f6ef1201cfe79ee07ba9c6f187075"
+    },
+    "hedgehog/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "923e9993820977233ecab4cd6501d82acd2ad6e11d334e7b74291351d7fe8dc2",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "3817235ddf20a926c55a2b9e957dbbdeedb9127353679171f7c362a05ba05156",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "a91c1369eecad90fc658af13345a41cf65745080e2d8bcbf6d52716726e4a169",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "cd78c90c37e59c2da291594f413fd6182cb5242b0423c3b86ddeb2c0498b4b4f",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "8ca27f6dbe6776dacb3b9b842609433feaf783c867834058a094e715c6160c9d",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "26bb407839b4dac5d431cabdcca183e56fd2f2fbe93e05fe31beb0c06f224c37",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "a531a3072ce0bfd223e3c9cd36d2bf41fb20c8fe7b5509521c9bad19e941318d",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "3ff8cf54bf44152e1da178133d8043ebae468eb97ce221de5a85491730209ebd",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "ac9fba46579200799cf77f9b8691f833482595247af6eedfa54d90e06a4de731",
+          "height": 157.377453632018,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "3817235ddf20a926c55a2b9e957dbbdeedb9127353679171f7c362a05ba05156",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "7bc8bb9859f59fa47b92cdc88fe5a4ddbd5c1977eaaedfcc0ba8f45414272cc7",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "112098208434bc834632c26651f447a54e0aabfe0452df8be1120c834c90f067",
+          "height": 157.377453632018,
+          "index": 13
+        }
+      },
+      "first_sha256": "300a2d2029e26af1667bcb70f39de5619c837e829e4de5fe84876b97cec3d267"
+    },
+    "koala/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "a2d2013cbcc0a7efded552ca19068719992fd1ec2b0b936f4204dc1480d74e34",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "861913a910effa80641737ec62099ff7287dd175a6b41b699334a9d6dda9363c",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "004b6b791095d5102cd0a244e055e9f4ff8afce1c032ee8ecc998e1ce7a9a17b",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "c6378e7ff58d37efed2255e614634cc26cefdc9a29c44b88ad3fce2e46a28936",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "94e0138d0ef91b60cc1a040c4db102877fc40416668dcbc9e1eb2bf72840aaaf",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "2e77d8c04a411022d3cee9e618b06362571b8174a4252bcfb7af31f463657ee3",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "3ea66ac96d4a1918ccd7b414c5055f0b689db33d93bb9b7cf6400c1ffa4743a8",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "234caf8577e81c400aca0f4ee7419b50b52dabb29c7f6bebdfe927e6e0f0a27c",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "9f89e900a5fa2c8a8fd4e7cd16615cf613aa910a18495402f430884605fc42e9",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "861913a910effa80641737ec62099ff7287dd175a6b41b699334a9d6dda9363c",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "daeaad5eb383a45a7415ce8fca094e5160ae41f1d7e17ad8dda8d9e67fad67bf",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "5c61706afd3fc65e8be244f4e778e7f3c613a796e0277c7ee6b7e7fa4ec33f90",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "ceebfb82b0e566466c3cfaa852c1ad668f00bb928af74d2e4831c62f91307257"
+    },
+    "koala/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "aee3afc663a23ec4bc501b7b691946b5b56570f0745a66f611afabc64643a549",
+          "height": 193.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "9963b0f000b86849c77d0aba8b8434ec638f43b5329b7ca3d0d7481070f4d2ae",
+          "height": 193.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "d246ef139587274ed5a6e262f7731fa4951bc523ad4773c39c53757d3da7d9e8",
+          "height": 193.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "4f4323de307b0cd49912d9b2381fcac4ab87ea787fbe64a6a3accc68a8530701",
+          "height": 193.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "d5d76ace2963f53de7156c7a74161a8514eaa35c9e340a87a72bd98378ed525c",
+          "height": 193.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "1502c5f3900bea611e83d771b1a51830a9ac01d16d67121d9aba7cf3f46eaa88",
+          "height": 193.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "c38b2854e9b3949a62b7504cb648b190a902b9ea2060e916c857fcd050ed3cdc",
+          "height": 193.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "655d7ccb88838129fb904fd54078c358ae2fb20edacd490042513976af16e0df",
+          "height": 193.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "355c2545f7b04160bc522d890fa99a64f0cb613303c85ad196bb3091440bd0d4",
+          "height": 197.432111033337,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "9963b0f000b86849c77d0aba8b8434ec638f43b5329b7ca3d0d7481070f4d2ae",
+          "height": 193.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "27a337f537cc7c15d980222b3606f293027fdaf5dfcb328f219468f4c93c645c",
+          "height": 193.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "9ee1ea3a3081fce00f768a18b832463a4daec2539ed6964a1bdd489aa6807b6a",
+          "height": 197.432111033337,
+          "index": 13
+        }
+      },
+      "first_sha256": "2a23a8f3815a61119db1294bfa9ec6d0e557c4bf6875c86380755c43e4c1b99e"
+    },
+    "lamb/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "52ba3e24efb4c8d6de80ab27b9d738a67b78f684ad5e4f5f0139d2e269290751",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "1851464dcfba046d1a6a7acea2df659a6a1f30707f565009882575e097fa2253",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "a14498732157985dfeadf3e497c5138f182c4c9e663bcb7ffd9a3c5da3d7a0d4",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "a4886d5568d73182bbc3781cda90cf405b474864982048286a38a5d88f40774e",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "5598e3f97ee6917a9e9f42f2911d41556f33fcce02c0c7ad6a47f904c99f3332",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "2d59708a9878cbd4f836137a1c443029d9f59a628ab48ee77f4ebb704bdb2468",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "464ca04c87f4c3e5f352771de46a62660b74942c9d823f00e7f83cfed7d4fa3d",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "b08bd53cc91afbd6aad33386a2b9842a27a0ebeef8b6766482bcc183ab18d629",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "962d57f752730adf28df500b6eebaacd0862bf19d769ab0e55937bf9b3575aea",
+          "height": 183.324657613027,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "1851464dcfba046d1a6a7acea2df659a6a1f30707f565009882575e097fa2253",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "31d8bb8f62573d0f00e866dddca11443fe3dcf1e26ec572e1238a35d85a8108e",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "93dc66a37ba3e1a60755d9839a705eda5d6168a455cbd42c88edc37e0f54f5b2",
+          "height": 183.324657613027,
+          "index": 13
+        }
+      },
+      "first_sha256": "2838415459dfb6194e01f0b74bd075ef94e48ce90669bc84f37d53c1a8c8443e"
+    },
+    "lamb/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "d93afd28a414c49a986a95687013864403c676a8a6280c5d61f8f310147503dc",
+          "height": 200.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "21db723d6816f7cd158e3a1b0ea973dc4a7ec7828638351cd8af091f40d6b5a6",
+          "height": 200.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "762ce1ab0af5df435a720b1f06d782ad4ee6926953dee2f517024fa495d34d40",
+          "height": 200.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "b9a3ddea9eccd9bb7fcf48d26b57181eb6ebaf66e6d82e541f3ddc039d413e7e",
+          "height": 200.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "51f7cdeb34688010b27b801beaa408ec21dc3ea34ccf40d82b59948b615c4f40",
+          "height": 200.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "aa9ec8644a252591f3892e9c1f604e4b9bb138c517132ada462ad04ab22ec48b",
+          "height": 200.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "ecaa4d61fed0c747feaa3401874828092e70f82253cde4889ded9ea771a994ae",
+          "height": 200.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "85f7c507299ed8b77b5a7a85b8c5623d9846ab3037aa7b6c3bfb434e8c873769",
+          "height": 200.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "f76f9a461602fc354652819fd30c1f9db394686967dc34e899ff4f469ad4f5a5",
+          "height": 171.37242236725,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "21db723d6816f7cd158e3a1b0ea973dc4a7ec7828638351cd8af091f40d6b5a6",
+          "height": 200.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "d6804f78acb65cfc3ad2cb7742382e4e3cfe4fcaecc4bc20a8686faf1622d420",
+          "height": 200.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "d0c40001357c81a861be61d586b7801c07577f74786cd71812ea09e3e85c56b8",
+          "height": 171.37242236725,
+          "index": 13
+        }
+      },
+      "first_sha256": "b93474ac0e562ea79deb3b2a04817f08381d762e6cbed9550d860736b1c53256"
+    },
+    "otter/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "078f854ab094b7c12888a0e44ca4423b16c149dda31d10fcd3a376f2e0942224",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "db9b8ff31cf09e8a42ba9cb53b9994492677cb5a60924c2a25a3d77c3b1fdcae",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "b6bca778ae8e595f1141f2cf62658aa088276f790c985f9d54b7a71c3314775f",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "ab889850360dc5043a1345dc9bee9fe727cad33b2cdfdb2b01ea7875844f9e75",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "dee7a73dfbbcfdacbba99440b8bf5724befd1bc2a743e8a5d97cb5d1304cc1b3",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "03ae2fc3b09d3e8a3e2a2e278d4305db1b17e4805351004fcdc84831e679624a",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "40f4ad2e58457092dc8c90a5ce118e43728c79fee57629443f058066a945fcff",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "df62efbcb053de7d6beffa5fde223cc16cfd922271b70646e9feced2b5e24d77",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "511d895319c3fbb50695a4e7e46a2bdb05ef749e0362e91dbac9f54dc08d35ca",
+          "height": 187.176205253769,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "db9b8ff31cf09e8a42ba9cb53b9994492677cb5a60924c2a25a3d77c3b1fdcae",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "e3572f9bb74379c7ef0c87ef42f0ef8c2bd20be53d5036a969de4bdd2cf14d42",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "2b9e7c6dc1c3e6485d5c65399d0f97ec37f10fdf8c9d714e218e2b30a5a58557",
+          "height": 187.176205253769,
+          "index": 13
+        }
+      },
+      "first_sha256": "55a8d1d39ea3f6e2324b9387c11109779142d60198f8e3d886c536dca3ebf863"
+    },
+    "otter/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "136f6d80720492f6cfcff1eac3deca48160e3facc5b9bb460e24ec013aa6b69d",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "51b0b655bb5369a70100fe75b5de35de94ff579d4255106dbf9a4fbc06b583e1",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "34447c3da239eb2463b5e5913e4cecb1a6b93d3ea9302f3927614e6f41cdaf11",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "f3eead5a13a005878458dd75bd6a3fc1cc39f6ba30008ecca3a6174d74492ab9",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "270153b9f1347b4d9137826dc2f8cc2a2cee4f76a09171c2f1828e326c059c57",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "432314e4952bfa6076a3f9b0bb51a3507b837c2d61369e30ff0edb94587a77dd",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "c68db3b691ec5cbfecacdaa75492901f37ef06e0c60b03bccf6acbd621846098",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "0ac6aaf03ed2c6785a7039d2f95d576eb7d831fbd9ce247b6b00fc966a200649",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "afe4ad1f56fa80a89decec754eca88f22a9343af1ac234ef080f41c7d7bbbdf4",
+          "height": 186.898794764623,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "51b0b655bb5369a70100fe75b5de35de94ff579d4255106dbf9a4fbc06b583e1",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "016e6f65074e32dc83cfbcdfd3c7d4e864bb22e7b285a3f7195e01ab11e3fce9",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "d7ac355bdb1f7f15f908ed3112c406f4e6d101ed88ec9b69cf17d8598a6bbaea",
+          "height": 186.898794764623,
+          "index": 13
+        }
+      },
+      "first_sha256": "daa658cc92fe93cde9adef5b3e37ca56596c88f4ea9fb946a34e16f070f0da9c"
+    },
+    "owl/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "5008cd2c5c794297ec624984451e6d16a91d8fcad324f7fdcdac4ba64ed345c9",
+          "height": 200.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "drink",
+          "hash": "a8d90da17e9c27e77244d2f9aa32ed7f430c7c6f17134e6fe6369cdb74f0968a",
+          "height": 200.0,
+          "index": 16
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "e3b8d290081e5e524b3d7c3742b5475e27b1d9c50fbb80c66edfe8cb77092a08",
+          "height": 200.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "461cb3f02de6c5d25d5b7c4f207d0dc3243d4936e6751eebc63f87e74cefbf73",
+          "height": 200.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "901a8d33bdcd45df5e6f26391a803b77722d14d2d98c4b94a8f522571990a062",
+          "height": 200.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "bf8b4c979646b392c168a7367efbe077857d6327db3733b0ab899277e6930722",
+          "height": 200.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "6191197cd1f0af2e519350463c520ef73625df08a46a0c129aab4ac7fe33b71b",
+          "height": 200.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "d7422a6070ba96ed8f0947f6e172baf9fdc5d1434864a30279cbd817f086703b",
+          "height": 200.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "8b29d6721cae927ece304bbbc75cb5f41b5b23e166980da8b34a75c736d4f8d4",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "8b89a0dd6619ccbc8ce01f99de4f08082d09d6263c3681749f0e32c794c9246f",
+          "height": 200.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "4d991d1734df4bf98348f4877514d2d40ec9acaa5b1885f825f5a66f39fdf7f5",
+          "height": 200.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "e2faa1f3278946846f677a8e2f2e3225590087f35ef4d9b1fac9a7c47220cf33",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "8d37a4f6a940561b1cdfeaec0524fc461a4c6fcd723bf7414bb8223b0de09744"
+    },
+    "owl/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "b97dc64a0478efc66825c352a73fa65408cf68fed00110d1cd4e8fec44b2f082",
+          "height": 200.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "970f51f276931d178ab8f71a0b0ab9b732992cbb38c495141cd8efafb2e854ec",
+          "height": 200.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "e7bb540defc7f53e7e6b00e3f4f32bd9fa82da533364d4b03e9f818c3ec7952a",
+          "height": 200.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "54d2c903d6c5bb35362c5e4e92fb57db9d3c76f624f74404b5baec628e56a28f",
+          "height": 200.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "02a989917608819bbf61866e1d7f844cd23930c28ccffd8934098eb6669dd081",
+          "height": 200.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "570ab862251f4c3518365732cb288d121fa1c0e9842ca8bf4fc04e0727c03a0e",
+          "height": 200.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "edbfef152ced7904c684b2d350ff587e7a06b2cc5180d29059c0f00d5da27f78",
+          "height": 200.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "38be5bac36045781829895033aa3ee6f748ea9b58e923bc7fd409e5865f0f89a",
+          "height": 200.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "ef07ba8915a5c5bd9e0cdab19aed6e53b33221f9ec2b8eba3593da28102d755e",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "970f51f276931d178ab8f71a0b0ab9b732992cbb38c495141cd8efafb2e854ec",
+          "height": 200.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "d97184eb842b3b5be27afbe4c6d3cd17f0a999148c235873846d1e4406638851",
+          "height": 200.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "14b5f2da78c61a526f8c330d8497e83d3b7f53327bdd796affdf295554584fa8",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "5e72a3bd267af97377ffddda4d511abba328627f08b56474d67e3510bf7bab0f"
+    },
+    "panda/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "dccf003c95c15e1f87c69f99daf52e7def5a35269cf3789ccbd7141997407d19",
+          "height": 200.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "3208a5a05a2f35afaf8db81c9b256835f89f7c3ca163e897d72a0f3ca36f7bc2",
+          "height": 200.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "a2829547dbba397639241d7c1c8ee7f0b57fa23b42c36ddea678fc19a7e18460",
+          "height": 200.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "823b0e6e6fc05734141cf8774732f75864e5d7cc7fa00367f68b6d02d2bc323b",
+          "height": 200.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "6d7e994f1f381acba9fc6533bf06ea090c1eafbf80ea9f57ef5e490770a21310",
+          "height": 200.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "404b1abc20923dfec4176ed060f2549268070901437f759a7c22d65b3c92df60",
+          "height": 200.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "05411f4f853f0cd12c558046187577df93baa2e5c5a60dde2d1e1c93e4cb02be",
+          "height": 200.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "6e8933b5d3b3fae2ae86e227c3ca3068027733000571b9e215f41626c014954c",
+          "height": 200.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "38c13c3b73bf3bf371c4af6985c14f6242dc83591aea0f29ce431772e6e02f2b",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "3208a5a05a2f35afaf8db81c9b256835f89f7c3ca163e897d72a0f3ca36f7bc2",
+          "height": 200.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "49bfcd6ceb6641db643f46e37c1d5a23f308229e217042cef72376c5eead0765",
+          "height": 200.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "b8b2730d4ea6ebca79ac9705d803abc22e1d9570f59f87bb0a8e743040408366",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "843e3ae9bf2015844cc6025280180c52eee0685d5b95f87949baa6cd093bafd5"
+    },
+    "panda/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "0d3fd3d7fec13410d8c3bc7ee84b63dc55f569781edd0544ce122fd46e2af0d0",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "d5517748b60d1ccdd28994925478ccf6429e4cde20a75750ccc03f35b13ad215",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "cf1b75931e5fd6cfaaf3f712e00918ebae73f80bedf08874509a57d1cfea34f7",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "fb82d97ec1457c72d1cf74891251b2ca766c46acb477329239e13dbf9cb61450",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "9597ea8c3a27b1c384eb944782f210d35689171defad23ec51d51dee50db6b44",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "9b3bd786246a0f4d0c045fbed847c10c16524dec2f06333dea4659ae7bfb5f84",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "9bca3e1863462ec2cf1ab7483557c4ecbd0e20dd1a62e91e765a60b3516d6a13",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "b9a60cfc86efc96edb6380d5803bf9adb6c8396d577471c4d0e4b25dcdc5e21e",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "5b68dc6ab2ed3114ca44239ecfd19ce911c86c5d726a350cf2095055dbd87196",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "d5517748b60d1ccdd28994925478ccf6429e4cde20a75750ccc03f35b13ad215",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "ccb6c353d88f770c8d44cbebb0729020377b365b0278eb69f704b2f4c8a8e23e",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "ff47c20e52e697354d04cba2fa46e6ef3491991dcc78d92ccede60de10e4ec36",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "b8b0ab405bf4bf66d14f370cd501a0f0fa5d5d198c02016ddf1af48d63c3279a"
+    },
+    "penguin/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "bf2214fb15bf572e9f5012ef0baf60258c0b20684cd389cd49d6485563b2010d",
+          "height": 200.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "0e7e16239b8a84bd650f871c3231670e79737b66fa6d30f5368e9630fe67e605",
+          "height": 200.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "7d9305e5955a1188fcc9facc8f7f0745002accc8f875e3ff369c72442e9bcf89",
+          "height": 200.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "e8d698dcd39250861a5b79fc0e138625ef3fba7d6c2775f962077002fcb2d837",
+          "height": 200.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "416376c7ea7f2a1aa3b4f6f4770bfcf991504c0ef1d5acc3f50dd0ab7b2ac42b",
+          "height": 200.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "c7bcc21e509996c539a4cdb03d4f409b5f57cefed72b2dd2333d550bbee4560c",
+          "height": 200.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "0aea01c58f01148bbc2a804c154956a4c29e792d45b76626f96b1c22470ef559",
+          "height": 200.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "c00f46d34dfae7d5c22f9f08298e153a106feeb123cf26f2843dde879542d725",
+          "height": 200.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "3e776a00cd98b215493d53ba7f673d753ff7b3d229d9d73348e02071e360539a",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "0e7e16239b8a84bd650f871c3231670e79737b66fa6d30f5368e9630fe67e605",
+          "height": 200.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "48f72eccdd81837ab2a0385c3edd3b39734bd1e6171813b0a9cbc77e182a2833",
+          "height": 200.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "a09f3940ae8e6d24972928228440fd490a56dcdcdd2639d0703c57c0e6cab0d4",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "c4a52519cc769b99c76afef6f3794a063fe5a4ea0fc0548113a007328aee36f5"
+    },
+    "penguin/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "3f50678bf4c28f5ff9df5008b16a2649dd99b1860ffd5ebe9beae6e77ba4dda1",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "10810a84247c8a24abf2cfdcdb71e5f47fc09bcbd769782d732796f3ea579c57",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "7e56cbaf37651438c1cedc51d81824d56e501da27530cc48b01fb811b9c6e401",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "3113081a6c552039f743f20204d2b1c6113bf5e6a0f132edddfe06943f2fe345",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "f8c500fe2e58851db74363f3fa9b562fecdeeaa86969ecab9a9145de8acf09cc",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "4000c19ea377307fdd9961cdac1fd487431844871fd744dace8a186ed468fce4",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "089188301540703765ae4cfcb29f276c2c27158f98f0a5426d5a64a69be63dc6",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "c3d419782d95c631b4249e9285ae0afe42ba85597c947b0d86a55c02df4e2a3a",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "156a351883a81acb7a76eef12b2145582764582fcf606cc775c2329a233f3195",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "10810a84247c8a24abf2cfdcdb71e5f47fc09bcbd769782d732796f3ea579c57",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "890ea1ce392eb8cf1943edb676a05668aaf747312021bcf9c2f2da5718836621",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "45b21b27d1f1061f5f7224cae23ae09609d4a7e44fed78d00f21271bcc3a1904",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "4371689aeb0742836e1de17578d0af26d7f33530dcbe6d92ad56ccbff7cc6eff"
+    },
+    "puppy/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "a2d70b08c977b5b6ea920953d07f68b6ad6e98245b64eabd88a48914f2bf59ba",
+          "height": 180.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "b8b2c628a5554617a48235e441fe32808d29f34f76238066a89c8cbbb7ab5625",
+          "height": 180.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "c865d5fb34dd70867e63b619746d42c802317b9c61b41cce3ee2e803f450394b",
+          "height": 180.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "2d4596f007b518b0a0867b15691e4240a8e4c3112d84c382b6aa42ada3e9fcc0",
+          "height": 180.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "ba13ecde67aaa75a2a88742b698076bb42edd3d85d82bf130293d7f1a60cb2f9",
+          "height": 180.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "eea1ad474e5c55b6e0f7e571c1883c1e91418e058c957597b451bc9d9f6127dc",
+          "height": 180.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "449d88915ddb5a0b60c6ff3c2705846a6dd8becbaa22d1afd0009b34c54ae7bd",
+          "height": 180.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "35cabcdbbb04eb4e1e13804247ee6a5dd4d92939796b110a064dfa3783f3604e",
+          "height": 180.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "156776bb4d48bf7ca0264b9d6a06ca92d43325f6033c8e388f28fe8d5f3eed37",
+          "height": 164.72343949297,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "b8b2c628a5554617a48235e441fe32808d29f34f76238066a89c8cbbb7ab5625",
+          "height": 180.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "d42985e3d860738272e14c9b2cad1e7e994cadcacf1f4532f00ed2aa0e363ecf",
+          "height": 180.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "4d8346a6b42bc72baf3d047e67097a33f013770ea1d9433f52a8be972508e912",
+          "height": 164.72343949297,
+          "index": 13
+        }
+      },
+      "first_sha256": "202ae0394b3cb46cdecc328b9bf737a0fcfd1b2dda45efa095cacb2e8a330b06"
+    },
+    "puppy/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "e739e23c83849d6ec22adac4e55ba323a90d16927f3b4642bb8f3eef9f8e7d7c",
+          "height": 193.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "fc74e6c8a2419ed3de34a1439b035e5d8957f71a313ff0930604a9f8cdb48532",
+          "height": 193.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "547a4b8e979c00f181c070ecb37af00b78e7207800a87b6e61d982d5b425d78e",
+          "height": 193.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "9bc24b5553b066875548d27f1886faea319abf2f463f345c93b1857080706b37",
+          "height": 193.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "5bc1221e498d0be86779dc22136d80f3d17bb2581eea376e03557dd023f0a525",
+          "height": 193.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "adec463242b286ed97db3416716597cf1c70800802b0414791503b0a9589aa10",
+          "height": 193.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "80799f9f1900ffcd3358feea014156a69581d46545e32cb965df32b2035e86a6",
+          "height": 193.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "310a720d22937831d79e323f0154c58f29225e908c298079b1af5f35bac70b99",
+          "height": 193.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "0c92801d3f5f70d89fc241152d0299c1b100aa1c2981b7dfc4e6733f95790f5e",
+          "height": 150.374090420776,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "fc74e6c8a2419ed3de34a1439b035e5d8957f71a313ff0930604a9f8cdb48532",
+          "height": 193.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "daf6ae28b83e85efaad5a8d2ed661d75eb50f66839cbf11504a7e4531687cefa",
+          "height": 193.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "120a8f36a736bd85b7df4226c2938ab082d69c5c220c3a24551ffe997e489661",
+          "height": 150.374090420776,
+          "index": 13
+        }
+      },
+      "first_sha256": "ce467b277d00a0ef9863cb230f12d2d0c1fa3eaa4276b675cfedb4687ec8d18c"
+    },
+    "rabbit/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "2c84ed2ab68bbf38a8a6ba8a9fa8358bb16eaeead2d81afad5e81bb9273d1c6a",
+          "height": 200.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "drink",
+          "hash": "5a3b5c4861b9e808559467480d0df94669ac17e97162a50d5106e6646d0476c5",
+          "height": 216.0,
+          "index": 5
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "26426da1180ac341a79ee05a03bea0990eb3f8c1a2d74f86fabec7fbeb86e7de",
+          "height": 216.0,
+          "index": 6
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "b20c6d573facf7f2beeca576a9e51c65a5033f0352967b858fe083e004414f72",
+          "height": 200.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "8a2113df3c89345dbdaea8a63bd9c75760c14ddd2b5f411e5f3d674cc95f0b87",
+          "height": 200.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "d1fd6ceb5064ac071e87e01a5ecf7ee2547a9fc25d94e4a13936ef955253d661",
+          "height": 200.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "8084a2279a06c606db12ea8a3f4939ff0a8ce82306ec399940deeb141e2ee407",
+          "height": 200.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "479aea6ff816af124b06a462bd1bf118c102fadae99ce1e6004dd8873bf80adc",
+          "height": 200.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "7dc9e4524ecd24138c9af5c839a191935ec05e1b16deaf023aee34fa645287a1",
+          "height": 216.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "cc6371589426197ec79ef7e78f69be77485f7567138f7db0ecb8b4e40be8e1f2",
+          "height": 200.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "12e78b97c423ada7a086c2a5aa0f3049015d9f1922a30bd18d4d2471c4894d63",
+          "height": 200.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "122c0b03157b049f0167c3545ba7640e42c67730973c3819426e5820c15983bb",
+          "height": 216.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "d8ba1ba3f48b7833a4e2c9d440c32c19d525858e590ef40f2fd3b20564101d98"
+    },
+    "rabbit/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "b75e6c752c97d34bbaa305250696459b791226f8741dfc9e8463433e79017fbf",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "a53b376beb2ec4efe1425fc6c95d7a7bd0f037aecf744f04c03b5dd51871722f",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "2209e5992bfe2f54a0dd74bcf6631d7c4acd6d1d6463f837f1c653d3532c6343",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "3b1b8ff854c15a3cd8c45cbcb5bbcf004b15763e37ec269914b153114c92293f",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "89068e7f37d233c36e661b15d5829ae611829f3d06a15bbab0ee47286f9eaeab",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "5fc63a19173908324a6056d5537f25567cd20ebf6693ee03ab7331afd6acb599",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "da49d74d71be9b6312345e812dd8f984c729bf5924e031975570de44728ab9cc",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "b392e2cf9541a40d1ac4e2cc722508f08763d53358d3572afcbab16e78422e87",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "7369672d686e1795716b961c15bd5e44f467bcc66e7f810363382508112c1a29",
+          "height": 200.0,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "a53b376beb2ec4efe1425fc6c95d7a7bd0f037aecf744f04c03b5dd51871722f",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "c9f24bdb63f5a41af1d556826cf8f7adfa17cd25e8e39f12e26a7bff185ef304",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "6d0f2ab087d87cfe3157d2f932a60abebfdebb14e60004186a67aba20f027c81",
+          "height": 200.0,
+          "index": 13
+        }
+      },
+      "first_sha256": "4ec753937e7533e78d99c5f1b0d2900c88ba3d2fbe64653b8b0d54406aea6d01"
+    },
+    "raccoon/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "a7530b9060ec9e8e005c3035288d364e56ab4e0d7c7f746b78afb5da7b9ef32b",
+          "height": 164.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "b9da1261585f04f403d49b15824e818c891822f5f5fc55c09ea64ee21273528a",
+          "height": 164.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "01dc48ad53a2461bdae4d5aa649c482399acd9f7a0ce7fc9989766a232d537ca",
+          "height": 164.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "7003ab43cc0d54ee9c75a645ff8976666a7a994c0f6e4129353fb12517e00445",
+          "height": 164.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "10eb6a93ddde6ed5ec6139c0a275c1d688797584290f045f8ea43e83fb127ac5",
+          "height": 164.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "1941f3e49d5ffbe7fa240ba7055e29960939808dd5e4550541a230c93bf41e7e",
+          "height": 164.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "a04e6e98c8266bd57ffa9733ac75157b5e904b5d28329b3514fe9084bd40bd68",
+          "height": 164.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "fd7f440dfb2510b1e2854d04d3de152eee8de78e93454a2bc953dab33a192f67",
+          "height": 164.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "fa3463bf3e6b3f4d4268f80d5d8e9632be20f9716614eb76acf1037f4f4dfdc7",
+          "height": 154.304020779799,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "b9da1261585f04f403d49b15824e818c891822f5f5fc55c09ea64ee21273528a",
+          "height": 164.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "631a42565a9e24db91ba8e10b1e7b7160786c8643dcc48278f0ab9f6852c89f1",
+          "height": 164.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "f4bc23bf9389549af672fae777337572d41ce361d617a5cffcb7115fd06a8dba",
+          "height": 154.304020779799,
+          "index": 13
+        }
+      },
+      "first_sha256": "e73fc837da7ebfc88d5c0dbe3e045062587fef11207ed06557a2ca73bc5d95e7"
+    },
+    "raccoon/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "3d22756d158002ffa5894d9fceede2c9d6ed314edbeb34a30b26f2b175735c5b",
+          "height": 200.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "9d739c07a73edfe21c1c86f9821c220d08367d93f010f03e352f5e66434e92e5",
+          "height": 200.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "9b1f17b837b676ce7c0114778ea35a94b932425f04b109cf6c14ed85c1a7311c",
+          "height": 200.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "00dcd11d25de194ad4d505b7e10cd61cf198aab4c27f0c7f48c1a5a293b70faa",
+          "height": 200.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "45a0a0eb1150bd8096e15dee5e32944d9d9cee9d598406612e6acd336fb11dcd",
+          "height": 200.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "bdd9f9f947040205c8e9b3576ea21c3b0d75343ef6322d78eb82d7850252fdad",
+          "height": 200.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "7fa9ff67cb3de7def63dcd45f1ff63133488b38d59fc85af8e48bf026659ff91",
+          "height": 200.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "6addbc49bb0d01cc600e1b120aa813bf9cd9fc686b99d49fea83d4d8e13a50dc",
+          "height": 200.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "42bea9da8fd769faacaf2b7909167cbd90a4634bee3150233ca24d0f4b3e489a",
+          "height": 144.657450768162,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "9d739c07a73edfe21c1c86f9821c220d08367d93f010f03e352f5e66434e92e5",
+          "height": 200.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "185fef2e477d7641f460d29edf85450d72cf0d239fdcca8e63dedb4e6baf450f",
+          "height": 200.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "c041b7205e9923dafca646bef4c004b302fef8690f329257ef73495b9beb80ec",
+          "height": 144.657450768162,
+          "index": 13
+        }
+      },
+      "first_sha256": "c9fc0e53a86050931ea49158505f7d26a18657cc0e4dbaadf0d0c2edb88193f0"
+    },
+    "red_panda/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "a88ec8de72cd6708bc812bcb061b7a20ad38d29693fad887fdb83ae342641fd1",
+          "height": 175.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "483d8b781280b0c01e7887d9717228431a60de82f99e64ae6637a49e8f0fcd5f",
+          "height": 175.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "510b66e3135591aafbd74a229517c572b055244bc5d5f2ef8a9ced27e10f57c0",
+          "height": 175.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "8a6392f2ab708d759d3aa81d006f7d65c175df121563dd24050de36518211a56",
+          "height": 175.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "3e814faea995f37ebc736f21627d18540656454dba1809b0e9380a27f1588f19",
+          "height": 175.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "4f547d93c029c7adb4d0573803361b2cc225bcffd4293ec97212c096b43b5ef7",
+          "height": 175.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "5ee743be87c34bf3c0be66f3facfc8a12c8517c8e08644bee7711678152ea182",
+          "height": 175.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "97c69c58d1168a9448088dcf369a89bea23668af58353670ffed4c52b475af87",
+          "height": 175.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "631b3337a38edc2be51e0f61d234d67222b01b1f2873c7c933d991c59ba87446",
+          "height": 170.3177154694,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "483d8b781280b0c01e7887d9717228431a60de82f99e64ae6637a49e8f0fcd5f",
+          "height": 175.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "0b4b3eebba59f396252bf209aa81d193d7a224fd6ea03d7702b2d48213c2932a",
+          "height": 175.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "d43432f54fd886eb5a0918505d85ad6cb96d8ab413398cb7c2be080e5076f55c",
+          "height": 170.3177154694,
+          "index": 13
+        }
+      },
+      "first_sha256": "4f1fb232d364fb7db027ce90e0d514c240e70e4105d8fd56515a0aa89f593924"
+    },
+    "red_panda/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "c78fdfdf01569a0fd035704dd684621a336de43dacaf563d170ba0e00ef4d946",
+          "height": 185.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "934c1200509f2bfbf8ae8aa82b3f539e8a2134a3941467d04e938e2443a21c77",
+          "height": 185.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "935765d65117645f5c2c48d9b8037e462b81c882b6c606dc2e948e0cf41ed9b6",
+          "height": 185.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "6856973bff0322ce727911bd834bad425407de507973a593d702a9da69c2294e",
+          "height": 185.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "5ba0ad654ecced97dc6dee2fac80366e6de874016ef22d0e5515d6a098888d4a",
+          "height": 185.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "0893abf83145a14d1abffea472bf871f2491b8565de01c0d7266839ae73dc5a6",
+          "height": 185.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "33683be971258a6674c37bbe5a51579f1026aa7a6ae46f616703e7b95a20315c",
+          "height": 185.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "b2549d884002aa0e81f081792052c83e05147db561f0d08bc33eeca0ac652acb",
+          "height": 185.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "7a1cb6d54dee6fc4f9901df9723704600338094beaf751791d235bd64f85dbf2",
+          "height": 162.423477968382,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "934c1200509f2bfbf8ae8aa82b3f539e8a2134a3941467d04e938e2443a21c77",
+          "height": 185.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "38aed86f60442d31505e86119e994962a94b7fbf31d8723e4c994b06a76340fa",
+          "height": 185.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "303da3143309bfc914d335abffbfa4a23456e04824da967fc6991110f3198310",
+          "height": 162.423477968382,
+          "index": 13
+        }
+      },
+      "first_sha256": "8be87652cedaa23da5196622bedd0f8022e22944696ae187d0aec4a46ad85e84"
+    },
+    "squirrel/adult": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "13aead33ff48a378a803e7b7680e9043ecc2177384cbab4a2a8c5cf603c83319",
+          "height": 181.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "75b7ab48ac4234ed606d04750e0c8cee764f656015d7dc37c878887cfa6b469a",
+          "height": 181.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "85cfe62e5521219d2255597c9b9638800c9141b31f11cf0421ca96ef955fdb0f",
+          "height": 181.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "eca5d008fd86af0ea4c98b996134739a84da7d837b3728cd6030d92442a78381",
+          "height": 181.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "1fc9b5d50b0a2ec634844474a9132edcbfe274c8f90ebe371e108feb62106614",
+          "height": 181.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "9da3e6fa72df9c0dbb5e22d893ea312fecf6e3990c24f1703f1294fb2d65890d",
+          "height": 181.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "a53d258ce17b09c2837ca4558f0ac2d763394e105c27b6b0901b5d1cce3318b5",
+          "height": 181.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "0bfa4c470389bcf933b45a24cd7efe616f7d18f3574f2c76a5a4e9daeecb0b05",
+          "height": 181.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "e975d5aff50e0b31ac1647c8f8c2732a138f96b5bdd6dbeeff151f025f011f08",
+          "height": 156.640340142469,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "75b7ab48ac4234ed606d04750e0c8cee764f656015d7dc37c878887cfa6b469a",
+          "height": 181.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "e0b8a05076ef1530eca53c589ca35735f241417e729f72c0e86f89e3de6300e7",
+          "height": 181.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "d4d4916880aac90cb40881bca5489e13a9b44ebf0c8cb5413be0fccd1dc12170",
+          "height": 156.640340142469,
+          "index": 13
+        }
+      },
+      "first_sha256": "ff3b528f2ebbed629838110f620d72d84d5f194f7ebc1f3d1a9e627c1594bde2"
+    },
+    "squirrel/baby": {
+      "actions": {
+        "doze": {
+          "action": "sleep",
+          "hash": "a2141c740e292ec1306b523d9cff3a10e48c2c1087e18cbc4015d783ff8ceff1",
+          "height": 199.0,
+          "index": 2
+        },
+        "drink": {
+          "action": "sniff",
+          "hash": "0083ca679d0c9d061fca0c642c81f9a2d067fa9011281898d84f74269662fc61",
+          "height": 199.0,
+          "index": 2
+        },
+        "eat": {
+          "action": "eat",
+          "hash": "ce72521f763acb397881d7b3df2ed2460457a5ece29f5901a9e372e1cd165e04",
+          "height": 199.0,
+          "index": 1
+        },
+        "groom": {
+          "action": "groom",
+          "hash": "d80214622fd7ba1f5b3d0ebb252746bb1bca12f07a046908fb950994b94ac9ee",
+          "height": 199.0,
+          "index": 2
+        },
+        "look": {
+          "action": "look",
+          "hash": "5dfb0de7a075b13cb8b4ccc8fc41021d97c71f96f4e9479a16604b2aea677dc4",
+          "height": 199.0,
+          "index": 2
+        },
+        "pet": {
+          "action": "pet",
+          "hash": "f157211e08c6e81a75cdf004b80d4e5da7067788d70b480fad7996c1dcddc02c",
+          "height": 199.0,
+          "index": 2
+        },
+        "relax": {
+          "action": "rest",
+          "hash": "3772b81e93dae44f6a0da1fbee79fb8abeabfa4bcfd791768b5b79b72f1b7a4d",
+          "height": 199.0,
+          "index": 2
+        },
+        "rub": {
+          "action": "rub",
+          "hash": "500e6875ef36a726983be7ce785c452b22396ca839c687dabbd9751c14250eb7",
+          "height": 199.0,
+          "index": 2
+        },
+        "signature": {
+          "action": "jump",
+          "hash": "883a5f0d8947b274f5d466e5a79564acfee4d21bdbfd2084777fd24f1e575fba",
+          "height": 143.038503096998,
+          "index": 9
+        },
+        "sniff": {
+          "action": "sniff",
+          "hash": "0083ca679d0c9d061fca0c642c81f9a2d067fa9011281898d84f74269662fc61",
+          "height": 199.0,
+          "index": 2
+        },
+        "stretch": {
+          "action": "stretch",
+          "hash": "214d3854a7e41cdf37c507aeb2d779785f25b81ffbc4acc0222002829b9c37cd",
+          "height": 199.0,
+          "index": 2
+        },
+        "wander": {
+          "action": "walk",
+          "hash": "69bce9e48f8af54fe640710f1b4a924c9fa8d657d8b53e616953bae4b71bf6c0",
+          "height": 143.038503096998,
+          "index": 13
+        }
+      },
+      "first_sha256": "d57ae9561447206006776ba616a12a37bb259db7ecda468c29bba358a458fcee"
+    }
+  }
+}

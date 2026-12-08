@@ -1,0 +1,66 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image arm cleanup candidate, inspect interpolated outline before adopting.",
+  "keys": [
+    {
+      "file": "../walk-v10/strong-00.png",
+      "ground": 902,
+      "soles": [
+        [
+          316.2671480144404,
+          902
+        ],
+        [
+          750.6627906976744,
+          902
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "adult-passing.png",
+      "ground": 891,
+      "soles": [
+        [
+          445.33333333333337,
+          851
+        ],
+        [
+          720.1034482758621,
+          891
+        ]
+      ],
+      "root_registration_x": -11.640484324646309
+    },
+    {
+      "file": "../walk-v10/strong-06.png",
+      "ground": 902,
+      "soles": [
+        [
+          425.7568389057751,
+          902
+        ],
+        [
+          691.3531746031746,
+          898
+        ]
+      ],
+      "root_registration_x": -25.09003739841745
+    },
+    {
+      "file": "../walk-v10/passing-09.png",
+      "ground": 880,
+      "soles": [
+        [
+          394.4518272425249,
+          880
+        ],
+        [
+          705.8486055776892,
+          847
+        ]
+      ],
+      "root_registration_x": -35.98485248162592
+    }
+  ]
+}

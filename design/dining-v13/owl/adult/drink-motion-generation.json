@@ -1,0 +1,43 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "jobs": [
+    {
+      "tag": "middle",
+      "x": 1013000,
+      "prompt": "Make ONE intermediate whole-body key pose for this exact owl's drinking animation: halfway between its current deeply bowed pose and a normal upright stance. Raise its large round head about 120 pixels and reduce the forward tilt to about 15 degrees. The beak tip is around y650, looking diagonally down-right toward water. The two small orange feet stay EXACTLY in place: left around x369, right around x590, bottom ground around y910. Preserve the entire plump round body, large head, short hidden legs, folded wings, white heart face and belly, big glossy eyes, pink cheeks, and yellow-white checked scarf. Scarf responds naturally to the halfway-up posture. Keep the same lilac purple, white and yellow colors and same soft shading: no saturation or warmth change. Match the source's exact pixel scale. This is a coherent whole-image redrawing of a midway bow, never a rotated or stretched cutout. Same 1024 square and uniform cyan background, all silhouette inside with margin. No water, pond, extra feet, other objects, text or additional character.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "0dec884c-137e-4cb3-84e1-87ab0b17c7f5"
+      },
+      "tx": {
+        "kind": "nodeCreated",
+        "nodeId": "e4450de9-d3f0-423c-b976-bad6bee141f2"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "3c4321c3-525d-4a00-8e18-7ddad3ee5224"
+      }
+    },
+    {
+      "tag": "sip",
+      "x": 1015000,
+      "prompt": "Edit this complete drinking owl image with ONLY a tiny sipping expression change. Keep the head, body, wings, scarf, feet, outlines, colors and their positions exactly unchanged. Close the small orange beak gently into a neat closed downward-pointing beak; keep its tip at the same spot, not wider or longer. Eyes remain large and cute and glance down toward the beak, with just slightly softer upper eyelids. This is the closed-beak key for a subtle sip, not sleeping or smiling. The owl keeps the identical deep forward bow and two planted orange feet. Preserve the lilac feather shade, white heart face, pink cheeks, yellow-white checks and soft shading exactly. Same cyan background, same camera and scale, no water, no additional objects or text.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "0f85d170-e32d-4437-aecd-ce1bcaf60c2d"
+      },
+      "tx": {
+        "kind": "nodeCreated",
+        "nodeId": "3068abac-3fb0-4aa8-a3de-cf621146e654"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "385affe8-5548-436b-af7a-6996c8a1bff3"
+      }
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "6d4dc3da-91c6-416a-aea8-08c3029e3519"
+  }
+}

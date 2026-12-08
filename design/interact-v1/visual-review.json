@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "reviewed": [
+    "preview-gif-25.png",
+    "preview-webp-49.png",
+    "preview-gif-65.png",
+    "preview-webp-99.png",
+    "preview-gif-137.png",
+    "preview-webp-174.png",
+    "preview-gif-192.png",
+    "final-interactions-review.png",
+    "final-outfits-review.png"
+  ],
+  "scope": "Decoded actual-input GIF/WebP scene frames, static species/outfit sheets. Native desktop/DPI not tested.",
+  "observations": "Correct facing toward cursor; no obvious doubled outline or clothing separation. Speech clipping repaired while retaining exactly 2x crop scale. Wave idle trimmed to 1.3s; slow cursor travel gives both gaze facings with zero pass startles. Head displacement direction additionally verified by real sprite transforms."
+}

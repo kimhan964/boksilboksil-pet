@@ -1,0 +1,121 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/koala/adult.png",
+  "master_height": 769,
+  "master_ground": 919,
+  "sole_regions": [
+    [
+      300,
+      540
+    ],
+    [
+      560,
+      820
+    ]
+  ],
+  "keys": [
+    {
+      "file": "identity-00.png",
+      "ground": 917,
+      "soles": [
+        [
+          395.31836734693877,
+          914
+        ],
+        [
+          646.2839116719243,
+          917
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "compact-15.png",
+      "ground": 916,
+      "soles": [
+        [
+          387.7701863354037,
+          914
+        ],
+        [
+          646.763085399449,
+          916
+        ]
+      ],
+      "root_registration_x": -15.536059489833178
+    },
+    {
+      "file": "compact-30.png",
+      "ground": 917,
+      "soles": [
+        [
+          454.4592145015106,
+          917
+        ],
+        [
+          645.1972157772622,
+          916
+        ]
+      ],
+      "root_registration_x": -29.027075629954822
+    },
+    {
+      "file": "compact-45.png",
+      "ground": 919,
+      "soles": [
+        [
+          462.60063897763575,
+          919
+        ],
+        [
+          648.1592920353983,
+          916
+        ]
+      ],
+      "root_registration_x": -52.22538586838846
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      -0.5919217284397291,
+      1.4721492633578919,
+      -8.132137410116911,
+      67.47945292443274
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [
+      "A supporting foot reverses relative to the head",
+      "One quarter of the gait has too little body progress",
+      "A passing pose has no clearly lifted swing foot"
+    ],
+    "contact_travel_source_px": {
+      "near": 59.347315514315824,
+      "far": 0.8802275349181627
+    },
+    "contact_travel_ratio": 67.42269829111119,
+    "quarter_progress_ratio": null,
+    "passing_clearance_source_px": [
+      2,
+      3
+    ],
+    "ground_to_top_source_px": [
+      766,
+      765,
+      766,
+      768
+    ],
+    "passing_silhouette_rise_source_px": [
+      -1.0,
+      2.0
+    ],
+    "warnings": [
+      "Opposite contact travel is strongly unequal. Inspect the contact drawings before repeatedly correcting passing poses; projection can affect the ratio, so this is not a universal rejection threshold."
+    ]
+  }
+}

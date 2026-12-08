@@ -1,0 +1,142 @@
+{
+  "python": "C:\\Users\\rlagk\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "interpolator": "C:\\Users\\rlagk\\.cache\\rabbit-animation-tools\\rife-20221029\\rife-ncnn-vulkan.exe",
+  "model": "C:\\Users\\rlagk\\.cache\\rabbit-animation-tools\\rife-20221029\\rife-v4.6",
+  "requested_segment_count": 4,
+  "input_frames": [
+    "adult_f030.png",
+    "adult_f048.png"
+  ],
+  "status": "PASS",
+  "raw_output_count": 8,
+  "returned_rgba_count": 4,
+  "sizes": [
+    [
+      256,
+      256
+    ],
+    [
+      256,
+      256
+    ],
+    [
+      256,
+      256
+    ],
+    [
+      256,
+      256
+    ]
+  ],
+  "modes": [
+    "RGBA",
+    "RGBA",
+    "RGBA",
+    "RGBA"
+  ],
+  "first_matches_input": true,
+  "distinct_returned": 4,
+  "raw_outputs": [
+    "00000001.png",
+    "00000002.png",
+    "00000003.png",
+    "00000004.png",
+    "00000005.png",
+    "00000006.png",
+    "00000007.png",
+    "00000008.png"
+  ],
+  "calls": [
+    {
+      "argv": [
+        "C:\\Users\\rlagk\\.cache\\rabbit-animation-tools\\rife-20221029\\rife-ncnn-vulkan.exe",
+        "-i",
+        "C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\puppy-short-walk-v3\\rife-dry-run\\in",
+        "-o",
+        "C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\puppy-short-walk-v3\\rife-dry-run\\out",
+        "-n",
+        "8",
+        "-m",
+        "C:\\Users\\rlagk\\.cache\\rabbit-animation-tools\\rife-20221029\\rife-v4.6",
+        "-g",
+        "0",
+        "-j",
+        "1:2:2",
+        "-z"
+      ],
+      "returncode": 0,
+      "seconds": 11.484999999999673
+    }
+  ],
+  "raw_endpoint_checks": [
+    {
+      "file": "00000001.png",
+      "matches_a": true,
+      "matches_b": false,
+      "mae_a": 0,
+      "mae_b": 17.925084431966145
+    },
+    {
+      "file": "00000002.png",
+      "matches_a": false,
+      "matches_b": false,
+      "mae_a": 6.102091471354167,
+      "mae_b": 15.196436564127604
+    },
+    {
+      "file": "00000003.png",
+      "matches_a": false,
+      "matches_b": false,
+      "mae_a": 11.555801391601562,
+      "mae_b": 10.884511311848959
+    },
+    {
+      "file": "00000004.png",
+      "matches_a": false,
+      "matches_b": false,
+      "mae_a": 15.556259155273438,
+      "mae_b": 5.813578287760417
+    },
+    {
+      "file": "00000005.png",
+      "matches_a": false,
+      "matches_b": true,
+      "mae_a": 17.925084431966145,
+      "mae_b": 0
+    },
+    {
+      "file": "00000006.png",
+      "matches_a": false,
+      "matches_b": true,
+      "mae_a": 17.925084431966145,
+      "mae_b": 0
+    },
+    {
+      "file": "00000007.png",
+      "matches_a": false,
+      "matches_b": true,
+      "mae_a": 17.925084431966145,
+      "mae_b": 0
+    },
+    {
+      "file": "00000008.png",
+      "matches_a": false,
+      "matches_b": true,
+      "mae_a": 17.925084431966145,
+      "mae_b": 0
+    }
+  ],
+  "export_validation": {
+    "exact_export_checks": 32,
+    "sheets_checked": 2,
+    "files": 52,
+    "source_atlases_unchanged": {
+      "adult": true,
+      "baby": true
+    },
+    "source_sha256": {
+      "adult": "c45cab2c90eae4a52f325981e49791826208ecfac566e0ecea36f166028c6bb8",
+      "baby": "44222b6ef120248a2135d7787af43651e3ab580e0929a810ca48afd98ac44cc1"
+    }
+  }
+}

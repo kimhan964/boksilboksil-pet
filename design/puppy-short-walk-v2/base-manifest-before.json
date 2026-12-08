@@ -1,0 +1,57 @@
+{
+  "version": 14,
+  "species": "puppy",
+  "method": "Built-in image generation whole poses; offline RIFE to 60 cels; no runtime crossfade",
+  "stages": {
+    "adult": {
+      "file": "adult-grounded-v1.png",
+      "idle_file": "adult-idle.png",
+      "count": 60,
+      "columns": 8,
+      "reference_height": 164.7234394929704,
+      "cycle_seconds": 2.7,
+      "stride": 102,
+      "source_key_count": 8,
+      "key_phases": [
+        0,
+        6,
+        12,
+        24,
+        30,
+        36,
+        42,
+        54
+      ],
+      "gait": "quadruped",
+      "root": [
+        128,
+        232
+      ]
+    },
+    "baby": {
+      "file": "baby-grounded-v1.png",
+      "idle_file": "baby-idle.png",
+      "count": 60,
+      "columns": 8,
+      "reference_height": 150.37409042077596,
+      "cycle_seconds": 2.7,
+      "stride": 88.0,
+      "source_key_count": 8,
+      "key_phases": [
+        0,
+        6,
+        12,
+        24,
+        30,
+        36,
+        42,
+        54
+      ],
+      "gait": "quadruped",
+      "root": [
+        128,
+        232
+      ]
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "activate": false,
+  "chosen_candidate_for_review": 0,
+  "adult_manifest_unchanged": true,
+  "baby_unchanged": true,
+  "contact_curve_changed": false,
+  "reasons": [
+    "unwrap seam notch and vertical shoulder edge",
+    "ghosts recur at43-44",
+    "adjacent difference and ground variation worsened",
+    "planted front foot moves forward; any monotonic travel curve cannot anchor it"
+  ],
+  "contact_analysis": {
+    "v2": {
+      "frames": [
+        {
+          "frame": 30,
+          "x_canvas": 135.5,
+          "bottom_row": 232,
+          "body_travel_canvas": 28.03125024,
+          "world_x_screen": 79.71882711223007
+        },
+        {
+          "frame": 31,
+          "x_canvas": 135.5,
+          "bottom_row": 232,
+          "body_travel_canvas": 29.15625024,
+          "world_x_screen": 80.26724633100103
+        },
+        {
+          "frame": 32,
+          "x_canvas": 135.5,
+          "bottom_row": 232,
+          "body_travel_canvas": 30.1875,
+          "world_x_screen": 80.76996383121164
+        },
+        {
+          "frame": 33,
+          "x_canvas": 135.0,
+          "bottom_row": 232,
+          "body_travel_canvas": 31.18749984,
+          "world_x_screen": 81.01370562822355
+        },
+        {
+          "frame": 34,
+          "x_canvas": 135.0,
+          "bottom_row": 232,
+          "body_travel_canvas": 32.18750016,
+          "world_x_screen": 81.501189534237
+        },
+        {
+          "frame": 35,
+          "x_canvas": 135.0,
+          "bottom_row": 232,
+          "body_travel_canvas": 33.1875,
+          "world_x_screen": 81.98867320625821
+        },
+        {
+          "frame": 36,
+          "x_canvas": 134.5,
+          "bottom_row": 231,
+          "body_travel_canvas": 34.18749984,
+          "world_x_screen": 82.23241500327012
+        },
+        {
+          "frame": 37,
+          "x_canvas": 134.0,
+          "bottom_row": 231,
+          "body_travel_canvas": 35.18750016,
+          "world_x_screen": 82.47615703427425
+        },
+        {
+          "frame": 38,
+          "x_canvas": 135.0,
+          "bottom_row": 230,
+          "body_travel_canvas": 36.1875,
+          "world_x_screen": 83.4511244563141
+        },
+        {
+          "frame": 39,
+          "x_canvas": 136.5,
+          "bottom_row": 229,
+          "body_travel_canvas": 37.18749984,
+          "world_x_screen": 84.66983375336328
+        },
+        {
+          "frame": 40,
+          "x_canvas": 126.5,
+          "bottom_row": 228,
+          "body_travel_canvas": 38.18750016,
+          "world_x_screen": 80.28248015919043
+        }
+      ],
+      "range_screen_px_30_39": 4.951006641133205,
+      "range_screen_px_30_40": 4.951006641133205,
+      "paw_forward_canvas_30_40": -9.0,
+      "caution": "v2 lifts/occludes partway through this interval; v3 remains at ground232 through40"
+    },
+    "v3": {
+      "frames": [
+        {
+          "frame": 30,
+          "x_canvas": 135.5,
+          "bottom_row": 232,
+          "body_travel_canvas": 28.03125024,
+          "world_x_screen": 79.71882711223007
+        },
+        {
+          "frame": 31,
+          "x_canvas": 136.5,
+          "bottom_row": 232,
+          "body_travel_canvas": 29.15625024,
+          "world_x_screen": 80.75473008101966
+        },
+        {
+          "frame": 32,
+          "x_canvas": 137.5,
+          "bottom_row": 232,
+          "body_travel_canvas": 30.1875,
+          "world_x_screen": 81.7449313312489
+        },
+        {
+          "frame": 33,
+          "x_canvas": 138.0,
+          "bottom_row": 232,
+          "body_travel_canvas": 31.18749984,
+          "world_x_screen": 82.47615687827944
+        },
+        {
+          "frame": 34,
+          "x_canvas": 139.0,
+          "bottom_row": 232,
+          "body_travel_canvas": 32.18750016,
+          "world_x_screen": 83.45112453431152
+        },
+        {
+          "frame": 35,
+          "x_canvas": 139.0,
+          "bottom_row": 232,
+          "body_travel_canvas": 33.1875,
+          "world_x_screen": 83.93860820633273
+        },
+        {
+          "frame": 36,
+          "x_canvas": 140.5,
+          "bottom_row": 232,
+          "body_travel_canvas": 34.18749984,
+          "world_x_screen": 85.1573175033819
+        },
+        {
+          "frame": 37,
+          "x_canvas": 141.5,
+          "bottom_row": 232,
+          "body_travel_canvas": 35.18750016,
+          "world_x_screen": 86.13228515941397
+        },
+        {
+          "frame": 38,
+          "x_canvas": 142.0,
+          "bottom_row": 232,
+          "body_travel_canvas": 36.1875,
+          "world_x_screen": 86.86351070644452
+        },
+        {
+          "frame": 39,
+          "x_canvas": 143.0,
+          "bottom_row": 232,
+          "body_travel_canvas": 37.18749984,
+          "world_x_screen": 87.83847812848437
+        },
+        {
+          "frame": 40,
+          "x_canvas": 143.5,
+          "bottom_row": 232,
+          "body_travel_canvas": 38.18750016,
+          "world_x_screen": 88.56970390950713
+        }
+      ],
+      "range_screen_px_30_39": 8.119651016254295,
+      "range_screen_px_30_40": 8.850876797277053,
+      "paw_forward_canvas_30_40": 8.0,
+      "caution": "v2 lifts/occludes partway through this interval; v3 remains at ground232 through40"
+    }
+  },
+  "minimum_v3_drift_with_any_nondecreasing_travel_px": 3.8998700001490345,
+  "reliable_windows_0_30_and48_60_unchanged": true
+}

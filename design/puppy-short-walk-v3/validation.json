@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "unchanged_cells": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "unchanged_cell_count": 43,
+  "original_keys_rgba_identical": [
+    0,
+    18,
+    30,
+    48
+  ],
+  "new_key_matches_cel39": true,
+  "new_atlas_size": [
+    2048,
+    2048
+  ],
+  "baby_jpeg": {
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGB",
+    "format": "JPEG",
+    "quality_parameter": 82,
+    "matte_before_JPEG": "#FF00FF"
+  },
+  "registered_candidates": 3,
+  "protected_files_unchanged": [
+    "assets/walk-v14/puppy/adult-short-v2.png",
+    "assets/walk-v14/puppy/baby-short-v2.png",
+    "assets/walk-v14/puppy/manifest.json",
+    "scripts/smooth_species_art.gd"
+  ],
+  "runtime_switch_applied": false,
+  "active_bank_tests": [
+    {
+      "test": "walk_gait_v1_test",
+      "exit_code": 0,
+      "log": "C:\\Users\\rlagk\\Documents\\\ubc14\ud0d5\ud654\uba74 \uce5c\uad6c\\design\\puppy-short-walk-v3\\test-runtime\\walk_gait_v1_test.log",
+      "bank": "unchanged active adult/baby v2"
+    },
+    {
+      "test": "walk_presentation_stability_test",
+      "exit_code": 0,
+      "log": "C:\\Users\\rlagk\\Documents\\\ubc14\ud0d5\ud654\uba74 \uce5c\uad6c\\design\\puppy-short-walk-v3\\test-runtime\\walk_presentation_stability_test.log",
+      "bank": "unchanged active adult/baby v2"
+    },
+    {
+      "test": "latest_walk_package_test",
+      "exit_code": 0,
+      "log": "C:\\Users\\rlagk\\Documents\\\ubc14\ud0d5\ud654\uba74 \uce5c\uad6c\\design\\puppy-short-walk-v3\\test-runtime\\latest_walk_package_test.log",
+      "bank": "unchanged active adult/baby v2"
+    }
+  ],
+  "godot_executable": "C:/Users/rlagk/Downloads/Godot_v4.7.2-stable_win64.exe/Godot_v4.7.2-stable_win64_console.exe",
+  "APPDATA": "C:\\Users\\rlagk\\Documents\\\ubc14\ud0d5\ud654\uba74 \uce5c\uad6c\\design\\puppy-short-walk-v3\\test-runtime",
+  "command_template": "<godot> --headless --path <repo> --log-file <APPDATA>/<test>.log --script res://tests/<test>.gd",
+  "not_verified": [
+    "interactive live-game playback",
+    "deployed PCK; no rebuild or deploy",
+    "v3 runtime integration (intentionally not activated)"
+  ]
+}

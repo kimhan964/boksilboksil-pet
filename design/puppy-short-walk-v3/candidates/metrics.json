@@ -1,0 +1,364 @@
+{
+  "target_eye": [
+    172.93469576060235,
+    51.349809888073025
+  ],
+  "references": {
+    "30": {
+      "eye": [
+        172.7350001843862,
+        51.537633219013884
+      ],
+      "head": {
+        "head_width_median": 158.0,
+        "outline_vertical_median": 3.0,
+        "outline_p90": 3.0,
+        "outline_samples": 91
+      },
+      "palette": {
+        "face": {
+          "pixels": 3499,
+          "mean_rgb": [
+            252.00743069448413,
+            236.69191197484994,
+            215.75164332666475
+          ],
+          "mean_lab": [
+            94.35009897758837,
+            1.9923686077282876,
+            12.117519413721551
+          ]
+        },
+        "collar": {
+          "pixels": 413,
+          "mean_rgb": [
+            224.93462469733657,
+            20.428571428571427,
+            17.49636803874092
+          ],
+          "mean_lab": [
+            47.8470122150096,
+            70.54097073287772,
+            55.80811397423854
+          ]
+        }
+      },
+      "paw": {
+        "soft_pixels": 211,
+        "interior_soft_pixels": 0,
+        "interior_alpha_deficit": 0.0,
+        "opaque_pixels": 3101
+      }
+    },
+    "39": {
+      "eye": [
+        172.88899576005025,
+        51.4563834798995
+      ],
+      "head": {
+        "head_width_median": 153.0,
+        "outline_vertical_median": 3.0,
+        "outline_p90": 3.0,
+        "outline_samples": 91
+      },
+      "palette": {
+        "face": {
+          "pixels": 3542,
+          "mean_rgb": [
+            252.05702992659513,
+            236.61010728402033,
+            215.5310559006211
+          ],
+          "mean_lab": [
+            94.3281543894086,
+            2.0113257207545523,
+            12.19869033401897
+          ]
+        },
+        "collar": {
+          "pixels": 416,
+          "mean_rgb": [
+            223.87019230769232,
+            20.31971153846154,
+            17.610576923076923
+          ],
+          "mean_lab": [
+            47.60520638268792,
+            70.32466676244879,
+            55.49140848182813
+          ]
+        }
+      },
+      "paw": {
+        "soft_pixels": 616,
+        "interior_soft_pixels": 269,
+        "interior_alpha_deficit": 106.09803921568627,
+        "opaque_pixels": 2928
+      }
+    },
+    "48": {
+      "eye": [
+        173.1343913368185,
+        51.16198655713217
+      ],
+      "head": {
+        "head_width_median": 148.0,
+        "outline_vertical_median": 3.0,
+        "outline_p90": 3.0,
+        "outline_samples": 91
+      },
+      "palette": {
+        "face": {
+          "pixels": 3637,
+          "mean_rgb": [
+            251.95710750618642,
+            236.0888094583448,
+            214.8988177069013
+          ],
+          "mean_lab": [
+            94.18063149805174,
+            2.1659927235175873,
+            12.322940991768236
+          ]
+        },
+        "collar": {
+          "pixels": 417,
+          "mean_rgb": [
+            224.44364508393286,
+            21.85851318944844,
+            18.446043165467625
+          ],
+          "mean_lab": [
+            47.935001924397355,
+            69.92226826747763,
+            55.376937478513035
+          ]
+        }
+      },
+      "paw": {
+        "soft_pixels": 203,
+        "interior_soft_pixels": 0,
+        "interior_alpha_deficit": 0.0,
+        "opaque_pixels": 3113
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate": 0,
+      "wrap": {
+        "gap_start": 567,
+        "gap_width": 205,
+        "roll_x": -669,
+        "threshold": "entire column has key_generated alpha<.04 (magenta spill>=175.2)"
+      },
+      "raw_eye": [
+        663.6105914569412,
+        205.76988053562638
+      ],
+      "scale": 0.24954968994688448,
+      "translation": [
+        7,
+        2
+      ],
+      "registered_eye": [
+        172.61478578521775,
+        51.59749609873742
+      ],
+      "bbox": [
+        30,
+        61,
+        240,
+        236
+      ],
+      "head": {
+        "head_width_median": 158.5,
+        "outline_vertical_median": 3.0,
+        "outline_p90": 3.0,
+        "outline_samples": 91
+      },
+      "palette": {
+        "face": {
+          "pixels": 3572,
+          "mean_rgb": [
+            252.59266517357221,
+            240.60442329227322,
+            215.24356103023516
+          ],
+          "mean_lab": [
+            95.35066589097596,
+            0.11739973734023446,
+            13.798305438529097
+          ],
+          "delta_rgb": 4.258823389501836,
+          "delta_e76": 2.741675284950747
+        },
+        "collar": {
+          "pixels": 419,
+          "mean_rgb": [
+            228.31742243436753,
+            18.630071599045348,
+            14.138424821002387
+          ],
+          "mean_lab": [
+            48.42265749831914,
+            71.6620917737675,
+            57.69086107462228
+          ],
+          "delta_rgb": 5.845700473496792,
+          "delta_e76": 2.5945932894111157
+        }
+      },
+      "paw": {
+        "soft_pixels": 209,
+        "interior_soft_pixels": 0,
+        "interior_alpha_deficit": 0.0,
+        "opaque_pixels": 2999
+      }
+    },
+    {
+      "candidate": 1,
+      "wrap": {
+        "gap_start": 567,
+        "gap_width": 205,
+        "roll_x": -669,
+        "threshold": "entire column has key_generated alpha<.04 (magenta spill>=175.2)"
+      },
+      "raw_eye": [
+        663.508178749372,
+        205.7969279590659
+      ],
+      "scale": 0.24951689219717982,
+      "translation": [
+        7,
+        2
+      ],
+      "registered_eye": [
+        172.58594750320103,
+        51.509923175416134
+      ],
+      "bbox": [
+        30,
+        62,
+        240,
+        236
+      ],
+      "head": {
+        "head_width_median": 158.5,
+        "outline_vertical_median": 3.0,
+        "outline_p90": 3.0,
+        "outline_samples": 91
+      },
+      "palette": {
+        "face": {
+          "pixels": 3569,
+          "mean_rgb": [
+            251.94536284673578,
+            238.29672177080414,
+            213.8545811151583
+          ],
+          "mean_lab": [
+            94.6972090237596,
+            0.8473723995127466,
+            13.579508788129468
+          ],
+          "delta_rgb": 2.4079834308089034,
+          "delta_e76": 1.8845367952356586
+        },
+        "collar": {
+          "pixels": 416,
+          "mean_rgb": [
+            226.80048076923077,
+            18.314903846153847,
+            13.009615384615385
+          ],
+          "mean_lab": [
+            48.06709418493949,
+            71.34486402072213,
+            57.787104754837486
+          ],
+          "delta_rgb": 6.089035593498765,
+          "delta_e76": 2.4670827199018435
+        }
+      },
+      "paw": {
+        "soft_pixels": 215,
+        "interior_soft_pixels": 0,
+        "interior_alpha_deficit": 0.0,
+        "opaque_pixels": 2930
+      }
+    },
+    {
+      "candidate": 2,
+      "wrap": {
+        "gap_start": 566,
+        "gap_width": 207,
+        "roll_x": -669,
+        "threshold": "entire column has key_generated alpha<.04 (magenta spill>=175.2)"
+      },
+      "raw_eye": [
+        663.7650496165329,
+        205.61463760903928
+      ],
+      "scale": 0.24973810466602486,
+      "translation": [
+        7,
+        2
+      ],
+      "registered_eye": [
+        172.63036486636355,
+        51.54241987357213
+      ],
+      "bbox": [
+        30,
+        62,
+        240,
+        236
+      ],
+      "head": {
+        "head_width_median": 158.5,
+        "outline_vertical_median": 3.0,
+        "outline_p90": 3.0,
+        "outline_samples": 91
+      },
+      "palette": {
+        "face": {
+          "pixels": 3602,
+          "mean_rgb": [
+            251.86646307606884,
+            239.30649639089395,
+            216.57828983897835
+          ],
+          "mean_lab": [
+            94.99931260534326,
+            0.7156124831511673,
+            12.601051080082636
+          ],
+          "delta_rgb": 3.1760692642167294,
+          "delta_e76": 1.5946853818731486
+        },
+        "collar": {
+          "pixels": 430,
+          "mean_rgb": [
+            226.88837209302326,
+            19.64651162790698,
+            14.988372093023257
+          ],
+          "mean_lab": [
+            48.19137008221088,
+            71.11231661033912,
+            57.15843551153316
+          ],
+          "delta_rgb": 3.996878891764171,
+          "delta_e76": 1.821515521312091
+        }
+      },
+      "paw": {
+        "soft_pixels": 216,
+        "interior_soft_pixels": 0,
+        "interior_alpha_deficit": 0.0,
+        "opaque_pixels": 3046
+      }
+    }
+  ]
+}

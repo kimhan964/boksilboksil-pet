@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "identical_diagnostics": true,
+  "trace_rows": 768,
+  "trace_frames": 239616,
+  "different_trace_rows": [],
+  "zero_frames": 32,
+  "pixel_differences": [],
+  "tests": [
+    {
+      "name": "equivalence22",
+      "version": 21,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "EQUIVALENCE22 PASS rows=768"
+      ],
+      "log": "equivalence22-21.log"
+    },
+    {
+      "name": "equivalence22",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "EQUIVALENCE22 PASS rows=768"
+      ],
+      "log": "equivalence22-22.log"
+    },
+    {
+      "name": "zero",
+      "version": 21,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "IDLE19_RENDER PASS frames=32"
+      ],
+      "log": "zero-21.log"
+    },
+    {
+      "name": "zero",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "IDLE19_RENDER PASS frames=32"
+      ],
+      "log": "zero-22.log"
+    }
+  ]
+}

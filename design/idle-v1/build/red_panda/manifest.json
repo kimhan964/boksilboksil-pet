@@ -1,0 +1,1548 @@
+{
+  "species": "red_panda",
+  "preview_only": true,
+  "hedgehog_install_decision": null,
+  "stages": {
+    "adult": {
+      "file": "adult.png",
+      "count": 60,
+      "columns": 8,
+      "cell_size": [
+        256,
+        256
+      ],
+      "cycle_seconds": 4.8,
+      "fps": 12.5,
+      "loop": true,
+      "original_hold_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "source": {
+        "source_path": "assets/walk-v14/red_panda/adult-idle.png",
+        "pack": "animal-packs/pet-red_panda.pck",
+        "pack_entry": "assets/walk-v14/red_panda/adult-idle.webp",
+        "packed_file_sha256": "d9eb3881034bd88e6addec7152f1c5b77914526f899cb08a0f95f75ade8f95fd",
+        "installed_rgba_sha256": "dea0aefa7961bde67bdf9bdf16c97738180b184f62c73dae4e63e710edbe6222",
+        "repository_file_sha256": "824fbc2a93d1df858afdce5321d07f88bc2487ce4a198c93718e0697d751b3ff",
+        "repository_rgba_sha256": "dea0aefa7961bde67bdf9bdf16c97738180b184f62c73dae4e63e710edbe6222",
+        "rgba_equal": true,
+        "visible_rgba_equal": true,
+        "transparent_only_difference": false
+      },
+      "origin": [
+        128,
+        232
+      ],
+      "contact_lock_y": 220,
+      "contact_ellipses": [
+        [
+          93,
+          220,
+          25,
+          14
+        ],
+        [
+          164,
+          220,
+          25,
+          14
+        ]
+      ],
+      "mask_points": [
+        [
+          70,
+          53
+        ],
+        [
+          193,
+          46
+        ],
+        [
+          212,
+          113
+        ],
+        [
+          194,
+          176
+        ],
+        [
+          190,
+          229
+        ],
+        [
+          70,
+          229
+        ],
+        [
+          69,
+          172
+        ],
+        [
+          65,
+          111
+        ]
+      ],
+      "head_translation_plateau_y": 154,
+      "part_masks": [
+        {
+          "kind": "tail",
+          "center": [
+            49,
+            165
+          ],
+          "radii": [
+            44,
+            50
+          ],
+          "hinge": [
+            88,
+            195
+          ],
+          "angle_max": 0.018
+        },
+        {
+          "kind": "ear",
+          "center": [
+            100,
+            79
+          ],
+          "radii": [
+            24,
+            30
+          ],
+          "hinge": [
+            104,
+            104
+          ],
+          "angle_max": 0.02
+        },
+        {
+          "kind": "ear",
+          "center": [
+            171,
+            72
+          ],
+          "radii": [
+            22,
+            29
+          ],
+          "hinge": [
+            168,
+            99
+          ],
+          "angle_max": -0.02
+        }
+      ],
+      "eyes": [
+        [
+          133,
+          122,
+          7,
+          8
+        ],
+        [
+          171,
+          120,
+          6,
+          8
+        ]
+      ],
+      "blink_method": "omitted after enlarged QA",
+      "blink_status": "omitted: visible fur-color boundary and highlight residue",
+      "donor_status": "No same-age donor approved in this pass; donor search not exhaustive",
+      "no_new_drawing": true,
+      "head_scale": 1.0,
+      "supersample": 2,
+      "torso_mask": "adult-torso-mask.png",
+      "fields": "adult-warp-fields.npz",
+      "clothing_transform": "dx=torso*torso_x_pixels; dy=torso*torso_y_pixels; apply before cape/vest/sweater overlay; never use ear/tail field",
+      "frames": [
+        {
+          "index": 0,
+          "time_seconds": 0.0,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 1,
+          "time_seconds": 0.08,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 2,
+          "time_seconds": 0.16,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 3,
+          "time_seconds": 0.24,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 4,
+          "time_seconds": 0.32,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 5,
+          "time_seconds": 0.4,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 6,
+          "time_seconds": 0.48,
+          "torso_y_pixels": -2.4227625281705834e-08,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 2.422762612752649e-08,
+          "original_hold": true
+        },
+        {
+          "index": 7,
+          "time_seconds": 0.56,
+          "torso_y_pixels": -0.00035123997754828433,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0003512399853207171,
+          "original_hold": false
+        },
+        {
+          "index": 8,
+          "time_seconds": 0.64,
+          "torso_y_pixels": -0.00454446380867814,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.004544463939964771,
+          "original_hold": false
+        },
+        {
+          "index": 9,
+          "time_seconds": 0.72,
+          "torso_y_pixels": -0.02067366994696131,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.02067366987466812,
+          "original_hold": false
+        },
+        {
+          "index": 10,
+          "time_seconds": 0.8,
+          "torso_y_pixels": -0.05958963060976167,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.059589631855487823,
+          "original_hold": false
+        },
+        {
+          "index": 11,
+          "time_seconds": 0.88,
+          "torso_y_pixels": -0.1321132153086466,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.13211321830749512,
+          "original_hold": false
+        },
+        {
+          "index": 12,
+          "time_seconds": 0.96,
+          "torso_y_pixels": -0.24603959162715344,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.24603958427906036,
+          "original_hold": false
+        },
+        {
+          "index": 13,
+          "time_seconds": 1.04,
+          "torso_y_pixels": -0.4035576862803349,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.403557687997818,
+          "original_hold": false
+        },
+        {
+          "index": 14,
+          "time_seconds": 1.12,
+          "torso_y_pixels": -0.5996372072389466,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.5996372103691101,
+          "original_hold": false
+        },
+        {
+          "index": 15,
+          "time_seconds": 1.2,
+          "torso_y_pixels": -0.8217539242421072,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.8217539191246033,
+          "original_hold": false
+        },
+        {
+          "index": 16,
+          "time_seconds": 1.28,
+          "torso_y_pixels": -1.0510676457150772,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.051067590713501,
+          "original_hold": false
+        },
+        {
+          "index": 17,
+          "time_seconds": 1.36,
+          "torso_y_pixels": -1.2648859043223775,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.2648859024047852,
+          "original_hold": false
+        },
+        {
+          "index": 18,
+          "time_seconds": 1.44,
+          "torso_y_pixels": -1.4399942819985172,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.4399943351745605,
+          "original_hold": false
+        },
+        {
+          "index": 19,
+          "time_seconds": 1.52,
+          "torso_y_pixels": -1.5562605426187959,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.556260585784912,
+          "original_hold": false
+        },
+        {
+          "index": 20,
+          "time_seconds": 1.6,
+          "torso_y_pixels": -1.599858241309316,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.599858283996582,
+          "original_hold": false
+        },
+        {
+          "index": 21,
+          "time_seconds": 1.68,
+          "torso_y_pixels": -1.5655185702628962,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.5655186176300049,
+          "original_hold": false
+        },
+        {
+          "index": 22,
+          "time_seconds": 1.76,
+          "torso_y_pixels": -1.457395182240603,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.4573951959609985,
+          "original_hold": false
+        },
+        {
+          "index": 23,
+          "time_seconds": 1.84,
+          "torso_y_pixels": -1.2883821195447507,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.2883821725845337,
+          "original_hold": false
+        },
+        {
+          "index": 24,
+          "time_seconds": 1.92,
+          "torso_y_pixels": -1.0780109535948188,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.0780109167099,
+          "original_hold": false
+        },
+        {
+          "index": 25,
+          "time_seconds": 2.0,
+          "torso_y_pixels": -0.8493150871446506,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.8493151068687439,
+          "original_hold": false
+        },
+        {
+          "index": 26,
+          "time_seconds": 2.08,
+          "torso_y_pixels": -0.6252368257467427,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.6252368092536926,
+          "original_hold": false
+        },
+        {
+          "index": 27,
+          "time_seconds": 2.16,
+          "torso_y_pixels": -0.4252305488518029,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.42523056268692017,
+          "original_hold": false
+        },
+        {
+          "index": 28,
+          "time_seconds": 2.24,
+          "torso_y_pixels": -0.26266858115745556,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.26266857981681824,
+          "original_hold": false
+        },
+        {
+          "index": 29,
+          "time_seconds": 2.32,
+          "torso_y_pixels": -0.14349466119500331,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.14349466562271118,
+          "original_hold": false
+        },
+        {
+          "index": 30,
+          "time_seconds": 2.4,
+          "torso_y_pixels": -0.06632485175214588,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.06632485240697861,
+          "original_hold": false
+        },
+        {
+          "index": 31,
+          "time_seconds": 2.48,
+          "torso_y_pixels": -0.023914965756925536,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.023914964869618416,
+          "original_hold": false
+        },
+        {
+          "index": 32,
+          "time_seconds": 2.56,
+          "torso_y_pixels": -0.005651493535425375,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.005651493556797504,
+          "original_hold": false
+        },
+        {
+          "index": 33,
+          "time_seconds": 2.64,
+          "torso_y_pixels": -0.0005302485696335342,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0005302485660649836,
+          "original_hold": false
+        },
+        {
+          "index": 34,
+          "time_seconds": 2.72,
+          "torso_y_pixels": -5.673678879182408e-07,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 5.673678629136703e-07,
+          "original_hold": false
+        },
+        {
+          "index": 35,
+          "time_seconds": 2.8,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.00036268702687215857,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0005210493691265583,
+          "original_hold": false
+        },
+        {
+          "index": 36,
+          "time_seconds": 2.88,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.009319453350275132,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.01338866539299488,
+          "original_hold": false
+        },
+        {
+          "index": 37,
+          "time_seconds": 2.96,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.05032840480608491,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.07230361551046371,
+          "original_hold": false
+        },
+        {
+          "index": 38,
+          "time_seconds": 3.04,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.1493945302962207,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.21462561190128326,
+          "original_hold": false
+        },
+        {
+          "index": 39,
+          "time_seconds": 3.12,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.3167919098625608,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.45511478185653687,
+          "original_hold": false
+        },
+        {
+          "index": 40,
+          "time_seconds": 3.2,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.5348485020112115,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.7683827877044678,
+          "original_hold": false
+        },
+        {
+          "index": 41,
+          "time_seconds": 3.28,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.7586026836174287,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.0898361206054688,
+          "original_hold": false
+        },
+        {
+          "index": 42,
+          "time_seconds": 3.36,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.9299972655453572,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.336067795753479,
+          "original_hold": false
+        },
+        {
+          "index": 43,
+          "time_seconds": 3.44,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.9996913093877999,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.4361928701400757,
+          "original_hold": false
+        },
+        {
+          "index": 44,
+          "time_seconds": 3.52,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.9467281112669063,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.360103964805603,
+          "original_hold": false
+        },
+        {
+          "index": 45,
+          "time_seconds": 3.6,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.7870757992757907,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.1307417154312134,
+          "original_hold": false
+        },
+        {
+          "index": 46,
+          "time_seconds": 3.68,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.5671112767586778,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.8147326111793518,
+          "original_hold": false
+        },
+        {
+          "index": 47,
+          "time_seconds": 3.76,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.3450466037768665,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.4957064986228943,
+          "original_hold": false
+        },
+        {
+          "index": 48,
+          "time_seconds": 3.84,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.1687946801179357,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.2424965649843216,
+          "original_hold": false
+        },
+        {
+          "index": 49,
+          "time_seconds": 3.92,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.06022258779732054,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.08651795983314514,
+          "original_hold": false
+        },
+        {
+          "index": 50,
+          "time_seconds": 4.0,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.012478324087796047,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.017926812171936035,
+          "original_hold": false
+        },
+        {
+          "index": 51,
+          "time_seconds": 4.08,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0006984426947781603,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0010034081060439348,
+          "original_hold": false
+        },
+        {
+          "index": 52,
+          "time_seconds": 4.16,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 53,
+          "time_seconds": 4.24,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 54,
+          "time_seconds": 4.32,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 55,
+          "time_seconds": 4.4,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 56,
+          "time_seconds": 4.48,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 57,
+          "time_seconds": 4.56,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 58,
+          "time_seconds": 4.64,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 59,
+          "time_seconds": 4.72,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        }
+      ]
+    },
+    "baby": {
+      "file": "baby.png",
+      "count": 60,
+      "columns": 8,
+      "cell_size": [
+        256,
+        256
+      ],
+      "cycle_seconds": 4.8,
+      "fps": 12.5,
+      "loop": true,
+      "original_hold_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "source": {
+        "source_path": "assets/walk-v14/red_panda/baby-idle.png",
+        "pack": "animal-packs/pet-red_panda.pck",
+        "pack_entry": "assets/walk-v14/red_panda/baby-idle.webp",
+        "packed_file_sha256": "0c292f28852fae23106701dc3bc3ac8b724abf45ae46df97a91bf35924b7e913",
+        "installed_rgba_sha256": "d9d08e51aa8853b76c9e78288344099651fa5148b7a4941aa92185fc2424be4f",
+        "repository_file_sha256": "fd01695f8542bcab7f2f5c2fecd56322ead748ca56eeb4e3917a224d1bfc68d5",
+        "repository_rgba_sha256": "d9d08e51aa8853b76c9e78288344099651fa5148b7a4941aa92185fc2424be4f",
+        "rgba_equal": true,
+        "visible_rgba_equal": true,
+        "transparent_only_difference": false
+      },
+      "origin": [
+        128,
+        232
+      ],
+      "contact_lock_y": 221,
+      "contact_ellipses": [
+        [
+          93,
+          220,
+          25,
+          14
+        ],
+        [
+          162,
+          221,
+          25,
+          14
+        ]
+      ],
+      "mask_points": [
+        [
+          65,
+          60
+        ],
+        [
+          192,
+          54
+        ],
+        [
+          214,
+          123
+        ],
+        [
+          193,
+          184
+        ],
+        [
+          187,
+          228
+        ],
+        [
+          70,
+          229
+        ],
+        [
+          67,
+          177
+        ],
+        [
+          62,
+          119
+        ]
+      ],
+      "head_translation_plateau_y": 164,
+      "part_masks": [
+        {
+          "kind": "tail",
+          "center": [
+            51,
+            176
+          ],
+          "radii": [
+            45,
+            45
+          ],
+          "hinge": [
+            89,
+            201
+          ],
+          "angle_max": 0.018
+        },
+        {
+          "kind": "ear",
+          "center": [
+            94,
+            87
+          ],
+          "radii": [
+            24,
+            31
+          ],
+          "hinge": [
+            103,
+            116
+          ],
+          "angle_max": 0.02
+        },
+        {
+          "kind": "ear",
+          "center": [
+            171,
+            81
+          ],
+          "radii": [
+            22,
+            28
+          ],
+          "hinge": [
+            167,
+            109
+          ],
+          "angle_max": -0.02
+        }
+      ],
+      "eyes": [
+        [
+          132,
+          133,
+          7,
+          8
+        ],
+        [
+          171,
+          132,
+          6,
+          8
+        ]
+      ],
+      "blink_method": "omitted after enlarged QA",
+      "blink_status": "omitted: visible fur-color boundary and highlight residue",
+      "donor_status": "No same-age donor approved in this pass; donor search not exhaustive",
+      "no_new_drawing": true,
+      "head_scale": 1.0,
+      "supersample": 2,
+      "torso_mask": "baby-torso-mask.png",
+      "fields": "baby-warp-fields.npz",
+      "clothing_transform": "dx=torso*torso_x_pixels; dy=torso*torso_y_pixels; apply before cape/vest/sweater overlay; never use ear/tail field",
+      "frames": [
+        {
+          "index": 0,
+          "time_seconds": 0.0,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 1,
+          "time_seconds": 0.08,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 2,
+          "time_seconds": 0.16,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 3,
+          "time_seconds": 0.24,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 4,
+          "time_seconds": 0.32,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 5,
+          "time_seconds": 0.4,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 6,
+          "time_seconds": 0.48,
+          "torso_y_pixels": -2.1199172121492604e-08,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 2.1199172195451865e-08,
+          "original_hold": true
+        },
+        {
+          "index": 7,
+          "time_seconds": 0.56,
+          "torso_y_pixels": -0.00030733498035474875,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0003073349944315851,
+          "original_hold": false
+        },
+        {
+          "index": 8,
+          "time_seconds": 0.64,
+          "torso_y_pixels": -0.003976405832593372,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.003976406063884497,
+          "original_hold": false
+        },
+        {
+          "index": 9,
+          "time_seconds": 0.72,
+          "torso_y_pixels": -0.018089461203591145,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.01808946207165718,
+          "original_hold": false
+        },
+        {
+          "index": 10,
+          "time_seconds": 0.8,
+          "torso_y_pixels": -0.05214092678354146,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.05214092507958412,
+          "original_hold": false
+        },
+        {
+          "index": 11,
+          "time_seconds": 0.88,
+          "torso_y_pixels": -0.11559906339506575,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.11559906601905823,
+          "original_hold": false
+        },
+        {
+          "index": 12,
+          "time_seconds": 0.96,
+          "torso_y_pixels": -0.21528464267375924,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.21528464555740356,
+          "original_hold": false
+        },
+        {
+          "index": 13,
+          "time_seconds": 1.04,
+          "torso_y_pixels": -0.35311297549529297,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.35311296582221985,
+          "original_hold": false
+        },
+        {
+          "index": 14,
+          "time_seconds": 1.12,
+          "torso_y_pixels": -0.5246825563340782,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.5246825814247131,
+          "original_hold": false
+        },
+        {
+          "index": 15,
+          "time_seconds": 1.2,
+          "torso_y_pixels": -0.7190346837118438,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.7190346717834473,
+          "original_hold": false
+        },
+        {
+          "index": 16,
+          "time_seconds": 1.28,
+          "torso_y_pixels": -0.9196841900006923,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.9196841716766357,
+          "original_hold": false
+        },
+        {
+          "index": 17,
+          "time_seconds": 1.36,
+          "torso_y_pixels": -1.10677516628208,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.106775164604187,
+          "original_hold": false
+        },
+        {
+          "index": 18,
+          "time_seconds": 1.44,
+          "torso_y_pixels": -1.2599949967487023,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.2599949836730957,
+          "original_hold": false
+        },
+        {
+          "index": 19,
+          "time_seconds": 1.52,
+          "torso_y_pixels": -1.3617279747914461,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.3617279529571533,
+          "original_hold": false
+        },
+        {
+          "index": 20,
+          "time_seconds": 1.6,
+          "torso_y_pixels": -1.3998759611456515,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.3998759984970093,
+          "original_hold": false
+        },
+        {
+          "index": 21,
+          "time_seconds": 1.68,
+          "torso_y_pixels": -1.369828748980034,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.369828701019287,
+          "original_hold": false
+        },
+        {
+          "index": 22,
+          "time_seconds": 1.76,
+          "torso_y_pixels": -1.2752207844605274,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.2752207517623901,
+          "original_hold": false
+        },
+        {
+          "index": 23,
+          "time_seconds": 1.84,
+          "torso_y_pixels": -1.1273343546016568,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.1273343563079834,
+          "original_hold": false
+        },
+        {
+          "index": 24,
+          "time_seconds": 1.92,
+          "torso_y_pixels": -0.9432595843954663,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.943259596824646,
+          "original_hold": false
+        },
+        {
+          "index": 25,
+          "time_seconds": 2.0,
+          "torso_y_pixels": -0.7431507012515692,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.7431507110595703,
+          "original_hold": false
+        },
+        {
+          "index": 26,
+          "time_seconds": 2.08,
+          "torso_y_pixels": -0.5470822225283998,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.547082245349884,
+          "original_hold": false
+        },
+        {
+          "index": 27,
+          "time_seconds": 2.16,
+          "torso_y_pixels": -0.37207673024532745,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.37207671999931335,
+          "original_hold": false
+        },
+        {
+          "index": 28,
+          "time_seconds": 2.24,
+          "torso_y_pixels": -0.22983500851277358,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.22983500361442566,
+          "original_hold": false
+        },
+        {
+          "index": 29,
+          "time_seconds": 2.32,
+          "torso_y_pixels": -0.1255578285456279,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.1255578249692917,
+          "original_hold": false
+        },
+        {
+          "index": 30,
+          "time_seconds": 2.4,
+          "torso_y_pixels": -0.05803424528312764,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.05803424492478371,
+          "original_hold": false
+        },
+        {
+          "index": 31,
+          "time_seconds": 2.48,
+          "torso_y_pixels": -0.02092559503730984,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.020925594493746758,
+          "original_hold": false
+        },
+        {
+          "index": 32,
+          "time_seconds": 2.56,
+          "torso_y_pixels": -0.0049450568434972015,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.004945056978613138,
+          "original_hold": false
+        },
+        {
+          "index": 33,
+          "time_seconds": 2.64,
+          "torso_y_pixels": -0.00046396749842934237,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.00046396750258281827,
+          "original_hold": false
+        },
+        {
+          "index": 34,
+          "time_seconds": 2.72,
+          "torso_y_pixels": -4.964469019284607e-07,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 4.964468871548888e-07,
+          "original_hold": false
+        },
+        {
+          "index": 35,
+          "time_seconds": 2.8,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.00036268702687215857,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0004901025095023215,
+          "original_hold": false
+        },
+        {
+          "index": 36,
+          "time_seconds": 2.88,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.009319453350275132,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.012593467719852924,
+          "original_hold": false
+        },
+        {
+          "index": 37,
+          "time_seconds": 2.96,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.05032840480608491,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.06800925731658936,
+          "original_hold": false
+        },
+        {
+          "index": 38,
+          "time_seconds": 3.04,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.1493945302962207,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.20187827944755554,
+          "original_hold": false
+        },
+        {
+          "index": 39,
+          "time_seconds": 3.12,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.3167919098625608,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.42808401584625244,
+          "original_hold": false
+        },
+        {
+          "index": 40,
+          "time_seconds": 3.2,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.5348485020112115,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.7227460145950317,
+          "original_hold": false
+        },
+        {
+          "index": 41,
+          "time_seconds": 3.28,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.7586026836174287,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.0251071453094482,
+          "original_hold": false
+        },
+        {
+          "index": 42,
+          "time_seconds": 3.36,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.9299972655453572,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.2567143440246582,
+          "original_hold": false
+        },
+        {
+          "index": 43,
+          "time_seconds": 3.44,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.9996913093877999,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.3508926630020142,
+          "original_hold": false
+        },
+        {
+          "index": 44,
+          "time_seconds": 3.52,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.9467281112669063,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.279322862625122,
+          "original_hold": false
+        },
+        {
+          "index": 45,
+          "time_seconds": 3.6,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.7870757992757907,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 1.063583254814148,
+          "original_hold": false
+        },
+        {
+          "index": 46,
+          "time_seconds": 3.68,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.5671112767586778,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.7663429379463196,
+          "original_hold": false
+        },
+        {
+          "index": 47,
+          "time_seconds": 3.76,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.3450466037768665,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.46626484394073486,
+          "original_hold": false
+        },
+        {
+          "index": 48,
+          "time_seconds": 3.84,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.1687946801179357,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.22809389233589172,
+          "original_hold": false
+        },
+        {
+          "index": 49,
+          "time_seconds": 3.92,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.06022258779732054,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.08137936890125275,
+          "original_hold": false
+        },
+        {
+          "index": 50,
+          "time_seconds": 4.0,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.012478324087796047,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.01686207950115204,
+          "original_hold": false
+        },
+        {
+          "index": 51,
+          "time_seconds": 4.08,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0006984426947781603,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0009438124252483249,
+          "original_hold": false
+        },
+        {
+          "index": 52,
+          "time_seconds": 4.16,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 53,
+          "time_seconds": 4.24,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 54,
+          "time_seconds": 4.32,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 55,
+          "time_seconds": 4.4,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 56,
+          "time_seconds": 4.48,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 57,
+          "time_seconds": 4.56,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 58,
+          "time_seconds": 4.64,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        },
+        {
+          "index": 59,
+          "time_seconds": 4.72,
+          "torso_y_pixels": -0.0,
+          "torso_x_pixels": 0.0,
+          "secondary_multiplier": 0.0,
+          "blink_amount": 0.0,
+          "maximum_warp_pixels": 0.0,
+          "original_hold": true
+        }
+      ]
+    }
+  },
+  "omissions": []
+}

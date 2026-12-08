@@ -1,0 +1,46 @@
+{
+  "baseline_sha256": "12786576c5058d2f1d8ea8fc74b11984b1e76907267844ab7b9b2d623295c379",
+  "candidate_sha256": "e9578f81dad6d8ed9077523f399d4d480652e845ebc5d3961c846966b5fa79bc",
+  "candidate20_sha256": "99573dfafcd493a056109af997c5bcee1728f9b40c4015b99dc20f94074ce7f0",
+  "changed": [
+    "scripts/desktop_pet.gd",
+    "scripts/desktop_pet_motion.gd",
+    "scripts/desktop_pet_view.gd",
+    "scripts/friend_menu.gd",
+    "scripts/generated_species_art.gd",
+    "scripts/pet_state.gd"
+  ],
+  "added": [
+    "scripts/pet_requests.gd",
+    "scripts/player_interaction.gd"
+  ],
+  "resources": {
+    "scripts/desktop_pet.gd": "b85175d8d5dd0221e1ae706a589eb31450e4ed3e6679adbe534bde0500bebfdc",
+    "scripts/desktop_pet_motion.gd": "062088303c4a997b5e8503e63e4d64fcd80804a676383f3e2446737275ae74b3",
+    "scripts/desktop_pet_view.gd": "dad78dbe6493c8c929632c63a4c5ebd78c9c8b82a8d6843667c789126aa338d5",
+    "scripts/friend_menu.gd": "f4dc1b1eb1979fbb32614acd404e13a44cfa04777548ce1b051604038537d39c",
+    "scripts/generated_species_art.gd": "b568432c33cc868529b92dd5a3c496f094b13cf1629822c1acd8541b59395eb9",
+    "scripts/pet_requests.gd": "fcd854519aed81e729432fa2659111a5d8fd7ebf3eda9f28cfbd070924d8e404",
+    "scripts/pet_state.gd": "57a3a3c99279c1202b4514762d713540c1a5530587193bf90b0383e116fc2f76",
+    "scripts/player_interaction.gd": "aef426fa3f7901bdcb942700cbeb07d7a56ed3eddee4c798a76fbaa8d750334c"
+  },
+  "unexpected_changes": [],
+  "untouched_entries": 948,
+  "animal_pack_sha256": {
+    "pet-bear.pck": "26a64fea8269e3c577f4c873c30a295607f8a54423c0aa6c81d009221939058e",
+    "pet-cat.pck": "2ab22f6dce8a79f9d04ae058c8282faa20dd040dd4aaa5c20018c6ac156327ad",
+    "pet-fox.pck": "f87f0f1223866eecaaf924e1ba86075f4f0f7fdc8c2697ad51e387d03af47c67",
+    "pet-hamster.pck": "6f65e764a8454988e73edeb14c085e725335457d5e2b8012d5c3ee95bb5b901d",
+    "pet-hedgehog.pck": "19ce355b67e253e14eda6e5394563729ebf8a0024b6d578adb28864027c272fe",
+    "pet-koala.pck": "7591b46be255a8cec67ba45e8d88be6db3501a124a0d444835cb022d956d9406",
+    "pet-lamb.pck": "212fce4c907ca252bb188a1033b09b30658a903006915b06a7d1a1884f64b7d2",
+    "pet-otter.pck": "4411d16f54ff5256f76702d9edff6becaf0791c218a25c3c199d99c5170aa2c5",
+    "pet-owl.pck": "24868a98adc9adc4d503e76193cded6b249cbba44ad5cca5ac49508b86caa36f",
+    "pet-panda.pck": "0aed96670baab228c7785227294741c0d76b9989e4e94bfe2c5625be4e1ddb85",
+    "pet-penguin.pck": "b53ac7eb53834a5f46aeea920c77f75abdabe841254d2a02ac68dd9f2701e65d",
+    "pet-puppy.pck": "d97de96bb2c5672ed432b3eecb3851bbe54126d7c5218d1a51d916849d37205f",
+    "pet-raccoon.pck": "8c0d8c86c91d5da75ef705dfb55be90bd3b1444d134a277246ea4b1a591b6ccb",
+    "pet-red_panda.pck": "0e8bf68052147154eca6756e6bf16b403c8ba2b4d9b875b94f1b69d63996e940",
+    "pet-squirrel.pck": "2d777fe28456593b4eae5ba601973701d4a014d9f773300be8c50cbc306cd3de"
+  }
+}

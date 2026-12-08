@@ -1,0 +1,330 @@
+{
+  "cases": 32,
+  "frames": 4512,
+  "failures": [],
+  "base": "hold-native-v1",
+  "replacement": "hold-native-edge-fix",
+  "initial_issue": "Three pre-protest adult lift frames clipped an effect star; effect window bounds fixed and all six affected age banks recaptured.",
+  "results": [
+    {
+      "species": "rabbit",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "bear",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "input": "stationary",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "input": "lift-and-hold",
+      "first_protest": 3.01666666666667,
+      "frames": 141,
+      "unique_protest_scales": 1,
+      "blank": [],
+      "clipped": []
+    }
+  ]
+}

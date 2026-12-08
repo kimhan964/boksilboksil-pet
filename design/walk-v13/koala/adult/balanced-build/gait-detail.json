@@ -1,0 +1,43 @@
+{
+  "stage": "adult",
+  "frames": 60,
+  "source_keys": 4,
+  "distinct": 60,
+  "support": [
+    {
+      "side": 1,
+      "world_horizontal_range_px": 0.4283292829668284,
+      "vertical_range_px": 0.396
+    },
+    {
+      "side": 0,
+      "world_horizontal_range_px": 0.3309480528936035,
+      "vertical_range_px": 0.396
+    }
+  ],
+  "swing": [
+    {
+      "side": 0,
+      "total_forward_px": 8.803353750148993,
+      "first_half_fraction": 0.4645115700670881,
+      "max_clearance_px": 1.584,
+      "worst_four_cel_backtrack_px": 0.8697305141454947
+    },
+    {
+      "side": 1,
+      "total_forward_px": 8.971072932746239,
+      "first_half_fraction": 0.81153978735859,
+      "max_clearance_px": 2.3760000000000003,
+      "worst_four_cel_backtrack_px": 0.06648927618689982
+    }
+  ],
+  "head_width_range_atlas": [
+    195,
+    196
+  ],
+  "head_area_range": [
+    16984,
+    17304
+  ],
+  "limitations": "Sole-silhouette centroid changes with toe rotation; these are diagnostics, not a naturalness verdict. Inspect native playback and every cel."
+}

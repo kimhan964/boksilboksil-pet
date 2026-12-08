@@ -1,0 +1,122 @@
+{
+  "idle": {
+    "frames": 60,
+    "distinct": 59,
+    "clipped": [],
+    "endpoint_matches_neutral": true,
+    "registration": [
+      {
+        "key": 0,
+        "uniform_scale": 0.9699769053117783,
+        "translation": [
+          3,
+          0
+        ]
+      },
+      {
+        "key": 1,
+        "uniform_scale": 0.9699769053117783,
+        "translation": [
+          6,
+          -1
+        ]
+      },
+      {
+        "key": 2,
+        "uniform_scale": 0.9699769053117783,
+        "translation": [
+          0,
+          16
+        ]
+      },
+      {
+        "key": 3,
+        "uniform_scale": 0.9699769053117783,
+        "translation": [
+          2,
+          16
+        ]
+      }
+    ]
+  },
+  "eat": {
+    "frames": 60,
+    "distinct": 59,
+    "clipped": [],
+    "endpoint_matches_neutral": true,
+    "registration": [
+      {
+        "key": 0,
+        "uniform_scale": 0.9417040358744395,
+        "translation": [
+          4,
+          7
+        ]
+      },
+      {
+        "key": 1,
+        "uniform_scale": 0.9417040358744395,
+        "translation": [
+          4,
+          7
+        ]
+      },
+      {
+        "key": 2,
+        "uniform_scale": 0.9417040358744395,
+        "translation": [
+          0,
+          31
+        ]
+      },
+      {
+        "key": 3,
+        "uniform_scale": 0.9417040358744395,
+        "translation": [
+          0,
+          29
+        ]
+      }
+    ]
+  },
+  "drink": {
+    "frames": 60,
+    "distinct": 40,
+    "clipped": [],
+    "endpoint_matches_neutral": true,
+    "registration": [
+      {
+        "key": 0,
+        "uniform_scale": 0.9929078014184397,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      {
+        "key": 1,
+        "uniform_scale": 0.9929078014184397,
+        "translation": [
+          37,
+          0
+        ]
+      },
+      {
+        "key": 2,
+        "uniform_scale": 0.9929078014184397,
+        "translation": [
+          44,
+          57
+        ]
+      },
+      {
+        "key": 3,
+        "uniform_scale": 0.9929078014184397,
+        "translation": [
+          46,
+          57
+        ]
+      }
+    ]
+  }
+}

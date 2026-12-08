@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "reviewed": ["final-gif-frame240.png", "final-gif-frame246.png", "final-webp-pet.png", "final-webp-more.png", "final-webp-hug.png", "final-webp-watch.png", "final-webp-peace.png", "success-five.png"],
+  "observations": ["Encoded GIF frames 240 and 246 show high-five success 짝!, not pet context words", "All six request success scenes display their required vocabulary", "Carry preview crop includes the complete success bubble", "No obvious tearing, duplicated contours or clothing separation in reviewed frames"],
+  "source_frames": 432,
+  "encoded_gif_frames": 414,
+  "encoded_webp_frames": 402,
+  "note": "Encoders combine identical consecutive frames. This review does not certify every source cel or physical desktop environment."
+}

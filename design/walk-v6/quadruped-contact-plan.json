@@ -1,0 +1,366 @@
+{
+  "stride": 42.666666666666664,
+  "stance_fraction": 0.75,
+  "keys": [
+    {
+      "index": 0,
+      "phase": 0.0,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 83.66666666666667,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "front_far",
+          "x": 135.0,
+          "y": 221.0,
+          "grounded": false
+        },
+        {
+          "name": "hind_near",
+          "x": 111.0,
+          "y": 228,
+          "grounded": true
+        },
+        {
+          "name": "front_near",
+          "x": 162.33333333333334,
+          "y": 228,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "phase": 0.08333333333333333,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 80.11111111111111,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "front_far",
+          "x": 143.2962962962963,
+          "y": 214.0717967697245,
+          "grounded": false
+        },
+        {
+          "name": "hind_near",
+          "x": 107.44444444444444,
+          "y": 228,
+          "grounded": true
+        },
+        {
+          "name": "front_near",
+          "x": 158.77777777777777,
+          "y": 228,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "phase": 0.16666666666666666,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 76.55555555555556,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "front_far",
+          "x": 158.7037037037037,
+          "y": 214.0717967697245,
+          "grounded": false
+        },
+        {
+          "name": "hind_near",
+          "x": 103.88888888888889,
+          "y": 228,
+          "grounded": true
+        },
+        {
+          "name": "front_near",
+          "x": 155.22222222222223,
+          "y": 228,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "phase": 0.25,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 73.0,
+          "y": 221.0,
+          "grounded": false
+        },
+        {
+          "name": "front_far",
+          "x": 167.0,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "hind_near",
+          "x": 100.33333333333333,
+          "y": 228,
+          "grounded": true
+        },
+        {
+          "name": "front_near",
+          "x": 151.66666666666666,
+          "y": 228,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "phase": 0.3333333333333333,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 81.29629629629628,
+          "y": 214.0717967697245,
+          "grounded": false
+        },
+        {
+          "name": "front_far",
+          "x": 163.44444444444446,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "hind_near",
+          "x": 96.77777777777777,
+          "y": 228,
+          "grounded": true
+        },
+        {
+          "name": "front_near",
+          "x": 148.11111111111111,
+          "y": 228,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "phase": 0.4166666666666667,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 96.70370370370372,
+          "y": 214.0717967697245,
+          "grounded": false
+        },
+        {
+          "name": "front_far",
+          "x": 159.88888888888889,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "hind_near",
+          "x": 93.22222222222223,
+          "y": 228,
+          "grounded": true
+        },
+        {
+          "name": "front_near",
+          "x": 144.55555555555554,
+          "y": 228,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "phase": 0.5,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 105.0,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "front_far",
+          "x": 156.33333333333334,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "hind_near",
+          "x": 89.66666666666667,
+          "y": 228,
+          "grounded": true
+        },
+        {
+          "name": "front_near",
+          "x": 141.0,
+          "y": 228.0,
+          "grounded": false
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "phase": 0.5833333333333334,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 101.44444444444444,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "front_far",
+          "x": 152.77777777777777,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "hind_near",
+          "x": 86.11111111111111,
+          "y": 228,
+          "grounded": true
+        },
+        {
+          "name": "front_near",
+          "x": 149.2962962962963,
+          "y": 221.0717967697245,
+          "grounded": false
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "phase": 0.6666666666666666,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 97.8888888888889,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "front_far",
+          "x": 149.22222222222223,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "hind_near",
+          "x": 82.55555555555556,
+          "y": 228,
+          "grounded": true
+        },
+        {
+          "name": "front_near",
+          "x": 164.7037037037037,
+          "y": 221.0717967697245,
+          "grounded": false
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "phase": 0.75,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 94.33333333333333,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "front_far",
+          "x": 145.66666666666666,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "hind_near",
+          "x": 79.0,
+          "y": 228.0,
+          "grounded": false
+        },
+        {
+          "name": "front_near",
+          "x": 173.0,
+          "y": 228,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "phase": 0.8333333333333334,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 90.77777777777777,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "front_far",
+          "x": 142.11111111111111,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "hind_near",
+          "x": 87.2962962962963,
+          "y": 221.0717967697245,
+          "grounded": false
+        },
+        {
+          "name": "front_near",
+          "x": 169.44444444444443,
+          "y": 228,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "phase": 0.9166666666666666,
+      "feet": [
+        {
+          "name": "hind_far",
+          "x": 87.22222222222223,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "front_far",
+          "x": 138.55555555555557,
+          "y": 221,
+          "grounded": true
+        },
+        {
+          "name": "hind_near",
+          "x": 102.7037037037037,
+          "y": 221.0717967697245,
+          "grounded": false
+        },
+        {
+          "name": "front_near",
+          "x": 165.88888888888889,
+          "y": 228,
+          "grounded": true
+        }
+      ]
+    }
+  ]
+}

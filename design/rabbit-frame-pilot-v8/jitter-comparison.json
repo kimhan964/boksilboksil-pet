@@ -1,0 +1,25 @@
+{
+  "before": {
+    "max_top_step_atlas_px": 29.0,
+    "max_centroid_step_atlas_px": 16.939961917792743,
+    "centroid_acceleration_rms": 5.245466218511351,
+    "silhouette_change_mean": 0.022199244281045753,
+    "silhouette_change_max": 0.0685594362745098,
+    "worst_top_transition": [
+      52,
+      53
+    ]
+  },
+  "after": {
+    "max_top_step_atlas_px": 10.713498394290013,
+    "max_centroid_step_atlas_px": 6.2505647658988295,
+    "centroid_acceleration_rms": 1.2854912537914411,
+    "silhouette_change_mean": 0.014110232843137255,
+    "silhouette_change_max": 0.0257328431372549,
+    "worst_top_transition": [
+      12,
+      13
+    ]
+  },
+  "limitations": "Measures position/outline discontinuities; does not prove anatomy, identity or subjective naturalness."
+}

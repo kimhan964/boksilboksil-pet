@@ -1,0 +1,819 @@
+{
+  "renderer": "d3d12",
+  "banks": 30,
+  "captures": 6892,
+  "failures": [
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "captures": 153,
+      "seen_frames": 57,
+      "missing": [
+        19,
+        22,
+        23
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.354708552360535,
+          0.354708552360535
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "captures": 173,
+      "seen_frames": 56,
+      "missing": [
+        25,
+        26,
+        44,
+        50
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.419337004423141,
+          0.419337004423141
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "captures": 230,
+      "seen_frames": 16,
+      "missing": [
+        0,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.419429987668991,
+          0.419429987668991
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "captures": 270,
+      "seen_frames": 27,
+      "missing": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.550000011920929,
+          0.550000011920929
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "captures": 126,
+      "seen_frames": 53,
+      "missing": [
+        14,
+        20,
+        31,
+        37,
+        38,
+        43,
+        54
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.342705011367798,
+          0.342705011367798
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "captures": 142,
+      "seen_frames": 54,
+      "missing": [
+        6,
+        41,
+        46,
+        51,
+        58,
+        59
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.370351761579514,
+          0.370351761579514
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "captures": 158,
+      "seen_frames": 55,
+      "missing": [
+        48,
+        49,
+        53,
+        54,
+        58
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.381637305021286,
+          0.381637305021286
+        ]
+      ],
+      "pass": false
+    }
+  ],
+  "results": [
+    {
+      "species": "otter",
+      "stage": "baby",
+      "captures": 206,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.329005032777786,
+          0.329005032777786
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "captures": 184,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.353768855333328,
+          0.353768855333328
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "captures": 153,
+      "seen_frames": 57,
+      "missing": [
+        19,
+        22,
+        23
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.354708552360535,
+          0.354708552360535
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "captures": 173,
+      "seen_frames": 56,
+      "missing": [
+        25,
+        26,
+        44,
+        50
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.419337004423141,
+          0.419337004423141
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "captures": 234,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.246753767132759,
+          0.246753767132759
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "captures": 251,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.27296444773674,
+          0.27296444773674
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "captures": 251,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.388740003108978,
+          0.388740003108978
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "captures": 251,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.509756088256836,
+          0.509756088256836
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "captures": 238,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.478085428476334,
+          0.478085428476334
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "captures": 237,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.538421034812927,
+          0.538421034812927
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "bear",
+      "stage": "baby",
+      "captures": 288,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.534633159637451,
+          0.534633159637451
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "captures": 288,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.572000026702881,
+          0.572000026702881
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "captures": 263,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.32736000418663,
+          0.32736000418663
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "captures": 263,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.351999998092651,
+          0.351999998092651
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "captures": 230,
+      "seen_frames": 16,
+      "missing": [
+        0,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.419429987668991,
+          0.419429987668991
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "captures": 237,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.469791680574417,
+          0.469791680574417
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "captures": 216,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.386937826871872,
+          0.386937826871872
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "captures": 224,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.446111112833023,
+          0.446111112833023
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "captures": 211,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.236472368240356,
+          0.236472368240356
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "captures": 212,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.254271358251572,
+          0.254271358251572
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "captures": 288,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.514070332050323,
+          0.514070332050323
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "captures": 270,
+      "seen_frames": 27,
+      "missing": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.550000011920929,
+          0.550000011920929
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "captures": 251,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.420259445905685,
+          0.420259445905685
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "captures": 233,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.47771430015564,
+          0.47771430015564
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "captures": 126,
+      "seen_frames": 53,
+      "missing": [
+        14,
+        20,
+        31,
+        37,
+        38,
+        43,
+        54
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.342705011367798,
+          0.342705011367798
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "captures": 142,
+      "seen_frames": 54,
+      "missing": [
+        6,
+        41,
+        46,
+        51,
+        58,
+        59
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.370351761579514,
+          0.370351761579514
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "captures": 158,
+      "seen_frames": 55,
+      "missing": [
+        48,
+        49,
+        53,
+        54,
+        58
+      ],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.381637305021286,
+          0.381637305021286
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "captures": 288,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.397989958524704,
+          0.397989958524704
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "captures": 263,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.33928644657135,
+          0.33928644657135
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "captures": 263,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.363000005483627,
+          0.363000005483627
+        ]
+      ],
+      "pass": true
+    }
+  ]
+}

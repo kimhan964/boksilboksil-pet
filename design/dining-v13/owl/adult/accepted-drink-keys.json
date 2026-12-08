@@ -1,0 +1,118 @@
+{
+  "species": "owl",
+  "stage": "adult",
+  "base": "assets/walk-v12/owl/adult-idle.png",
+  "base_mouth": [
+    163,
+    125
+  ],
+  "reference_height": 200,
+  "master_height": 840,
+  "cycle_seconds": 3.2,
+  "count": 120,
+  "allow_trial_bake": true,
+  "allow_install": true,
+  "keys": {
+    "middle": {
+      "file": "drink-middle-foot-0.png",
+      "sole_regions": [
+        [
+          340,
+          550
+        ],
+        [
+          560,
+          820
+        ]
+      ],
+      "sole_y": 860,
+      "mouth": [
+        673,
+        594
+      ]
+    },
+    "deep": {
+      "file": "drink-feet-0.png",
+      "sole_regions": [
+        [
+          280,
+          470
+        ],
+        [
+          510,
+          680
+        ]
+      ],
+      "sole_y": 840,
+      "mouth": [
+        692,
+        794
+      ]
+    },
+    "sip": {
+      "file": "drink-sip-0.png",
+      "sole_regions": [
+        [
+          280,
+          470
+        ],
+        [
+          510,
+          680
+        ]
+      ],
+      "sole_y": 840,
+      "mouth": [
+        693,
+        792
+      ]
+    }
+  },
+  "timeline": [
+    {
+      "frame": 0,
+      "key": "base"
+    },
+    {
+      "frame": 20,
+      "key": "middle"
+    },
+    {
+      "frame": 36,
+      "key": "deep"
+    },
+    {
+      "frame": 44,
+      "key": "sip"
+    },
+    {
+      "frame": 52,
+      "key": "deep"
+    },
+    {
+      "frame": 60,
+      "key": "sip"
+    },
+    {
+      "frame": 68,
+      "key": "deep"
+    },
+    {
+      "frame": 76,
+      "key": "sip"
+    },
+    {
+      "frame": 84,
+      "key": "deep"
+    },
+    {
+      "frame": 100,
+      "key": "middle"
+    },
+    {
+      "frame": 119,
+      "key": "base"
+    }
+  ],
+  "review": "Whole-image representatives visually checked; initial middle-0/1 rejected for narrow head and patterned outline. Foot correction 0 retained; fresh-middle-0 retains round belly/head better. 120-cel interpolation, palette continuity and pond contact not yet approved. Fresh middle right-foot correction 0 selected for registration review. All 120 cels visually reviewed: no missing feet/eyes or clipped silhouette; rigid sole drift up to 1.25 screen px remains a polish item. Approved for native pond-contact trial only."
+}

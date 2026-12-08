@@ -1,0 +1,58 @@
+{
+  "pickup": {
+    "count": 17,
+    "start": "idle",
+    "end": "carry",
+    "first_exact": true,
+    "last_exact": true
+  },
+  "idle_entry": {
+    "count": 17,
+    "start": "idle",
+    "end": "kick0",
+    "first_exact": true,
+    "last_exact": true
+  },
+  "carry_entry": {
+    "count": 17,
+    "start": "carry",
+    "end": "kick0",
+    "first_exact": true,
+    "last_exact": true
+  },
+  "recover": {
+    "count": 17,
+    "start": "dizzy3",
+    "end": "idle",
+    "first_exact": true,
+    "last_exact": true
+  },
+  "release0": {
+    "count": 17,
+    "start": "kick0",
+    "end": "dizzy0",
+    "first_exact": true,
+    "last_exact": true
+  },
+  "release1": {
+    "count": 17,
+    "start": "kick1",
+    "end": "dizzy0",
+    "first_exact": true,
+    "last_exact": true
+  },
+  "release2": {
+    "count": 17,
+    "start": "kick2",
+    "end": "dizzy0",
+    "first_exact": true,
+    "last_exact": true
+  },
+  "release3": {
+    "count": 17,
+    "start": "kick3",
+    "end": "dizzy0",
+    "first_exact": true,
+    "last_exact": true
+  }
+}

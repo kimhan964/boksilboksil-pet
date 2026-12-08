@@ -4,10 +4,10 @@
     {
       "species": "rabbit",
       "styles": 3,
-      "cels": 1332,
+      "cels": 2592,
       "native_checks": 12135,
       "native_failures": [],
-      "canonical_manifest_sha256": "cffee4be9b13ef73c0e3e57d578cd3dd87b0e12ee174bdbd213f4280319be5e0"
+      "canonical_manifest_sha256": "e5910d6ebfd11c8008360f53b001b8e7779f75ed1fbc06a46395218f81b3919a"
     },
     {
       "species": "otter",
@@ -130,8 +130,18 @@
       "canonical_manifest_sha256": "57dda61d629e7b9b34a3856f0457dbb58ed7eaad0aa2e1e63f6c11d6c968f4db"
     }
   ],
-  "total_cels": 13257,
+  "total_cels": 14517,
   "native_checks": 172560,
   "public_purchase_release_updated": false,
-  "visual_scope": "Source pose sheets and sampled walk/struggle/bridge contacts reviewed; automated checks verify geometry and coverage, not aesthetic perfection."
+  "visual_scope": "Source pose sheets and sampled walk/struggle/bridge contacts reviewed; automated checks verify geometry and coverage, not aesthetic perfection.",
+  "rabbit_home_checks": {
+    "checks": 10080,
+    "failures": []
+  },
+  "rabbit_nap_recheck": {
+    "checks": 1440,
+    "failures": []
+  },
+  "menu_selection_checks": 63,
+  "menu_scope": "16 adult species, original plus 3 dressed portraits, per-species save; local review only"
 }

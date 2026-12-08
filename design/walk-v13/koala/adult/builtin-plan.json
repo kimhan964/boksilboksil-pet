@@ -1,0 +1,120 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/koala/adult.png",
+  "master_height": 769,
+  "master_ground": 919,
+  "sole_regions": [
+    [
+      300,
+      540
+    ],
+    [
+      560,
+      820
+    ]
+  ],
+  "keys": [
+    {
+      "file": "identity-00.png",
+      "ground": 917,
+      "soles": [
+        [
+          395.31836734693877,
+          914
+        ],
+        [
+          646.2839116719243,
+          917
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "builtin-15.png",
+      "ground": 917,
+      "soles": [
+        [
+          397.5282051282051,
+          874
+        ],
+        [
+          647.1023391812865,
+          917
+        ]
+      ],
+      "root_registration_x": -18.334427356961896
+    },
+    {
+      "file": "builtin-30.png",
+      "ground": 908,
+      "soles": [
+        [
+          442.92075471698115,
+          908
+        ],
+        [
+          623.822299651568,
+          908
+        ]
+      ],
+      "root_registration_x": -12.570387674843005
+    },
+    {
+      "file": "identity-45.png",
+      "ground": 911,
+      "soles": [
+        [
+          433.54605263157896,
+          911
+        ],
+        [
+          686.5696202531645,
+          890
+        ]
+      ],
+      "root_registration_x": -20.7116854370405
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      -0.7252124292853068,
+      23.57715509126251,
+      9.347150106698223,
+      37.86490662172332
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [
+      "One quarter of the gait has too little body progress"
+    ],
+    "contact_travel_source_px": {
+      "near": 47.212056728421544,
+      "far": 22.851942661977205
+    },
+    "contact_travel_ratio": 2.065997513943379,
+    "quarter_progress_ratio": null,
+    "passing_clearance_source_px": [
+      43,
+      21
+    ],
+    "ground_to_top_source_px": [
+      766,
+      767,
+      758,
+      778
+    ],
+    "passing_silhouette_rise_source_px": [
+      5.0,
+      16.0
+    ],
+    "warnings": [
+      "Opposite contact travel is strongly unequal. Inspect the contact drawings before repeatedly correcting passing poses; projection can affect the ratio, so this is not a universal rejection threshold.",
+      "Opposite passing silhouettes rise by different amounts (>10 source pixels). Inspect head/body weight transfer; ear motion also affects this proxy."
+    ]
+  }
+}

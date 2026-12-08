@@ -1,0 +1,118 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/koala/baby.png",
+  "master_height": 773,
+  "master_ground": 904,
+  "sole_regions": [
+    [
+      300,
+      540
+    ],
+    [
+      560,
+      820
+    ]
+  ],
+  "keys": [
+    {
+      "file": "pose-00.png",
+      "ground": 916,
+      "soles": [
+        [
+          395.6473429951691,
+          916
+        ],
+        [
+          635.9389534883721,
+          916
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "pose-15.png",
+      "ground": 914,
+      "soles": [
+        [
+          410.7956204379562,
+          895
+        ],
+        [
+          623.5081967213115,
+          914
+        ]
+      ],
+      "root_registration_x": -6.482345026364669
+    },
+    {
+      "file": "pose-30.png",
+      "ground": 895,
+      "soles": [
+        [
+          440.672,
+          895
+        ],
+        [
+          605.311203319502,
+          896
+        ]
+      ],
+      "root_registration_x": -7.198453417980431
+    },
+    {
+      "file": "pose-45.png",
+      "ground": 897,
+      "soles": [
+        [
+          411.8288590604027,
+          897
+        ],
+        [
+          623.0550847457628,
+          877
+        ]
+      ],
+      "root_registration_x": 2.7315857281916465
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      12.853279067141443,
+      17.759250333964815,
+      28.893387618864722,
+      16.146490153730042
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 45.039877772594764,
+      "far": 30.612529401106258
+    },
+    "contact_travel_ratio": 1.4712890000839702,
+    "quarter_progress_ratio": 2.2479390253595875,
+    "passing_clearance_source_px": [
+      19,
+      20
+    ],
+    "ground_to_top_source_px": [
+      748,
+      746,
+      758,
+      760
+    ],
+    "passing_silhouette_rise_source_px": [
+      -7.0,
+      7.0
+    ],
+    "warnings": [
+      "Opposite passing silhouettes rise by different amounts (>10 source pixels). Inspect head/body weight transfer; ear motion also affects this proxy."
+    ]
+  },
+  "cycle_seconds": 2.45
+}

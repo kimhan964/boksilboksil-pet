@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "method": "Opened all four grouped contact images for idle, outfits, and transitions (32 species/age rows each). Actual game DesktopPetView + OutfitLayer + shaders via OpenGL SubViewport; only prewarm bypassed. White background.",
+  "baseline_render_frames": 64,
+  "candidate_render_frames": 352,
+  "idle_rows": 32,
+  "outfit_combinations": 96,
+  "transition_rows": 32,
+  "observed": "No visible new double outlines, disconnected garments, body size jumps, or foot-detaching idle warp. Existing rabbit adult behavior retained.",
+  "limitations": [
+    "Garment color 0 visually checked; other five palettes use same geometry but not individually rendered.",
+    "Screenshots do not constitute actual installed gameplay or native desktop input testing.",
+    "Transition bound applies to added idle residual, not pre-existing authored walk pose differences."
+  ],
+  "artifacts": {
+    "render_idle.png": "448334a3468b74d170b069a4d2a972ff6866597e39eb0f50068fb00da1203a94",
+    "render_outfits.png": "2d1eb750c46dcde7cfd045a5a4a63e32b3d556925615757c0d615515a9c2faa6",
+    "render_transition.png": "f1e53b72a92d812745b8e6221c89cae76500837c361216e6a3720ded328d88c4"
+  },
+  "candidate_sha256": "12786576c5058d2f1d8ea8fc74b11984b1e76907267844ab7b9b2d623295c379",
+  "final_review": "Reopened all 12 final grouped images after transparent-RGB and CanvasItem COLOR corrections. No new visible seams or garment detachment."
+}

@@ -1,0 +1,108 @@
+{
+  "jobs": [
+    {
+      "index": 3,
+      "nodeId": "a5540d44-275c-44eb-9700-2ef57e75d8d1",
+      "prompt": "Edit this ONE complete rabbit drawing into a VERY SLIGHTLY HIGHER crouch. Both hind feet MUST remain completely flat on the SAME floor, in the SAME pixel positions as source. Gently unbend the short hind knees a little so the belly, chest, neck and head rise together by about7% of the image height. Keep the original exact head SIZE, face, eye highlights, cream color, scarf, camera and outline. The rabbit is still crouching with bent knees, halfway between this deep crouch and standing. Front paws stay gathered by the belly with a small natural elbow change. Ears follow the rising head with a gentle lag. Do not jump or fly; no raised soles, no floating rabbit, no longer limbs, no new gesture. Preserve original image framing and every part attached in one complete character. Only one rabbit, same cyan backdrop, no shadow, no text. This is an animation inbetween during standing-up from a crouch."
+    },
+    {
+      "index": 11,
+      "nodeId": "a616d6aa-6b54-4cd4-a95e-c380bc475701",
+      "prompt": "Edit this ONE complete rabbit drawing into a VERY SLIGHTLY HIGHER crouch. Both hind feet MUST remain completely flat on the SAME floor, in the SAME pixel positions as source. Gently unbend the short hind knees a little so the belly, chest, neck and head rise together by about7% of the image height. Keep the original exact head SIZE, face, eye highlights, cream color, scarf, camera and outline. The rabbit is still crouching with bent knees, halfway between this deep crouch and standing. Front paws stay gathered by the belly with a small natural elbow change. Ears follow the rising head with a gentle lag. Do not jump or fly; no raised soles, no floating rabbit, no longer limbs, no new gesture. Preserve original image framing and every part attached in one complete character. Only one rabbit, same cyan backdrop, no shadow, no text. This is an animation inbetween during standing-up from a crouch."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "a5540d44-275c-44eb-9700-2ef57e75d8d1",
+      "type": "EditImage",
+      "label": "",
+      "position": {
+        "x": 423800,
+        "y": 0
+      },
+      "size": {
+        "width": 280,
+        "height": 680
+      },
+      "intrinsic": {
+        "count": [
+          {
+            "type": "int",
+            "value": 1
+          }
+        ],
+        "aspectRatio": [
+          {
+            "type": "string",
+            "value": "1:1"
+          }
+        ],
+        "model": [
+          {
+            "type": "string",
+            "value": "gpt-image-2.5-flare"
+          }
+        ]
+      },
+      "output": [
+        {
+          "index": 0,
+          "status": "success",
+          "value": {
+            "type": "image",
+            "url": "/api/objects/98066e1c2d3605c0acda692111d5878b.png"
+          },
+          "progress": null,
+          "error": null
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "a616d6aa-6b54-4cd4-a95e-c380bc475701",
+      "type": "EditImage",
+      "label": "",
+      "position": {
+        "x": 432600,
+        "y": 0
+      },
+      "size": {
+        "width": 280,
+        "height": 680
+      },
+      "intrinsic": {
+        "count": [
+          {
+            "type": "int",
+            "value": 1
+          }
+        ],
+        "aspectRatio": [
+          {
+            "type": "string",
+            "value": "1:1"
+          }
+        ],
+        "model": [
+          {
+            "type": "string",
+            "value": "gpt-image-2.5-flare"
+          }
+        ]
+      },
+      "output": [
+        {
+          "index": 0,
+          "status": "success",
+          "value": {
+            "type": "image",
+            "url": "/api/objects/6be380631968e7e921459b88b0cc52c2.png"
+          },
+          "progress": null,
+          "error": null
+        }
+      ],
+      "status": "success"
+    }
+  ]
+}

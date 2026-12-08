@@ -1,0 +1,24 @@
+{
+  "version": 14,
+  "species": "otter",
+  "method": "Built-in image generation whole poses; offline RIFE to 60 cels; no runtime crossfade",
+  "stages": {
+    "adult": {
+      "file": "adult.png",
+      "idle_file": "adult-idle.png",
+      "count": 60,
+      "columns": 8,
+      "reference_height": 184.59614199736438,
+      "cycle_seconds": 1.6,
+      "stride": 14.910168708071648,
+      "source_key_count": 8,
+      "gait": "biped",
+      "root": [
+        128,
+        232
+      ],
+      "playback_seconds": 1.6,
+      "source_direction": "left-facing three-quarter; whole-cel mirror for engine right-facing convention"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "reference": "design/all-species-v3/masters/otter/adult.png",
+  "required": [
+    "Broad round head with two large glossy eyes",
+    "Plump torso approximately head width",
+    "Short thick limbs and rounded short tail",
+    "Warm caramel fur and cream muzzle/belly",
+    "Green front-right leaf-knot scarf"
+  ],
+  "forbidden": [
+    "Narrow torso",
+    "Long humanoid legs",
+    "Frame-dependent body thinning",
+    "Yellow scarf drift"
+  ],
+  "frame_pipeline": "Each complete cel edited from approved original; no separated anatomy",
+  "user_approved_animation": false
+}

@@ -1,0 +1,86 @@
+{
+  "source": "design\\rabbit-frame-pilot-v4\\acting-keys.png",
+  "stride_source_pixels": 318.0,
+  "display_scale": 0.32164,
+  "assumptions": "First half red support, second half blue. Color-sole estimate requires visual review; not an anatomy or naturalness pass.",
+  "frames": [
+    {
+      "index": 0,
+      "support": "red",
+      "sole_x": 241.11797752808988,
+      "sole_y": 381,
+      "screen_x": 77.55318629213482
+    },
+    {
+      "index": 1,
+      "support": "red",
+      "sole_x": 231.75,
+      "sole_y": 383,
+      "screen_x": 87.32526
+    },
+    {
+      "index": 2,
+      "support": "red",
+      "sole_x": 163.87116564417178,
+      "sole_y": 382,
+      "screen_x": 78.27790171779141
+    },
+    {
+      "index": 3,
+      "support": "red",
+      "sole_x": 121.70238095238095,
+      "sole_y": 382,
+      "screen_x": 77.4999238095238
+    },
+    {
+      "index": 4,
+      "support": "blue",
+      "sole_x": 248.24444444444444,
+      "sole_y": 377,
+      "screen_x": 130.9861031111111
+    },
+    {
+      "index": 5,
+      "support": "blue",
+      "sole_x": 242.95555555555555,
+      "sole_y": 379,
+      "screen_x": 142.07017488888886
+    },
+    {
+      "index": 6,
+      "support": "blue",
+      "sole_x": 164.73333333333332,
+      "sole_y": 379,
+      "screen_x": 129.69596933333332
+    },
+    {
+      "index": 7,
+      "support": "blue",
+      "sole_x": 122.26315789473684,
+      "sole_y": 379,
+      "screen_x": 128.82105210526313
+    }
+  ],
+  "halves": [
+    {
+      "support": "red",
+      "source_foot_steps": [
+        -9.367977528089881,
+        -67.87883435582822,
+        -42.16878469179083
+      ],
+      "uniform_travel_contact_drift": 9.825336190476193,
+      "backwards_only": true
+    },
+    {
+      "support": "blue",
+      "source_foot_steps": [
+        -5.288888888888891,
+        -78.22222222222223,
+        -42.470175438596485
+      ],
+      "uniform_travel_contact_drift": 13.249122783625722,
+      "backwards_only": true
+    }
+  ]
+}

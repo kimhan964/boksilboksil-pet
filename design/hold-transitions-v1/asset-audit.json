@@ -1,0 +1,2568 @@
+{
+  "bridges": 256,
+  "frames": 4352,
+  "max_peak_ratio": 0.2723027433759266,
+  "failures": [],
+  "results": [
+    {
+      "species": "bear",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.0897516519736437,
+      "new_peak_step": 0.013150057794496859,
+      "peak_ratio": 0.1465160529675652
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.07889304155571925,
+      "new_peak_step": 0.01120567993492587,
+      "peak_ratio": 0.14203635344711246
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.07148762686442339,
+      "new_peak_step": 0.011864430193990895,
+      "peak_ratio": 0.1659648069797007
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.08139546894101352,
+      "new_peak_step": 0.012592826940059114,
+      "peak_ratio": 0.15471164554853797
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13583844353170954,
+      "new_peak_step": 0.025051359816818504,
+      "peak_ratio": 0.184420250744191
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13751033813758157,
+      "new_peak_step": 0.02557232291732371,
+      "peak_ratio": 0.18596654814227961
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1296845222188619,
+      "new_peak_step": 0.026854655123911924,
+      "peak_ratio": 0.20707679424218955
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12687710965518445,
+      "new_peak_step": 0.02372492654192498,
+      "peak_ratio": 0.18699138565185255
+    },
+    {
+      "species": "bear",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.07931538852807514,
+      "new_peak_step": 0.011211858189871382,
+      "peak_ratio": 0.14135791802750533
+    },
+    {
+      "species": "bear",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.08044068110259575,
+      "new_peak_step": 0.013557280262173801,
+      "peak_ratio": 0.16853761152124705
+    },
+    {
+      "species": "bear",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.0950779209628283,
+      "new_peak_step": 0.014697554726547482,
+      "peak_ratio": 0.15458430914043275
+    },
+    {
+      "species": "bear",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10904657501021242,
+      "new_peak_step": 0.017688206867363214,
+      "peak_ratio": 0.16220781684987978
+    },
+    {
+      "species": "bear",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14408223769244027,
+      "new_peak_step": 0.029308656181385312,
+      "peak_ratio": 0.20341616462084613
+    },
+    {
+      "species": "bear",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14992190239659553,
+      "new_peak_step": 0.031188812138529202,
+      "peak_ratio": 0.20803372716031815
+    },
+    {
+      "species": "bear",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13936496404628027,
+      "new_peak_step": 0.0281649729234812,
+      "peak_ratio": 0.20209507544613714
+    },
+    {
+      "species": "bear",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14007816770818315,
+      "new_peak_step": 0.026670863625637524,
+      "peak_ratio": 0.19039986074917406
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11995098256276507,
+      "new_peak_step": 0.01584200919568195,
+      "peak_ratio": 0.1320706913542165
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15742695926840788,
+      "new_peak_step": 0.02567737618944637,
+      "peak_ratio": 0.16310660072946764
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15088111493185086,
+      "new_peak_step": 0.02636887312393746,
+      "peak_ratio": 0.1747658952271635
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15160904177057427,
+      "new_peak_step": 0.021490062814820323,
+      "peak_ratio": 0.141746577670088
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2355965941303375,
+      "new_peak_step": 0.0438523602513156,
+      "peak_ratio": 0.18613325210913473
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.23965472264273355,
+      "new_peak_step": 0.04555136944962574,
+      "peak_ratio": 0.19007081916566973
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.23951791360716507,
+      "new_peak_step": 0.04771492335852271,
+      "peak_ratio": 0.1992123371481111
+    },
+    {
+      "species": "cat",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.23548732823566582,
+      "new_peak_step": 0.04387052108488923,
+      "peak_ratio": 0.18629673797557997
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16005618584151454,
+      "new_peak_step": 0.0229967757199004,
+      "peak_ratio": 0.14367939357665
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1534318855165381,
+      "new_peak_step": 0.02809086214070685,
+      "peak_ratio": 0.1830836012093392
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13152691651563927,
+      "new_peak_step": 0.022144643863500516,
+      "peak_ratio": 0.168365871033458
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.17565701564978015,
+      "new_peak_step": 0.026454133206447794,
+      "peak_ratio": 0.15060106257976782
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1863394167972317,
+      "new_peak_step": 0.037940015664516796,
+      "peak_ratio": 0.20360703235323446
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1931212869693297,
+      "new_peak_step": 0.0442477888072834,
+      "peak_ratio": 0.2291191691069797
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.19020353376659144,
+      "new_peak_step": 0.040761385708302546,
+      "peak_ratio": 0.21430403999918815
+    },
+    {
+      "species": "cat",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.18433066497532874,
+      "new_peak_step": 0.04189453418325434,
+      "peak_ratio": 0.22727924400892063
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11869954245221565,
+      "new_peak_step": 0.01618117001367413,
+      "peak_ratio": 0.13632040763921321
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.09587815433958319,
+      "new_peak_step": 0.013698584568679263,
+      "peak_ratio": 0.1428749297797425
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11208261585932243,
+      "new_peak_step": 0.014555143937840914,
+      "peak_ratio": 0.1298608515357049
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11102721956774439,
+      "new_peak_step": 0.015427436931277183,
+      "peak_ratio": 0.13895184434357535
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.21478195155230637,
+      "new_peak_step": 0.037923944070677444,
+      "peak_ratio": 0.17656951059708448
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.22855574945540025,
+      "new_peak_step": 0.04400433784904319,
+      "peak_ratio": 0.1925321850528642
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2263884789959278,
+      "new_peak_step": 0.04192880773489313,
+      "peak_ratio": 0.18520733882242893
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.22311380095227046,
+      "new_peak_step": 0.041762381160960475,
+      "peak_ratio": 0.1871797306249759
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14716487997451777,
+      "new_peak_step": 0.02084974272074217,
+      "peak_ratio": 0.14167607600639764
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11740383255257145,
+      "new_peak_step": 0.016756762042956737,
+      "peak_ratio": 0.1427275556396623
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16132515918653959,
+      "new_peak_step": 0.027765131403693143,
+      "peak_ratio": 0.17210664191310943
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.18519851708036347,
+      "new_peak_step": 0.02508461435590053,
+      "peak_ratio": 0.1354471663777714
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.20351481178456754,
+      "new_peak_step": 0.040110276635451206,
+      "peak_ratio": 0.197087751420817
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.20962908975439132,
+      "new_peak_step": 0.04332059702567072,
+      "peak_ratio": 0.20665355689149167
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.20881534504551283,
+      "new_peak_step": 0.04072109775330551,
+      "peak_ratio": 0.19501008292484467
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1990342517047605,
+      "new_peak_step": 0.04050190474976947,
+      "peak_ratio": 0.20349213465955793
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11212627641149137,
+      "new_peak_step": 0.015948401263749218,
+      "peak_ratio": 0.14223607323960621
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10475599189943097,
+      "new_peak_step": 0.017606496374591503,
+      "peak_ratio": 0.16807149696500692
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.08515824408496356,
+      "new_peak_step": 0.013501211222846981,
+      "peak_ratio": 0.15854262106880265
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1177510452710496,
+      "new_peak_step": 0.01904754204550233,
+      "peak_ratio": 0.16176112918281993
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2566205181281689,
+      "new_peak_step": 0.04627473947773618,
+      "peak_ratio": 0.18032361486630738
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2688750012202338,
+      "new_peak_step": 0.05155853259751357,
+      "peak_ratio": 0.19175651274207642
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.257356690814155,
+      "new_peak_step": 0.04531561552676179,
+      "peak_ratio": 0.17608096911490656
+    },
+    {
+      "species": "hamster",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2500157140301356,
+      "new_peak_step": 0.044577051475844634,
+      "peak_ratio": 0.17829699884572672
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1221390313159865,
+      "new_peak_step": 0.017648289793044593,
+      "peak_ratio": 0.14449344818681764
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10780755805309256,
+      "new_peak_step": 0.016493631822702658,
+      "peak_ratio": 0.15299142398327908
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10316057421527702,
+      "new_peak_step": 0.015330465068179153,
+      "peak_ratio": 0.14860779115272574
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11851606457749499,
+      "new_peak_step": 0.016719996398432996,
+      "peak_ratio": 0.1410778906474756
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.19445507332619594,
+      "new_peak_step": 0.03670436948595117,
+      "peak_ratio": 0.18875501090362426
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2024833696798745,
+      "new_peak_step": 0.03713692089815591,
+      "peak_ratio": 0.18340726429468876
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1918495117210966,
+      "new_peak_step": 0.035534893008022754,
+      "peak_ratio": 0.1852227440624504
+    },
+    {
+      "species": "hamster",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1966085188886561,
+      "new_peak_step": 0.03256708346802838,
+      "peak_ratio": 0.16564431517065575
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12624717204949343,
+      "new_peak_step": 0.02088038648746876,
+      "peak_ratio": 0.165392904636968
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15399837160972116,
+      "new_peak_step": 0.02322892490784419,
+      "peak_ratio": 0.15083876968980797
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13729981958843204,
+      "new_peak_step": 0.021157189838155697,
+      "peak_ratio": 0.1540948116434252
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12232207524506047,
+      "new_peak_step": 0.018981243281674266,
+      "peak_ratio": 0.1551743072020907
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1831994460537451,
+      "new_peak_step": 0.03384850759773885,
+      "peak_ratio": 0.18476315473033
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.18608216370403285,
+      "new_peak_step": 0.0344150012587181,
+      "peak_ratio": 0.1849451907355065
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.19080394077557686,
+      "new_peak_step": 0.03326528341666592,
+      "peak_ratio": 0.17434274827579407
+    },
+    {
+      "species": "hedgehog",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1805077696158216,
+      "new_peak_step": 0.03199830034337379,
+      "peak_ratio": 0.1772682716731608
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1728511034456962,
+      "new_peak_step": 0.028890920050187275,
+      "peak_ratio": 0.1671433937895791
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15061805868827116,
+      "new_peak_step": 0.02512662266456636,
+      "peak_ratio": 0.16682343992077364
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10550212937838663,
+      "new_peak_step": 0.016044234496178603,
+      "peak_ratio": 0.1520749826634822
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.18244544645585906,
+      "new_peak_step": 0.02787626871463199,
+      "peak_ratio": 0.15279235111727707
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13241414839742002,
+      "new_peak_step": 0.025747192042554996,
+      "peak_ratio": 0.19444441816956667
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13212986243224886,
+      "new_peak_step": 0.025480207232776303,
+      "peak_ratio": 0.1928421536489647
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13549198970479354,
+      "new_peak_step": 0.024822839123155006,
+      "peak_ratio": 0.18320521513661708
+    },
+    {
+      "species": "hedgehog",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12346798642696394,
+      "new_peak_step": 0.022940500648788928,
+      "peak_ratio": 0.18580120493306268
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10161463824385453,
+      "new_peak_step": 0.0146751004299353,
+      "peak_ratio": 0.1444191573532746
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10554477408591348,
+      "new_peak_step": 0.017492842507426533,
+      "peak_ratio": 0.16573859443943054
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10527701208106557,
+      "new_peak_step": 0.01906403467866926,
+      "peak_ratio": 0.18108449605303711
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.09493687413738856,
+      "new_peak_step": 0.015171501162601225,
+      "peak_ratio": 0.15980620070390858
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1951050716342948,
+      "new_peak_step": 0.03778112708491025,
+      "peak_ratio": 0.19364502812990553
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2166203359730745,
+      "new_peak_step": 0.04008632180325025,
+      "peak_ratio": 0.18505336363356442
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.20688956278647336,
+      "new_peak_step": 0.03944726259788152,
+      "peak_ratio": 0.1906682099695588
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.20630780505657378,
+      "new_peak_step": 0.03709385016476911,
+      "peak_ratio": 0.17979857889815282
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11813333889009034,
+      "new_peak_step": 0.015290321722620959,
+      "peak_ratio": 0.1294327398707224
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11510587018345558,
+      "new_peak_step": 0.016789609680997093,
+      "peak_ratio": 0.14586232356558215
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14560789572463867,
+      "new_peak_step": 0.023024999199808216,
+      "peak_ratio": 0.15813015554699827
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13868764734323186,
+      "new_peak_step": 0.02224684114320514,
+      "peak_ratio": 0.16040968009319118
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15259147535512557,
+      "new_peak_step": 0.031234261858513704,
+      "peak_ratio": 0.20469204970868995
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1644660818883888,
+      "new_peak_step": 0.03261435520827701,
+      "peak_ratio": 0.19830444571793235
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1603273555839213,
+      "new_peak_step": 0.030278387718684668,
+      "peak_ratio": 0.1888535341234131
+    },
+    {
+      "species": "koala",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1588738995485698,
+      "new_peak_step": 0.03260956561459985,
+      "peak_ratio": 0.20525439173620008
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.18489294437113654,
+      "new_peak_step": 0.031317154863438945,
+      "peak_ratio": 0.16937993480473684
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.17913879459062845,
+      "new_peak_step": 0.03349127499977473,
+      "peak_ratio": 0.18695713051050533
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.08621163232928741,
+      "new_peak_step": 0.013564864719248608,
+      "peak_ratio": 0.15734378705923674
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.20203963928339985,
+      "new_peak_step": 0.03744466685552131,
+      "peak_ratio": 0.18533326919574375
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.24148734040280478,
+      "new_peak_step": 0.04739945032925662,
+      "peak_ratio": 0.19628130505803562
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2561000465237604,
+      "new_peak_step": 0.052557409419228776,
+      "peak_ratio": 0.20522217833471817
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.23929712139336434,
+      "new_peak_step": 0.04063045773035011,
+      "peak_ratio": 0.16979083364550987
+    },
+    {
+      "species": "lamb",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.23697354784198837,
+      "new_peak_step": 0.0505356328334317,
+      "peak_ratio": 0.2132543201282886
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1822498473769103,
+      "new_peak_step": 0.027607245879739763,
+      "peak_ratio": 0.15148021398693032
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1746425318030475,
+      "new_peak_step": 0.03536856405279445,
+      "peak_ratio": 0.20251976244069353
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12842075100040398,
+      "new_peak_step": 0.0215121855950273,
+      "peak_ratio": 0.167513314066818
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.20605161327345928,
+      "new_peak_step": 0.036330314498367516,
+      "peak_ratio": 0.17631657389720173
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12995665401002618,
+      "new_peak_step": 0.027759985302283824,
+      "peak_ratio": 0.21360957246669443
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13597584039144728,
+      "new_peak_step": 0.03028972820793835,
+      "peak_ratio": 0.22275816145530172
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1401684264667398,
+      "new_peak_step": 0.03209687992317408,
+      "peak_ratio": 0.22898794494771807
+    },
+    {
+      "species": "lamb",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13203959592990078,
+      "new_peak_step": 0.028240637568408188,
+      "peak_ratio": 0.2138800665779151
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11038341359421182,
+      "new_peak_step": 0.01638127228334655,
+      "peak_ratio": 0.1484033855264423
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1262052212326126,
+      "new_peak_step": 0.02015620113198274,
+      "peak_ratio": 0.1597097246462747
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1378302219013946,
+      "new_peak_step": 0.023583922014012788,
+      "peak_ratio": 0.17110849629833005
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11653284022277338,
+      "new_peak_step": 0.022178315042028607,
+      "peak_ratio": 0.1903181540897037
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.23641665055723382,
+      "new_peak_step": 0.04690640506355728,
+      "peak_ratio": 0.1984056746976109
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.24304567218972647,
+      "new_peak_step": 0.05365852857543523,
+      "peak_ratio": 0.2207754949594341
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.24196286158578206,
+      "new_peak_step": 0.04852265477867962,
+      "peak_ratio": 0.20053761333731412
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.23722871322074518,
+      "new_peak_step": 0.04643103617514522,
+      "peak_ratio": 0.19572266588126028
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14087807297110785,
+      "new_peak_step": 0.025150180275464964,
+      "peak_ratio": 0.17852444844715415
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12967428011602736,
+      "new_peak_step": 0.023936779956458303,
+      "peak_ratio": 0.18459157772104562
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10642097511276837,
+      "new_peak_step": 0.018527777824709848,
+      "peak_ratio": 0.17409892932363188
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1455318860703365,
+      "new_peak_step": 0.024626599773449515,
+      "peak_ratio": 0.16921789745477028
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.18007264802750145,
+      "new_peak_step": 0.03728240256949325,
+      "peak_ratio": 0.2070408969817522
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1876556211102701,
+      "new_peak_step": 0.039296536209124044,
+      "peak_ratio": 0.209407722383294
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.18972405128229675,
+      "new_peak_step": 0.03909932260832297,
+      "peak_ratio": 0.20608521873774338
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1839053576453655,
+      "new_peak_step": 0.035821418806205846,
+      "peak_ratio": 0.194781812040964
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11457177818852726,
+      "new_peak_step": 0.018778773289100797,
+      "peak_ratio": 0.16390400486060733
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.09868394980014447,
+      "new_peak_step": 0.015878496298373825,
+      "peak_ratio": 0.1609025209320369
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10785544624607273,
+      "new_peak_step": 0.018659464928884775,
+      "peak_ratio": 0.17300438298046736
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10849992364152308,
+      "new_peak_step": 0.019227566834552064,
+      "peak_ratio": 0.17721272226954496
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1843635374873659,
+      "new_peak_step": 0.040735260678547616,
+      "peak_ratio": 0.22095074348060353
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.18499965598793133,
+      "new_peak_step": 0.04409241637831603,
+      "peak_ratio": 0.23833782902381423
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1873540666074947,
+      "new_peak_step": 0.04565360820554669,
+      "peak_ratio": 0.24367556590693407
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.18233971794858797,
+      "new_peak_step": 0.03901709791606593,
+      "peak_ratio": 0.2139802471728463
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10358840279467331,
+      "new_peak_step": 0.014413181995713037,
+      "peak_ratio": 0.13913895384874286
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11293371966874219,
+      "new_peak_step": 0.018407380523153657,
+      "peak_ratio": 0.16299277644574434
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10226168235418018,
+      "new_peak_step": 0.014995889982687699,
+      "peak_ratio": 0.14664231643236514
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12260734461308076,
+      "new_peak_step": 0.019515274968893423,
+      "peak_ratio": 0.15916889017113067
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15347175366417437,
+      "new_peak_step": 0.033148409070898964,
+      "peak_ratio": 0.21599029319384752
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15354260947327575,
+      "new_peak_step": 0.03573743017212055,
+      "peak_ratio": 0.23275252579539288
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16387807626808573,
+      "new_peak_step": 0.04205719052805711,
+      "peak_ratio": 0.25663707730652374
+    },
+    {
+      "species": "owl",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15462232654986588,
+      "new_peak_step": 0.03202393704494665,
+      "peak_ratio": 0.20711069196477844
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11050481706067078,
+      "new_peak_step": 0.013883854075149131,
+      "peak_ratio": 0.12564026116188617
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11612794300447468,
+      "new_peak_step": 0.016073359951795135,
+      "peak_ratio": 0.1384107867231902
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.08351340165187743,
+      "new_peak_step": 0.012337752902842357,
+      "peak_ratio": 0.14773380869182925
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15225961640448538,
+      "new_peak_step": 0.022997232016945108,
+      "peak_ratio": 0.15103960301497016
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.19880805010064112,
+      "new_peak_step": 0.03646013998334474,
+      "peak_ratio": 0.1833936803106705
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.19585245075981142,
+      "new_peak_step": 0.03849477184960036,
+      "peak_ratio": 0.1965498603681472
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.19744128305331782,
+      "new_peak_step": 0.03718454298630259,
+      "peak_ratio": 0.1883321583574856
+    },
+    {
+      "species": "panda",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.19617187934121644,
+      "new_peak_step": 0.03677799287918484,
+      "peak_ratio": 0.18747841435119314
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12783137901156555,
+      "new_peak_step": 0.016727451498991526,
+      "peak_ratio": 0.13085559765007393
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12417066187640421,
+      "new_peak_step": 0.018420845861849257,
+      "peak_ratio": 0.1483510322284085
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.08300438704558494,
+      "new_peak_step": 0.011746065755020605,
+      "peak_ratio": 0.1415113847966833
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16891064512963389,
+      "new_peak_step": 0.02760510624669598,
+      "peak_ratio": 0.16343023392936476
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15058050751823593,
+      "new_peak_step": 0.025607409743060063,
+      "peak_ratio": 0.17005793223242324
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14474238682049873,
+      "new_peak_step": 0.02744601321926212,
+      "peak_ratio": 0.18961973629258377
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15357330885450457,
+      "new_peak_step": 0.02647514305129412,
+      "peak_ratio": 0.17239416959086742
+    },
+    {
+      "species": "panda",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14920925417573394,
+      "new_peak_step": 0.02611229233263273,
+      "peak_ratio": 0.17500450945139434
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1003446556833422,
+      "new_peak_step": 0.018376831089886553,
+      "peak_ratio": 0.18313711841194963
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10191640857548405,
+      "new_peak_step": 0.016769495476030103,
+      "peak_ratio": 0.1645416641973783
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.0902780184219636,
+      "new_peak_step": 0.016566928510068243,
+      "peak_ratio": 0.1835101035629034
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.09487001823123167,
+      "new_peak_step": 0.017150773133098596,
+      "peak_ratio": 0.1807818049670457
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1668302446399822,
+      "new_peak_step": 0.03535424578240265,
+      "peak_ratio": 0.2119174844986694
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.17628688379600846,
+      "new_peak_step": 0.038685811360677086,
+      "peak_ratio": 0.21944804132701462
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.17128096489941144,
+      "new_peak_step": 0.03648807318840335,
+      "peak_ratio": 0.21303052099123673
+    },
+    {
+      "species": "penguin",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1615705372928794,
+      "new_peak_step": 0.033784802710721235,
+      "peak_ratio": 0.20910249651196877
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14835965365916204,
+      "new_peak_step": 0.027859203334223162,
+      "peak_ratio": 0.18778153390831065
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10094099855111316,
+      "new_peak_step": 0.019181313872199846,
+      "peak_ratio": 0.1900250061672123
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12692347038530102,
+      "new_peak_step": 0.02584373412522753,
+      "peak_ratio": 0.20361666795568872
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12400585692279938,
+      "new_peak_step": 0.025665541212176506,
+      "peak_ratio": 0.2069703951818562
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14730128316501617,
+      "new_peak_step": 0.02880294559277832,
+      "peak_ratio": 0.19553764212978
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15515193477221426,
+      "new_peak_step": 0.02988025839811836,
+      "peak_ratio": 0.1925870820881928
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15601571968545003,
+      "new_peak_step": 0.028499931091989103,
+      "peak_ratio": 0.18267345847872915
+    },
+    {
+      "species": "penguin",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.14338645005216968,
+      "new_peak_step": 0.026381530116402794,
+      "peak_ratio": 0.18398900388986647
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1992323977284503,
+      "new_peak_step": 0.037100184468845374,
+      "peak_ratio": 0.18621562000881087
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.19139053303661002,
+      "new_peak_step": 0.03968400948600373,
+      "peak_ratio": 0.20734572842436672
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1378743507182859,
+      "new_peak_step": 0.020963317096714604,
+      "peak_ratio": 0.15204653358294506
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1801244886633709,
+      "new_peak_step": 0.03336093906987772,
+      "peak_ratio": 0.1852104581527776
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.27728975864338534,
+      "new_peak_step": 0.06411023102921276,
+      "peak_ratio": 0.23120302510581772
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.28804679333819927,
+      "new_peak_step": 0.058747438036996724,
+      "peak_ratio": 0.20395102252716502
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2770503613253091,
+      "new_peak_step": 0.054463484139682605,
+      "peak_ratio": 0.1965833355320272
+    },
+    {
+      "species": "puppy",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.28137423875010137,
+      "new_peak_step": 0.059935176721768665,
+      "peak_ratio": 0.21300875655144558
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2058231105313123,
+      "new_peak_step": 0.036834450164055746,
+      "peak_ratio": 0.178961682529096
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.21207293535736327,
+      "new_peak_step": 0.04622769219010943,
+      "peak_ratio": 0.21798015910050628
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1372146543087019,
+      "new_peak_step": 0.026638520390013003,
+      "peak_ratio": 0.194137576079027
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2299961528022763,
+      "new_peak_step": 0.0446691602379118,
+      "peak_ratio": 0.19421698882203955
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.20289303754302732,
+      "new_peak_step": 0.04659796591952689,
+      "peak_ratio": 0.22966764401486625
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.20447882423855535,
+      "new_peak_step": 0.05274385017415551,
+      "peak_ratio": 0.25794284748342383
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.19960111683306903,
+      "new_peak_step": 0.043825487417699927,
+      "peak_ratio": 0.219565341682693
+    },
+    {
+      "species": "puppy",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1941116636306311,
+      "new_peak_step": 0.04768746487134605,
+      "peak_ratio": 0.2456702702939531
+    },
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1089137340811114,
+      "new_peak_step": 0.02120736409223616,
+      "peak_ratio": 0.1947170783479188
+    },
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11391443483557255,
+      "new_peak_step": 0.019130474825356382,
+      "peak_ratio": 0.16793723159817167
+    },
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.08621747026806471,
+      "new_peak_step": 0.014060807864237912,
+      "peak_ratio": 0.16308536797148512
+    },
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11270631249709022,
+      "new_peak_step": 0.020965532055729767,
+      "peak_ratio": 0.18601914649874685
+    },
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.17731302627276016,
+      "new_peak_step": 0.03469169214843375,
+      "peak_ratio": 0.19565224776586695
+    },
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1798806600193022,
+      "new_peak_step": 0.03420411951401654,
+      "peak_ratio": 0.19014895492570602
+    },
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1796913378113098,
+      "new_peak_step": 0.03180433807901033,
+      "peak_ratio": 0.17699427510750357
+    },
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1777349393581345,
+      "new_peak_step": 0.030862791713317142,
+      "peak_ratio": 0.17364504595874006
+    },
+    {
+      "species": "rabbit",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.04057207095077614,
+      "new_peak_step": 0.006210896845094886,
+      "peak_ratio": 0.15308306180944584
+    },
+    {
+      "species": "rabbit",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.06408542484927297,
+      "new_peak_step": 0.01160086831602854,
+      "peak_ratio": 0.18102194599338992
+    },
+    {
+      "species": "rabbit",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.05787102951173001,
+      "new_peak_step": 0.01103576877217071,
+      "peak_ratio": 0.19069591236378206
+    },
+    {
+      "species": "rabbit",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.08147805976207693,
+      "new_peak_step": 0.014871421910762237,
+      "peak_ratio": 0.18252057000606164
+    },
+    {
+      "species": "rabbit",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15735541361655148,
+      "new_peak_step": 0.0289771636528769,
+      "peak_ratio": 0.1841510437225207
+    },
+    {
+      "species": "rabbit",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15367534791447024,
+      "new_peak_step": 0.027970784153217812,
+      "peak_ratio": 0.1820121739290629
+    },
+    {
+      "species": "rabbit",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15391432595317156,
+      "new_peak_step": 0.027642053870318806,
+      "peak_ratio": 0.17959376880050076
+    },
+    {
+      "species": "rabbit",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15521022534104598,
+      "new_peak_step": 0.027341658589657522,
+      "peak_ratio": 0.17615887438845762
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.18412734979485054,
+      "new_peak_step": 0.03734392053940717,
+      "peak_ratio": 0.20281571738807244
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13971149724705867,
+      "new_peak_step": 0.02237519536647188,
+      "peak_ratio": 0.16015285647468747
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.19799688947150362,
+      "new_peak_step": 0.046296783470731656,
+      "peak_ratio": 0.2338258120837542
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15277894486101348,
+      "new_peak_step": 0.023190615550227826,
+      "peak_ratio": 0.15179196041263973
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.25269809709700747,
+      "new_peak_step": 0.06518244396123185,
+      "peak_ratio": 0.2579459232580179
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2533611310807066,
+      "new_peak_step": 0.06899093105810415,
+      "peak_ratio": 0.2723027433759266
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.24726262363549703,
+      "new_peak_step": 0.06537964741297293,
+      "peak_ratio": 0.26441378988743786
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.24227169730579884,
+      "new_peak_step": 0.060499186678970376,
+      "peak_ratio": 0.24971627867289603
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.17968837528309423,
+      "new_peak_step": 0.030965376710580066,
+      "peak_ratio": 0.17232821356303626
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16172080034478176,
+      "new_peak_step": 0.03062114036527793,
+      "peak_ratio": 0.18934571372386844
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.21356649877657483,
+      "new_peak_step": 0.04402138369397812,
+      "peak_ratio": 0.20612494911962584
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.17425018075886528,
+      "new_peak_step": 0.025490957551257333,
+      "peak_ratio": 0.14628941812423593
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.22929816346130022,
+      "new_peak_step": 0.05623381219062379,
+      "peak_ratio": 0.2452431861719409
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2301513362123342,
+      "new_peak_step": 0.059377180463944156,
+      "peak_ratio": 0.25799189976965264
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.22441695674205459,
+      "new_peak_step": 0.05587711426626027,
+      "peak_ratio": 0.24898793334269106
+    },
+    {
+      "species": "raccoon",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2189416079171022,
+      "new_peak_step": 0.05105988141345501,
+      "peak_ratio": 0.23321232496286312
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12546665260581866,
+      "new_peak_step": 0.017773104516967633,
+      "peak_ratio": 0.14165600299233125
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.10399619419636152,
+      "new_peak_step": 0.014610864858542988,
+      "peak_ratio": 0.14049422646135806
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.09338918783443792,
+      "new_peak_step": 0.012019782266173167,
+      "peak_ratio": 0.1287063582508294
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1170867489906789,
+      "new_peak_step": 0.014899055982543524,
+      "peak_ratio": 0.12724801150409953
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.22788989989952782,
+      "new_peak_step": 0.03666226015600596,
+      "peak_ratio": 0.1608770734120715
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2565055130280609,
+      "new_peak_step": 0.047800929778266624,
+      "peak_ratio": 0.18635439532653378
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2297730642609851,
+      "new_peak_step": 0.039671951346743894,
+      "peak_ratio": 0.1726571017988556
+    },
+    {
+      "species": "red_panda",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2294482443581082,
+      "new_peak_step": 0.038204388528638326,
+      "peak_ratio": 0.1665054733171606
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1680544720114034,
+      "new_peak_step": 0.025756346553346365,
+      "peak_ratio": 0.1532618932723115
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12907525220590113,
+      "new_peak_step": 0.019429094841827664,
+      "peak_ratio": 0.15052532929266974
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.12218761046635833,
+      "new_peak_step": 0.018041823056054913,
+      "peak_ratio": 0.14765673039348234
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.13766425068586524,
+      "new_peak_step": 0.019168774385903257,
+      "peak_ratio": 0.1392429355508156
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16127025605714673,
+      "new_peak_step": 0.02941530614117392,
+      "peak_ratio": 0.18239759060561356
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.22169219090726824,
+      "new_peak_step": 0.0463320415985213,
+      "peak_ratio": 0.20899266414801934
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15909954266106335,
+      "new_peak_step": 0.029174003850400837,
+      "peak_ratio": 0.18336950164936353
+    },
+    {
+      "species": "red_panda",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16116660100870156,
+      "new_peak_step": 0.03130513861105104,
+      "peak_ratio": 0.1942408564499095
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16482716010011925,
+      "new_peak_step": 0.02623835245768229,
+      "peak_ratio": 0.1591870686951386
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.23890564228836642,
+      "new_peak_step": 0.04233217807697911,
+      "peak_ratio": 0.17719203980072967
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16512943495149476,
+      "new_peak_step": 0.02537566728016268,
+      "peak_ratio": 0.1536713747468254
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.11980013555858923,
+      "new_peak_step": 0.016175949407604646,
+      "peak_ratio": 0.13502446664339263
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.21421372932454613,
+      "new_peak_step": 0.039533613499014804,
+      "peak_ratio": 0.18455219291345748
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.22230125365647757,
+      "new_peak_step": 0.04106987853088731,
+      "peak_ratio": 0.18474874907521957
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2170707113052597,
+      "new_peak_step": 0.04014809432097556,
+      "peak_ratio": 0.18495399070451546
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.21113500440363608,
+      "new_peak_step": 0.03745165433667339,
+      "peak_ratio": 0.17738249724368496
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "bridge": "pickup",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16516413605428576,
+      "new_peak_step": 0.025824515384144618,
+      "peak_ratio": 0.15635667646187232
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "bridge": "idle_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.2460220776902213,
+      "new_peak_step": 0.0467580028095414,
+      "peak_ratio": 0.19005612524099053
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "bridge": "carry_entry",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15128714620494146,
+      "new_peak_step": 0.022907732853931627,
+      "peak_ratio": 0.15141889729944152
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "bridge": "recover",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.16484377229273295,
+      "new_peak_step": 0.02493789496856302,
+      "peak_ratio": 0.1512819964122017
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "bridge": "release0",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1607134487646353,
+      "new_peak_step": 0.031001253109718914,
+      "peak_ratio": 0.19289769056676906
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "bridge": "release1",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1676061600476492,
+      "new_peak_step": 0.033067446264657824,
+      "peak_ratio": 0.19729254733392254
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "bridge": "release2",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.1616178030492892,
+      "new_peak_step": 0.03140764353047055,
+      "peak_ratio": 0.1943328206292474
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "bridge": "release3",
+      "start_exact": true,
+      "end_exact": true,
+      "old_single_cut": 0.15882568054316548,
+      "new_peak_step": 0.033568173430141054,
+      "peak_ratio": 0.2113523034520726
+    }
+  ]
+}

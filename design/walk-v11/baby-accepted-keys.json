@@ -1,0 +1,79 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image representative inspection: round baby design and two alternating hind feet retained. Muted palette restored against adult reference. Native trial pending.",
+  "master_file": "tone-baby-master.png",
+  "master_height": 737,
+  "master_ground": 898,
+  "sole_regions": [
+    [
+      270,
+      565
+    ],
+    [
+      565,
+      920
+    ]
+  ],
+  "keys": [
+    {
+      "file": "baby-flat-00.png",
+      "ground": 909,
+      "soles": [
+        [
+          329.72868217054264,
+          910
+        ],
+        [
+          708.7636363636364,
+          909
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "tone-baby-03.png",
+      "ground": 910,
+      "soles": [
+        [
+          424.975,
+          867
+        ],
+        [
+          710.3367346938776,
+          910
+        ]
+      ],
+      "root_registration_x": -42.244108009477145
+    },
+    {
+      "file": "baby-tone-06.png",
+      "ground": 923,
+      "soles": [
+        [
+          471.58273381294964,
+          923
+        ],
+        [
+          687.9336492890995,
+          913
+        ]
+      ],
+      "root_registration_x": -60.51203228393507
+    },
+    {
+      "file": "tone-baby-09.png",
+      "ground": 887,
+      "soles": [
+        [
+          425.43150684931504,
+          887
+        ],
+        [
+          702.1352657004832,
+          865
+        ]
+      ],
+      "root_registration_x": -55.03181499953644
+    }
+  ]
+}

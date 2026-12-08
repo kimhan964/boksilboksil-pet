@@ -1,0 +1,165 @@
+{
+  "candidate_only": true,
+  "heuristic_pass": false,
+  "requires_visual_review": true,
+  "rejection_reasons": [
+    "cel0: interior_translucent=53 exceeds endpoint baseline+8",
+    "cel1: interior_translucent=10 exceeds endpoint baseline+8",
+    "cel2: interior_translucent=86 exceeds endpoint baseline+8",
+    "key0: interior_translucent=10 exceeds endpoint baseline+8"
+  ],
+  "rife_binary": "C:\\Users\\rlagk\\.cache\\rabbit-animation-tools\\rife-20221029\\rife-ncnn-vulkan.exe",
+  "rife_model": "C:\\Users\\rlagk\\.cache\\rabbit-animation-tools\\rife-20221029\\rife-v4.6",
+  "key_phases": [
+    0,
+    2,
+    4
+  ],
+  "atlas_phases": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "recovery_slot_seconds": 0.12,
+  "final_idle_hold_seconds": 0.12,
+  "registration": [
+    {
+      "input": "C:\\Users\\rlagk\\Documents\\\ubc14\ud0d5\ud654\uba74 \uce5c\uad6c\\design\\fox-jump-settle-v1\\varco\\keyA_1.png",
+      "input_sha256": "211608ab6abdc2534ad6d7b3749f0f27da0c7a9420945e9c7173d474bef68ac5",
+      "roll_x": -1013,
+      "gap_start": 736,
+      "gap_width": 555,
+      "input_eyes": [
+        [
+          557.3540892193308,
+          445.0
+        ],
+        [
+          671.2886363636363,
+          443.15340909090907
+        ]
+      ],
+      "target_eyes": [
+        [
+          135.2464793844367,
+          134.6930168408827
+        ],
+        [
+          175.39331501831504,
+          135.21697573260076
+        ]
+      ],
+      "scale": 0.35236753592419834,
+      "offset": [
+        -61,
+        -26
+      ],
+      "eye_y_error": -4.476782144721682,
+      "bottom": 232
+    }
+  ],
+  "endpoint_scores": [
+    {
+      "interior_translucent": 0,
+      "opaque_pixels": 16544,
+      "eye_like_components": 15,
+      "outline_components": 9,
+      "ground": 232,
+      "bbox": [
+        42,
+        70,
+        210,
+        233
+      ]
+    },
+    {
+      "interior_translucent": 0,
+      "opaque_pixels": 17861,
+      "eye_like_components": 10,
+      "outline_components": 5,
+      "ground": 232,
+      "bbox": [
+        18,
+        65,
+        195,
+        233
+      ]
+    }
+  ],
+  "key_scores": [
+    {
+      "interior_translucent": 10,
+      "opaque_pixels": 16597,
+      "eye_like_components": 8,
+      "outline_components": 5,
+      "ground": 232,
+      "bbox": [
+        37,
+        65,
+        202,
+        233
+      ]
+    }
+  ],
+  "cel_scores": [
+    {
+      "interior_translucent": 53,
+      "opaque_pixels": 16436,
+      "eye_like_components": 11,
+      "outline_components": 7,
+      "ground": 232,
+      "bbox": [
+        40,
+        69,
+        206,
+        233
+      ]
+    },
+    {
+      "interior_translucent": 10,
+      "opaque_pixels": 16597,
+      "eye_like_components": 8,
+      "outline_components": 5,
+      "ground": 232,
+      "bbox": [
+        37,
+        65,
+        202,
+        233
+      ]
+    },
+    {
+      "interior_translucent": 86,
+      "opaque_pixels": 17008,
+      "eye_like_components": 10,
+      "outline_components": 7,
+      "ground": 232,
+      "bbox": [
+        28,
+        66,
+        199,
+        233
+      ]
+    },
+    {
+      "interior_translucent": 0,
+      "opaque_pixels": 17861,
+      "eye_like_components": 10,
+      "outline_components": 5,
+      "ground": 232,
+      "bbox": [
+        18,
+        65,
+        195,
+        233
+      ]
+    }
+  ],
+  "final_idle_exact": true,
+  "frozen_calibration": "Reference PNGs already calibrated from original jump cel0; only incoming model keys scaled to reference eye span and anchored to reference bottom. No per-frame area normalization or cross-dissolve.",
+  "reference_hashes": {
+    "adult_original14.png": "82eb0013c79646d987440da6fe8a8d9475e9b2ce2cd2f41b639e419f692b5207",
+    "adult_idle.png": "f6303aff1c1c596c23f92d10e9f6bff30e82e7c05e9c700a08756ca2eccacd17"
+  }
+}

@@ -1,0 +1,510 @@
+[
+  {
+    "stage": "adult",
+    "index": 4,
+    "segment": 0,
+    "part": 4,
+    "prompt": "Asset: one full-character 2D animation in-between cel. Edit source image as the START pose. First reference image is the END walking pose; second reference is identity and palette only. This single drawing is exactly 50% between start and end poses for the adult rabbit. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. At halfway, the swing paw has risen only halfway to the endpoint height, not fully lifted. Make a small and exact intermediate pose, not the complete endpoint. Preserve the source head position, head size, two eyes, smile, outline thickness, cream fur, peach cheeks, green scarf and original camera. No redrawing or moving the face, ears or eyes. Body shifts gently by at most 4 pixels. Whole rabbit only, both ears and paws visible. Same square cyan background, no shadow, no text, no grids, no extra limbs, no pink paw pads. This is one cel, not a sprite sheet.",
+    "textNode": "d81693e1-4886-46a9-be10-4e7e060d395d",
+    "imageNode": "c315572e-f233-4687-a5fd-b51dbe49527c",
+    "url": "https://3d.varco.ai/api/objects/b1df0099aca5909ef3af9b291f9f6407.png"
+  },
+  {
+    "stage": "adult",
+    "index": 20,
+    "segment": 2,
+    "part": 4,
+    "prompt": "Asset: one full-character 2D animation in-between cel. Edit source image as the START pose. First reference image is the END walking pose; second reference is identity and palette only. This single drawing is exactly 50% between start and end poses for the adult rabbit. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. At halfway, the swing paw has risen only halfway to the endpoint height, not fully lifted. Make a small and exact intermediate pose, not the complete endpoint. Preserve the source head position, head size, two eyes, smile, outline thickness, cream fur, peach cheeks, green scarf and original camera. No redrawing or moving the face, ears or eyes. Body shifts gently by at most 4 pixels. Whole rabbit only, both ears and paws visible. Same square cyan background, no shadow, no text, no grids, no extra limbs, no pink paw pads. This is one cel, not a sprite sheet.",
+    "textNode": "1af582ac-6f6d-4cd1-86cf-746d97a1af01",
+    "imageNode": "1d07a517-8859-49a2-8333-d6afd3b8cdb3",
+    "url": "https://3d.varco.ai/api/objects/f7a78e8ca48fcbfc68d543b3ff6c3297.png"
+  },
+  {
+    "stage": "baby",
+    "index": 4,
+    "segment": 0,
+    "part": 4,
+    "prompt": "Asset: one full-character 2D animation in-between cel. Edit source image as the START pose. First reference image is the END walking pose; second reference is identity and palette only. This single drawing is exactly 50% between start and end poses for the baby rabbit. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. At halfway, the swing paw has risen only halfway to the endpoint height, not fully lifted. Make a small and exact intermediate pose, not the complete endpoint. Preserve the source head position, head size, two eyes, smile, outline thickness, cream fur, peach cheeks, green scarf and original camera. No redrawing or moving the face, ears or eyes. Body shifts gently by at most 4 pixels. Whole rabbit only, both ears and paws visible. Same square cyan background, no shadow, no text, no grids, no extra limbs, no pink paw pads. This is one cel, not a sprite sheet.",
+    "textNode": "f3979320-9671-4e04-addf-c74b5d8e5341",
+    "imageNode": "11a45a9d-f464-4291-8037-2631fa16770b",
+    "url": "https://3d.varco.ai/api/objects/c69d8fe4876f758ff8206d4cc229734e.png"
+  },
+  {
+    "stage": "baby",
+    "index": 20,
+    "segment": 2,
+    "part": 4,
+    "prompt": "Asset: one full-character 2D animation in-between cel. Edit source image as the START pose. First reference image is the END walking pose; second reference is identity and palette only. This single drawing is exactly 50% between start and end poses for the baby rabbit. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. At halfway, the swing paw has risen only halfway to the endpoint height, not fully lifted. Make a small and exact intermediate pose, not the complete endpoint. Preserve the source head position, head size, two eyes, smile, outline thickness, cream fur, peach cheeks, green scarf and original camera. No redrawing or moving the face, ears or eyes. Body shifts gently by at most 4 pixels. Whole rabbit only, both ears and paws visible. Same square cyan background, no shadow, no text, no grids, no extra limbs, no pink paw pads. This is one cel, not a sprite sheet.",
+    "textNode": "8d9fa138-6df1-4321-9712-c39a49712308",
+    "imageNode": "de3286ae-6232-4330-9fd0-d1cabb7bb363",
+    "url": "https://3d.varco.ai/api/objects/c06d7ca9bee8b26a892adb60fff9b56b.png"
+  },
+  {
+    "stage": "adult",
+    "index": 1,
+    "segment": 0,
+    "part": 1,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 13% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 13% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "489d9463-64cd-473d-988a-fb380a367866",
+    "imageNode": "8b174243-0651-4901-a6d3-bd84ce5e8bec"
+  },
+  {
+    "stage": "adult",
+    "index": 2,
+    "segment": 0,
+    "part": 2,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 25% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 25% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "df02d242-a364-46f3-a684-2548b56331c0",
+    "imageNode": "37f785dd-b974-4c94-ba73-8027ca59dac6"
+  },
+  {
+    "stage": "adult",
+    "index": 3,
+    "segment": 0,
+    "part": 3,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 38% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 38% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "1e61ae7d-ab6c-438a-95a9-9623eb31cfd6",
+    "imageNode": "6f4ba262-e5b5-4fde-a764-c981c1181417"
+  },
+  {
+    "stage": "adult",
+    "index": 5,
+    "segment": 0,
+    "part": 5,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 63% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 63% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "92099e1a-600c-41b7-8826-0e0cfb51a43e",
+    "imageNode": "e6e153f9-e7db-4b0b-8e80-b36c06efc24b"
+  },
+  {
+    "stage": "adult",
+    "index": 6,
+    "segment": 0,
+    "part": 6,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 75% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 75% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "3de558e5-f585-402f-8eb3-b6b88f0dfbe6",
+    "imageNode": "32a2ccb9-4b33-4271-8518-c7a78e1c682c"
+  },
+  {
+    "stage": "adult",
+    "index": 7,
+    "segment": 0,
+    "part": 7,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 88% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 88% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "80e7fb81-e98a-4283-9ad7-b342d3d7128d",
+    "imageNode": "28d65cee-d45c-49d8-b4f0-b62ded9f2bc3"
+  },
+  {
+    "stage": "adult",
+    "index": 9,
+    "segment": 1,
+    "part": 1,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 13% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 13% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "7ea4974f-26f2-4807-8897-b5cbe8cbf498",
+    "imageNode": "f848ccb7-2f52-4216-acc7-bd29ea19cede"
+  },
+  {
+    "stage": "adult",
+    "index": 10,
+    "segment": 1,
+    "part": 2,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 25% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 25% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "eba54f73-9cfe-4346-8075-7452dd5bd640",
+    "imageNode": "7341bed5-d778-4747-a9e0-ce51426773e5"
+  },
+  {
+    "stage": "adult",
+    "index": 11,
+    "segment": 1,
+    "part": 3,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 38% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 38% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "b1a8c4d1-a84c-4f30-a4ac-ceeac13089a9",
+    "imageNode": "1dd2f62c-e099-4b56-aab7-c2dc907ba9da"
+  },
+  {
+    "stage": "adult",
+    "index": 12,
+    "segment": 1,
+    "part": 4,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 50% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 50% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "68fe7965-ac70-493c-9028-b80128cb42f6",
+    "imageNode": "a1945f01-7bfa-4fb4-8572-3a6efac25a78"
+  },
+  {
+    "stage": "adult",
+    "index": 13,
+    "segment": 1,
+    "part": 5,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 63% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 63% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "42e596d1-f043-4b36-9224-585951bc51e6",
+    "imageNode": "7ac7d8ca-e4a3-4b28-9de4-f418629dc8ad"
+  },
+  {
+    "stage": "adult",
+    "index": 14,
+    "segment": 1,
+    "part": 6,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 75% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 75% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "90c2725e-5c7b-4c38-befb-475f6fd75192",
+    "imageNode": "e4fe648c-95d6-4a2f-b7b1-13752239be21"
+  },
+  {
+    "stage": "adult",
+    "index": 15,
+    "segment": 1,
+    "part": 7,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 88% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 88% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "31c41102-2b58-4536-ab51-4817d40f4cdf",
+    "imageNode": "93543b85-e806-4e68-b912-be7a6ec0f2bd"
+  },
+  {
+    "stage": "adult",
+    "index": 17,
+    "segment": 2,
+    "part": 1,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 13% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 13% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "7a471a15-e61b-4ed3-8ef8-f311c5c7d1d0",
+    "imageNode": "504c698a-9729-413d-898a-d4af765a246d"
+  },
+  {
+    "stage": "adult",
+    "index": 18,
+    "segment": 2,
+    "part": 2,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 25% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 25% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "7ebf4ceb-1c5a-4107-b1d9-0348755d6714",
+    "imageNode": "962f90f3-fea3-46f9-bef0-3976fd0a6881"
+  },
+  {
+    "stage": "adult",
+    "index": 19,
+    "segment": 2,
+    "part": 3,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 38% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 38% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "9cf8e042-c276-4677-a8ca-ce60a955ba7b",
+    "imageNode": "3f3e1b83-c9fe-4e8f-a69f-3ed3c62bfb38"
+  },
+  {
+    "stage": "adult",
+    "index": 21,
+    "segment": 2,
+    "part": 5,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 63% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 63% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "644e7cb5-77b0-4077-a969-44c587967f4b",
+    "imageNode": "4472b1a0-ddbb-4764-91a7-2989ea7bb55b"
+  },
+  {
+    "stage": "adult",
+    "index": 22,
+    "segment": 2,
+    "part": 6,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 75% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 75% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "4d6aaeac-de7e-4089-99c3-51410a0dfa45",
+    "imageNode": "8652dede-a1d6-4728-911e-112c419324cf"
+  },
+  {
+    "stage": "adult",
+    "index": 23,
+    "segment": 2,
+    "part": 7,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 88% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 88% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "8bbab1f5-6db8-4de3-b737-198302cc21c9",
+    "imageNode": "5bcb724e-79df-447c-a771-13bbb062f525"
+  },
+  {
+    "stage": "adult",
+    "index": 25,
+    "segment": 3,
+    "part": 1,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 13% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 13% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "1fe7e6af-081f-445e-9653-36b7e41313a5",
+    "imageNode": "421c4033-7a54-45ac-bc47-79587d67d593"
+  },
+  {
+    "stage": "adult",
+    "index": 26,
+    "segment": 3,
+    "part": 2,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 25% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 25% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "f8bd9dda-e065-4b7d-9ce3-6a5b53bab620",
+    "imageNode": "c26d6b6c-d962-4b4c-a6cf-3bd41f9b2f75"
+  },
+  {
+    "stage": "adult",
+    "index": 27,
+    "segment": 3,
+    "part": 3,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 38% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 38% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "ec44a8d0-cb7a-4091-948f-e2c324e63e91",
+    "imageNode": "ef58fe67-3c06-4c76-b549-b13e03ef3fbc"
+  },
+  {
+    "stage": "adult",
+    "index": 28,
+    "segment": 3,
+    "part": 4,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 50% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 50% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "6838cd17-bc04-442a-979f-1e080b78a69e",
+    "imageNode": "c9f8537c-c412-41bf-96cf-966b023b94fa"
+  },
+  {
+    "stage": "adult",
+    "index": 29,
+    "segment": 3,
+    "part": 5,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 63% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 63% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "784cd51b-d6e5-4db3-98e5-5e0d11190de6",
+    "imageNode": "1fcdece2-02f4-4ae0-9e5f-7a0bf1121359"
+  },
+  {
+    "stage": "adult",
+    "index": 30,
+    "segment": 3,
+    "part": 6,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 75% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 75% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "9c7b450a-4588-42e3-a1df-47d2f5095307",
+    "imageNode": "7a2f1039-9d50-480a-96cf-75d65c86eec5"
+  },
+  {
+    "stage": "adult",
+    "index": 31,
+    "segment": 3,
+    "part": 7,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the adult rabbit exactly 88% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 88% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "5127bd0c-158d-4d86-8b05-dfb84f9031aa",
+    "imageNode": "1170886b-5eb9-476d-8f2e-84d7535afc78"
+  },
+  {
+    "stage": "baby",
+    "index": 1,
+    "segment": 0,
+    "part": 1,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 13% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 13% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "aa8fee7d-4c20-4b30-be21-0d689f5da8d3",
+    "imageNode": "314675b3-5afe-49c9-a37a-29b7218e8985"
+  },
+  {
+    "stage": "baby",
+    "index": 2,
+    "segment": 0,
+    "part": 2,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 25% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 25% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "d4b70a72-c691-4f9e-89e7-d5877cc3eb2b",
+    "imageNode": "343bcc97-7464-4984-a55f-86be6867ddcc"
+  },
+  {
+    "stage": "baby",
+    "index": 3,
+    "segment": 0,
+    "part": 3,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 38% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 38% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "ba51b804-0b6f-4e0e-abac-c1259af5a6d0",
+    "imageNode": "b63aead6-62b1-4282-8cdc-6da201e14032"
+  },
+  {
+    "stage": "baby",
+    "index": 5,
+    "segment": 0,
+    "part": 5,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 63% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 63% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "7620fdaa-572d-4eb1-9851-249745f77419",
+    "imageNode": "0ae97c1c-93b3-4970-ab86-e67b4de913c9"
+  },
+  {
+    "stage": "baby",
+    "index": 6,
+    "segment": 0,
+    "part": 6,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 75% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 75% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "f38c4106-3443-48e1-a044-58663ce954e4",
+    "imageNode": "9b4d3f2d-0e98-4182-a90d-c677fb7f2740"
+  },
+  {
+    "stage": "baby",
+    "index": 7,
+    "segment": 0,
+    "part": 7,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 88% through the change from start to end. Lift the viewer-right hind paw smoothly from the ground, curling its knee and bringing the paw forward, toward the raised paw in the target reference. Keep the viewer-left hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 88% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "310dd712-bd0c-44e5-9201-7998cf01f4dc",
+    "imageNode": "1cbb614d-43ca-4c22-95c4-d9c3ae813613"
+  },
+  {
+    "stage": "baby",
+    "index": 9,
+    "segment": 1,
+    "part": 1,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 13% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 13% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "9c5d84cb-c8de-42e2-8207-4c69c22ed68f",
+    "imageNode": "b7de630a-e244-41e9-b67c-c3aea9c4961e"
+  },
+  {
+    "stage": "baby",
+    "index": 10,
+    "segment": 1,
+    "part": 2,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 25% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 25% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "a281faa6-49f1-461d-b9ab-a138fa4a1fb0",
+    "imageNode": "e53e35f2-5b23-4f2c-8d23-e6c64c55c3b1"
+  },
+  {
+    "stage": "baby",
+    "index": 11,
+    "segment": 1,
+    "part": 3,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 38% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 38% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "874da392-c9fa-4670-acbd-e9079e02f2e1",
+    "imageNode": "ee145d56-962b-4ec9-aac1-154c7c00235e"
+  },
+  {
+    "stage": "baby",
+    "index": 12,
+    "segment": 1,
+    "part": 4,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 50% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 50% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "db3f1300-5536-4a95-b353-2b9036061640",
+    "imageNode": "66805f26-713d-4d55-9447-a53923f2d303"
+  },
+  {
+    "stage": "baby",
+    "index": 13,
+    "segment": 1,
+    "part": 5,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 63% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 63% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "d2230fc5-53ba-4b67-b45e-e58024227991",
+    "imageNode": "1cae67b6-a0e2-4825-9286-9378e38ad990"
+  },
+  {
+    "stage": "baby",
+    "index": 14,
+    "segment": 1,
+    "part": 6,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 75% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 75% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "e6f0b99f-f620-477d-afeb-dce9aaa7483f",
+    "imageNode": "6d8b1d7a-1a6d-4225-85e5-a6cb3a18bfda"
+  },
+  {
+    "stage": "baby",
+    "index": 15,
+    "segment": 1,
+    "part": 7,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 88% through the change from start to end. Lower the currently raised viewer-right hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-left hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 88% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "50b3cc3e-e861-438f-bc14-0f75953c5757",
+    "imageNode": "07c2faff-fce0-4a5a-9912-f16451d4d032"
+  },
+  {
+    "stage": "baby",
+    "index": 17,
+    "segment": 2,
+    "part": 1,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 13% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 13% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "23202746-ad2b-413b-8f44-d4648fa12077",
+    "imageNode": "f16c0885-b616-4ce1-9585-73f97043af06"
+  },
+  {
+    "stage": "baby",
+    "index": 18,
+    "segment": 2,
+    "part": 2,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 25% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 25% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "e6022046-a587-4301-adac-f04d8024c5d8",
+    "imageNode": "e397034c-0bcb-41c4-8da4-39feb51c6e4c"
+  },
+  {
+    "stage": "baby",
+    "index": 19,
+    "segment": 2,
+    "part": 3,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 38% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 38% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "0a31c9dd-3522-4272-9280-c63d1734755c",
+    "imageNode": "0646c49d-17a9-478d-84b9-bf64fe288919"
+  },
+  {
+    "stage": "baby",
+    "index": 21,
+    "segment": 2,
+    "part": 5,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 63% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 63% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "b365d13a-e6ac-4f75-ad20-e6658a016128",
+    "imageNode": "56a608f8-81d0-4727-8ad6-94f163375ab1"
+  },
+  {
+    "stage": "baby",
+    "index": 22,
+    "segment": 2,
+    "part": 6,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 75% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 75% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "b6cb1aed-ae33-4eb8-b31f-61abc6b9a53f",
+    "imageNode": "afd88e79-e84a-4867-8ad6-fe1510175457"
+  },
+  {
+    "stage": "baby",
+    "index": 23,
+    "segment": 2,
+    "part": 7,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 88% through the change from start to end. Lift the viewer-left hind paw smoothly from the ground, bending its knee and bringing it forward, toward the raised paw in the target reference. Keep the viewer-right hind paw flat on the ground, easing it backward under the body. The swing paw position and knee bend must be 88% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lifting, while the supporting paw slides backward RELATIVE TO THE TORSO to compensate the forward walk. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "944d55e1-9ce0-4409-8d36-1e69b121663a",
+    "imageNode": "e59fdf74-cf9f-4fa5-b9f0-44bd6804cb9a"
+  },
+  {
+    "stage": "baby",
+    "index": 25,
+    "segment": 3,
+    "part": 1,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 13% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 13% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "3b26b695-b3ea-49db-ab1e-769592c4c546",
+    "imageNode": "b15fb414-1748-46bd-b5a0-df271cfaf1be"
+  },
+  {
+    "stage": "baby",
+    "index": 26,
+    "segment": 3,
+    "part": 2,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 25% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 25% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "66bdb1e4-7361-47fa-9190-dd6982492b33",
+    "imageNode": "4889211c-92ad-4596-ba04-7dd9bbec4e3c"
+  },
+  {
+    "stage": "baby",
+    "index": 27,
+    "segment": 3,
+    "part": 3,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 38% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 38% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "672a7de1-e0b2-4121-9f7e-4c3b9d50aa67",
+    "imageNode": "87220033-431b-45d6-bfd5-0e5b380d1d47"
+  },
+  {
+    "stage": "baby",
+    "index": 28,
+    "segment": 3,
+    "part": 4,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 50% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 50% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "1a23404f-6dfb-43bf-b9fc-c1f0a2302dd3",
+    "imageNode": "d8264472-3ca1-48a8-8587-dda89280fe0c"
+  },
+  {
+    "stage": "baby",
+    "index": 29,
+    "segment": 3,
+    "part": 5,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 63% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 63% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "ce731819-9047-4d7a-969d-a0b9311cb421",
+    "imageNode": "253f7ec6-cf7e-4ae0-8023-00cd996e926d"
+  },
+  {
+    "stage": "baby",
+    "index": 30,
+    "segment": 3,
+    "part": 6,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 75% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 75% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "60c7f9e2-cde8-48bc-aab5-5a98884fbc69",
+    "imageNode": "c21dc273-ed86-4240-a626-6aab446f94d0"
+  },
+  {
+    "stage": "baby",
+    "index": 31,
+    "segment": 3,
+    "part": 7,
+    "prompt": "Asset: ONE complete 2D animation cel. Edit supplied START pose. First reference is END pose; second is rabbit identity and palette only. Draw the baby rabbit exactly 88% through the change from start to end. Lower the currently raised viewer-left hind paw smoothly toward the ground and flatten its sole for the next landing. Keep the viewer-right hind paw supporting the body until the new paw lands. The swing paw position and knee bend must be 88% along the endpoint path; the pose must differ slightly from both endpoints. The swing foot is gradually lowering and reaching forward for landing, while the supporting paw stays flat until landing. Preserve the source face, eyes, smile, head and ear dimensions, head position, body mass, outline thickness, fur color, cheeks, scarf and camera exactly. No face redraw. Gently swing the forepaws, opposite to the lifting hind paw, with less than 12 pixels displacement; body vertical movement no more than 4 pixels. One whole rabbit, both ears and all feet completely visible. Same 1024 square composition and cyan background. No pink footpads, added limbs, scene, shadows, text, labels, panels or grids. Never draw an endpoint instead of the requested intermediate pose.",
+    "textNode": "91391602-28be-43c5-ab97-8b016028684f",
+    "imageNode": "dee04e08-8f3a-4b2f-9a46-a876ede0de88"
+  }
+]

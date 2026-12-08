@@ -1,0 +1,129 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-10-09",
+  "scope": "Puppy walking, whole-character source poses, no limb reconstruction",
+  "prompts": {
+    "puppySinglePrompts": [
+      {
+        "label": "contact-a",
+        "prompt": "Edit this ONE whole puppy animation cel, preserve EXACT original canvas, body/head scale, round head, face gaze to right, fur patches, red collar bell, ears and curled tail. Pure #ff00ff background. Four legs attached under torso, no chest hands, short chubby paws. Only leg POSE changes. Preserve all unchanged pixels closely. Reverse both front leg positions from reference: prominent pale NEAR FRONT leg now extends DOWN-RIGHT to a flat paw FORWARD under the nose. Darker FAR FRONT leg now extends DOWN-LEFT to a flat paw BACK underneath the middle of belly. Keep those two front paws distinctly separated, like the reference's clear inverted V but OPPOSITE depth order. Do not hide the darker far front leg: it must emerge behind the pale near leg toward back. Both forefeet flat on floor. Hind legs stay under rump, near hind extends back, far hind under hip. Exactly four legs total. This is left-front contact A opposite the reference right-front contact B."
+      },
+      {
+        "label": "passing-a",
+        "prompt": "Edit this ONE whole puppy animation cel, preserve EXACT original canvas, body/head scale, round head, face gaze to right, fur patches, red collar bell, ears and curled tail. Pure #ff00ff background. Four legs attached under torso, no chest hands, short chubby paws. Only leg POSE changes. Preserve all unchanged pixels closely. Midstance passing pose: pale NEAR FRONT leg is VERTICAL planted firmly directly below shoulder, pad flat on the existing floor. Darker FAR FRONT leg is bent with paw LIFTED and swinging FORWARD toward nose, clear one paw-height gap above floor. Show both, far front lifted paw distinct at screen right. Near hind leg bends and lifts forward underneath rump, far hind remains planted behind. At least two pads remain grounded. Exactly four legs with two lifted and two planted, opposite diagonal pair supporting, no extra appendages."
+      },
+      {
+        "label": "passing-b",
+        "prompt": "Edit this ONE whole puppy animation cel, preserve EXACT original canvas, body/head scale, round head, face gaze to right, fur patches, red collar bell, ears and curled tail. Pure #ff00ff background. Four legs attached under torso, no chest hands, short chubby paws. Only leg POSE changes. Preserve all unchanged pixels closely. Opposite midstance passing pose: darker FAR FRONT leg is VERTICAL planted firmly below shoulder, pad flat on the floor. Pale NEAR FRONT leg is bent with paw LIFTED and swinging FORWARD toward nose, clear one paw-height gap above floor; this lifted foreground leg covers the far leg at the root. Clearly show the darker planted leg behind and to the LEFT of the lifted pale front paw, NOT covered/disappeared. Near hind leg planted under rump, far hind bends and swings forward slightly above floor. Exactly four legs, at least two grounded, no fifth paw."
+      }
+    ],
+    "puppyHindPrompts": [
+      [
+        "contact-b",
+        "Change ONLY the TWO HIND LEGS underneath rump at LEFT side of image. The pale NEAR hindleg currently extends down-LEFT toward tail. Reverse it to extend down-RIGHT (FORWARD) from the rump, paw flat on ground underneath middle of belly, at about x=440 in this1254pxcanvas. The darker FAR hindleg must extend BACKWARD down-left with paw near x=260. Exactly two hind paws, reversed scissor stance. Both pads flat. The FRONT leg pair at image right, collar, body and entire head remain exactly untouched."
+      ],
+      [
+        "passing-a",
+        "Change ONLY the hindleg pair at LEFT under rump. Pale NEAR hindleg, currently planted stretched back to left, must be BENT and lifted FORWARD beneath belly (paw center around x=410, y=975), so it advances from back to front with visible ground clearance. Darker FAR hindleg must remain planted flat below rump around x=300 y=1080. Two front legs at right remain exactly as they are: pale front planted, dark front lifted. Exactly four paws total. Do not shift torso/head."
+      ],
+      [
+        "passing-b",
+        "Change ONLY the hindleg pair at LEFT under rump. Pale NEAR hindleg, currently lifted and extended rearward at screen left, must instead be VERTICAL and PLANTED directly underneath rump (paw center around x=360,y=1080). Darker FAR hindleg must bend and lift slightly forward toward belly (paw around x=500,y=990). Two front legs at right remain exactly as they are: pale front lifted forward, dark front planted. Exactly four paws total, no fifth paw. Do not shift torso/head."
+      ]
+    ],
+    "puppyVariantsPrompts": [
+      {
+        "label": "vest",
+        "ref": "vest-reference.png",
+        "prompt": "Edit image1 four whole puppy walking cels to wear exactly the clothing and accessories of image2 in ALL FOUR poses. Keep image1 leg anatomy, leg attachment and paw positions PIXEL-ALIGNED: top-left near front forward/far front back; top-right near front planted/far front raised; bottom-left near front BACK/far front FORWARD; bottom-right near front raised/far front planted. This alternating front-paw pattern must remain intact. Keep all four short legs fully visible. Clothing is short sleeveless dog clothing on torso only; NO NEW ARMS on chest, no long sleeves, nothing below belly covering any paws. Preserve body/head/face/tail/ears size, fur tones, camera and floor of image1. Only add outfit from image2 with correct foreshortening and layering behind foreground legs. Keep 2x2 grid, same exact pose layout, pure #ff00ff magenta background, no text."
+      },
+      {
+        "label": "knit",
+        "ref": "knit-reference.png",
+        "prompt": "Edit image1 four whole puppy walking cels to wear exactly the clothing and accessories of image2 in ALL FOUR poses. Keep image1 leg anatomy, leg attachment and paw positions PIXEL-ALIGNED: top-left near front forward/far front back; top-right near front planted/far front raised; bottom-left near front BACK/far front FORWARD; bottom-right near front raised/far front planted. This alternating front-paw pattern must remain intact. Keep all four short legs fully visible. Clothing is short sleeveless dog clothing on torso only; NO NEW ARMS on chest, no long sleeves, nothing below belly covering any paws. Preserve body/head/face/tail/ears size, fur tones, camera and floor of image1. Only add outfit from image2 with correct foreshortening and layering behind foreground legs. Keep 2x2 grid, same exact pose layout, pure #ff00ff magenta background, no text."
+      },
+      {
+        "label": "apron",
+        "ref": "apron-reference.png",
+        "prompt": "Edit image1 four whole puppy walking cels to wear exactly the clothing and accessories of image2 in ALL FOUR poses. Keep image1 leg anatomy, leg attachment and paw positions PIXEL-ALIGNED: top-left near front forward/far front back; top-right near front planted/far front raised; bottom-left near front BACK/far front FORWARD; bottom-right near front raised/far front planted. This alternating front-paw pattern must remain intact. Keep all four short legs fully visible. Clothing is short sleeveless dog clothing on torso only; NO NEW ARMS on chest, no long sleeves, nothing below belly covering any paws. Preserve body/head/face/tail/ears size, fur tones, camera and floor of image1. Only add outfit from image2 with correct foreshortening and layering behind foreground legs. Keep 2x2 grid, same exact pose layout, pure #ff00ff magenta background, no text."
+      },
+      {
+        "label": "baby",
+        "ref": null,
+        "prompt": "Edit the FOUR walking cels in image1 to be the younger baby version of this SAME puppy shown in image2. Preserve the exact alternating FOUR LEG walk and paw positions of image1: near front forward/far front back, then near planted/far lifted, then near BACK/far FORWARD, then near lifted/far planted. Keep same cream/tan fur colors and red collar gold bell. Only slightly rounder face/larger head relative to compact torso matching baby reference, shorter blunt paws. Same screen-right side three-quarter gaze, four distinct legs in every frame, no chest arms, no extra paws. Single fixed scale and floor across 2x2 grid. Pure #ff00ff background, no text."
+      }
+    ],
+    "puppyBabyFixPrompt": "Precise correction of this 2x2 baby puppy walking sheet: edit ONLY TOP-LEFT puppy. It currently hides its FAR FRONT leg. Draw that far front leg in slightly darker cream, emerging from behind the chest, slanting DOWN-LEFT, with its flat paw under the belly just BEHIND the prominent pale forward front leg. Top-left must have exactly FOUR visible paws: near hind at left, far hind next, far front next, near front at right. Copy the leg arrangement from TOP-LEFT of image2, but preserve baby proportions and all other pixels of image1. Keep top-right, bottom-left, bottom-right unchanged, including their alternate planted/lifted front paws. No extra chest arm. Keep magenta background, same character scale, floor and crop.",
+    "puppyMiddlePrompts": [
+      [
+        "between-a",
+        "contact-a.png",
+        "passing-a-hind-fixed.png",
+        "Pale near FRONT planted paw moves from right-front toward middle: put pad center around x=840,y=1080. Dark far FRONT paw lifts and starts swinging forward, pad center around x=900,y=990, visibly ABOVE ground. Near HIND paw lifts and moves forward halfway, pad center around x=335,y=1010. Far HIND is supporting, pad around x=420,y=1060."
+      ],
+      [
+        "between-b",
+        "contact-b-hind-fixed.png",
+        "passing-b-hind-fixed.png",
+        "Dark far FRONT planted paw moves backward halfway: pad around x=900,y=1065. Pale near FRONT paw bends and lifts forward halfway from its back position: pad around x=800,y=990, distinct from dark planted forepaw. Near HIND planted paw halfway backward at x=430,y=1080; far HIND lifts and swings forward, pad at x=350,y=990."
+      ]
+    ],
+    "puppySixPrompts": [
+      {
+        "label": "vest",
+        "prompt": "Edit the provided 3-column by 2-row SIX full-character puppy animation key poses. Preserve each of the six distinct leg positions EXACTLY, same pose order, head position, horizontal facing right, all four legs including both forelegs clearly visible. Fixed camera and identical character placement in each equal square cell. The full sheet aspect ratio must be 3:2, all six cells present, flat pure magenta #ff00ff background without texture, no floor shadows, no text. This is a precise costume/age edit, not a redesigned gait. No extra upper-body arms. Short plump paws. Add a short sleeveless dusty blue walking vest with small cream paw badge, leaving all four legs fully exposed."
+      },
+      {
+        "label": "knit",
+        "prompt": "Edit the provided 3-column by 2-row SIX full-character puppy animation key poses. Preserve each of the six distinct leg positions EXACTLY, same pose order, head position, horizontal facing right, all four legs including both forelegs clearly visible. Fixed camera and identical character placement in each equal square cell. The full sheet aspect ratio must be 3:2, all six cells present, flat pure magenta #ff00ff background without texture, no floor shadows, no text. This is a precise costume/age edit, not a redesigned gait. No extra upper-body arms. Short plump paws. Add a short sleeveless pale peach cable knit vest with two round brown buttons, leaving all four legs fully exposed."
+      },
+      {
+        "label": "apron",
+        "prompt": "Edit the provided 3-column by 2-row SIX full-character puppy animation key poses. Preserve each of the six distinct leg positions EXACTLY, same pose order, head position, horizontal facing right, all four legs including both forelegs clearly visible. Fixed camera and identical character placement in each equal square cell. The full sheet aspect ratio must be 3:2, all six cells present, flat pure magenta #ff00ff background without texture, no floor shadows, no text. This is a precise costume/age edit, not a redesigned gait. No extra upper-body arms. Short plump paws. Add a short sage olive cafe bib apron and small beige beret with a biscuit pin. Apron stops ABOVE leg roots; show all four legs fully, don't add hands."
+      },
+      {
+        "label": "baby",
+        "prompt": "Edit the provided 3-column by 2-row SIX full-character puppy animation key poses. Preserve each of the six distinct leg positions EXACTLY, same pose order, head position, horizontal facing right, all four legs including both forelegs clearly visible. Fixed camera and identical character placement in each equal square cell. The full sheet aspect ratio must be 3:2, all six cells present, flat pure magenta #ff00ff background without texture, no floor shadows, no text. This is a precise costume/age edit, not a redesigned gait. No extra upper-body arms. Short plump paws. Make this the matching baby puppy: slightly rounder head, shorter plumper body, same cream and honey markings and red collar. Preserve all six limb poses, with the far foreleg visible separately in each frame."
+      }
+    ],
+    "puppyToeOffPrompt": "Create TWO full-body animation inbetween poses in a 2-column, 1-row sheet, each square cell, from this puppy reference. EXACT same puppy design, proportions, outfit if present, camera and facing right. IMPORTANT: these are small early toe-off poses, NOT the far-forward lifted-leg poses in the reference. LEFT CELL: near cream foreleg firmly planted nearly vertical with paw on ground; FAR tan front paw just lifted behind it, bent small and tucked beneath chest, tip directly under bell, not stretched to right. Near hind paw just lifts under rump, far hind planted. RIGHT CELL: far tan front leg planted diagonally forward; NEAR cream foreleg bends up with paw tucked immediately under its own shoulder (screen x about 58% of body width), NOT extended toward face or forward. Near hind planted, far hind just lifts. Both raised front paws only about one paw-height off floor, so all changes are small early-swing motions. Exactly four anatomical legs total, no extra hands or floating paws. Keep belly short and round, head level, eye gaze forward. Two DISTINCT leg phases, not mirrored copies. Full body and tail visible, identical scales and ground level; pure solid magenta background #ff00ff, no floor/no text. This fills the gap between each wide ground-contact pose and subsequent forward swing pose."
+  },
+  "outputs": [
+    {
+      "key": "puppyToeOff-adult",
+      "hint": "Generated images are saved to C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb as C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-eab8eded-484b-4a71-b86b-af20f287859b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "key": "puppyToeOff-baby",
+      "hint": "Generated images are saved to C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb as C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-a7c401a3-17c1-42b5-8b3e-7818fce5f70e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "key": "puppySix-baby",
+      "hint": "Generated images are saved to C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb as C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-42183b15-7cb6-40f9-b2ae-646e6d78d38e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "key": "puppyToeOff-vest",
+      "hint": "Generated images are saved to C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb as C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-772c972d-9a64-400e-a0c0-570041c90179.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "key": "puppySix-vest",
+      "hint": "Generated images are saved to C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb as C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-44916c98-c507-4df6-8d5d-47e4dfb23bc2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "key": "puppyToeOff-knit",
+      "hint": "Generated images are saved to C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb as C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-1453422f-4f3d-4217-b2ca-1b8ab34f106a.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "key": "puppySix-knit",
+      "hint": "Generated images are saved to C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb as C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-9a8e663f-27d0-4f3e-a2b6-80db2e02fc1d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "key": "puppyToeOff-apron",
+      "hint": "Generated images are saved to C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb as C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-928dcbad-0ceb-4ef4-8768-db6cb205e5c2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "key": "puppySix-apron",
+      "hint": "Generated images are saved to C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb as C:\\Users\\rlagk\\.codex\\generated_images\\01a111a7-6b0d-7730-a9ba-1e92f6b919fb\\exec-a155079a-9b65-467a-badf-581f04c36dcf.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    }
+  ]
+}

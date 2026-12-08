@@ -1,0 +1,723 @@
+{
+  "status": "PASS",
+  "new_failures": [],
+  "baseline_identical_failures": [
+    {
+      "name": "home_progression_test",
+      "signature": [
+        "ERROR: missing prominent furniture button",
+        "SCRIPT ERROR: Invalid access to property or key 'pressed' on a base object of type 'null instance'.",
+        "EXIT:0"
+      ]
+    },
+    {
+      "name": "living_space_test",
+      "signature": [
+        "LIVING_SPACE species=16 ages=2 monitors=3 failures=[\"furniture ground\", \"original layout lost\"]",
+        "EXIT:1"
+      ]
+    },
+    {
+      "name": "toy_play_test",
+      "signature": [
+        "ERROR: interaction stuck 0toy_mouse",
+        "ERROR: interaction stuck 10toy_mouse",
+        "ERROR: interaction stuck 11toy_mouse",
+        "ERROR: interaction stuck 12toy_mouse",
+        "ERROR: interaction stuck 13toy_mouse",
+        "ERROR: interaction stuck 14toy_mouse",
+        "ERROR: interaction stuck 15toy_mouse",
+        "ERROR: interaction stuck 1toy_mouse",
+        "ERROR: interaction stuck 2toy_mouse",
+        "ERROR: interaction stuck 3toy_mouse",
+        "ERROR: interaction stuck 4toy_mouse",
+        "ERROR: interaction stuck 5toy_mouse",
+        "ERROR: interaction stuck 6toy_mouse",
+        "ERROR: interaction stuck 7toy_mouse",
+        "ERROR: interaction stuck 8toy_mouse",
+        "ERROR: interaction stuck 9toy_mouse",
+        "ERROR: no pursuit 0toy_mouse",
+        "ERROR: no pursuit 10toy_mouse",
+        "ERROR: no pursuit 11toy_mouse",
+        "ERROR: no pursuit 12toy_mouse",
+        "ERROR: no pursuit 13toy_mouse",
+        "ERROR: no pursuit 14toy_mouse",
+        "ERROR: no pursuit 15toy_mouse",
+        "ERROR: no pursuit 1toy_mouse",
+        "ERROR: no pursuit 2toy_mouse",
+        "ERROR: no pursuit 3toy_mouse",
+        "ERROR: no pursuit 4toy_mouse",
+        "ERROR: no pursuit 5toy_mouse",
+        "ERROR: no pursuit 6toy_mouse",
+        "ERROR: no pursuit 7toy_mouse",
+        "ERROR: no pursuit 8toy_mouse",
+        "ERROR: no pursuit 9toy_mouse",
+        "ERROR: user toy did not move independently",
+        "SCRIPT ERROR: Invalid access to property or key 'settled' on a base object of type 'Dictionary'.",
+        "EXIT:0"
+      ]
+    },
+    {
+      "name": "unlock_progression_test",
+      "signature": [
+        "SCRIPT ERROR: Parse Error: Cannot find member \"ACTION_ROUTES\" in base \"res://scripts/pet_state.gd\".",
+        "SCRIPT ERROR: Parse Error: Cannot find member \"ACTION_ROUTES\" in base \"res://scripts/pet_state.gd\".",
+        "EXIT:1"
+      ]
+    },
+    {
+      "name": "menu_organization_test",
+      "signature": [
+        "ERROR: section action count",
+        "SCRIPT ERROR: Invalid access of index '-1' on a base object of type: 'Array'.",
+        "EXIT:0"
+      ]
+    }
+  ],
+  "explicit_allowlist": [
+    {
+      "name": "furniture_placement_test",
+      "reason": "allowlisted_resource_count_9_to_11_added_requests_script",
+      "baseline_signature": [
+        "ERROR: 1 RID allocations of type 'N16RendererViewport8ViewportE' were leaked at exit.",
+        "ERROR: 1 RID allocations of type 'PN13RendererDummy14TextureStorage12DummyTextureE' were leaked at exit.",
+        "ERROR: 1 RID allocations of type 'PN18TextServerAdvanced12FontAdvancedE' were leaked at exit.",
+        "ERROR: 9 resources still in use at exit (run with --verbose for details).",
+        "SCRIPT ERROR: Invalid access to property or key 'window_seat' on a base object of type 'Dictionary'.",
+        "EXIT:0"
+      ],
+      "candidate_signature": [
+        "ERROR: 1 RID allocations of type 'N16RendererViewport8ViewportE' were leaked at exit.",
+        "ERROR: 1 RID allocations of type 'PN13RendererDummy14TextureStorage12DummyTextureE' were leaked at exit.",
+        "ERROR: 1 RID allocations of type 'PN18TextServerAdvanced12FontAdvancedE' were leaked at exit.",
+        "ERROR: 11 resources still in use at exit (run with --verbose for details).",
+        "SCRIPT ERROR: Invalid access to property or key 'window_seat' on a base object of type 'Dictionary'.",
+        "EXIT:0"
+      ]
+    },
+    {
+      "name": "pointer_carry_stability_test",
+      "reason": "allowlisted_stroke_pet_contract_32",
+      "baseline_signature": [
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "EXIT:0"
+      ],
+      "candidate_signature": [
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: pre-lift rub replaced calibrated pose 0/0",
+        "ERROR: pre-lift rub replaced calibrated pose 0/2",
+        "ERROR: pre-lift rub replaced calibrated pose 1/0",
+        "ERROR: pre-lift rub replaced calibrated pose 1/2",
+        "ERROR: pre-lift rub replaced calibrated pose 2/0",
+        "ERROR: pre-lift rub replaced calibrated pose 2/2",
+        "ERROR: pre-lift rub replaced calibrated pose 3/0",
+        "ERROR: pre-lift rub replaced calibrated pose 3/2",
+        "POINTER_CARRY_STABILITY samples=11520 min_size_ratio=1.0 activation_jump_px=2.0 cursor_error_px=0.00004315837214 failures=32",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "EXIT:1"
+      ]
+    }
+  ],
+  "nonidle_or_frame0_differences": [],
+  "tests": [
+    {
+      "name": "fennec_short13_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_short13_test-baseline.log"
+    },
+    {
+      "name": "fennec_outfits13_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_outfits13_test-baseline.log"
+    },
+    {
+      "name": "fennec_actions12_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_actions12_test-baseline.log"
+    },
+    {
+      "name": "fennec_actions12_previous_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_actions12_previous_test-baseline.log"
+    },
+    {
+      "name": "fennec_actions11_hold_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_actions11_hold_test-baseline.log"
+    },
+    {
+      "name": "fennec_actions10_boundaries_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_actions10_boundaries_test-baseline.log"
+    },
+    {
+      "name": "walk_gait_v1_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "walk_gait_v1_test-baseline.log"
+    },
+    {
+      "name": "commerce_access_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "commerce_access_test-baseline.log"
+    },
+    {
+      "name": "cozy_furniture_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "cozy_furniture_test-baseline.log"
+    },
+    {
+      "name": "furniture_drop_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "furniture_drop_test-baseline.log"
+    },
+    {
+      "name": "furniture_placement_test",
+      "baseline": true,
+      "passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "furniture_placement_test-baseline.log"
+    },
+    {
+      "name": "furniture_styles_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "furniture_styles_test-baseline.log"
+    },
+    {
+      "name": "home_progression_test",
+      "baseline": true,
+      "passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "home_progression_test-baseline.log"
+    },
+    {
+      "name": "living_space_test",
+      "baseline": true,
+      "passed": false,
+      "returncode": 1,
+      "timed_out": false,
+      "log": "living_space_test-baseline.log"
+    },
+    {
+      "name": "toy_play_test",
+      "baseline": true,
+      "passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "toy_play_test-baseline.log"
+    },
+    {
+      "name": "unlock_progression_test",
+      "baseline": true,
+      "passed": false,
+      "returncode": 1,
+      "timed_out": false,
+      "log": "unlock_progression_test-baseline.log"
+    },
+    {
+      "name": "context_reactions_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "context_reactions_test-baseline.log"
+    },
+    {
+      "name": "pointer_carry_stability_test",
+      "baseline": true,
+      "passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "pointer_carry_stability_test-baseline.log"
+    },
+    {
+      "name": "outfit_current_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "outfit_current_test-baseline.log"
+    },
+    {
+      "name": "package_config_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "package_config_test-baseline.log"
+    },
+    {
+      "name": "menu_organization_test",
+      "baseline": true,
+      "passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "menu_organization_test-baseline.log"
+    },
+    {
+      "name": "smooth18_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "smooth18_test-baseline.log"
+    },
+    {
+      "name": "idle19_test",
+      "baseline": true,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "idle19_test-baseline.log"
+    },
+    {
+      "name": "fennec_short13_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_short13_test-candidate.log"
+    },
+    {
+      "name": "fennec_outfits13_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_outfits13_test-candidate.log"
+    },
+    {
+      "name": "fennec_actions12_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_actions12_test-candidate.log"
+    },
+    {
+      "name": "fennec_actions12_previous_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_actions12_previous_test-candidate.log"
+    },
+    {
+      "name": "fennec_actions11_hold_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_actions11_hold_test-candidate.log"
+    },
+    {
+      "name": "fennec_actions10_boundaries_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "fennec_actions10_boundaries_test-candidate.log"
+    },
+    {
+      "name": "walk_gait_v1_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "walk_gait_v1_test-candidate.log"
+    },
+    {
+      "name": "commerce_access_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "commerce_access_test-candidate.log"
+    },
+    {
+      "name": "cozy_furniture_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "cozy_furniture_test-candidate.log"
+    },
+    {
+      "name": "furniture_drop_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "furniture_drop_test-candidate.log"
+    },
+    {
+      "name": "furniture_placement_test",
+      "baseline": false,
+      "passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "furniture_placement_test-candidate.log"
+    },
+    {
+      "name": "furniture_styles_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "furniture_styles_test-candidate.log"
+    },
+    {
+      "name": "home_progression_test",
+      "baseline": false,
+      "passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "home_progression_test-candidate.log"
+    },
+    {
+      "name": "living_space_test",
+      "baseline": false,
+      "passed": false,
+      "returncode": 1,
+      "timed_out": false,
+      "log": "living_space_test-candidate.log"
+    },
+    {
+      "name": "toy_play_test",
+      "baseline": false,
+      "passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "toy_play_test-candidate.log"
+    },
+    {
+      "name": "unlock_progression_test",
+      "baseline": false,
+      "passed": false,
+      "returncode": 1,
+      "timed_out": false,
+      "log": "unlock_progression_test-candidate.log"
+    },
+    {
+      "name": "context_reactions_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "context_reactions_test-candidate.log"
+    },
+    {
+      "name": "pointer_carry_stability_test",
+      "baseline": false,
+      "passed": false,
+      "returncode": 1,
+      "timed_out": false,
+      "log": "pointer_carry_stability_test-candidate.log"
+    },
+    {
+      "name": "outfit_current_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "outfit_current_test-candidate.log"
+    },
+    {
+      "name": "package_config_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "package_config_test-candidate.log"
+    },
+    {
+      "name": "menu_organization_test",
+      "baseline": false,
+      "passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "menu_organization_test-candidate.log"
+    },
+    {
+      "name": "smooth18_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "smooth18_test-candidate.log"
+    },
+    {
+      "name": "idle19_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "idle19_test-candidate.log"
+    }
+  ],
+  "extra_tests": [
+    {
+      "name": "interact20_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "interact20_test-candidate.log"
+    },
+    {
+      "name": "interact20_revision_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "interact20_revision_test-candidate.log"
+    },
+    {
+      "name": "pointer_carry_stability20_test",
+      "baseline": false,
+      "passed": false,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "pointer_carry_stability20_test-candidate.log",
+      "assertions_passed_with_identical_baseline_diagnostics": true
+    },
+    {
+      "name": "pointer_timing20_test",
+      "baseline": false,
+      "passed": true,
+      "returncode": 0,
+      "timed_out": false,
+      "log": "pointer_timing20_test-candidate.log"
+    }
+  ],
+  "timing_comparison": {
+    "status": "PASS",
+    "baseline_samples": 3756,
+    "candidate_samples": 3756,
+    "different_sample_indices": []
+  },
+  "candidate_sha256": "e9578f81dad6d8ed9077523f399d4d480652e845ebc5d3961c846966b5fa79bc"
+}

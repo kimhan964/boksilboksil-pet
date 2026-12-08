@@ -1,0 +1,34 @@
+{
+  "adult": {
+    "scale": 0.352,
+    "stride_screen_pixels": 16.004570412590528,
+    "support": [
+      {
+        "side": 1,
+        "x_range_pixels": 0.4983257361880296,
+        "y_range_pixels": 0.352
+      },
+      {
+        "side": 0,
+        "x_range_pixels": 0.5028214082248942,
+        "y_range_pixels": 0.0
+      }
+    ]
+  },
+  "baby": {
+    "scale": 0.32736,
+    "stride_screen_pixels": 14.579827388831664,
+    "support": [
+      {
+        "side": 1,
+        "x_range_pixels": 0.6600531396356133,
+        "y_range_pixels": 0.98208
+      },
+      {
+        "side": 0,
+        "x_range_pixels": 0.41898413448370264,
+        "y_range_pixels": 0.0
+      }
+    ]
+  }
+}

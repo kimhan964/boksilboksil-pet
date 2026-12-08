@@ -1,0 +1,17 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "status": "key-pose review; not ready for game release",
+  "adultOppositeContact": {
+    "file": "adult-swapped-contact.png",
+    "nodeId": "d104b564-f235-48bb-9568-3cce2034fe07",
+    "url": "https://3d.varco.ai/api/objects/a47e34bcad88e566d318b71c71080af8.png",
+    "review": "Opposite hind paw lift confirmed visually"
+  },
+  "babyOppositeContact": {
+    "file": "baby-opposite-cream-sole.png",
+    "nodeId": "08a8d8f7-8f13-4119-ab04-a2a0fcce13da",
+    "url": "https://3d.varco.ai/api/objects/01ec83a1dcd724994d23aa50c1c1020a.png",
+    "review": "Opposite hind paw lift retained; pink paw pads removed; cream fur sole confirmed visually"
+  },
+  "next": "Build and review whole-character in-between frames; gait and game integration remain unverified"
+}

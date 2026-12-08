@@ -1,0 +1,405 @@
+{
+  "anchors": [
+    {
+      "index": 0,
+      "url": "https://3d.varco.ai/api/objects/456d5b1f5d10cc8dbfe8a784c4af7330.png",
+      "nodeId": "de784a0b-437b-4f46-9f94-89e62a2c479c"
+    },
+    {
+      "index": 1,
+      "url": "https://3d.varco.ai/api/objects/da2a40dbdd6cf72333593aaddec5a039.png",
+      "nodeId": "a92f95ce-d2a6-4614-94a6-01e5b3fd08d0"
+    },
+    {
+      "index": 2,
+      "url": "https://3d.varco.ai/api/objects/47cba089b2ae49388c1a5fb6737decd8.png",
+      "nodeId": "f5fcce25-da79-4af9-a4af-0acb7fb8bcac"
+    },
+    {
+      "index": 3,
+      "url": "https://3d.varco.ai/api/objects/cb1dad8b87a31569d64125458b15fb71.png",
+      "nodeId": "15d073a3-38e4-48d1-a139-bb9a1385cf61"
+    },
+    {
+      "index": 4,
+      "url": "https://3d.varco.ai/api/objects/2ad4b1f560a26de5456bcf55ad691c3e.png",
+      "nodeId": "91fc2dee-a12e-4d53-9ac8-fbdc5c7ece5f"
+    },
+    {
+      "index": 5,
+      "url": "https://3d.varco.ai/api/objects/be960ce8373e0502cfa0c5050fc9ad03.png",
+      "nodeId": "2486f353-f7ef-46cf-8328-6de4930f731b"
+    },
+    {
+      "index": 6,
+      "url": "https://3d.varco.ai/api/objects/4ab636d2e92309f63f5c89521e8303ff.png",
+      "nodeId": "3528f9ed-cfd5-40fd-837c-fb79573b791c"
+    },
+    {
+      "index": 7,
+      "url": "https://3d.varco.ai/api/objects/4fb71e4583ce6ca9406f2db1afb529c8.png",
+      "nodeId": "53e09796-1ac1-4cf1-a386-3ed5acddb3db"
+    },
+    {
+      "index": 8,
+      "url": "https://3d.varco.ai/api/objects/67b7c866f41f2a11487498e449e3c087.png",
+      "nodeId": "ec3419d9-5c55-4952-8b19-a0dbfc5684e1"
+    },
+    {
+      "index": 9,
+      "url": "https://3d.varco.ai/api/objects/cc50d9dd61fec2a978aac5b02166133d.png",
+      "nodeId": "bee921ff-a99d-420e-8195-b315d1501352"
+    },
+    {
+      "index": 10,
+      "url": "https://3d.varco.ai/api/objects/f1e7b804f769378ef3ebd3f705a08c91.png",
+      "nodeId": "84105705-1823-4008-b10b-a5748018b268"
+    },
+    {
+      "index": 11,
+      "url": "https://3d.varco.ai/api/objects/e694df518ee6a284af9ac80691914520.png",
+      "nodeId": "b2d49a30-c1d2-4be1-9661-8cba3bfeaa33"
+    },
+    {
+      "index": 12,
+      "url": "https://3d.varco.ai/api/objects/9211244481ea77cdf9e4cde3cbcbb98c.png",
+      "nodeId": "4deb02e3-2635-4298-99af-a5afeb5242d2"
+    },
+    {
+      "index": 13,
+      "url": "https://3d.varco.ai/api/objects/ae60c4a3095c9a0ccf1197e11b84ac94.png",
+      "nodeId": "8ee17e3c-5ac3-411c-912f-268f59623508"
+    },
+    {
+      "index": 14,
+      "url": "https://3d.varco.ai/api/objects/5462f74d45fa13bd604398646e50cb5d.png",
+      "nodeId": "65603dd7-9951-4d40-ad3e-bd493a22e56a"
+    },
+    {
+      "index": 15,
+      "url": "https://3d.varco.ai/api/objects/be4a9b2634cf4c305a99e2394c9ec5ae.png",
+      "nodeId": "c2872dd8-be43-412e-a5b3-e5d172ac1c33"
+    },
+    {
+      "index": 16,
+      "url": "https://3d.varco.ai/api/objects/26c4a6e5dec77a401b41aa7ee25599e4.png",
+      "nodeId": "6312fe3f-86f7-4b51-a368-ff92b08d47e6"
+    },
+    {
+      "index": 17,
+      "url": "https://3d.varco.ai/api/objects/ec154298f97767781b39eb7ebf55a7f2.png",
+      "nodeId": "51bfda96-3fa9-4cb1-b7d5-34ef8591c98e"
+    },
+    {
+      "index": 18,
+      "url": "https://3d.varco.ai/api/objects/57d6c3ac5fe922b7fa9c0a7eb0a33bd2.png",
+      "nodeId": "a0086a27-c785-4a52-9cb2-abf6383352a1"
+    }
+  ],
+  "jobs": [
+    {
+      "interval": 4,
+      "third": 1,
+      "nodeId": "e527a0ff-8268-4b5d-bc57-46e6cd92939f",
+      "url": "https://3d.varco.ai/api/objects/949a18de723751458abe28511872a2dd.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 4,
+      "third": 2,
+      "nodeId": "e527a0ff-8268-4b5d-bc57-46e6cd92939f",
+      "url": "https://3d.varco.ai/api/objects/949a18de723751458abe28511872a2dd.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 14,
+      "third": 1,
+      "nodeId": "7786b705-7d1a-4411-9ca9-f5b0de6cf3aa",
+      "url": "https://3d.varco.ai/api/objects/01724d57a2c8ac80d954f32515203aac.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 14,
+      "third": 2,
+      "nodeId": "7786b705-7d1a-4411-9ca9-f5b0de6cf3aa",
+      "url": "https://3d.varco.ai/api/objects/01724d57a2c8ac80d954f32515203aac.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 0,
+      "third": 1,
+      "nodeId": "b0ad9783-69ed-4bb9-8f77-cc2f8dd9dc97",
+      "url": "https://3d.varco.ai/api/objects/ec58f7b5e45a38b244c333bf94b58805.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 0,
+      "third": 2,
+      "nodeId": "b0ad9783-69ed-4bb9-8f77-cc2f8dd9dc97",
+      "url": "https://3d.varco.ai/api/objects/ec58f7b5e45a38b244c333bf94b58805.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 1,
+      "third": 1,
+      "nodeId": "bf650a19-5b27-45a2-a7bd-145a5bbfd297",
+      "url": "https://3d.varco.ai/api/objects/65dcfbd1969a7f5d8d626bc5553fb435.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 1,
+      "third": 2,
+      "nodeId": "bf650a19-5b27-45a2-a7bd-145a5bbfd297",
+      "url": "https://3d.varco.ai/api/objects/65dcfbd1969a7f5d8d626bc5553fb435.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 2,
+      "third": 1,
+      "nodeId": "1294eac6-87a3-460f-925b-c12a26999286",
+      "url": "https://3d.varco.ai/api/objects/00f86c4b4a1cea8987ccd3f0d58edfc7.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 2,
+      "third": 2,
+      "nodeId": "1294eac6-87a3-460f-925b-c12a26999286",
+      "url": "https://3d.varco.ai/api/objects/00f86c4b4a1cea8987ccd3f0d58edfc7.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 3,
+      "third": 1,
+      "nodeId": "1d87a51a-b701-4b54-b413-ab0183fb3bcc",
+      "url": "https://3d.varco.ai/api/objects/c3d9b6fb7733af80b7083f5897d60648.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 3,
+      "third": 2,
+      "nodeId": "1d87a51a-b701-4b54-b413-ab0183fb3bcc",
+      "url": "https://3d.varco.ai/api/objects/c3d9b6fb7733af80b7083f5897d60648.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 5,
+      "third": 1,
+      "nodeId": "653476db-400b-4d72-b6f2-f8b13a0d60ab",
+      "url": "https://3d.varco.ai/api/objects/64e7fa3c7c46b98e219f1ddf66b5d615.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 5,
+      "third": 2,
+      "nodeId": "653476db-400b-4d72-b6f2-f8b13a0d60ab",
+      "url": "https://3d.varco.ai/api/objects/64e7fa3c7c46b98e219f1ddf66b5d615.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 6,
+      "third": 1,
+      "nodeId": "06725758-f110-4898-8ba2-170dd342ebdc",
+      "url": "https://3d.varco.ai/api/objects/d237829f358183f325438f89cd529608.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 6,
+      "third": 2,
+      "nodeId": "06725758-f110-4898-8ba2-170dd342ebdc",
+      "url": "https://3d.varco.ai/api/objects/d237829f358183f325438f89cd529608.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 7,
+      "third": 1,
+      "nodeId": "3aa07ab3-50cb-481e-8431-edded36dbe80",
+      "url": "https://3d.varco.ai/api/objects/413ca640d0757bf7904cf04eae1c9cde.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 7,
+      "third": 2,
+      "nodeId": "3aa07ab3-50cb-481e-8431-edded36dbe80",
+      "url": "https://3d.varco.ai/api/objects/413ca640d0757bf7904cf04eae1c9cde.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 8,
+      "third": 1,
+      "nodeId": "d4a3db08-6793-40fa-b786-821701e58f1d",
+      "url": "https://3d.varco.ai/api/objects/46d9d521315d67a43dde0bc26fd9a4dd.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 8,
+      "third": 2,
+      "nodeId": "d4a3db08-6793-40fa-b786-821701e58f1d",
+      "url": "https://3d.varco.ai/api/objects/46d9d521315d67a43dde0bc26fd9a4dd.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 9,
+      "third": 1,
+      "nodeId": "1e50a1f3-009a-43b3-a700-95e317cbdbd3",
+      "url": "https://3d.varco.ai/api/objects/a2b0791d4e971177e549c4fe7ffe6dac.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 9,
+      "third": 2,
+      "nodeId": "1e50a1f3-009a-43b3-a700-95e317cbdbd3",
+      "url": "https://3d.varco.ai/api/objects/a2b0791d4e971177e549c4fe7ffe6dac.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 10,
+      "third": 1,
+      "nodeId": "bd807cdb-f279-4e9f-8f4c-c5a96bf06cb3",
+      "url": "https://3d.varco.ai/api/objects/c6893abad57ab1ed6ecbcff8989c4cff.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 10,
+      "third": 2,
+      "nodeId": "bd807cdb-f279-4e9f-8f4c-c5a96bf06cb3",
+      "url": "https://3d.varco.ai/api/objects/c6893abad57ab1ed6ecbcff8989c4cff.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 11,
+      "third": 1,
+      "nodeId": "9c359dde-01d6-487a-b880-b660250ba396",
+      "url": "https://3d.varco.ai/api/objects/0a44fe3d08fa76d14539cc5e94a405c7.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 11,
+      "third": 2,
+      "nodeId": "9c359dde-01d6-487a-b880-b660250ba396",
+      "url": "https://3d.varco.ai/api/objects/0a44fe3d08fa76d14539cc5e94a405c7.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 12,
+      "third": 1,
+      "nodeId": "bbe5f393-4adb-4c81-b646-7f5b793ac78d",
+      "url": "https://3d.varco.ai/api/objects/54abc224ce4f351c0e2c1fc1de873fd9.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 12,
+      "third": 2,
+      "nodeId": "bbe5f393-4adb-4c81-b646-7f5b793ac78d",
+      "url": "https://3d.varco.ai/api/objects/54abc224ce4f351c0e2c1fc1de873fd9.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 13,
+      "third": 1,
+      "nodeId": "2fdc0c3b-c0c8-4918-8bd2-c187fb9da385",
+      "url": "https://3d.varco.ai/api/objects/aeeea736ddea717c229376477aa96d6a.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 13,
+      "third": 2,
+      "nodeId": "2fdc0c3b-c0c8-4918-8bd2-c187fb9da385",
+      "url": "https://3d.varco.ai/api/objects/aeeea736ddea717c229376477aa96d6a.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 15,
+      "third": 1,
+      "nodeId": "206c9576-2d71-47bb-82d8-75ce6d9b2b3c",
+      "url": "https://3d.varco.ai/api/objects/144a01a484e8d7f631d43cd91b607681.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 15,
+      "third": 2,
+      "nodeId": "206c9576-2d71-47bb-82d8-75ce6d9b2b3c",
+      "url": "https://3d.varco.ai/api/objects/144a01a484e8d7f631d43cd91b607681.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 16,
+      "third": 1,
+      "nodeId": "f6d5291b-8bac-42ae-974a-1a374214e57d",
+      "url": "https://3d.varco.ai/api/objects/5d7b51d9e7f826f4a860a93bc208e93d.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 16,
+      "third": 2,
+      "nodeId": "f6d5291b-8bac-42ae-974a-1a374214e57d",
+      "url": "https://3d.varco.ai/api/objects/5d7b51d9e7f826f4a860a93bc208e93d.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 17,
+      "third": 1,
+      "nodeId": "7e6189ef-1387-4ac9-9237-b69b6becf7cd",
+      "url": "https://3d.varco.ai/api/objects/bca6969cb3a9ee94c5f467ddfcc7aab1.png",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 17,
+      "third": 2,
+      "nodeId": "7e6189ef-1387-4ac9-9237-b69b6becf7cd",
+      "url": "https://3d.varco.ai/api/objects/bca6969cb3a9ee94c5f467ddfcc7aab1.png",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json"
+    },
+    {
+      "interval": 18,
+      "third": 1,
+      "nodeId": "f5cea9d4-8974-4256-849e-4bd21812f457",
+      "extractedCell": 1,
+      "promptSource": "sheet-jobs.json",
+      "url": "https://3d.varco.ai/api/objects/b387b8193c2441d710bf9393aaf6c478.png"
+    },
+    {
+      "interval": 18,
+      "third": 2,
+      "nodeId": "f5cea9d4-8974-4256-849e-4bd21812f457",
+      "extractedCell": 2,
+      "promptSource": "sheet-jobs.json",
+      "url": "https://3d.varco.ai/api/objects/b387b8193c2441d710bf9393aaf6c478.png"
+    }
+  ]
+}

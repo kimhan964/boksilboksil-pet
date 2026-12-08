@@ -1,0 +1,151 @@
+{
+  "method": "complete VARCO whole-body cels, reviewed chronological keys and midpoints, no rig or anatomical parts",
+  "stages": {
+    "adult": {
+      "walk_cels": 19,
+      "distinct_images": 19,
+      "clipped_cels": [],
+      "source_bounds": [
+        [
+          49,
+          28,
+          210,
+          232
+        ],
+        [
+          49,
+          34,
+          210,
+          232
+        ],
+        [
+          45,
+          46,
+          210,
+          232
+        ],
+        [
+          43,
+          48,
+          208,
+          232
+        ],
+        [
+          42,
+          50,
+          207,
+          232
+        ],
+        [
+          46,
+          32,
+          207,
+          232
+        ],
+        [
+          49,
+          16,
+          218,
+          232
+        ],
+        [
+          45,
+          26,
+          214,
+          232
+        ],
+        [
+          42,
+          32,
+          210,
+          232
+        ],
+        [
+          40,
+          34,
+          205,
+          232
+        ],
+        [
+          39,
+          32,
+          205,
+          232
+        ],
+        [
+          55,
+          31,
+          218,
+          232
+        ],
+        [
+          45,
+          32,
+          214,
+          232
+        ],
+        [
+          46,
+          35,
+          210,
+          232
+        ],
+        [
+          40,
+          41,
+          203,
+          232
+        ],
+        [
+          55,
+          27,
+          213,
+          232
+        ],
+        [
+          48,
+          22,
+          206,
+          232
+        ],
+        [
+          44,
+          25,
+          203,
+          232
+        ],
+        [
+          42,
+          19,
+          199,
+          232
+        ]
+      ],
+      "native": {
+        "captures": 142,
+        "scale_range": 0.0,
+        "peak_speed": 30.5267343140564,
+        "blank_captures": [],
+        "clipped_captures": [],
+        "visible_height_range": [
+          93,
+          111
+        ],
+        "banks": [
+          "idle",
+          "walk"
+        ],
+        "native_window_positions": 1
+      }
+    }
+  },
+  "failures": [],
+  "native_game_windows": true,
+  "native_capture_count": 142,
+  "visual_review_required": [
+    "face and palette consistency",
+    "grounded paw position and flight timing",
+    "last-to-first seam",
+    "naturalness of actual moving game window"
+  ]
+}

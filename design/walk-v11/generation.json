@@ -1,0 +1,97 @@
+{
+  "representatives": [
+    {
+      "name": "adult-passing",
+      "node": "e9d567e9-c247-4f02-9caf-f65a8e072791",
+      "source": "https://3d.varco.ai/api/objects/1b1aca5fcef920e2416188a9596938e2.png",
+      "prompt": "Edit ONLY the small front arm on the LEFT side of this image (the near arm below the tail-side shoulder). Fold this arm inward against the belly, keeping the rounded paw around x=535,y=650. It should have a continuous dark brown curved inner outline and three tiny toes, like a gently curled arm held close to the chest. Do NOT extend it sideways into the silhouette. This is a cleanup cel for animation: preserve the lifted tail-side hind foot, planted other foot, round belly, face, head height, scarf, tail, palette and every other part exactly. Keep same camera, canvas and pure cyan background. Output the full complete otter image, not a cropped part.",
+      "url": "/api/objects/14f1e4155818d2eeedd5a87e375174b6.png"
+    },
+    {
+      "name": "baby-master",
+      "node": "d089d8d5-abc7-40a3-8429-6d0f90dfc12e",
+      "source": "https://3d.varco.ai/api/objects/12dad54a251d17f7ba45d2447f53ba5d.png",
+      "prompt": "Create a BABY version of this exact adorable round otter for the same 2D desktop pet game. Preserve the exact warm caramel brown fur, cream muzzle and cream belly colors, dark brown linework, blush pink cheeks, and olive green scarf with two leaf-shaped ends tied at FRONT RIGHT of the image. The baby has a slightly larger round head relative to the body (about 60% of total height), larger sparkling eyes, a very plump short pear-shaped tummy, tiny thick short limbs, small ears and a short thick rounded tail. Two feet planted, both arms gently curled against the chest. The tummy remains broad and round: never thin or long. Same three-quarter view facing right. Keep overall framing and ground baseline: full creature fits x120..880 and y160..900 in a 1024 square. No baby clothing or props. Whole complete character on solid pure cyan #00FFFF. Preserve the adult's exact color palette and painterly highlights, with clean continuous dark contours.",
+      "url": "/api/objects/f3564c60b0a96595b1b11eaa332137f7.png"
+    }
+  ],
+  "babyPoses": [
+    {
+      "index": 0,
+      "node": "1d10aad0-a273-4506-9aad-c027c7b1f506",
+      "prompt": "Edit this EXACT chubby BABY otter into one complete walking cel. Two feet planted on the floor y=900. Extend the TAIL-SIDE foot at bottom LEFT strongly backward toward image LEFT, centered x=300. Extend the OTHER foot at bottom RIGHT forward toward image RIGHT, centered x=815. The two short legs make a wide A-shaped step. Clearly change the legs; this is not the neutral standing pose. Keep the two small FRONT ARMS curled close against the chest, same arm shape and curved-outline direction as the input; only tiny gentle counter-swing. No arms spreading sideways. Exactly two hind feet and two front paws. Preserve the huge round head, glossy big eyes, broad plump tummy, tiny thick limbs, short thick tail, front-right green leaf scarf, all color tones and brush highlights exactly. Do not slim the torso, enlarge the limbs, turn into an adult, or change the camera or scale. Same 1024 square canvas framing, whole body visible on pure cyan #00FFFF, no shadow or floor. Smooth cute short waddling step.",
+      "url": "/api/objects/a21d06e8b504dec1c79ba1f21dac950f.png"
+    },
+    {
+      "index": 3,
+      "node": "c65ae4c0-0334-4ca9-b612-b08c035f7d47",
+      "prompt": "Edit this EXACT chubby BABY otter into one complete walking cel. Lift the TAIL-SIDE foot at bottom LEFT off the floor, sole y=855. Bend that short leg with the foot pointing right, centered x=390. Keep the OTHER foot at bottom RIGHT planted at x=720,sole y=900. The left-image foot is airborne and the right-image foot supports the body. Lift the head and torso together a subtle 10 pixels over the planted leg. Keep the two small FRONT ARMS curled close against the chest, same arm shape and curved-outline direction as the input; only tiny gentle counter-swing. No arms spreading sideways. Exactly two hind feet and two front paws. Preserve the huge round head, glossy big eyes, broad plump tummy, tiny thick limbs, short thick tail, front-right green leaf scarf, all color tones and brush highlights exactly. Do not slim the torso, enlarge the limbs, turn into an adult, or change the camera or scale. Same 1024 square canvas framing, whole body visible on pure cyan #00FFFF, no shadow or floor. Smooth cute short waddling step.",
+      "url": "/api/objects/e164f7e45db3d3a78e0ed9582b2f94ea.png"
+    },
+    {
+      "index": 6,
+      "node": "930338ea-c4d6-4e20-85fe-69c5888841ed",
+      "prompt": "Edit this EXACT chubby BABY otter into one complete walking cel. Two feet planted on the floor y=900. Bring the TAIL-SIDE foot at bottom LEFT forward toward image RIGHT, centered x=500, underneath the cream belly. Bring the OTHER foot at bottom RIGHT backward toward image LEFT,centered x=595. The two short legs angle inward with a visible gap between the paws. Both remain visible without crossing. Clearly change the legs; this is not the neutral standing pose. Keep the two small FRONT ARMS curled close against the chest, same arm shape and curved-outline direction as the input; only tiny gentle counter-swing. No arms spreading sideways. Exactly two hind feet and two front paws. Preserve the huge round head, glossy big eyes, broad plump tummy, tiny thick limbs, short thick tail, front-right green leaf scarf, all color tones and brush highlights exactly. Do not slim the torso, enlarge the limbs, turn into an adult, or change the camera or scale. Same 1024 square canvas framing, whole body visible on pure cyan #00FFFF, no shadow or floor. Smooth cute short waddling step.",
+      "url": "/api/objects/bd27c4cf2349daf7dfbaa58a58a966bd.png"
+    },
+    {
+      "index": 9,
+      "node": "797e81ca-5e6b-480c-b529-73ca047832eb",
+      "prompt": "Edit this EXACT chubby BABY otter into one complete walking cel. Lift the OTHER foot at bottom RIGHT off the floor,sole y=855,centered x=730. Keep the TAIL-SIDE foot at bottom LEFT planted, but extend it BACK toward image LEFT, centered x=355,sole y=900. The right-image foot is airborne and the left-image foot supports the body. Lift the head and torso together a subtle 10 pixels over the planted leg. Keep the two small FRONT ARMS curled close against the chest, same arm shape and curved-outline direction as the input; only tiny gentle counter-swing. No arms spreading sideways. Exactly two hind feet and two front paws. Preserve the huge round head, glossy big eyes, broad plump tummy, tiny thick limbs, short thick tail, front-right green leaf scarf, all color tones and brush highlights exactly. Do not slim the torso, enlarge the limbs, turn into an adult, or change the camera or scale. Same 1024 square canvas framing, whole body visible on pure cyan #00FFFF, no shadow or floor. Smooth cute short waddling step.",
+      "url": "/api/objects/15f955b5576fb62909ef4aee5721ebfd.png"
+    }
+  ],
+  "colorCorrections": [
+    {
+      "name": "baby-master",
+      "node": "2745545a-885a-456f-b2f3-f4b8cabe9c79",
+      "source": "/api/objects/f3564c60b0a96595b1b11eaa332137f7.png",
+      "prompt": "COLOR CORRECTION ONLY. Preserve every outline, pose, body proportion, facial feature, scarf position and pixel framing of the SOURCE baby otter. The REFERENCE adult otter is ONLY the exact color palette to match, not the anatomy. Change the overly orange/yellow baby fur to the adult's muted warm caramel-brown: midtone RGB (210,148,109), highlights (222,170,131), shaded edges (190,126,90). Cream muzzle and belly should be pale warm ivory RGB (254,247,226), not yellow. Scarf olive-green midtone RGB (128,150,73), not bright lime. Keep pink cheeks and dark brown outlines as in reference. Reduce orange saturation noticeably. No new details, no changes in the feet or walking pose, no change of age, shape or eye size. Solid cyan background unchanged. One full-body image, same dimensions.",
+      "url": "/api/objects/b48af0360ed3717fa13fe159361dbc88.png"
+    },
+    {
+      "name": "baby-00",
+      "node": "ae951e2b-f46e-4187-9bc9-8818833070ed",
+      "source": "/api/objects/a21d06e8b504dec1c79ba1f21dac950f.png",
+      "prompt": "COLOR CORRECTION ONLY. Preserve every outline, pose, body proportion, facial feature, scarf position and pixel framing of the SOURCE baby otter. The REFERENCE adult otter is ONLY the exact color palette to match, not the anatomy. Change the overly orange/yellow baby fur to the adult's muted warm caramel-brown: midtone RGB (210,148,109), highlights (222,170,131), shaded edges (190,126,90). Cream muzzle and belly should be pale warm ivory RGB (254,247,226), not yellow. Scarf olive-green midtone RGB (128,150,73), not bright lime. Keep pink cheeks and dark brown outlines as in reference. Reduce orange saturation noticeably. No new details, no changes in the feet or walking pose, no change of age, shape or eye size. Solid cyan background unchanged. One full-body image, same dimensions.",
+      "url": "/api/objects/601d781c09e8e82708b2a85a015b19cc.png"
+    },
+    {
+      "name": "baby-03",
+      "node": "4d571f87-02d2-4268-81a0-3b15d0858cab",
+      "source": "/api/objects/e164f7e45db3d3a78e0ed9582b2f94ea.png",
+      "prompt": "COLOR CORRECTION ONLY. Preserve every outline, pose, body proportion, facial feature, scarf position and pixel framing of the SOURCE baby otter. The REFERENCE adult otter is ONLY the exact color palette to match, not the anatomy. Change the overly orange/yellow baby fur to the adult's muted warm caramel-brown: midtone RGB (210,148,109), highlights (222,170,131), shaded edges (190,126,90). Cream muzzle and belly should be pale warm ivory RGB (254,247,226), not yellow. Scarf olive-green midtone RGB (128,150,73), not bright lime. Keep pink cheeks and dark brown outlines as in reference. Reduce orange saturation noticeably. No new details, no changes in the feet or walking pose, no change of age, shape or eye size. Solid cyan background unchanged. One full-body image, same dimensions.",
+      "url": "/api/objects/0673c4dd171e59d8139ae3ce8a6a2ec3.png"
+    },
+    {
+      "name": "baby-06",
+      "node": "8bbb5d6d-c818-43c3-b0b3-8db46497bd8c",
+      "source": "/api/objects/bd27c4cf2349daf7dfbaa58a58a966bd.png",
+      "prompt": "COLOR CORRECTION ONLY. Preserve every outline, pose, body proportion, facial feature, scarf position and pixel framing of the SOURCE baby otter. The REFERENCE adult otter is ONLY the exact color palette to match, not the anatomy. Change the overly orange/yellow baby fur to the adult's muted warm caramel-brown: midtone RGB (210,148,109), highlights (222,170,131), shaded edges (190,126,90). Cream muzzle and belly should be pale warm ivory RGB (254,247,226), not yellow. Scarf olive-green midtone RGB (128,150,73), not bright lime. Keep pink cheeks and dark brown outlines as in reference. Reduce orange saturation noticeably. No new details, no changes in the feet or walking pose, no change of age, shape or eye size. Solid cyan background unchanged. One full-body image, same dimensions.",
+      "url": "/api/objects/72a89b4ac7f8e7b402dd2373f2702461.png"
+    },
+    {
+      "name": "baby-09",
+      "node": "c5fdf72d-3a79-418c-a185-7d962829119f",
+      "source": "/api/objects/15f955b5576fb62909ef4aee5721ebfd.png",
+      "prompt": "COLOR CORRECTION ONLY. Preserve every outline, pose, body proportion, facial feature, scarf position and pixel framing of the SOURCE baby otter. The REFERENCE adult otter is ONLY the exact color palette to match, not the anatomy. Change the overly orange/yellow baby fur to the adult's muted warm caramel-brown: midtone RGB (210,148,109), highlights (222,170,131), shaded edges (190,126,90). Cream muzzle and belly should be pale warm ivory RGB (254,247,226), not yellow. Scarf olive-green midtone RGB (128,150,73), not bright lime. Keep pink cheeks and dark brown outlines as in reference. Reduce orange saturation noticeably. No new details, no changes in the feet or walking pose, no change of age, shape or eye size. Solid cyan background unchanged. One full-body image, same dimensions.",
+      "url": "/api/objects/9c09ba41b4c853274df01934014fda79.png"
+    }
+  ],
+  "finalCorrections": [
+    {
+      "name": "baby-flat-00",
+      "node": "2b6d6ec2-872c-46e1-81f7-a5010d35cad8",
+      "prompt": "Change ONLY the RIGHTMOST hind foot below the front-right scarf knot. Plant this foot FLAT on the same floor as the left hind foot. Heel and toes both touch y=910, with the whole rounded paw centered at x=765. Heel around x=695, toes around x=825. It is a short thick rounded horizontal foot, not tilted, not a flipper. The left foot remains exactly at its existing back position. Preserve the exact chubby baby body, head, front paws, camera, every color and all other details. No other changes. Same cyan background, complete image.",
+      "source": "/api/objects/601d781c09e8e82708b2a85a015b19cc.png",
+      "url": "/api/objects/d516c4162a8e5df5f02c4caf1c1de02a.png"
+    },
+    {
+      "name": "baby-tone-06",
+      "node": "a8c4ddd1-ec46-4caf-a3d7-0f2b592d4e2d",
+      "prompt": "Only correct the COLOR of this baby otter cel, preserving every pose and outline. Match the exact muted caramel brown and olive green in the reference image. Fur midtone RGB (210,148,109); make the current fur slightly less orange by adding about 8 to blue and 4 to green. Scarf midtone RGB (128,150,73); brighten its red and blue slightly to remove the dark green cast. Cream and blush unchanged. Do not change walking stance, foot placement, baby eye size, arm pose, body width, camera or background. One complete image.",
+      "source": "/api/objects/72a89b4ac7f8e7b402dd2373f2702461.png",
+      "url": "/api/objects/96bd756b67f602aa8ac977bae97e3368.png"
+    }
+  ]
+}

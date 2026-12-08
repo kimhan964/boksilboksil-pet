@@ -1,0 +1,41 @@
+{
+	"cases": [
+		{
+			"arrival_error": 0.271209716796875,
+			"rate": 30,
+			"seconds": 4.0,
+			"stage": 0
+		},
+		{
+			"arrival_error": 0.400360107421875,
+			"rate": 60,
+			"seconds": 4.0,
+			"stage": 0
+		},
+		{
+			"arrival_error": 0.45550537109375,
+			"rate": 144,
+			"seconds": 4.00694444444444,
+			"stage": 0
+		},
+		{
+			"arrival_error": 0.486572265625,
+			"rate": 30,
+			"seconds": 3.86666666666667,
+			"stage": 2
+		},
+		{
+			"arrival_error": 0.44244384765625,
+			"rate": 60,
+			"seconds": 3.88333333333333,
+			"stage": 2
+		},
+		{
+			"arrival_error": 0.450714111328125,
+			"rate": 144,
+			"seconds": 3.89583333333333,
+			"stage": 2
+		}
+	],
+	"failures": []
+}

@@ -1,0 +1,17 @@
+{
+  "candidate_sha256": "a7a8265aeb5e8dda7c5a4b131a6995b993b8d06391f8e4e47f842cd6f08fca46",
+  "baseline_sha256": "e9578f81dad6d8ed9077523f399d4d480652e845ebc5d3961c846966b5fa79bc",
+  "protected": {
+    "candidate21-next.pck": "12786576c5058d2f1d8ea8fc74b11984b1e76907267844ab7b9b2d623295c379",
+    "candidate21-next2.pck": "f5d9c9b381b7ee8cec0728e962f64c7e0efedecf395bfcf5d5cf7b448b56632a",
+    "candidate21-next3.pck": "baf87745290538891cd20d8660d2ae0812e2795263b5a504433965a27abb1798",
+    "candidate21-revised.pck": "e9578f81dad6d8ed9077523f399d4d480652e845ebc5d3961c846966b5fa79bc",
+    "candidate21.pck": "e9578f81dad6d8ed9077523f399d4d480652e845ebc5d3961c846966b5fa79bc"
+  },
+  "changed": [
+    "scripts/pet_requests.gd",
+    "scripts/player_interaction.gd"
+  ],
+  "unchanged_entries": 954,
+  "assets_unchanged": true
+}

@@ -1,0 +1,24 @@
+{
+  "status": "rejected_by_user_thin_body",
+  "allow_trial_bake": false,
+  "user_approved": false,
+  "scope": "otter adult walk only",
+  "checks": [
+    "12 ordered whole-body poses",
+    "near foot stays on lower lane",
+    "far foot stays behind body",
+    "shorter step",
+    "two feet in all keys"
+  ],
+  "limitations": [
+    "Naturalness must be reviewed in actual native playback",
+    "Appearance proportions differ from master; do not expand yet"
+  ],
+  "rejected": [
+    {
+      "file": "rejected-standing-12.png",
+      "reason": "gait erased by appearance edit"
+    }
+  ],
+  "user_feedback": "Not cute, body has become thin"
+}

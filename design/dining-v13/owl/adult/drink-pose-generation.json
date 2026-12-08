@@ -1,0 +1,26 @@
+{
+  "job": {
+    "input": {
+      "kind": "nodeCreated",
+      "nodeId": "7591cac9-c6d7-45e7-9990-3a85733f2b5e"
+    },
+    "textNode": {
+      "kind": "nodeCreated",
+      "nodeId": "48a9ca19-4147-4537-be41-02c0522fb958"
+    },
+    "action": {
+      "kind": "nodeCreated",
+      "nodeId": "9acfc0f5-10e0-4a2f-9fce-73c91ba17232"
+    },
+    "prompt": "Create ONE full-body animation key pose by editing this exact cute lilac owl. Same round plump body, oversized head, two tiny orange feet, folded purple wings, white heart face and white feather belly, very large glossy eyes, pink cheeks, yellow-and-white CHECKED scarf with tail on screen-left. Preserve the exact colors, soft shading and dark warm outline. Action: drinking from a very low pond to its RIGHT. Both tiny orange feet stay planted near their existing bottom positions and same ground line y950. The owl bends forward deeply through its whole body and neck; its big head tilts down and slightly RIGHT so the small orange beak points diagonally down, with its tip near x850 y850 on this 1024 square. The face looks downward toward the imagined water. Keep the owl recognizably plump and the head large, with the forehead volume preserved; do not squash the head or slim the body. Scarf hangs naturally with gravity. This is a coherent whole-animal redraw in a crouching sipping pose, not a rotated upright cutout. Head moves lower, body leans gently, orange feet stay on ground. Keep both eyes recognizably cute, gazing down; tiny beak just opening to sip. All anatomy and scarf fully inside the image with empty margin. No pond, water, bowl, droplets, shadows, text or second owl: ONLY the complete same owl on the same uniform bright cyan background. Same pixel scale and camera; no automatic reframing or zoom.",
+    "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72"
+  },
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"32dc8b57-f725-47f0-a09b-142478b0428e\"\n}"
+      }
+    ]
+  }
+}

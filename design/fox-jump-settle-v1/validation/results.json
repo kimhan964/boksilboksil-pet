@@ -1,0 +1,128 @@
+[
+  {
+    "name": "one_key",
+    "pipeline_execution": "PASS",
+    "local_rife_executed": true,
+    "heuristic_pass": false,
+    "final_rgba_exact": true,
+    "registration": [
+      {
+        "input": "C:\\Users\\rlagk\\Documents\\\ubc14\ud0d5\ud654\uba74 \uce5c\uad6c\\design\\fox-jump-settle-v1\\validation\\key_a_wide.png",
+        "input_sha256": "22376d55b4ce1bb2bd0ed39ef477fcad4a5745198d431e33f4738d2baef970b8",
+        "roll_x": 0,
+        "gap_start": 681,
+        "gap_width": 686,
+        "input_eyes": [
+          [
+            541.9976905311778,
+            243.62124711316397
+          ],
+          [
+            622.7336956521739,
+            242.98097826086956
+          ]
+        ],
+        "target_eyes": [
+          [
+            135.2464793844367,
+            134.6930168408827
+          ],
+          [
+            175.39331501831504,
+            135.21697573260076
+          ]
+        ],
+        "scale": 0.4972606159260884,
+        "offset": [
+          -134,
+          19
+        ],
+        "eye_y_error": 5.0290648635068465,
+        "bottom": 232
+      }
+    ],
+    "rejection_reasons": [
+      "cel2: interior_translucent=144 exceeds endpoint baseline+8"
+    ]
+  },
+  {
+    "name": "two_keys",
+    "pipeline_execution": "PASS",
+    "local_rife_executed": true,
+    "heuristic_pass": false,
+    "final_rgba_exact": true,
+    "registration": [
+      {
+        "input": "C:\\Users\\rlagk\\Documents\\\ubc14\ud0d5\ud654\uba74 \uce5c\uad6c\\design\\fox-jump-settle-v1\\validation\\key_a_wide.png",
+        "input_sha256": "22376d55b4ce1bb2bd0ed39ef477fcad4a5745198d431e33f4738d2baef970b8",
+        "roll_x": 0,
+        "gap_start": 681,
+        "gap_width": 686,
+        "input_eyes": [
+          [
+            541.9976905311778,
+            243.62124711316397
+          ],
+          [
+            622.7336956521739,
+            242.98097826086956
+          ]
+        ],
+        "target_eyes": [
+          [
+            138.28841826364692,
+            137.1411512775842
+          ],
+          [
+            178.54830586080587,
+            137.17442193223445
+          ]
+        ],
+        "scale": 0.49866088292110733,
+        "offset": [
+          -132,
+          19
+        ],
+        "eye_y_error": 3.1669610632862657,
+        "bottom": 232
+      },
+      {
+        "input": "C:\\Users\\rlagk\\Documents\\\ubc14\ud0d5\ud654\uba74 \uce5c\uad6c\\design\\fox-jump-settle-v1\\validation\\key_b_wrapped.png",
+        "input_sha256": "14acafe0fdd893368cab4db7908fc33ed7112fae0e29e7779148ccf922dc53dd",
+        "roll_x": -430,
+        "gap_start": 228,
+        "gap_width": 404,
+        "input_eyes": [
+          [
+            592.6162235855487,
+            580.3728698023176
+          ],
+          [
+            732.3970070422536,
+            585.6602112676056
+          ]
+        ],
+        "target_eyes": [
+          [
+            132.20454050522648,
+            132.24488240418117
+          ],
+          [
+            172.23832417582418,
+            133.25952953296704
+          ]
+        ],
+        "scale": 0.28640405841621003,
+        "offset": [
+          -38,
+          -36
+        ],
+        "eye_y_error": -1.7739026355822602,
+        "bottom": 232
+      }
+    ],
+    "rejection_reasons": [
+      "cel1: interior_translucent=158 exceeds endpoint baseline+8"
+    ]
+  }
+]

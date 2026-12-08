@@ -1,0 +1,15 @@
+{
+  "status": "installed_otter_age_pair_verified",
+  "species": "otter",
+  "stages": ["baby", "adult"],
+  "unique_frames_per_stage": 60,
+  "source_poses_per_stage": 4,
+  "interpolated_frames_per_stage": 56,
+  "native_captures": 397,
+  "native_seen_frames_per_stage": 60,
+  "native_failures": [],
+  "palette_max_median_channel_delta_to_adult": 8,
+  "production_default_enabled": false,
+  "user_approved_animation": false,
+  "remaining": ["Subpixel contact differences and interpolation shape changes", "Other species", "Baby other actions and clothing must match the new representative before general gameplay integration"]
+}

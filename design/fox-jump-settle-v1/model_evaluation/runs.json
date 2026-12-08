@@ -1,0 +1,62 @@
+[
+  {
+    "case": "A0_B0",
+    "inputs": [
+      "keyA_0.png",
+      "keyB_0.png"
+    ],
+    "exit_code": 2
+  },
+  {
+    "case": "A0_B1",
+    "inputs": [
+      "keyA_0.png",
+      "keyB_1.png"
+    ],
+    "exit_code": 0
+  },
+  {
+    "case": "A1_B0",
+    "inputs": [
+      "keyA_1.png",
+      "keyB_0.png"
+    ],
+    "exit_code": 2
+  },
+  {
+    "case": "A1_B1",
+    "inputs": [
+      "keyA_1.png",
+      "keyB_1.png"
+    ],
+    "exit_code": 2
+  },
+  {
+    "case": "A0_only",
+    "inputs": [
+      "keyA_0.png"
+    ],
+    "exit_code": 2
+  },
+  {
+    "case": "A1_only",
+    "inputs": [
+      "keyA_1.png"
+    ],
+    "exit_code": 2
+  },
+  {
+    "case": "B0_only",
+    "inputs": [
+      "keyB_0.png"
+    ],
+    "exit_code": 2
+  },
+  {
+    "case": "B1_only",
+    "inputs": [
+      "keyB_1.png"
+    ],
+    "exit_code": 2
+  }
+]

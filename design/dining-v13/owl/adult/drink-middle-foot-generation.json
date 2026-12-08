@@ -1,0 +1,20 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "input": {
+    "kind": "nodeCreated",
+    "nodeId": "65fd9a83-d51b-4f2f-9306-02f3d14c36ea"
+  },
+  "tx": {
+    "kind": "nodeCreated",
+    "nodeId": "eed2714e-6cf0-4910-9e8f-54c6abea475c"
+  },
+  "action": {
+    "kind": "nodeCreated",
+    "nodeId": "89116cba-f1e3-4dbb-8381-00d6cd55d5b9"
+  },
+  "prompt": "Preserve this exact complete owl drawing in its halfway drinking bow. Correct ONLY the orange foot at the BOTTOM-RIGHT under the belly: slide that tiny entire foot 41 pixels RIGHT, so its sole center changes from x636 to x677 on the 1024 canvas. Keep its same flat ground height around y947 and its same width, shape and toe lines. The very short ankle remains naturally hidden under the belly. Do NOT move or change the bottom-left foot at x462/y954. Do not change the head, big eyes, beak, wings, body, scarf, scale, colors, outline, cyan background or camera. No extra feet; still exactly two planted orange feet. Whole-image coherent edit, just the single right foot placement.",
+  "run": {
+    "kind": "runStarted",
+    "executionId": "f20b4261-a45f-45b7-bc81-50799178434a"
+  }
+}

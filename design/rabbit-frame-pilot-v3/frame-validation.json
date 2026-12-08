@@ -1,0 +1,229 @@
+{
+  "method": "32 whole-character image edits from one fixed identity; pose and color review; no rig, parts, deformation or dissolve",
+  "stages": {
+    "adult": {
+      "walk_cels": 32,
+      "distinct_images": 32,
+      "clipped_cels": [],
+      "source_bounds": [
+        [
+          72,
+          15,
+          201,
+          232
+        ],
+        [
+          72,
+          16,
+          202,
+          232
+        ],
+        [
+          72,
+          16,
+          201,
+          232
+        ],
+        [
+          72,
+          16,
+          202,
+          232
+        ],
+        [
+          72,
+          16,
+          200,
+          231
+        ],
+        [
+          72,
+          16,
+          202,
+          232
+        ],
+        [
+          72,
+          15,
+          200,
+          233
+        ],
+        [
+          72,
+          15,
+          201,
+          233
+        ],
+        [
+          72,
+          14,
+          201,
+          236
+        ],
+        [
+          72,
+          16,
+          201,
+          233
+        ],
+        [
+          72,
+          16,
+          201,
+          231
+        ],
+        [
+          72,
+          16,
+          202,
+          232
+        ],
+        [
+          72,
+          16,
+          200,
+          232
+        ],
+        [
+          72,
+          16,
+          200,
+          230
+        ],
+        [
+          72,
+          16,
+          201,
+          232
+        ],
+        [
+          72,
+          16,
+          200,
+          232
+        ],
+        [
+          72,
+          16,
+          201,
+          231
+        ],
+        [
+          72,
+          16,
+          200,
+          233
+        ],
+        [
+          72,
+          16,
+          201,
+          233
+        ],
+        [
+          72,
+          15,
+          201,
+          232
+        ],
+        [
+          72,
+          16,
+          201,
+          232
+        ],
+        [
+          72,
+          16,
+          201,
+          232
+        ],
+        [
+          72,
+          16,
+          201,
+          232
+        ],
+        [
+          72,
+          15,
+          201,
+          233
+        ],
+        [
+          73,
+          14,
+          201,
+          235
+        ],
+        [
+          72,
+          16,
+          200,
+          231
+        ],
+        [
+          72,
+          16,
+          202,
+          231
+        ],
+        [
+          72,
+          16,
+          202,
+          232
+        ],
+        [
+          72,
+          16,
+          201,
+          232
+        ],
+        [
+          72,
+          16,
+          200,
+          231
+        ],
+        [
+          72,
+          16,
+          201,
+          232
+        ],
+        [
+          72,
+          16,
+          200,
+          232
+        ]
+      ],
+      "native": {
+        "captures": 141,
+        "scale_range": 0.0,
+        "peak_speed": 16.9753086419753,
+        "blank_captures": [],
+        "clipped_captures": [],
+        "visible_height_range": [
+          110,
+          114
+        ],
+        "banks": [
+          "idle",
+          "walk"
+        ],
+        "native_window_positions": 1
+      }
+    }
+  },
+  "failures": [],
+  "native_game_windows": true,
+  "native_capture_count": 141,
+  "visual_review_required": [
+    "face and palette consistency",
+    "alternating paw support",
+    "last-to-first seam",
+    "naturalness of actual moving game window"
+  ]
+}

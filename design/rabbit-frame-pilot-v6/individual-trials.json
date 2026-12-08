@@ -1,0 +1,171 @@
+{
+  "anchors": [
+    {
+      "index": 0,
+      "url": "https://3d.varco.ai/api/objects/456d5b1f5d10cc8dbfe8a784c4af7330.png",
+      "nodeId": "de784a0b-437b-4f46-9f94-89e62a2c479c"
+    },
+    {
+      "index": 1,
+      "url": "https://3d.varco.ai/api/objects/da2a40dbdd6cf72333593aaddec5a039.png",
+      "nodeId": "a92f95ce-d2a6-4614-94a6-01e5b3fd08d0"
+    },
+    {
+      "index": 2,
+      "url": "https://3d.varco.ai/api/objects/47cba089b2ae49388c1a5fb6737decd8.png",
+      "nodeId": "f5fcce25-da79-4af9-a4af-0acb7fb8bcac"
+    },
+    {
+      "index": 3,
+      "url": "https://3d.varco.ai/api/objects/cb1dad8b87a31569d64125458b15fb71.png",
+      "nodeId": "15d073a3-38e4-48d1-a139-bb9a1385cf61"
+    },
+    {
+      "index": 4,
+      "url": "https://3d.varco.ai/api/objects/2ad4b1f560a26de5456bcf55ad691c3e.png",
+      "nodeId": "91fc2dee-a12e-4d53-9ac8-fbdc5c7ece5f"
+    },
+    {
+      "index": 5,
+      "url": "https://3d.varco.ai/api/objects/be960ce8373e0502cfa0c5050fc9ad03.png",
+      "nodeId": "2486f353-f7ef-46cf-8328-6de4930f731b"
+    },
+    {
+      "index": 6,
+      "url": "https://3d.varco.ai/api/objects/4ab636d2e92309f63f5c89521e8303ff.png",
+      "nodeId": "3528f9ed-cfd5-40fd-837c-fb79573b791c"
+    },
+    {
+      "index": 7,
+      "url": "https://3d.varco.ai/api/objects/4fb71e4583ce6ca9406f2db1afb529c8.png",
+      "nodeId": "53e09796-1ac1-4cf1-a386-3ed5acddb3db"
+    },
+    {
+      "index": 8,
+      "url": "https://3d.varco.ai/api/objects/67b7c866f41f2a11487498e449e3c087.png",
+      "nodeId": "ec3419d9-5c55-4952-8b19-a0dbfc5684e1"
+    },
+    {
+      "index": 9,
+      "url": "https://3d.varco.ai/api/objects/cc50d9dd61fec2a978aac5b02166133d.png",
+      "nodeId": "bee921ff-a99d-420e-8195-b315d1501352"
+    },
+    {
+      "index": 10,
+      "url": "https://3d.varco.ai/api/objects/f1e7b804f769378ef3ebd3f705a08c91.png",
+      "nodeId": "84105705-1823-4008-b10b-a5748018b268"
+    },
+    {
+      "index": 11,
+      "url": "https://3d.varco.ai/api/objects/e694df518ee6a284af9ac80691914520.png",
+      "nodeId": "b2d49a30-c1d2-4be1-9661-8cba3bfeaa33"
+    },
+    {
+      "index": 12,
+      "url": "https://3d.varco.ai/api/objects/9211244481ea77cdf9e4cde3cbcbb98c.png",
+      "nodeId": "4deb02e3-2635-4298-99af-a5afeb5242d2"
+    },
+    {
+      "index": 13,
+      "url": "https://3d.varco.ai/api/objects/ae60c4a3095c9a0ccf1197e11b84ac94.png",
+      "nodeId": "8ee17e3c-5ac3-411c-912f-268f59623508"
+    },
+    {
+      "index": 14,
+      "url": "https://3d.varco.ai/api/objects/5462f74d45fa13bd604398646e50cb5d.png",
+      "nodeId": "65603dd7-9951-4d40-ad3e-bd493a22e56a"
+    },
+    {
+      "index": 15,
+      "url": "https://3d.varco.ai/api/objects/be4a9b2634cf4c305a99e2394c9ec5ae.png",
+      "nodeId": "c2872dd8-be43-412e-a5b3-e5d172ac1c33"
+    },
+    {
+      "index": 16,
+      "url": "https://3d.varco.ai/api/objects/26c4a6e5dec77a401b41aa7ee25599e4.png",
+      "nodeId": "6312fe3f-86f7-4b51-a368-ff92b08d47e6"
+    },
+    {
+      "index": 17,
+      "url": "https://3d.varco.ai/api/objects/ec154298f97767781b39eb7ebf55a7f2.png",
+      "nodeId": "51bfda96-3fa9-4cb1-b7d5-34ef8591c98e"
+    },
+    {
+      "index": 18,
+      "url": "https://3d.varco.ai/api/objects/57d6c3ac5fe922b7fa9c0a7eb0a33bd2.png",
+      "nodeId": "a0086a27-c785-4a52-9cb2-abf6383352a1"
+    }
+  ],
+  "jobs": [
+    {
+      "interval": 4,
+      "third": 1,
+      "nodeId": "1c78da18-e684-4cc5-9825-c9f7aa547a57",
+      "textNode": "feb5280e-278b-46ec-9ef9-2f83ae09b618",
+      "prompt": "Precise single-frame 2D animation edit of SOURCE rabbit. Keep its original facial drawing, eye size, head size, cream/peach/olive colors and line thickness EXACTLY. Draw the rabbit only one third along the short movement toward the second reference rabbit, without reaching the reference pose yet. The movement is simply rising gently out of a crouch. Raise the whole head/chest only 1.5% of the total canvas height relative to SOURCE, by straightening the SHORT bent knees a tiny amount. Preserve the source head shape while translating it this tiny amount. Keep both flat soles in EXACTLY the source positions and the same floor line. Leave the tiny arms naturally attached, ears follow the very small rise. Do not stand fully upright, grow taller, lengthen legs, enlarge/shrink the face, turn, jump or change the scarf. Keep the source framing and camera, same cyan background. ONE entire character, opaque clean single outlines. No text, no grid, no shadow.",
+      "model": "gpt-image-2-medium",
+      "url": "https://3d.varco.ai/api/objects/7250483bfa3bdadbb93450eaaf7fa208.png"
+    },
+    {
+      "interval": 4,
+      "third": 2,
+      "nodeId": "5e497193-066f-4570-ae79-d017935194f5",
+      "textNode": "f4946d24-ca87-4aaf-bbdc-12bfefbb161b",
+      "prompt": "Precise single-frame 2D animation edit of SOURCE rabbit. Keep its original facial drawing, eye size, head size, cream/peach/olive colors and line thickness EXACTLY. Draw the rabbit only two thirds along the short movement toward the second reference rabbit, without reaching the reference pose yet. The movement is simply rising gently out of a crouch. Raise the whole head/chest only 3% of the total canvas height relative to SOURCE, by straightening the SHORT bent knees a tiny amount. Preserve the source head shape while translating it this tiny amount. Keep both flat soles in EXACTLY the source positions and the same floor line. Leave the tiny arms naturally attached, ears follow the very small rise. Do not stand fully upright, grow taller, lengthen legs, enlarge/shrink the face, turn, jump or change the scarf. Keep the source framing and camera, same cyan background. ONE entire character, opaque clean single outlines. No text, no grid, no shadow.",
+      "model": "gpt-image-2-medium",
+      "url": "https://3d.varco.ai/api/objects/d2b6c8feac3b299e8324e48b528fe3f6.png"
+    },
+    {
+      "interval": 14,
+      "third": 1,
+      "nodeId": "f1580f12-5c31-489d-be9a-eb2b29025e29",
+      "textNode": "3c93a15d-29b2-43bf-a7a2-8186a56c50fa",
+      "prompt": "Precise single-frame 2D animation edit of SOURCE rabbit. Keep its original facial drawing, eye size, head size, cream/peach/olive colors and line thickness EXACTLY. Draw the rabbit only one third along the short movement toward the second reference rabbit, without reaching the reference pose yet. The movement is simply rising gently out of a crouch. Raise the whole head/chest only 1.5% of the total canvas height relative to SOURCE, by straightening the SHORT bent knees a tiny amount. Preserve the source head shape while translating it this tiny amount. Keep both flat soles in EXACTLY the source positions and the same floor line. Leave the tiny arms naturally attached, ears follow the very small rise. Do not stand fully upright, grow taller, lengthen legs, enlarge/shrink the face, turn, jump or change the scarf. Keep the source framing and camera, same cyan background. ONE entire character, opaque clean single outlines. No text, no grid, no shadow.",
+      "model": "gpt-image-2-medium",
+      "url": "https://3d.varco.ai/api/objects/ee369a57cd33904322592a228f470297.png"
+    },
+    {
+      "interval": 14,
+      "third": 2,
+      "nodeId": "0c95b376-7b41-4f8c-b1b3-d953ad13edbd",
+      "textNode": "91bbee27-e13f-40d7-bca1-6f2e0c99e8f1",
+      "prompt": "Precise single-frame 2D animation edit of SOURCE rabbit. Keep its original facial drawing, eye size, head size, cream/peach/olive colors and line thickness EXACTLY. Draw the rabbit only two thirds along the short movement toward the second reference rabbit, without reaching the reference pose yet. The movement is simply rising gently out of a crouch. Raise the whole head/chest only 3% of the total canvas height relative to SOURCE, by straightening the SHORT bent knees a tiny amount. Preserve the source head shape while translating it this tiny amount. Keep both flat soles in EXACTLY the source positions and the same floor line. Leave the tiny arms naturally attached, ears follow the very small rise. Do not stand fully upright, grow taller, lengthen legs, enlarge/shrink the face, turn, jump or change the scarf. Keep the source framing and camera, same cyan background. ONE entire character, opaque clean single outlines. No text, no grid, no shadow.",
+      "model": "gpt-image-2-medium",
+      "url": "https://3d.varco.ai/api/objects/a539e3c100406e9494a88de32afbd664.png"
+    }
+  ],
+  "trials": [
+    {
+      "interval": 4,
+      "third": 1,
+      "nodeId": "92462c7c-7d32-483f-80e4-9961831d0c0f",
+      "textNode": "3a8d25e4-987c-483a-85a7-bfc974640d8f",
+      "prompt": "2D game animation inbetween. SOURCE is the earlier frame A and REFERENCE is the next frame B of the SAME rabbit, same fixed camera and scale. Produce exactly ONE complete rabbit drawing at ONE THIRD (33%) of the short movement from A toward B. This is a tiny intermediate change, NOT a new pose beyond B. Line positions for face silhouette, ears, chest, arms, knees, paws and scarf must lie between their A and B positions with this timing. Preserve exact head SIZE, round body volume, glossy brown eyes, cream fur color, blush, olive leaf scarf, brown line width. Both hind feet stay planted at the same floor y=464/512; during this grounded transition only the short knees, torso, head and ears gradually rise or lower. Do not change horizontal camera position or framing. Preserve the SAME blank cyan margins. All ears, paws and tail complete. Crisp opaque single outlines, no double images, no blur, no dissolve, no extra shadows or props or text. Whole-character drawing, not separate body parts.",
+      "url": "https://3d.varco.ai/api/objects/6e50fff976f80d49667f54cc55493f8c.png"
+    },
+    {
+      "interval": 4,
+      "third": 2,
+      "nodeId": "29b8045f-594a-41b2-8e3e-6633b6f62e23",
+      "textNode": "e65b0b80-9772-4813-a8e6-7848556e0f94",
+      "prompt": "2D game animation inbetween. SOURCE is the earlier frame A and REFERENCE is the next frame B of the SAME rabbit, same fixed camera and scale. Produce exactly ONE complete rabbit drawing at TWO THIRDS (67%) of the short movement from A toward B. This is a tiny intermediate change, NOT a new pose beyond B. Line positions for face silhouette, ears, chest, arms, knees, paws and scarf must lie between their A and B positions with this timing. Preserve exact head SIZE, round body volume, glossy brown eyes, cream fur color, blush, olive leaf scarf, brown line width. Both hind feet stay planted at the same floor y=464/512; during this grounded transition only the short knees, torso, head and ears gradually rise or lower. Do not change horizontal camera position or framing. Preserve the SAME blank cyan margins. All ears, paws and tail complete. Crisp opaque single outlines, no double images, no blur, no dissolve, no extra shadows or props or text. Whole-character drawing, not separate body parts.",
+      "url": "https://3d.varco.ai/api/objects/d793f1a269f6a4ab98c64403cb2b79c3.png"
+    },
+    {
+      "interval": 14,
+      "third": 1,
+      "nodeId": "ed77dd30-6863-4de1-8f70-9f688aa4d95c",
+      "textNode": "8392b40c-cb3d-4f9f-a248-d76e354d23bd",
+      "prompt": "2D game animation inbetween. SOURCE is the earlier frame A and REFERENCE is the next frame B of the SAME rabbit, same fixed camera and scale. Produce exactly ONE complete rabbit drawing at ONE THIRD (33%) of the short movement from A toward B. This is a tiny intermediate change, NOT a new pose beyond B. Line positions for face silhouette, ears, chest, arms, knees, paws and scarf must lie between their A and B positions with this timing. Preserve exact head SIZE, round body volume, glossy brown eyes, cream fur color, blush, olive leaf scarf, brown line width. Both hind feet stay planted at the same floor y=464/512; during this grounded transition only the short knees, torso, head and ears gradually rise or lower. Do not change horizontal camera position or framing. Preserve the SAME blank cyan margins. All ears, paws and tail complete. Crisp opaque single outlines, no double images, no blur, no dissolve, no extra shadows or props or text. Whole-character drawing, not separate body parts.",
+      "url": "https://3d.varco.ai/api/objects/c008f94e1bf3b8a3e0e2b7f55e91c573.png"
+    },
+    {
+      "interval": 14,
+      "third": 2,
+      "nodeId": "dc7415ac-c250-476e-9e04-d958f2ea28c7",
+      "textNode": "764cca3b-619a-4ada-a01d-0a4300548b26",
+      "prompt": "2D game animation inbetween. SOURCE is the earlier frame A and REFERENCE is the next frame B of the SAME rabbit, same fixed camera and scale. Produce exactly ONE complete rabbit drawing at TWO THIRDS (67%) of the short movement from A toward B. This is a tiny intermediate change, NOT a new pose beyond B. Line positions for face silhouette, ears, chest, arms, knees, paws and scarf must lie between their A and B positions with this timing. Preserve exact head SIZE, round body volume, glossy brown eyes, cream fur color, blush, olive leaf scarf, brown line width. Both hind feet stay planted at the same floor y=464/512; during this grounded transition only the short knees, torso, head and ears gradually rise or lower. Do not change horizontal camera position or framing. Preserve the SAME blank cyan margins. All ears, paws and tail complete. Crisp opaque single outlines, no double images, no blur, no dissolve, no extra shadows or props or text. Whole-character drawing, not separate body parts.",
+      "url": "https://3d.varco.ai/api/objects/5ea4ca28e64ab1449ef86da76580a1fe.png"
+    }
+  ]
+}

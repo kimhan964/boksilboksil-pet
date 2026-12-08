@@ -1,0 +1,581 @@
+{
+  "candidate": true,
+  "rows": [
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "rabbit-adult-zero.png",
+      "idle19": false,
+      "index": 0,
+      "position": [
+        75.8518524169922,
+        95.4814834594727
+      ],
+      "species": 0,
+      "sprite_scale": [
+        0.407407402992249,
+        0.407407402992249
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "rabbit-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        75.6223983764648,
+        95.0655975341797
+      ],
+      "species": 0,
+      "sprite_scale": [
+        0.409200012683868,
+        0.409200012683868
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "otter-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        89.4857025146484,
+        120.192832946777
+      ],
+      "species": 1,
+      "sprite_scale": [
+        0.300892949104309,
+        0.300892949104309
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "otter-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        92.1285400390625,
+        124.982978820801
+      ],
+      "species": 1,
+      "sprite_scale": [
+        0.280245780944824,
+        0.280245780944824
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "squirrel-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        78.3821258544922,
+        100.067611694336
+      ],
+      "species": 2,
+      "sprite_scale": [
+        0.387639611959457,
+        0.387639611959457
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "squirrel-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        77.4673919677734,
+        98.4096450805664
+      ],
+      "species": 2,
+      "sprite_scale": [
+        0.39478600025177,
+        0.39478600025177
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "hedgehog-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        98.0180282592773,
+        135.657669067383
+      ],
+      "species": 3,
+      "sprite_scale": [
+        0.234234169125557,
+        0.234234169125557
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "hedgehog-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        96.0497436523438,
+        132.09016418457
+      ],
+      "species": 3,
+      "sprite_scale": [
+        0.249611362814903,
+        0.249611362814903
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "raccoon-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        72.5209503173828,
+        89.4442291259766
+      ],
+      "species": 4,
+      "sprite_scale": [
+        0.433430045843124,
+        0.433430045843124
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "raccoon-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        72.9638061523438,
+        90.2469024658203
+      ],
+      "species": 4,
+      "sprite_scale": [
+        0.429970234632492,
+        0.429970234632492
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "fox-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        74.8247680664063,
+        93.6198959350586
+      ],
+      "species": 5,
+      "sprite_scale": [
+        0.415431469678879,
+        0.415431469678879
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "fox-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        78.5470428466797,
+        100.366508483887
+      ],
+      "species": 5,
+      "sprite_scale": [
+        0.386351257562637,
+        0.386351257562637
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "bear-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        74.5074615478516,
+        93.0447769165039
+      ],
+      "species": 6,
+      "sprite_scale": [
+        0.41791045665741,
+        0.41791045665741
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "bear-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        77.9466781616211,
+        99.8316421508789
+      ],
+      "species": 6,
+      "sprite_scale": [
+        0.388656705617905,
+        0.388656705617905
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "owl-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        91.6842498779297,
+        124.668800354004
+      ],
+      "species": 7,
+      "sprite_scale": [
+        0.281599998474121,
+        0.281599998474121
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "owl-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        94.4783325195313,
+        129.241989135742
+      ],
+      "species": 7,
+      "sprite_scale": [
+        0.26188799738884,
+        0.26188799738884
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "cat-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        76.4410095214844,
+        96.6232070922852
+      ],
+      "species": 8,
+      "sprite_scale": [
+        0.402486175298691,
+        0.402486175298691
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "cat-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        78.3573989868164,
+        100.014465332031
+      ],
+      "species": 8,
+      "sprite_scale": [
+        0.387868672609329,
+        0.387868672609329
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "puppy-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        78.0816650390625,
+        99.5230178833008
+      ],
+      "species": 9,
+      "sprite_scale": [
+        0.389986991882324,
+        0.389986991882324
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "puppy-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        77.1459655761719,
+        97.8270568847656
+      ],
+      "species": 9,
+      "sprite_scale": [
+        0.39729717373848,
+        0.39729717373848
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "hamster-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        102.092803955078,
+        143.043197631836
+      ],
+      "species": 10,
+      "sprite_scale": [
+        0.202399998903275,
+        0.202399998903275
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "hamster-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        103.906303405762,
+        146.330169677734
+      ],
+      "species": 10,
+      "sprite_scale": [
+        0.188232004642487,
+        0.188232004642487
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "panda-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        74.5074615478516,
+        92.4262466430664
+      ],
+      "species": 11,
+      "sprite_scale": [
+        0.41791045665741,
+        0.41791045665741
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "panda-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        78.2519378662109,
+        99.8316421508789
+      ],
+      "species": 11,
+      "sprite_scale": [
+        0.388656705617905,
+        0.388656705617905
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "red_panda-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        77.7372283935547,
+        98.8987350463867
+      ],
+      "species": 12,
+      "sprite_scale": [
+        0.392677873373032,
+        0.392677873373032
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "red_panda-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        78.9837188720703,
+        101.157981872559
+      ],
+      "species": 12,
+      "sprite_scale": [
+        0.382939726114273,
+        0.382939726114273
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "lamb-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        86.833251953125,
+        115.385269165039
+      ],
+      "species": 13,
+      "sprite_scale": [
+        0.321615219116211,
+        0.321615219116211
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "lamb-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        87.0447616577148,
+        115.768630981445
+      ],
+      "species": 13,
+      "sprite_scale": [
+        0.319962799549103,
+        0.319962799549103
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "koala-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        87.4496002197266,
+        116.502403259277
+      ],
+      "species": 14,
+      "sprite_scale": [
+        0.316799998283386,
+        0.316799998283386
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "koala-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        89.7976303100586,
+        120.758201599121
+      ],
+      "species": 14,
+      "sprite_scale": [
+        0.298456013202667,
+        0.298456013202667
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "adult",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "penguin-adult-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        90.6881408691406,
+        122.627197265625
+      ],
+      "species": 15,
+      "sprite_scale": [
+        0.290399998426437,
+        0.290399998426437
+      ],
+      "transition": false
+    },
+    {
+      "action": "idle",
+      "age": "baby",
+      "coefficients": "(0.0, 0.0, 0.0)",
+      "file": "penguin-baby-zero.png",
+      "idle19": true,
+      "index": 0,
+      "position": [
+        93.4307861328125,
+        127.343292236328
+      ],
+      "species": 15,
+      "sprite_scale": [
+        0.270072013139725,
+        0.270072013139725
+      ],
+      "transition": false
+    }
+  ]
+}

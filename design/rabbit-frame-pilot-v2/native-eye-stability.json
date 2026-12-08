@@ -1,0 +1,34 @@
+{
+  "adult": {
+    "matched": 142,
+    "unmatched": 0,
+    "eye_centroid_coordinate_span_px": [
+      1.695,
+      1.219,
+      1.222,
+      1.112
+    ],
+    "median": [
+      3.509,
+      25.013,
+      -61.56,
+      -63.72
+    ]
+  },
+  "baby": {
+    "matched": 142,
+    "unmatched": 0,
+    "eye_centroid_coordinate_span_px": [
+      24.488,
+      23.647,
+      5.985,
+      2.527
+    ],
+    "median": [
+      0.785,
+      23.204,
+      -56.293,
+      -58.601
+    ]
+  }
+}

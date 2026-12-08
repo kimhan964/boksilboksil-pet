@@ -1,0 +1,6 @@
+{
+  "adult-sheet.png": {"status":"rejected", "reason":"Multiple inconsistent foot order reversals; a 12-image count does not make one valid gait."},
+  "adult-traced-sheet.png": {"status":"rejected", "reason":"Near passing paw stays behind; far support progression stalls and reverses. Do not install."},
+  "adult-builtin-sheet.png": {"status":"rejected", "reason":"Alternates leg lifting more clearly, but near landing returns backward and the camera grid varies. Do not install."},
+  "next":"Individual pose-preserving rendering of the four main contact/passing poses; inspect before any bake or runtime replacement."
+}

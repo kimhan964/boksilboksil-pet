@@ -1,0 +1,22 @@
+[
+  {
+    "prompt": "Edit this ONE complete rabbit drawing into ONE slightly later walking pose. Keep head, eyes, ears, scarf, torso, arms, tail, camera and cyan background EXACTLY unchanged. Move the RED planted paw 14 pixels to the LEFT, keeping its flat sole at y424. Move the BLUE rear paw 30 pixels to the RIGHT and 10 pixels UP, bending its short knee. BLUE paw center should now be at x220,y402, still BEHIND the RED paw, NOT in front and NOT to the far right of the rabbit. It is early swing, before passing. Do not copy the endpoint or make a high lifted front foot. Exactly one red and one blue leg naturally connected to unchanged cream torso. No labels, grid, shadows, second rabbit or other changes.",
+    "imageNode": "6d53668f-9e5b-4ca3-a45b-ccb18a7cdaf1",
+    "sourceNode": "f2e5debf-442b-4cc3-84b3-2f6e047e2d39",
+    "textNode": "52d257a9-25bf-417a-b841-af0960d30ab1",
+    "url": "https://3d.varco.ai/api/objects/ca7dd1b0e04a71d4d4a22e373dfd2299.png"
+  },
+  {
+    "prompt": "Edit only the lower leg poses in this 2x2 sheet. Keep every head, torso, ears, forepaws, scarf, tail, face and all cyan background pixels identical. No change in camera, body position, size or character identity. These four complete rabbit drawings become four consecutive WALK INBETWEENS, progressing top-left, top-right, bottom-left, bottom-right. The paired reference image shows START on left, END on right.\nEvery cell is 512x512. Coordinates below are LOCAL WITHIN EACH CELL, not the whole sheet. Keep EXACTLY one red hindleg and one blue hindleg. RED is planted, BLUE lifts from behind and swings forward.\nTop-left: RED paw center x297 with flat sole y424; BLUE paw center x217 with lowest toe y417, knee slightly bent.\nTop-right: RED paw center x284 flat sole y424; BLUE paw center x244 lowest toe y402, folded knee passing toward ankle.\nBottom-left: RED paw center x271 flat sole y424; BLUE paw center x272 lowest toe y391, knee bent.\nBottom-right: RED paw center x258 flat sole y424; BLUE paw center x299 lowest toe y392, starting to unfold.\nThe RED planted foot travels backward from frame to frame on the SAME floor; BLUE travels forward and off floor, along a continuous shallow arc. Short cute legs connected naturally to unchanged torso. Clean red/blue fur fill, preserve brown outlines. No second character, lettering or cast shadows. Draw four different leg poses, not four copies. Change only the paws/legs poses of full drawings.",
+    "imageNode": "32e4271c-9f7c-446e-8137-5ea9c2bf6e38",
+    "textNode": "4bca8399-0bac-42f8-b3b3-b7c10dc3671d",
+    "sourceNode": "95a92035-2f66-4adf-9cb0-b03c860e554b",
+    "url": "https://3d.varco.ai/api/objects/8d68f31bd447c87753cbd95a41863740.png",
+    "outputUrl": "https://3d.varco.ai/api/objects/d6963c54d5ebb523032e9003a81ff832.png"
+  },
+  {
+    "prompt": "Edit ONE complete rabbit drawing, not a sheet. Keep face, ears, torso, scarf, arms, tail, camera and background exactly the same. Change the BLUE hind foot from its rear position to an early passing pose: BLUE paw is lifted and tucked DIRECTLY UNDER THE BELLY, close beside the ankle of the red support leg. The BLUE foot is NOT ahead of the body or out on the right side; hide it partly behind the RED shin, with just the small blue toes visible to the LEFT of the RED shin. The RED support leg stays forward, with sole flat on the ground. The small blue foot swings underneath, not a stretched high kick. Both legs remain short and anatomically connected. One blue paw, one red paw, no extra legs. Preserve all other pixels. This is a single early-swing intermediate walk frame.",
+    "imageNode": "40bdccde-c389-4956-84ab-fbeee786a1fe",
+    "textNode": "2ee111a0-2f98-4253-abf5-00bfa0154e68"
+  }
+]

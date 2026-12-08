@@ -1,0 +1,997 @@
+{
+	"cases": 372,
+	"results": [
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.20001762816044,
+			"multiplier": 1.0,
+			"species": "rabbit",
+			"stage": "baby",
+			"stride_px": 65.7255789473684
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.20001762816044,
+			"multiplier": 1.5,
+			"species": "rabbit",
+			"stage": "baby",
+			"stride_px": 65.7255789473684
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.19998132864099,
+			"multiplier": 1.0,
+			"species": "rabbit",
+			"stage": "adult",
+			"stride_px": 69.3
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.19998132864099,
+			"multiplier": 1.5,
+			"species": "rabbit",
+			"stage": "adult",
+			"stride_px": 69.3
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46663431726927,
+			"multiplier": 1.0,
+			"species": "otter",
+			"stage": "baby",
+			"stride_px": 59.1814736842105
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46663431726927,
+			"multiplier": 1.5,
+			"species": "otter",
+			"stage": "baby",
+			"stride_px": 59.1814736842105
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.0,
+			"species": "otter",
+			"stage": "baby",
+			"stride_px": 16.5794383963671
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.5,
+			"species": "otter",
+			"stage": "baby",
+			"stride_px": 16.5794383963671
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46666317053336,
+			"multiplier": 1.0,
+			"species": "otter",
+			"stage": "adult",
+			"stride_px": 62.4
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46666317053336,
+			"multiplier": 1.5,
+			"species": "otter",
+			"stage": "adult",
+			"stride_px": 62.4
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.0,
+			"species": "otter",
+			"stage": "adult",
+			"stride_px": 16.6034207874955
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.5,
+			"species": "otter",
+			"stage": "adult",
+			"stride_px": 16.6034207874955
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.33335434664725,
+			"multiplier": 1.0,
+			"species": "squirrel",
+			"stage": "baby",
+			"stride_px": 77.7705263157895
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.33335434664725,
+			"multiplier": 1.5,
+			"species": "squirrel",
+			"stage": "baby",
+			"stride_px": 77.7705263157895
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.33333333333332,
+			"multiplier": 1.0,
+			"species": "squirrel",
+			"stage": "baby",
+			"stride_px": 7.11071377327031
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.33333333333332,
+			"multiplier": 1.5,
+			"species": "squirrel",
+			"stage": "baby",
+			"stride_px": 7.11071377327031
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.33331289670178,
+			"multiplier": 1.0,
+			"species": "squirrel",
+			"stage": "adult",
+			"stride_px": 82.0
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.33331289670178,
+			"multiplier": 1.5,
+			"species": "squirrel",
+			"stage": "adult",
+			"stride_px": 82.0
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.33333333333332,
+			"multiplier": 1.0,
+			"species": "squirrel",
+			"stage": "adult",
+			"stride_px": 10.5543953017822
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.33333333333332,
+			"multiplier": 1.5,
+			"species": "squirrel",
+			"stage": "adult",
+			"stride_px": 10.5543953017822
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.53332045345055,
+			"multiplier": 1.0,
+			"species": "hedgehog",
+			"stage": "baby",
+			"stride_px": 55.8430315789474
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.53332045345055,
+			"multiplier": 1.5,
+			"species": "hedgehog",
+			"stage": "baby",
+			"stride_px": 55.8430315789474
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.5505617977528,
+			"multiplier": 1.0,
+			"species": "hedgehog",
+			"stage": "baby",
+			"stride_px": 12.2718296141554
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.5505617977528,
+			"multiplier": 1.5,
+			"species": "hedgehog",
+			"stage": "baby",
+			"stride_px": 12.2718296141554
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.53329837431375,
+			"multiplier": 1.0,
+			"species": "hedgehog",
+			"stage": "adult",
+			"stride_px": 58.88
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.53329837431375,
+			"multiplier": 1.5,
+			"species": "hedgehog",
+			"stage": "adult",
+			"stride_px": 58.88
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.5505617977528,
+			"multiplier": 1.0,
+			"species": "hedgehog",
+			"stage": "adult",
+			"stride_px": 12.4854138045298
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.5505617977528,
+			"multiplier": 1.5,
+			"species": "hedgehog",
+			"stage": "adult",
+			"stride_px": 12.4854138045298
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46664508622006,
+			"multiplier": 1.0,
+			"species": "raccoon",
+			"stage": "baby",
+			"stride_px": 60.4333894736842
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46664508622006,
+			"multiplier": 1.5,
+			"species": "raccoon",
+			"stage": "baby",
+			"stride_px": 60.4333894736842
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.0,
+			"species": "raccoon",
+			"stage": "baby",
+			"stride_px": 15.5439826970671
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.5,
+			"species": "raccoon",
+			"stage": "baby",
+			"stride_px": 15.5439826970671
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46663300054319,
+			"multiplier": 1.0,
+			"species": "raccoon",
+			"stage": "adult",
+			"stride_px": 63.72
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46663300054319,
+			"multiplier": 1.5,
+			"species": "raccoon",
+			"stage": "adult",
+			"stride_px": 63.72
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.0,
+			"species": "raccoon",
+			"stage": "adult",
+			"stride_px": 15.6273299037328
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.5,
+			"species": "raccoon",
+			"stage": "adult",
+			"stride_px": 15.6273299037328
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.36668551547142,
+			"multiplier": 1.0,
+			"species": "fox",
+			"stage": "baby",
+			"stride_px": 76.4806736842105
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.36668551547142,
+			"multiplier": 1.5,
+			"species": "fox",
+			"stage": "baby",
+			"stride_px": 76.4806736842105
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.36666666666668,
+			"multiplier": 1.0,
+			"species": "fox",
+			"stage": "baby",
+			"stride_px": 13.4469804637936
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.36666666666668,
+			"multiplier": 1.5,
+			"species": "fox",
+			"stage": "baby",
+			"stride_px": 13.4469804637936
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.36667637370302,
+			"multiplier": 1.0,
+			"species": "fox",
+			"stage": "adult",
+			"stride_px": 80.64
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.36667637370302,
+			"multiplier": 1.5,
+			"species": "fox",
+			"stage": "adult",
+			"stride_px": 80.64
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.36666666666668,
+			"multiplier": 1.0,
+			"species": "fox",
+			"stage": "adult",
+			"stride_px": 14.0591641185258
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.36666666666668,
+			"multiplier": 1.5,
+			"species": "fox",
+			"stage": "adult",
+			"stride_px": 14.0591641185258
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.59999754879391,
+			"multiplier": 1.0,
+			"species": "bear",
+			"stage": "baby",
+			"stride_px": 59.2573473684211
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.59999754879391,
+			"multiplier": 1.5,
+			"species": "bear",
+			"stage": "baby",
+			"stride_px": 59.2573473684211
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.61797752808989,
+			"multiplier": 1.0,
+			"species": "bear",
+			"stage": "baby",
+			"stride_px": 19.674941243136
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.61797752808989,
+			"multiplier": 1.5,
+			"species": "bear",
+			"stage": "baby",
+			"stride_px": 19.674941243136
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.60000008336,
+			"multiplier": 1.0,
+			"species": "bear",
+			"stage": "adult",
+			"stride_px": 62.48
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.60000008336,
+			"multiplier": 1.5,
+			"species": "bear",
+			"stage": "adult",
+			"stride_px": 62.48
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.61797752808989,
+			"multiplier": 1.0,
+			"species": "bear",
+			"stage": "adult",
+			"stride_px": 19.8784599009463
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.61797752808989,
+			"multiplier": 1.5,
+			"species": "bear",
+			"stage": "adult",
+			"stride_px": 19.8784599009463
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.53334540640157,
+			"multiplier": 1.0,
+			"species": "owl",
+			"stage": "baby",
+			"stride_px": 59.2763157894737
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.53334540640157,
+			"multiplier": 1.5,
+			"species": "owl",
+			"stage": "baby",
+			"stride_px": 59.2763157894737
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.5505617977528,
+			"multiplier": 1.0,
+			"species": "owl",
+			"stage": "baby",
+			"stride_px": 9.89804772625466
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.5505617977528,
+			"multiplier": 1.5,
+			"species": "owl",
+			"stage": "baby",
+			"stride_px": 9.89804772625466
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.53336032020875,
+			"multiplier": 1.0,
+			"species": "owl",
+			"stage": "adult",
+			"stride_px": 62.5
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.53336032020875,
+			"multiplier": 1.5,
+			"species": "owl",
+			"stage": "adult",
+			"stride_px": 62.5
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.5505617977528,
+			"multiplier": 1.0,
+			"species": "owl",
+			"stage": "adult",
+			"stride_px": 12.1457257899445
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.5505617977528,
+			"multiplier": 1.5,
+			"species": "owl",
+			"stage": "adult",
+			"stride_px": 12.1457257899445
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.4000183126339,
+			"multiplier": 1.0,
+			"species": "cat",
+			"stage": "baby",
+			"stride_px": 62.5957894736842
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.4000183126339,
+			"multiplier": 1.5,
+			"species": "cat",
+			"stage": "baby",
+			"stride_px": 62.5957894736842
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.41838649155723,
+			"multiplier": 1.0,
+			"species": "cat",
+			"stage": "baby",
+			"stride_px": 21.8382180236483
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.41838649155723,
+			"multiplier": 1.5,
+			"species": "cat",
+			"stage": "baby",
+			"stride_px": 21.8382180236483
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.40001543569404,
+			"multiplier": 1.0,
+			"species": "cat",
+			"stage": "adult",
+			"stride_px": 66.0
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.40001543569404,
+			"multiplier": 1.5,
+			"species": "cat",
+			"stage": "adult",
+			"stride_px": 66.0
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.41838649155723,
+			"multiplier": 1.0,
+			"species": "cat",
+			"stage": "adult",
+			"stride_px": 22.9268567508916
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.41838649155723,
+			"multiplier": 1.5,
+			"species": "cat",
+			"stage": "adult",
+			"stride_px": 22.9268567508916
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.36669007014412,
+			"multiplier": 1.0,
+			"species": "puppy",
+			"stage": "baby",
+			"stride_px": 55.2360421052632
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.36669007014412,
+			"multiplier": 1.5,
+			"species": "puppy",
+			"stage": "baby",
+			"stride_px": 55.2360421052632
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.81682242990654,
+			"multiplier": 1.0,
+			"species": "puppy",
+			"stage": "baby",
+			"stride_px": 21.3547226853672
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.81682242990654,
+			"multiplier": 1.5,
+			"species": "puppy",
+			"stage": "baby",
+			"stride_px": 21.3547226853672
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.36665057092719,
+			"multiplier": 1.0,
+			"species": "puppy",
+			"stage": "adult",
+			"stride_px": 58.24
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.36665057092719,
+			"multiplier": 1.5,
+			"species": "puppy",
+			"stage": "adult",
+			"stride_px": 58.24
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.81682242990654,
+			"multiplier": 1.0,
+			"species": "puppy",
+			"stage": "adult",
+			"stride_px": 23.3992200008942
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.81682242990654,
+			"multiplier": 1.5,
+			"species": "puppy",
+			"stage": "adult",
+			"stride_px": 23.3992200008942
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.33330474476754,
+			"multiplier": 1.0,
+			"species": "hamster",
+			"stage": "baby",
+			"stride_px": 59.978147368421
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.33330474476754,
+			"multiplier": 1.5,
+			"species": "hamster",
+			"stage": "baby",
+			"stride_px": 59.978147368421
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.33333333333332,
+			"multiplier": 1.0,
+			"species": "hamster",
+			"stage": "baby",
+			"stride_px": 11.6377252689476
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.33333333333332,
+			"multiplier": 1.5,
+			"species": "hamster",
+			"stage": "baby",
+			"stride_px": 11.6377252689476
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.33330770745812,
+			"multiplier": 1.0,
+			"species": "hamster",
+			"stage": "adult",
+			"stride_px": 63.24
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.33330770745812,
+			"multiplier": 1.5,
+			"species": "hamster",
+			"stage": "adult",
+			"stride_px": 63.24
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.33333333333332,
+			"multiplier": 1.0,
+			"species": "hamster",
+			"stage": "adult",
+			"stride_px": 12.0779485498996
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.33333333333332,
+			"multiplier": 1.5,
+			"species": "hamster",
+			"stage": "adult",
+			"stride_px": 12.0779485498996
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.59996540059284,
+			"multiplier": 1.0,
+			"species": "panda",
+			"stage": "baby",
+			"stride_px": 57.7588421052632
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.59996540059284,
+			"multiplier": 1.5,
+			"species": "panda",
+			"stage": "baby",
+			"stride_px": 57.7588421052632
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.61797752808989,
+			"multiplier": 1.0,
+			"species": "panda",
+			"stage": "baby",
+			"stride_px": 20.2997055439822
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.61797752808989,
+			"multiplier": 1.5,
+			"species": "panda",
+			"stage": "baby",
+			"stride_px": 20.2997055439822
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.59997833453893,
+			"multiplier": 1.0,
+			"species": "panda",
+			"stage": "adult",
+			"stride_px": 60.9
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.59997833453893,
+			"multiplier": 1.5,
+			"species": "panda",
+			"stage": "adult",
+			"stride_px": 60.9
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.61797752808989,
+			"multiplier": 1.0,
+			"species": "panda",
+			"stage": "adult",
+			"stride_px": 20.8957031112773
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.61797752808989,
+			"multiplier": 1.5,
+			"species": "panda",
+			"stage": "adult",
+			"stride_px": 20.8957031112773
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.40002116160881,
+			"multiplier": 1.0,
+			"species": "red_panda",
+			"stage": "baby",
+			"stride_px": 61.0783157894737
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.40002116160881,
+			"multiplier": 1.5,
+			"species": "red_panda",
+			"stage": "baby",
+			"stride_px": 61.0783157894737
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.41838649155723,
+			"multiplier": 1.0,
+			"species": "red_panda",
+			"stage": "baby",
+			"stride_px": 14.316348069092
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.41838649155723,
+			"multiplier": 1.5,
+			"species": "red_panda",
+			"stage": "baby",
+			"stride_px": 14.316348069092
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.40000732720567,
+			"multiplier": 1.0,
+			"species": "red_panda",
+			"stage": "adult",
+			"stride_px": 64.4
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.40000732720567,
+			"multiplier": 1.5,
+			"species": "red_panda",
+			"stage": "adult",
+			"stride_px": 64.4
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.41838649155723,
+			"multiplier": 1.0,
+			"species": "red_panda",
+			"stage": "adult",
+			"stride_px": 17.5774799364874
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.41838649155723,
+			"multiplier": 1.5,
+			"species": "red_panda",
+			"stage": "adult",
+			"stride_px": 17.5774799364874
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46668844632077,
+			"multiplier": 1.0,
+			"species": "lamb",
+			"stage": "baby",
+			"stride_px": 53.7185684210526
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46668844632077,
+			"multiplier": 1.5,
+			"species": "lamb",
+			"stage": "baby",
+			"stride_px": 53.7185684210526
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.0,
+			"species": "lamb",
+			"stage": "baby",
+			"stride_px": 22.153207559402
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.5,
+			"species": "lamb",
+			"stage": "baby",
+			"stride_px": 22.153207559402
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46667802980046,
+			"multiplier": 1.0,
+			"species": "lamb",
+			"stage": "adult",
+			"stride_px": 56.64
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.46667802980046,
+			"multiplier": 1.5,
+			"species": "lamb",
+			"stage": "adult",
+			"stride_px": 56.64
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.0,
+			"species": "lamb",
+			"stage": "adult",
+			"stride_px": 25.7569736998307
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.48314606741573,
+			"multiplier": 1.5,
+			"species": "lamb",
+			"stage": "adult",
+			"stride_px": 25.7569736998307
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.63331041903742,
+			"multiplier": 1.0,
+			"species": "koala",
+			"stage": "baby",
+			"stride_px": 59.2573473684211
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.63331041903742,
+			"multiplier": 1.5,
+			"species": "koala",
+			"stage": "baby",
+			"stride_px": 59.2573473684211
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.65168539325843,
+			"multiplier": 1.0,
+			"species": "koala",
+			"stage": "baby",
+			"stride_px": 12.1694341320791
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.65168539325843,
+			"multiplier": 1.5,
+			"species": "koala",
+			"stage": "baby",
+			"stride_px": 12.1694341320791
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.63331694293262,
+			"multiplier": 1.0,
+			"species": "koala",
+			"stage": "adult",
+			"stride_px": 62.48
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.63331694293262,
+			"multiplier": 1.5,
+			"species": "koala",
+			"stage": "adult",
+			"stride_px": 62.48
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.65168539325843,
+			"multiplier": 1.0,
+			"species": "koala",
+			"stage": "adult",
+			"stride_px": 16.0662605466944
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.65168539325843,
+			"multiplier": 1.5,
+			"species": "koala",
+			"stage": "adult",
+			"stride_px": 16.0662605466944
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.49997951042908,
+			"multiplier": 1.0,
+			"species": "penguin",
+			"stage": "baby",
+			"stride_px": 57.5881263157895
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.49997951042908,
+			"multiplier": 1.5,
+			"species": "penguin",
+			"stage": "baby",
+			"stride_px": 57.5881263157895
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.51685393258428,
+			"multiplier": 1.0,
+			"species": "penguin",
+			"stage": "baby",
+			"stride_px": 13.3199232459692
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.51685393258428,
+			"multiplier": 1.5,
+			"species": "penguin",
+			"stage": "baby",
+			"stride_px": 13.3199232459692
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.49999733122447,
+			"multiplier": 1.0,
+			"species": "penguin",
+			"stage": "adult",
+			"stride_px": 60.72
+		},
+		{
+			"bank": "legacy",
+			"measured_cycle": 1.49999733122447,
+			"multiplier": 1.5,
+			"species": "penguin",
+			"stage": "adult",
+			"stride_px": 60.72
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.51685393258428,
+			"multiplier": 1.0,
+			"species": "penguin",
+			"stage": "adult",
+			"stride_px": 16.1432371314977
+		},
+		{
+			"bank": "v12",
+			"measured_cycle": 1.51685393258428,
+			"multiplier": 1.5,
+			"species": "penguin",
+			"stage": "adult",
+			"stride_px": 16.1432371314977
+		}
+	]
+}

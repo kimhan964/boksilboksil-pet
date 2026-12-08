@@ -1,0 +1,19 @@
+{
+  "model": "Veo 3.1 Image to Video",
+  "id": "fg6e8647-d90a-4bad-a845-69fdc102a14j",
+  "input": {
+    "image": "https://3d.varco.ai/api/objects/73bb324db4fca375b62d3ce6884af392.png",
+    "prompt": "A seamless 2D hand-drawn full-character animation of this exact cute cream rabbit in its sage green neckerchief, walking slowly IN PLACE toward screen right in the same three-quarter view. Locked static camera, unchanged solid cyan background, full body visible with generous margins at all times. Preserve the original rabbit's large glossy brown eyes, face, head size, soft cream fur, short rounded legs, body volume, scarf color and linework. A relaxed gentle two-legged walk: one hind paw bears weight on an invisible level floor while the other swings LOW from behind through the ankle to ahead, then alternates. Small strides, no high knees or kicking. The supporting sole stays planted and travels smoothly backwards relative to the centered torso during each step; no sliding forward or trembling. The pelvis settles onto the planted leg; chest, head and rounded belly gently dip as weight arrives and rise on push-off. Small opposing forepaw swing, subtle ear and scarf follow-through. The entire character moves coherently, naturally and softly. Never freeze the upper body. Begin walking smoothly, then maintain a steady repeated walk for the remainder of the clip, about one full left-right cycle every two seconds. Remain centered at the same apparent scale; no walking across the image, no zoom, no camera movement, no scene change, no ground shadow, no props, no text or sound.",
+    "negative_prompt": "foot jitter, sliding feet, ice skating, fixed upper body, stiff torso, high kicks, running, jumping, pogo hopping, extra legs, anatomy distortion, detached limbs, color changes, scale changes, zoom, camera movement, shadows, text, blur, 3D rendering",
+    "model": "Standard",
+    "version": "3.1",
+    "duration": "8s",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "enhance_prompt": false,
+    "generate_audio": false,
+    "auto_fix": false
+  },
+  "status": "blocked_paid_plan",
+  "generated": false
+}

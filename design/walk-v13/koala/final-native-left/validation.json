@@ -1,0 +1,46 @@
+{
+  "renderer": "opengl3",
+  "banks": 2,
+  "captures": 1025,
+  "failures": [],
+  "results": [
+    {
+      "species": "koala",
+      "stage": "baby",
+      "captures": 513,
+      "seen_frames": 60,
+      "expected_walk_frames": 60,
+      "playback_cycle_seconds": 2.45,
+      "missing": [],
+      "unexpected": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.368279993534088,
+          0.368279993534088
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "koala",
+      "stage": "adult",
+      "captures": 512,
+      "seen_frames": 60,
+      "expected_walk_frames": 60,
+      "playback_cycle_seconds": 2.45,
+      "missing": [],
+      "unexpected": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.395999997854233,
+          0.395999997854233
+        ]
+      ],
+      "pass": true
+    }
+  ]
+}
