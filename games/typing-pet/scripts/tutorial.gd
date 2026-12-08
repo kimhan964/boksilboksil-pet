@@ -3,7 +3,7 @@ const Cozy=preload("res://scripts/cozy_ui.gd")
 const STEPS=[
 	["paw","반가워요, 복슬복슬메이트예요!","키보드를 누르거나 마우스를 클릭하면\n작은 친구가 함께 타자를 쳐요.\nAPM은 입력 속도, 활동은 함께한 시간이에요."],
 	["move","잡아서, 원하는 곳에 쏙","자유 이동은 처음부터 켜져 있어요.\n동물이나 위쪽 APM 영역을 잡아 끌어보세요.\n놓은 위치는 다음 실행에도 기억해요."],
-	["text","내 눈에 편한 크기로","설정에서 펫 크기와 글씨 크기를 따로 조절해요.\n작게 · 보통 · 크게 버튼이나 슬라이더를 사용하세요.\n작은 글씨도 최소 12px로 표시해요."],
+	["text","내 눈에 편한 크기로","동물을 우클릭하면 설정이 열려요. 펫 크기와 글씨 크기를 따로 조절해요.\n작게 · 보통 · 크게 버튼이나 슬라이더를 사용하세요.\n작은 글씨도 최소 12px로 표시해요."],
 	["gift","함께한 시간이 선물이 돼요","입력과 활동이 쌓이면 선물 상자에 숫자가 떠요.\n상자 → 선물 받기 → 장착하기 순서로 꾸며보세요.\n모은 액세서리는 계속 소장할 수 있어요."],
 	["coffee","오늘의 주문도 받아볼까요?","카페 노트에서 매일 세 가지 주문을 만나요.\n완료하면 스탬프를 받아 불빛 테마와 교환해요.\n모은 스탬프는 다음 날에도 그대로 남아요."]]
 var app
@@ -68,12 +68,14 @@ func render_step() -> void:
 	column.add_child(actions)
 	var previous=Button.new()
 	previous.text="이전"
+	previous.add_theme_font_size_override("font_size",maxi(12,roundi(16*app.text_scale)))
 	previous.disabled=step==0
 	previous.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	previous.pressed.connect(func(): step-=1; render_step())
 	actions.add_child(previous)
 	var next=Button.new()
 	next.text="시작하기" if step==STEPS.size()-1 else "다음"
+	next.add_theme_font_size_override("font_size",maxi(12,roundi(16*app.text_scale)))
 	next.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	next.pressed.connect(func():
 		if step==STEPS.size()-1: finish()

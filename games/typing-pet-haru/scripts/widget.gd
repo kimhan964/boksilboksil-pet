@@ -391,9 +391,9 @@ func load_friend() -> void:
 	sprite.material.set_shader_parameter("ears_droop",app.species in [9,13])
 	sprite.material.set_shader_parameter("rig_palette",typing_rig.available)
 	sprite.material.set_shader_parameter("rig_head_soft",app.species in [3,7,15])
-	var crown_x=Catalog.HATS[app.species].x
+	var crown_x=Catalog.HEAD_CROWNS[app.species].x
 	if rig_ready: crown_x=((typing_rig.eye_bounds[0].get_center().x+typing_rig.eye_bounds[1].get_center().x)*.5-10)/200
-	sprite.material.set_shader_parameter("head_crown",Vector2(crown_x,.32 if app.species==0 else Catalog.HATS[app.species].y))
+	sprite.material.set_shader_parameter("head_crown",Vector2(crown_x,.32 if app.species==0 else Catalog.HEAD_CROWNS[app.species].y))
 	sprite.material.set_shader_parameter("rig_body",Vector2.ZERO)
 	sprite.material.set_shader_parameter("rig_combo",Vector2.ZERO)
 	sprite.material.set_shader_parameter("rig_ears",Vector2.ZERO)
@@ -417,7 +417,14 @@ func apply_cosmetics() -> void:
 	sprite.material.set_shader_parameter("balance",Catalog.TONES[app.species])
 	action_sprite.material.set_shader_parameter("balance",Catalog.TONES[app.species])
 	pin.kind=app.collection.selected(app.species,"pin")
+	pin.rabbit_headphones=app.species==0 and pin.kind=="headphones"
 	pin.position=sprite.position+Catalog.accessory_anchor(app.species,pin.kind)*200
+	var fit=Catalog.accessory_fit(app.species,pin.kind)
+	pin.rotation=fit.z
+	pin.scale=Vector2.ONE*fit.w
+	pin.z_index=-1 if pin.is_hat(pin.kind) else 3
+	pin.material=null
+	if app.species==0 and pin.is_hat(pin.kind): pin.z_index=3
 	sprite.material.set_shader_parameter("shift",app.collection.TINTS.get(app.collection.selected(app.species,"skin"),Vector3.ZERO))
 	action_sprite.material.set_shader_parameter("shift",app.collection.TINTS.get(app.collection.selected(app.species,"skin"),Vector3.ZERO))
 	typing_rig.cosmetics(Catalog.TONES[app.species],app.collection.TINTS.get(app.collection.selected(app.species,"skin"),Vector3.ZERO))
@@ -488,7 +495,7 @@ func advance(delta: float,count: int) -> void:
 	combo_fx.eye_centers=Catalog.EYES[app.species]
 	combo_fx.advance(delta,app.report.tier,app.bridge.key_delta>0 and count>0,COMBO_REACTIONS and app.combo_effects and not app.paused and app.bridge.connected)
 	combo_bar.advance_shimmer(delta,app.report.tier,combo_fx.activity)
-	combo_fx.origin=Vector2(110,maxf(HEAD_TOP_PX*200/1024+22,Catalog.HATS[app.species].y*200+20))
+	combo_fx.origin=Vector2(110,maxf(HEAD_TOP_PX*200/1024+22,Catalog.HEAD_CROWNS[app.species].y*200+20))
 	var t=1-combo_fx.hop_remaining/.4
 	var lift=10*sin(t*PI) if combo_fx.hop_remaining>0 else 0.0
 	var squash=.05*sin(PI*clampf(t/.25,0,1)) if combo_fx.hop_remaining>0 else 0.0
@@ -517,8 +524,8 @@ func advance(delta: float,count: int) -> void:
 		sprite.material.set_shader_parameter("rig_combo",Vector2(typing_rig.combo_lift/200,typing_rig.combo_squash))
 		sprite.material.set_shader_parameter("tail_angle",typing_rig.body_angle*.6)
 		pin.position=typing_rig.body_point(sprite.position+accessory_anchor*200)
-		pin.rotation=typing_rig.body_angle
-		pin.scale=typing_rig.face_transform().get_scale()
+		var fit=Catalog.accessory_fit(app.species,pin.kind)
+		pin.transform=typing_rig.face_transform()*Transform2D(fit.z,Vector2.ONE*fit.w,0,sprite.position+accessory_anchor*200)
 		combo_fx.cheeks=[typing_rig.cheek_bounds[0].get_center(),typing_rig.cheek_bounds[1].get_center()]
 		combo_fx.face_transform=pet_root.transform*typing_rig.face_transform()
 		combo_fx.origin=pet_root.transform*typing_rig.body_point(combo_fx.origin)

@@ -126,8 +126,13 @@ func rebuild() -> void:
 	preview_pin=Pin.new()
 	preview_pin.kind=app.collection.selected(app.species,"pin")
 	preview_pin.worn=true
+	preview_pin.rabbit_headphones=app.species==0 and preview_pin.kind=="headphones"
 	preview_pin.position=Catalog.accessory_anchor(app.species,preview_pin.kind)*Cozy.PROFILE_THUMB
-	preview_pin.scale=Vector2.ONE*(Cozy.PROFILE_THUMB/200.0)
+	var fit=Catalog.accessory_fit(app.species,preview_pin.kind)
+	preview_pin.rotation=fit.z
+	preview_pin.scale=Vector2.ONE*(Cozy.PROFILE_THUMB/200.0)*fit.w
+	preview_pin.z_index=app.widget.pin.z_index
+	if app.species==0: preview_pin.material=app.widget.pin.material
 	thumbnail.add_child(preview_pin)
 	var profile_text=VBoxContainer.new()
 	profile_text.size_flags_horizontal=Control.SIZE_EXPAND_FILL

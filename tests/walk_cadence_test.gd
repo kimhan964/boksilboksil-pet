@@ -23,7 +23,8 @@ func _initialize() -> void:
 						m.bounds=Rect2(0,0,200000,1000)
 						var nominal=m.SPEEDS[species]*lerpf(.72,1.0,clampf(inverse_lerp(.62,1.0,m.growth_scale),0,1))
 						var stride=m.smooth_walk_cycle.stride_length(m,Smooth.spec(m)) if modern else maxf(16.0,nominal*Gait.STRIDE_PERIOD[species])
-						var target_cycle=Gait.PERIOD[species]/Gait.TRAVEL_RATE/minf(multiplier,Gait.MAX_WALK_MULTIPLIER)
+						var base_cycle=float(Smooth.spec(m).cycle_seconds) if modern else Gait.PERIOD[species]/Gait.TRAVEL_RATE
+						var target_cycle=base_cycle/minf(multiplier,Gait.MAX_WALK_MULTIPLIER)
 						var turns=0.0
 						var measured_turns=0.0
 						var measured_time=0.0

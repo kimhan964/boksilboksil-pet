@@ -1,4 +1,5 @@
 extends Node
+var shutting_down=false
 
 signal friend_changed(species: int)
 
@@ -97,7 +98,11 @@ func restore_layer_order() -> void:
 			if piece.menu.visible: ordered_windows.append(piece.menu)
 			if is_instance_valid(piece.size_editor) and piece.size_editor.visible: ordered_windows.append(piece.size_editor)
 	if is_instance_valid(pet) and pet.menu.visible: ordered_windows.append(pet.menu)
+	if is_instance_valid(furniture_room) and is_instance_valid(furniture_room.style_editor) and furniture_room.style_editor.visible:
+		ordered_windows.append(furniture_room.style_editor)
 	if is_instance_valid(info) and info.visible: ordered_windows.append(info)
+	var album=get_node_or_null("V1ActionAlbum")
+	if is_instance_valid(album) and album.visible: ordered_windows.append(album)
 	if download_visible: ordered_windows.append(animal_packs.panel)
 	if OS.get_name()=="Windows": NativeLayer.raise_windows(ordered_windows)
 	else:
@@ -130,6 +135,7 @@ func _ready() -> void:
 		animal_packs.pack_headers=commerce_access.pack_headers
 		add_child(commerce_access)
 		commerce_access.allowed_changed.connect(_commerce_changed)
+		commerce_access.preferred_species=state.selected
 		commerce_access.begin()
 		return
 	_start_world()
@@ -168,6 +174,7 @@ func _commerce_changed(ids: PackedStringArray) -> void:
 		for prop in props.values(): prop.hide()
 		if is_instance_valid(furniture_room):
 			furniture_room.set_process(false)
+			if is_instance_valid(furniture_room.style_editor): furniture_room.style_editor.hide()
 			furniture_room.toy_play.cancel()
 			if is_instance_valid(furniture_room.panel): furniture_room.panel.hide()
 			for piece in furniture_room.pieces.values(): piece.hide()
@@ -175,11 +182,13 @@ func _commerce_changed(ids: PackedStringArray) -> void:
 	if is_instance_valid(furniture_room):
 		furniture_room.set_process(true)
 		for piece in furniture_room.pieces.values(): piece.show()
+	state.selected=commerce_access.active_species
 	if not commerce_access.permits(state.selected): state.selected=Catalog.IDS.find(ids[0])
 	if not world_started: _start_world()
-	elif not is_instance_valid(pet) or pet.is_queued_for_deletion() or not commerce_access.permits(pet.species): choose_friend(state.selected)
+	elif not is_instance_valid(pet) or pet.is_queued_for_deletion() or pet.species!=state.selected or not commerce_access.can_run(pet.species): choose_friend(state.selected)
 	if is_instance_valid(pet) and not pet.is_queued_for_deletion():
 		pet.set_available_species(ids)
+	if is_instance_valid(furniture_room): furniture_room.sync_signature()
 
 func usable_screen() -> Rect2i:
 	if DisplayServer.get_name()=="headless": return Rect2i(0,0,1280,720)
@@ -263,6 +272,7 @@ func choose_friend(species: int) -> void:
 	if is_instance_valid(animal_packs):
 		if not await animal_packs.ensure(species,not is_instance_valid(pet)): return
 		if commerce_access!=null and not commerce_access.permits(species): return
+	if commerce_access!=null and not commerce_access.activate(species): return
 	clear_falling_gifts()
 	gift_notices.clear()
 	gift_notice_gap=0.0
@@ -669,8 +679,11 @@ func cancel_hunt() -> void:
 	hunt_resolved=false
 
 func shutdown() -> void:
+	if shutting_down: return
+	shutting_down=true
 	cancel_feeding()
 	persist_layout()
+	if commerce_access!=null: await commerce_access.shutdown_usage()
 	get_tree().quit()
 
 func _notification(what: int) -> void:
@@ -739,6 +752,9 @@ func on_pet_dropped(point: Vector2) -> void:
 	pet.motion.stay_after_visit=id=="cushion"
 
 func _process(_delta: float) -> void:
+	if commerce_access!=null and not commerce_access.can_run(state.selected):
+		if is_instance_valid(pet) and not pet.is_queued_for_deletion(): _commerce_changed(PackedStringArray())
+		return
 	advance_gift_notices(_delta)
 	advance_unlock_falls(_delta)
 	try_gift_visit()

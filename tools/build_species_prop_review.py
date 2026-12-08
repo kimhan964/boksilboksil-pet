@@ -9,7 +9,7 @@ def build():
     h,t=read_table(SOURCE/'DesktopFriends.pck');resources={}
     with (SOURCE/'DesktopFriends.pck').open('rb') as f:
         for name,(offset,size,digest) in t.items():f.seek(offset);resources[name]=f.read(size)
-    paths=['scripts/friend_menu.gd','scripts/home_unlocks.gd','scripts/play_catalog.gd','tests/home_unlock_rules_test.gd','scripts/decor_art.gd','scripts/main.gd','scripts/pet_state.gd','scripts/furniture_room.gd','scripts/furniture_arrivals.gd',
+    paths=['scripts/cozy_ui.gd','tests/wardrobe_menu_ui_test.gd','scripts/friend_menu.gd','scripts/home_unlocks.gd','scripts/play_catalog.gd','tests/home_unlock_rules_test.gd','scripts/decor_art.gd','scripts/main.gd','scripts/pet_state.gd','scripts/furniture_room.gd','scripts/furniture_arrivals.gd',
            'tests/species_prop_art_review.gd','tests/species_prop_native_review.gd','tests/automatic_delivery_limit_test.gd','tests/auto_delivery_menu_review.gd','assets/species-props-v2/manifest.json']
     paths.extend(p.relative_to(ROOT).as_posix() for p in (ROOT/'assets/species-props-v2').glob('*.png') if not p.name.endswith('-atlas.png'))
     for name in paths:resources[name]=(ROOT/name).read_bytes()

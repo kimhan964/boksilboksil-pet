@@ -15,8 +15,8 @@ func run() -> void:
 	var app=preview.app
 	var room=app.furniture_room
 	var screen=app.usable_screen()
-	for id in room.Catalog.ITEMS:
-		var i=room.Catalog.ITEMS.keys().find(id)
+	for id in room.Catalog.SHARED_ITEMS:
+		var i=room.Catalog.SHARED_ITEMS.keys().find(id)
 		room.place(id,Vector2(screen.position)+Vector2(screen.size.x*.5-250+i*145,screen.size.y*.65),false)
 		var before=room.pieces.size()
 		room.place(id,Vector2.ZERO,false)

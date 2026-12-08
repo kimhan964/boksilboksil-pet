@@ -19,7 +19,7 @@ func run() -> void:
 	restored.load_game()
 	if restored.furniture!=state.furniture: failures.append("layout round trip")
 	DirAccess.remove_absolute(state.save_path)
-	for id in Catalog.ITEMS:
+	for id in Catalog.SHARED_ITEMS:
 		var tex=Catalog.texture(id)
 		if tex==null or not tex.get_image().detect_alpha(): failures.append("missing transparent furniture "+id)
 	var count=0

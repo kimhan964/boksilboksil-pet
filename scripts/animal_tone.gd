@@ -42,6 +42,7 @@ static func reference_palette(species: int,age: String) -> Array:
 		references[key]=palette([image])
 	return references[key]
 static func register(sequence: Array,species: int,age: String) -> void:
+	if species==5: return
 	if sequence.is_empty(): return
 	var target=reference_palette(species,age)
 	var images=[sequence[0].get_image()]

@@ -15,6 +15,7 @@ internal static class TypingInput {
     private static IntPtr hook;
     private static IntPtr mouseHook;
     private static long presses;
+    private static long keyPresses;
     [DllImport("user32.dll", SetLastError=true)] private static extern IntPtr SetWindowsHookEx(int id, HookProc proc, IntPtr module, uint thread);
     [DllImport("user32.dll")] private static extern bool UnhookWindowsHookEx(IntPtr handle);
     [DllImport("user32.dll")] private static extern IntPtr CallNextHookEx(IntPtr handle, int code, IntPtr message, IntPtr data);
@@ -27,7 +28,7 @@ internal static class TypingInput {
             if (key >= 0 && key < Down.Length) {
                 if (kind == 0x100 || kind == 0x104) {
                     // One press per down/up pair, not Windows auto-repeat.
-                    if (!Down[key] && key != 16 && key != 17 && key != 18 && key != 91 && key != 92 && (key < 160 || key > 165)) presses++;
+                    if (!Down[key] && key != 16 && key != 17 && key != 18 && key != 91 && key != 92 && (key < 160 || key > 165)) { presses++; keyPresses++; }
                     Down[key] = true;
                 } else if (kind == 0x101 || kind == 0x105) Down[key] = false;
             }
@@ -66,7 +67,7 @@ internal static class TypingInput {
                             if (parent.HasExited) { Application.ExitThread(); return; }
                             // A heartbeat also confirms that the input bridge is alive.
                             if (presses != previous || ++quietTicks >= 30) {
-                                byte[] packet = Encoding.ASCII.GetBytes(args[2] + ":" + presses.ToString(System.Globalization.CultureInfo.InvariantCulture));
+                                byte[] packet = Encoding.ASCII.GetBytes(args[2] + ":" + presses.ToString(System.Globalization.CultureInfo.InvariantCulture) + ":" + keyPresses.ToString(System.Globalization.CultureInfo.InvariantCulture));
                                 udp.Send(packet, packet.Length);
                                 previous = presses;
                                 quietTicks = 0;

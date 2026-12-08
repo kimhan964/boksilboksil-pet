@@ -32,6 +32,12 @@ static func theme() -> Theme:
 		for state in ["normal","hover","pressed","disabled","focus"]:
 			var color={"normal":SAGE,"hover":"dce5d2","pressed":"cfddc4","disabled":"eeece6","focus":"dce5d2"}[state]
 			var style=box(color)
+			style.border_color=Color("d9dfcf" if state!="disabled" else "e4e1d9")
+			style.set_border_width_all(1)
+			if state in ["normal","hover"]:
+				style.shadow_color=Color(0.30,0.28,0.22,0.08)
+				style.shadow_size=2
+				style.shadow_offset=Vector2(0,2)
 			if state=="focus":
 				style.bg_color=Color.TRANSPARENT
 				style.border_color=Color("98a68f")
@@ -43,6 +49,10 @@ static func theme() -> Theme:
 	# AcceptDialog has its own panel; PopupPanel styling does not cover it.
 	skin.set_stylebox("panel","AcceptDialog",box(PAPER,12))
 	skin.set_stylebox("panel","PopupPanel",box(PAPER,18))
+	var paper=box(PAPER,18)
+	paper.border_color=Color("d8d2c5")
+	paper.set_border_width_all(1)
+	skin.set_stylebox("panel","PopupPanel",paper)
 	skin.set_stylebox("panel","PopupMenu",box(PAPER))
 	skin.set_color("font_color","PopupMenu",Color(INK))
 	skin.set_color("font_hover_color","PopupMenu",Color(INK))

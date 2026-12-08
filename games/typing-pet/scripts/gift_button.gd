@@ -1,31 +1,65 @@
 extends Button
-var delivered=false
-var effects=true
+var delivered=false:
+	set(next):
+		if delivered==next: return
+		delivered=next
+		refresh_visual()
+var effects=true:
+	set(next):
+		if effects==next: return
+		effects=next
+		refresh_visual()
 var age=10.0
-var opened=false
-var compact=false
-var count=0
-var previous_visual_state=[]
+var opened=false:
+	set(next):
+		if opened==next: return
+		opened=next
+		queue_redraw()
+var compact=false:
+	set(next):
+		if compact==next: return
+		compact=next
+		queue_redraw()
+var count=0:
+	set(next):
+		if count==next: return
+		count=next
+		queue_redraw()
+var text_scale=1.0:
+	set(next):
+		if text_scale==next: return
+		text_scale=next
+		queue_redraw()
+var idle_box=StyleBoxFlat.new()
+var arrived_box=StyleBoxFlat.new()
+func _init() -> void:
+	idle_box.bg_color=Color("dce4d2")
+	idle_box.border_color=Color("9ca88b")
+	arrived_box.bg_color=Color("ebc7c4")
+	arrived_box.border_color=Color("a5807d")
+	for outline in [idle_box,arrived_box]:
+		outline.set_border_width_all(1)
+		outline.set_corner_radius_all(3)
+func _ready() -> void:
+	refresh_visual()
+func refresh_visual() -> void:
+	set_process(delivered and effects)
+	queue_redraw()
 func arrive() -> void:
 	age=0
 	delivered=true
+	queue_redraw()
 func _process(delta: float) -> void:
+	if not is_visible_in_tree(): return
 	age+=delta
-	var state=[delivered,effects,opened,compact,count]
-	if (delivered and effects and is_visible_in_tree()) or state!=previous_visual_state:
-		previous_visual_state=state
-		queue_redraw()
+	queue_redraw()
 func _draw() -> void:
 	var bounce=absf(sin(age*3))*2 if delivered and effects else 0.0
 	var center=size/2+Vector2(0,1-bounce)
 	if compact: center=Vector2(19,size.y/2+5-bounce)
 	if delivered and effects: draw_circle(center,15,Color(1,.85,.47,.25+.10*sin(age*3)),true,-1,true)
 	var body=Rect2(center+Vector2(-10,-5),Vector2(20,14))
-	var outline=StyleBoxFlat.new()
-	outline.bg_color=Color("ebc7c4") if delivered else Color("dce4d2")
-	outline.border_color=Color("a5807d") if delivered else Color("9ca88b")
-	outline.set_border_width_all(1)
-	outline.set_corner_radius_all(3)
+	var outline=arrived_box if delivered else idle_box
 	draw_style_box(outline,body)
 	draw_rect(Rect2(center+Vector2(-2,-7),Vector2(4,16)),Color("fff5df"))
 	var lid_y=-8.0-(5.0 if opened else 0.0)
@@ -39,9 +73,17 @@ func _draw() -> void:
 			draw_line(p-Vector2(2,0),p+Vector2(2,0),Color(.80,.66,.37,glow),1,true)
 			draw_line(p-Vector2(0,2),p+Vector2(0,2),Color(.80,.66,.37,glow),1,true)
 	if compact and delivered:
-		var badge=Vector2(29,5)
-		draw_circle(badge,8,Color("b75d62"),true,-1,true)
 		var font=get_theme_font("font")
 		var caption=str(count)
-		var width=font.get_string_size(caption,HORIZONTAL_ALIGNMENT_LEFT,-1,12).x
-		draw_string(font,badge+Vector2(-width/2,4),caption,HORIZONTAL_ALIGNMENT_LEFT,-1,12,Color.WHITE)
+		var pixels=maxi(12,roundi(12*text_scale))
+		while font.get_string_size(caption,HORIZONTAL_ALIGNMENT_LEFT,-1,pixels).x>18 and pixels>12: pixels-=1
+		var width=font.get_string_size(caption,HORIZONTAL_ALIGNMENT_LEFT,-1,pixels).x
+		var radius=8.0
+		var badge=Vector2(29,5)
+		var baseline=4
+		if text_scale>1:
+			radius=clampf(ceil(maxf(width,font.get_height(pixels))/2+2),8,11)
+			badge=Vector2(minf(29,size.x+1-radius),maxf(5,radius-3))
+			baseline=roundi((font.get_ascent(pixels)-font.get_descent(pixels))/2)
+		draw_circle(badge,radius,Color("b75d62"),true,-1,true)
+		draw_string(font,badge+Vector2(-width/2,baseline),caption,HORIZONTAL_ALIGNMENT_LEFT,-1,pixels,Color.WHITE)

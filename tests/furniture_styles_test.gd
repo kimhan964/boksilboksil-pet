@@ -22,7 +22,7 @@ func run() -> void:
 	var room=app.furniture_room
 	room.set_process(false)
 	room.open()
-	for id in Catalog.ITEMS:
+	for id in Catalog.SHARED_ITEMS:
 		room.place(id,Vector2(500,350),false)
 		var piece=room.pieces[id]
 		check(not piece.menu.has_node("color") and not piece.menu.has_node("finish"),"appearance controls still exposed "+id)

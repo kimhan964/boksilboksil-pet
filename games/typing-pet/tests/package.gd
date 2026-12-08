@@ -5,7 +5,7 @@ func folder(path: String) -> void:
 	for file in DirAccess.get_files_at(path):
 		if file.ends_with(".import") or file.ends_with(".uid") or file.ends_with(".log"): continue
 		if file=="generation-records.json": continue
-		if file=="source.png" and "typing-soft-v2" in path: continue
+		if file=="source.png" and ("typing-soft-v2" in path or "combo-v2" in path): continue
 		if file in ["typing-friends-source.png","typing-friends.ico"]: continue
 		var source=path.path_join(file)
 		var limit=0

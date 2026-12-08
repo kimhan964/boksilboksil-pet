@@ -1,13 +1,13 @@
 {
   "version": 1,
   "species": "fox",
-  "method": "Generated whole poses, offline RIFE, no runtime blending or limb rigs",
+  "method": "Approved short struggle_1; ordinary RIFE v4.6; shared adult/baby; original root/grip/cycle preserved",
   "stages": {
     "adult": {
       "file": "adult.png",
       "count": 60,
       "columns": 8,
-      "reference_height": 193.9090909090909,
+      "reference_height": 197,
       "cycle_seconds": 1.4,
       "root": [
         128,
@@ -15,14 +15,14 @@
       ],
       "grip": [
         128,
-        125.35000000000001
+        164
       ]
     },
     "baby": {
       "file": "baby.png",
       "count": 60,
       "columns": 8,
-      "reference_height": 186.35294117647058,
+      "reference_height": 197,
       "cycle_seconds": 1.4,
       "root": [
         128,
@@ -30,7 +30,7 @@
       ],
       "grip": [
         128,
-        129.50588235294117
+        164
       ]
     }
   }

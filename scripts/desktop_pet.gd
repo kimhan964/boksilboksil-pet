@@ -62,6 +62,9 @@ func _ready() -> void:
 	motion.growth_stage=state.growth_stage(species) if state else 2
 	motion.outfit_style=int(state.outfits.get(str(species),0)) if state else 0
 	motion.outfit_color=int(state.outfit_colors.get(str(species),0)) if state else 0
+	if state and ProjectSettings.get_setting("testing/wardrobe_v3",false):
+		motion.set_meta("wardrobe_v3_style",state.wardrobe_styles.get(str(species),motion.get_meta("wardrobe_v3_style","")))
+		if not preload("res://scripts/wardrobe_motion_art.gd").selected(motion).is_empty(): motion.outfit_style=0
 	var screen=desktop_bounds()
 	motion.configure(screen,screen.position+Vector2(screen.size.x*.5,screen.size.y*.78))
 	motion.floor_space=state!=null and state.activity_space=="floor"
@@ -96,7 +99,7 @@ func _ready() -> void:
 	ball_window.add_child(ball_view)
 	menu=preload("res://scripts/friend_menu.gd").new()
 	menu.force_native=true
-	menu.add_item("가구 고르기 · 배치",32)
+	menu.add_item("가구 배치하기",32)
 	menu.add_item("놀이감 꺼내기",38)
 	menu.add_item("마우스 따라오기",23)
 	menu.add_item("함께 놀기 안내",39)
@@ -350,6 +353,19 @@ func open_menu() -> void:
 	menu.popup()
 
 func menu_action(id: int) -> void:
+	if id>=410 and id<=413:
+		var wardrobe=preload("res://scripts/wardrobe_motion_art.gd")
+		if id>410 and (not ProjectSettings.get_setting("testing/wardrobe_v3",false) or motion.growth_stage==0): return
+		var style="" if id==410 else str(wardrobe.STYLES[id-411])
+		if not style.is_empty() and wardrobe.data(species).get("styles",{}).get(style,{}).is_empty(): return
+		motion.set_meta("wardrobe_v3_style",style)
+		motion.outfit_style=0
+		state.outfits[str(species)]=0
+		state.wardrobe_styles[str(species)]=style
+		state.save_game()
+		if not style.is_empty(): wardrobe.prewarm(style,species)
+		view.refresh()
+		return
 	motion.held=false
 	if id>=300 and id<304:
 		motion.outfit_style=id-300
@@ -500,6 +516,6 @@ func update_mouse_region() -> void:
 	# A small exit margin avoids repeated native style changes when a moving
 	# paw/ear edge passes under a stationary cursor.
 		if not accept_input and not mouse_passthrough:
-			accept_input=view.visible_pet_bounds().grow(6).has_point(cursor-view.position)
+			accept_input=view.visible_pet_bounds().grow(maxf(4.0,6.0*Catalog.size_ratio(species,motion.growth_scale))).has_point(cursor-view.position)
 	var pass_through=not accept_input
 	NativeMouse.apply(self,pass_through)

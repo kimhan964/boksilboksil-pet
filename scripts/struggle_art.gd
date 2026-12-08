@@ -26,7 +26,7 @@ static func frames(species: int,stage: String) -> Array:
 		if spec.is_empty(): return []
 		var path="res://assets/struggle-v1/%s/%s"%[Catalog.IDS[species],spec.file]
 		var image=Image.new()
-		if preload("res://scripts/asset_images.gd").decode_into(image,path)!=OK: return []
+		if (image.load_png_from_buffer(FileAccess.get_file_as_bytes(path)) if species==5 else preload("res://scripts/asset_images.gd").decode_into(image,path))!=OK: return []
 		var sequence: Array=[]
 		for i in range(int(spec.count)):
 			sequence.append(ImageTexture.create_from_image(image.get_region(Rect2i(i%8*256,i/8*256,256,256))))
@@ -43,5 +43,5 @@ static func sample_at(motion,age: float) -> Dictionary:
 	var phase=fposmod(age/float(spec.cycle_seconds),1.0)
 	var index=mini(59,int(phase*60))
 	return {"texture":frames(motion.species,stage)[index],"action":"carry","stage":stage,
-		"index":index,"height":float(spec.reference_height),"fixed_cels":true,"struggle":true,"bank":"struggle-v1",
+		"index":index,"height":float(spec.reference_height),"fixed_cels":true,"fennec_authored":motion.species==5,"struggle":true,"bank":"struggle-v1",
 		"grip":Vector2(spec.grip[0],spec.grip[1]),"mouth":Vector2(138,126),"hand":Vector2(154,171)}

@@ -17,3 +17,13 @@
 - deployment appgdep_6ac83b337bc081919de19e5ea07d8319 succeeded / env_set_revision=7. GAME_DOWNLOAD_URL=0.33.3 구매용 ZIP. 실제 도메인 https://boksilboksil.kr/download HTTP200 및 0.33.3 문구 확인, 인증 없는 /api/game/pet-pack?animal=otter HTTP401 확인.
 - Windows Sites helper는 소스 push 후 bash 시작 실패. prepare-site-build.cjs와 tarfile로 같은 소스의 client/server/.openai만 포장하여 native save/deploy 성공. 파일 662개. 원본 사용하지 않는 PNG 중 WebP가 있는 것만 포장 제외; 소스 원본 삭제 없음.
 - 홈페이지 ‘계정 연결’과 실제 결제 계정의 end-to-end 사용은 별도 수동 검수 필요. 실제 구매·환불·계정 데이터 조작 없이 모형 검사와 비인증 요청만 검수.
+
+## 2026-12-08 PC 두 상품 릴리스 사전 검사 중단
+- 요청 대상: 메이트 0.1.8 / typing-v0.1.8-commerce, 펫 0.33.6 / v0.33.6-purchase.20261208. 새 버전·태그·릴리스는 생성하지 않았다.
+- 기준 브랜치 update/animal-pets-2026-09-29, HEAD 3953e4bc2b5d5d035a918f8b7d87c071ac137315. 시작 시 추적 변경 203개, 미추적 status 항목 812개(디렉터리 포함). 기존 변경은 보존했다.
+- Godot 4.7.2.stable.official.ed1daf0bf 확인. 테스트 APPDATA는 builds/release-audit-20261208/appdata로 격리했다. Git push --dry-run origin HEAD는 Everything up-to-date; 실제 push 및 릴리스 API 쓰기는 수행하지 않았다.
+- 통과: 메이트 check, commerce, audit_fixes, commerce_species_matrix(16종/256선택/16회수), combo_report, actions. 펫 commerce_access_test, latest_walk_package_test; purchase_pack_access_test는 check-only 구문 검사만 통과.
+- 중단 근거: tests/toy_play_test.gd:51~52에서 16종 toy_mouse의 no pursuit / interaction stuck, :71에서 user toy did not move independently, :73에서 Dictionary의 settled 키 접근 오류. --quit-after 600 종료 코드는 0이지만 런타임 오류로 검사 실패 처리한다.
+- 미커밋 scripts/toy_play.gd는 새 mouse_toy_motion 경로를 사용하고 기존 테스트는 stage/user_motion을 검사한다. 실제 기능 회귀인지 테스트가 새 동작을 따라가지 못한 것인지 확정하지 않았다. 사용자 지시의 테스트 실패 시 중단 조건에 따라 구현/테스트 수정 및 배포를 중단했다.
+- 버전 변경·패키징·커밋·태그·업로드 없음. 실행 파일명은 기존 절차상 TypingFriends.exe / DesktopFriends.exe. 새 ZIP 크기·SHA256·공개 GET 검증 및 Windows 실제 실행 검수는 미수행.
+- build_purchase_fix.py는 0.33.2 스냅샷에 일부 스크립트만 교체하는 0.33.3 고정 빌드이므로 최신 소스 전체 반영 절차 보완 필요. 확인한 기록에서 과거 릴리스 자산이 비게 된 원인은 찾지 못했다.

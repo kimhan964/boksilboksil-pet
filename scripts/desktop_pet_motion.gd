@@ -33,6 +33,7 @@ var habit_start=Vector2.ZERO
 var habit_target=Vector2.ZERO
 var destinations: Array=[]
 var visit_id=""
+var visit_piece=""
 var visit_action="idle"
 var visit_reward=false
 var action_left=0.0
@@ -117,7 +118,8 @@ func try_initiative() -> bool:
 	var wanted="bowl" if satiety<48 else ("water" if hydration<45 else ("cushion" if energy<35 else ""))
 	if not wanted.is_empty():
 		for destination in destinations:
-			if destination.id==wanted or destination.id=={"bowl":"home_food","water":"home_water","cushion":"home_sofa"}[wanted]:
+			var action_id: String=destination.id.get_slice("@",0)
+			if action_id==wanted or action_id=={"bowl":"home_food","water":"home_water","cushion":"home_sofa"}[wanted]:
 				last_initiative=wanted
 				visit(destination.point,destination.action,destination.id)
 				say({"bowl":"밥 먹으러 가자~","water":"목말라~","cushion":"졸려…"}[wanted])
@@ -321,6 +323,7 @@ func cancel_play() -> void:
 	ball_visible=false
 	visit_id=""
 	visit_reward=false
+	visit_piece=""
 	stay_after_visit=false
 	phase="idle"
 	target=feet
@@ -418,7 +421,9 @@ func visit(point: Vector2, action: String, id: String="", reward: bool=false) ->
 	target=point.clamp(bounds.position,bounds.end)
 	if floor_space: target.y=bounds.get_center().y
 	visit_action=action
-	visit_id=id
+	# Keep action/reward/animation IDs stable while addressing a specific furniture instance.
+	visit_id=id.get_slice("@",0)
+	visit_piece=id.get_slice("@",1) if id.contains("@") else ""
 	visit_reward=reward
 	phase="visit"
 
@@ -435,7 +440,7 @@ func drag_prop(cursor: Vector2) -> void:
 	prop_effort+=minf(distance,30.0)
 	prop_progress+=minf(distance,30.0)/18.0
 	prop_last=cursor
-	prop_strength=clampf((cursor.x-prop_press.x)/maxf(30,70*growth_scale),0,1)
+	prop_strength=clampf((cursor.x-prop_press.x)/maxf(30,70*preload("res://scripts/animal_catalog.gd").size_ratio(species,growth_scale)),0,1)
 
 func release_prop_drag() -> void:
 	prop_dragging=false
@@ -498,7 +503,7 @@ func choose_autonomous_action() -> void:
 		elif action=="drink": weight+=(100-hydration)*.45
 		elif action in ["relax","doze"]:
 			weight=2.0 if energy>=40 else 8.0+(40-energy)*1.2
-		if destination.id==favorite_place: weight*=1.6
+		if destination.id.get_slice("@",0)==favorite_place: weight*=1.6
 		if destination.id==last_destination: weight*=.12
 		if action in recent_actions: weight*=.3
 		options.append({"action":action,"weight":weight,"destination":destination})
@@ -593,7 +598,7 @@ func start_habit() -> void:
 	phase="signature"
 	elapsed=0
 	habit_start=feet
-	var distance={0:42.0,5:50.0}.get(species,0.0)
+	var distance={0:42.0,5:50.0}.get(species,0.0)*preload("res://scripts/animal_catalog.gd").size_ratio(species,growth_scale)
 	var direction=facing
 	if not bounds.has_point(feet+Vector2(direction*distance,0)): direction=-direction
 	facing=direction
@@ -606,24 +611,18 @@ func start_playful(reward: bool=false) -> void:
 	held=false
 	phase="playful"
 	elapsed=0
-	action_left=3.0
+	action_left=preload("res://scripts/jump_gait.gd").CYCLE*3.0
 	visit_id="playful"
 	visit_action="playful"
 	visit_reward=reward
 
 func advance_habit() -> void:
-	var progress=clampf(elapsed/Profiles.HABIT_SECONDS[species],0,1)
-	var travel=0.0
-	match species:
-		0:
-			travel=.5*smoothstep(.12,.34,progress)+.5*smoothstep(.46,.68,progress)
-		2:
-			travel=smoothstep(.08,.36,progress)
-		5:
-			travel=smoothstep(.42,.68,progress)
-	feet=habit_start.lerp(habit_target,travel)
-	if progress>=1:
+	var jump=preload("res://scripts/jump_gait.gd")
+	feet=habit_start.lerp(habit_target,jump.travel(elapsed,2))
+	if elapsed>=jump.CYCLE*2.0:
+		feet=habit_target
 		phase="idle"
+		elapsed=0.0
 		target=feet
 		rest_left=rng.randf_range(.8,2)
 
@@ -691,7 +690,7 @@ func advance_pilot_travel(delta: float,multiplier: float) -> void:
 	# Whole illustrated cels; the loop follows travel distance rather than the
 	# wall clock, so slowing the window also slows the illustrated step.
 	var height=float(preload("res://scripts/rabbit_pilot_art.gd").data().stages["baby" if growth_stage==0 else "adult"].reference_height)
-	var stride=float(preload("res://scripts/rabbit_pilot_art.gd").data().stages["baby" if growth_stage==0 else "adult"].stride)*110.0*preload("res://scripts/animal_catalog.gd").HEIGHTS[0]*growth_scale/height
+	var stride=float(preload("res://scripts/rabbit_pilot_art.gd").data().stages["baby" if growth_stage==0 else "adult"].stride)*preload("res://scripts/animal_catalog.gd").visual_height(0)*growth_scale/height
 	var cycle=float(preload("res://scripts/rabbit_pilot_art.gd").data().stages["baby" if growth_stage==0 else "adult"].cycle_seconds)
 	var maximum=stride/cycle*preload("res://scripts/gait_profile.gd").TRAVEL_RATE*minf(multiplier,1.3)
 	var acceleration=maximum/.62
@@ -831,12 +830,16 @@ func advance(delta: float) -> void:
 	if phase=="signature":
 		advance_habit()
 	elif phase in ["wander","chase","return","visit"]:
+		var stride_was_active=smooth_walk_cycle.active or pilot_hop.active
 		advance_travel(delta,1.5 if phase in ["chase","return"] else 1.0)
+		if stride_was_active and not smooth_walk_cycle.active and not pilot_hop.active:
+			if slapstick.try_stumble(self,true): return
 		if phase=="return": ball_position=feet+Vector2(facing*22,-28)
 		if travel_complete():
 			if phase=="visit":
 				phase=visit_action
 				action_left=rng.randf_range(7,12) if phase=="doze" else (rng.randf_range(3,5) if phase=="relax" else (5.5 if phase in ["eat","drink"] else 4.0))
+				if phase=="playful": action_left=preload("res://scripts/jump_gait.gd").CYCLE*3.0
 				if phase=="drink" and visit_id=="water" and preload("res://scripts/dining_species_art.gd").enabled(self):
 					# Finish the authored recovery instead of cutting off a bowed pose.
 					action_left=float(preload("res://scripts/dining_species_art.gd").spec(self).duration)*2.0
@@ -875,6 +878,7 @@ func advance(delta: float) -> void:
 		elif phase=="drink": hydration=minf(100,hydration+delta*9)
 		elif phase in ["relax","doze","cuddle"]: energy=minf(100,energy+delta*(2 if phase=="doze" else 1))
 		if action_left<=0:
+			if phase=="playful": elapsed=0.0
 			var completed_id=visit_id if not visit_id.is_empty() else phase
 			if visit_reward:
 				activity_bonded.emit(visit_action if visit_action in ["doze","relax","cuddle"] else visit_id)

@@ -1,19 +1,41 @@
 {
-  "reference_height": 155.10077920079874,
-  "method": "VARCO whole-character keys + offline RIFE v4.6 inbetweens",
-  "source": "design\\slapstick-varco-v1\\fox-baby-source.png",
+  "reference_height": 197,
+  "root": [
+    128,
+    232
+  ],
+  "cell_size": 256,
+  "columns": 8,
+  "count": 60,
+  "method": "Approved short keys, ordinary RIFE v4.6, monotonic ghost rejection <=2 holds",
   "validation": {
     "stumble": {
       "frames": 60,
-      "distinct": 53,
+      "distinct": 45,
       "clipped": 0,
-      "neutral_endpoints": true
+      "neutral_endpoints": true,
+      "key_indices": [
+        0,
+        15,
+        30,
+        40,
+        50,
+        59
+      ]
     },
     "sneeze": {
       "frames": 60,
-      "distinct": 54,
+      "distinct": 56,
       "clipped": 0,
-      "neutral_endpoints": true
+      "neutral_endpoints": true,
+      "key_indices": [
+        0,
+        12,
+        24,
+        36,
+        48,
+        59
+      ]
     }
   }
 }

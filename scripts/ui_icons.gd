@@ -6,7 +6,7 @@ static func texture(id: String) -> Texture2D:
 		if not preload("res://scripts/asset_images.gd").exists(file): return null
 		var img=Image.new()
 		if preload("res://scripts/asset_images.gd").decode_into(img,file)!=OK: return null
-		if id in ["play-toys","cursor-follow","play-guide"]:
+		if id in ["play-toys","cursor-follow","play-guide"] or id.begins_with("meal-"):
 			# Match visible size, independent of the generated PNG's transparent margins.
 			img=img.get_region(img.get_used_rect())
 			var factor=60.0/maxi(img.get_width(),img.get_height())

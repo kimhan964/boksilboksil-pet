@@ -10,9 +10,13 @@ static func texture(species: int,stage: String,kind: String) -> Texture2D:
 	var key=Catalog.IDS[species]+"/"+stage
 	if not cache.has(key):
 		var path="res://assets/emotions-v2/"+key+".png" if species==1 else "res://assets/emotions-v1/"+key+".png"
-		if not preload("res://scripts/asset_images.gd").exists(path): return null
+		if species==5 and not FileAccess.file_exists(path): return null
+		if species!=5 and not preload("res://scripts/asset_images.gd").exists(path): return null
 		var image=Image.new()
-		if preload("res://scripts/asset_images.gd").decode_into(image,path)!=OK: return null
+		# Installed storage index still maps the old orange fox to cropped WebP.
+		# Decode the new fox strip directly without changing any shared index.
+		var error=image.load_png_from_buffer(FileAccess.get_file_as_bytes(path)) if species==5 else preload("res://scripts/asset_images.gd").decode_into(image,path)
+		if error!=OK: return null
 		if image==null or image.get_width()!=1024 or image.get_height()!=256: return null
 		var frames: Array=[]
 		for i in range(4):

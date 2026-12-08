@@ -1,170 +1,98 @@
 {
-  "baby-cape": {
-    "source_box": [
-      156,
-      135,
-      862,
-      918
-    ],
-    "target_box": [
-      41,
-      33,
-      225,
-      232
-    ],
-    "garment_box": [
-      175,
-      638,
-      793,
-      771
-    ],
-    "position": [
-      46,
-      161
-    ],
-    "size": [
-      161,
-      34
-    ]
-  },
-  "baby-vest": {
-    "source_box": [
-      156,
-      135,
-      862,
-      918
-    ],
-    "target_box": [
-      41,
-      33,
-      225,
-      232
-    ],
-    "garment_box": [
-      172,
-      630,
-      777,
-      826
-    ],
-    "position": [
-      45,
-      159
-    ],
-    "size": [
-      158,
-      50
-    ]
-  },
-  "baby-sweater": {
-    "source_box": [
-      156,
-      135,
-      862,
-      918
-    ],
-    "target_box": [
-      41,
-      33,
-      225,
-      232
-    ],
-    "garment_box": [
-      163,
-      630,
-      766,
-      826
-    ],
-    "position": [
-      43,
-      159
-    ],
-    "size": [
-      157,
-      50
-    ]
-  },
   "adult-cape": {
-    "source_box": [
-      121,
-      136,
-      899,
-      919
-    ],
     "target_box": [
-      35,
-      42,
-      223,
+      40,
+      51,
+      195,
+      237
+    ],
+    "reference_height": 197,
+    "root": [
+      128,
       232
     ],
-    "garment_box": [
-      160,
-      639,
-      831,
-      772
+    "eye_distance": 40.93319985407814,
+    "neck_y": 144.0,
+    "method": "installed fennec idle eye-scale / x-midpoint / sole; shared baby"
+  },
+  "baby-cape": {
+    "target_box": [
+      40,
+      51,
+      195,
+      237
     ],
-    "position": [
-      44,
-      164
+    "reference_height": 197,
+    "root": [
+      128,
+      232
     ],
-    "size": [
-      162,
-      32
-    ]
+    "eye_distance": 40.93319985407814,
+    "neck_y": 144.0,
+    "method": "installed fennec idle eye-scale / x-midpoint / sole; shared baby"
   },
   "adult-vest": {
-    "source_box": [
-      121,
-      136,
-      899,
-      919
-    ],
     "target_box": [
-      35,
-      42,
-      223,
+      40,
+      51,
+      195,
+      237
+    ],
+    "reference_height": 197,
+    "root": [
+      128,
       232
     ],
-    "garment_box": [
-      168,
-      631,
-      808,
-      827
+    "eye_distance": 40.93319985407814,
+    "neck_y": 161.0,
+    "method": "installed fennec idle eye-scale / x-midpoint / sole; shared baby"
+  },
+  "baby-vest": {
+    "target_box": [
+      40,
+      51,
+      195,
+      237
     ],
-    "position": [
-      46,
-      162
+    "reference_height": 197,
+    "root": [
+      128,
+      232
     ],
-    "size": [
-      155,
-      48
-    ]
+    "eye_distance": 40.93319985407814,
+    "neck_y": 161.0,
+    "method": "installed fennec idle eye-scale / x-midpoint / sole; shared baby"
   },
   "adult-sweater": {
-    "source_box": [
-      121,
-      136,
-      899,
-      919
-    ],
     "target_box": [
-      35,
-      42,
-      223,
+      40,
+      51,
+      195,
+      237
+    ],
+    "reference_height": 197,
+    "root": [
+      128,
       232
     ],
-    "garment_box": [
-      153,
-      631,
-      806,
-      827
+    "eye_distance": 40.93319985407814,
+    "neck_y": 143.0,
+    "method": "installed fennec idle eye-scale / x-midpoint / sole; shared baby"
+  },
+  "baby-sweater": {
+    "target_box": [
+      40,
+      51,
+      195,
+      237
     ],
-    "position": [
-      43,
-      162
+    "reference_height": 197,
+    "root": [
+      128,
+      232
     ],
-    "size": [
-      158,
-      48
-    ]
+    "eye_distance": 40.93319985407814,
+    "neck_y": 143.0,
+    "method": "installed fennec idle eye-scale / x-midpoint / sole; shared baby"
   }
 }

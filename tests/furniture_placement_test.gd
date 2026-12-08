@@ -22,7 +22,7 @@ func run() -> void:
 	app.furniture_room=room
 	root.add_child(room)
 	room.set_process(false)
-	for id in Room.Catalog.ITEMS:
+	for id in Room.Catalog.SHARED_ITEMS:
 		room.place(id,Vector2(600,450),false)
 		var p=room.pieces[id]
 		var original=p.position

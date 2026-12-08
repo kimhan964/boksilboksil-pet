@@ -2,6 +2,7 @@ extends Node2D
 const GENERATED=["ribbon","jester","crown","beret","wizard","sprout","clover","daisy","star","headphones","sleepcap","friedegg","teacup","mushroom"]
 static var textures: Dictionary={}
 var worn=false
+var rabbit_headphones=false
 func _init() -> void:
 	texture_filter=CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 static func is_hat(id: String) -> bool:
@@ -11,6 +12,7 @@ static func texture_for(id: String) -> Texture2D:
 	if not textures.has(id):
 		var image=Image.new()
 		if image.load_png_from_buffer(FileAccess.get_file_as_bytes("res://assets/accessories-varco-v2/"+id+".png"))!=OK: return null
+		image=image.get_region(image.get_used_rect())
 		if image.get_width()>192:
 			image.resize(192,maxi(1,roundi(image.get_height()*192.0/image.get_width())),Image.INTERPOLATE_LANCZOS)
 		image.generate_mipmaps()
@@ -24,6 +26,7 @@ func asset_rect() -> Rect2:
 	var dimensions=tex.get_size()*(width/tex.get_width())
 	# Keep tall floppy hats inside the shortest pet's canvas at every window size.
 	if is_hat(kind) and dimensions.y>42.0: dimensions*=42.0/dimensions.y
+	if rabbit_headphones and kind=="headphones": dimensions=Vector2(64,42)
 	return Rect2(Vector2(-dimensions.x/2,-dimensions.y+4) if worn and is_hat(kind) else -dimensions/2,dimensions)
 var kind="":
 	set(value):

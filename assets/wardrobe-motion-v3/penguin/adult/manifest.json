@@ -19,7 +19,7 @@
         "clipped_frames": 0
       },
       "struggle": {
-        "file": "vest/struggle.png",
+        "file": "vest-clean-feet-v2/struggle.png",
         "count": 60,
         "columns": 8,
         "cell_size": 256,
@@ -27,8 +27,22 @@
           0,
           0
         ],
-        "sha256": "b43dd359ef7eb30c1782dc99cf7355db85c9529da1cc5921a8e41d9504b5477b",
-        "clipped_frames": 0
+        "clipped_frames": 0,
+        "source_key_count": 8,
+        "held_bad_flow_cels": [
+          2,
+          3,
+          4,
+          5,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "revision": "two-feet-v2",
+        "sha256": "f6cbdff431c061b626061cb7dd387ae7fe34cd4cc5520d9b64436a5979b1f47b"
       },
       "idle": {
         "file": "vest/idle.png",
@@ -193,7 +207,7 @@
         "clipped_frames": 0
       },
       "struggle": {
-        "file": "knit/struggle.png",
+        "file": "knit-clean-feet-v2/struggle.png",
         "count": 60,
         "columns": 8,
         "cell_size": 256,
@@ -201,8 +215,30 @@
           0,
           0
         ],
-        "sha256": "e66b93db4be2e247d2311413f0fb0b317cc79d826493ce188e3f28da5bab5894",
-        "clipped_frames": 0
+        "clipped_frames": 0,
+        "source_key_count": 8,
+        "held_bad_flow_cels": [
+          10,
+          11,
+          12,
+          13,
+          17,
+          18,
+          19,
+          25,
+          26,
+          27,
+          28,
+          39,
+          40,
+          41,
+          42,
+          47,
+          48,
+          49
+        ],
+        "revision": "two-feet-v2",
+        "sha256": "ba91cfd49b5a992ffdd0c17754d20bdde3d42a9ca79638d90d8e566563b0ff81"
       },
       "idle": {
         "file": "knit/idle.png",
@@ -367,7 +403,7 @@
         "clipped_frames": 0
       },
       "struggle": {
-        "file": "apron/struggle.png",
+        "file": "apron-clean-feet-v2/struggle.png",
         "count": 60,
         "columns": 8,
         "cell_size": 256,
@@ -375,8 +411,30 @@
           0,
           0
         ],
-        "sha256": "a83569b718477c0e69e91533f9d4954d9e943646cf99babdf757452b96dfa619",
-        "clipped_frames": 0
+        "clipped_frames": 0,
+        "source_key_count": 8,
+        "held_bad_flow_cels": [
+          10,
+          11,
+          12,
+          13,
+          17,
+          18,
+          19,
+          25,
+          26,
+          27,
+          28,
+          39,
+          40,
+          41,
+          42,
+          47,
+          48,
+          49
+        ],
+        "revision": "two-feet-v2",
+        "sha256": "4b227b486451f5c35cdcf02fe691a5b292ca817d713ee46fdf6972a095a4d075"
       },
       "idle": {
         "file": "apron/idle.png",

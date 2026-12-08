@@ -36,7 +36,7 @@ static func sample(m) -> Dictionary:
 		var used=Metrics.used_rect(tex)
 		# The shared character-size pass owns scale for all actions. This module
 		# supplies expression timing and ground registration only.
-		calibration[key]={"height":float(neutral.height) if m.species==1 else 200.0,"anchor":Vector2(128,232) if m.species==1 else Vector2(128,used.end.y)}
+		calibration[key]={"height":float(neutral.height) if m.species in [1,5] else 200.0,"anchor":Vector2(128,232) if m.species in [1,5] else Vector2(128,used.end.y)}
 	var spec=calibration[key]
 	var phase=clampf(m.reaction_time/maxf(.01,m.reaction_duration),0,1)
 	if phase<.08 or phase>.94:

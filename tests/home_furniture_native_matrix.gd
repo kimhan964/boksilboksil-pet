@@ -16,7 +16,7 @@ func run() -> void:
 	app.set_process(false)
 	var room=app.furniture_room
 	room.set_process(false)
-	for id in room.Catalog.ITEMS: room.place(id,Vector2(900,650),false)
+	for id in room.Catalog.SHARED_ITEMS: room.place(id,Vector2(900,650),false)
 	for p in room.pieces.values(): p.hide()
 	for species in range(16):
 		for baby in [true,false]:
@@ -26,7 +26,7 @@ func run() -> void:
 			app.pet.set_process(false)
 			var m=app.pet.motion
 			m.autonomy=false
-			for id in room.Catalog.ITEMS:
+			for id in room.Catalog.SHARED_ITEMS:
 				var p=room.pieces[id]
 				p.position=Vector2i(900,650)
 				p.show()

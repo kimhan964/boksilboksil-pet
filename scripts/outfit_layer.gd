@@ -20,7 +20,7 @@ func outfit_texture(species: int, stage: String, style: int, color: int) -> Text
 		var path="res://assets/outfits-varco-v1/"+key+".png"
 		if not preload("res://scripts/asset_images.gd").exists(path): return null
 		var image=Image.new()
-		if preload("res://scripts/asset_images.gd").decode_into(image,path)!=OK: return null
+		if (image.load_png_from_buffer(FileAccess.get_file_as_bytes(path)) if species==5 else preload("res://scripts/asset_images.gd").decode_into(image,path))!=OK: return null
 		textures[key]=ImageTexture.create_from_image(image)
 	return textures[key]
 
@@ -62,6 +62,28 @@ func fitting_box(species: int,stage: String,sample: Dictionary,current: Rect2) -
 	var shift=(current.get_center()-baseline.get_center()).clamp(Vector2(-6,-8),Vector2(6,8))
 	return Rect2(baseline.position+shift,baseline.size)
 
+static var fennec_necks={}
+func fennec_neck(texture: Texture2D) -> float:
+	var key=texture.get_instance_id()
+	if not fennec_necks.has(key):
+		var image=texture.get_image()
+		var used=Metrics.used_rect(texture)
+		var neckline=164
+		var run_start=-1
+		var run_length=0
+		for y in range(int(used.position.y+used.size.y*.52),mini(240,used.end.y)):
+			var count=0
+			for x in range(100,151):
+				var c=image.get_pixel(x,y)
+				if c.a>.5 and c.r>c.g*1.2 and c.b>c.g*1.05 and c.r>.51: count+=1
+			if count>=3:
+				if run_length==0: run_start=y
+				run_length+=1
+				if run_length>=3: neckline=run_start
+			else: run_length=0
+		fennec_necks[key]=float(neckline)
+	return fennec_necks[key]
+
 func _draw() -> void:
 	if view==null or view.motion==null or view.sprite==null or view.sprite.texture==null: return
 	var style=clampi(int(view.motion.outfit_style),0,3)
@@ -73,7 +95,9 @@ func _draw() -> void:
 	var garment=outfit_texture(species,stage,style,color)
 	if garment==null: return
 	var source=idle_box(species,stage)
-	var used=Metrics.used_rect(view.sprite.texture)
+	var idle19=bool(view.generated_sample.get("idle19",false))
+	var fit_texture:Texture2D=view.generated_sample.get("idle19_reference",view.sprite.texture)
+	var used=Metrics.used_rect(fit_texture)
 	if view.generated_sample.get("struggle",false):
 		# Kicked feet change the silhouette bounds, not the garment's size.
 		used=Metrics.used_rect(preload("res://scripts/struggle_art.gd").frames(species,stage)[0])
@@ -87,6 +111,8 @@ func _draw() -> void:
 	var sample: Dictionary=view.generated_sample
 	var neutral=preload("res://scripts/character_presentation.gd").neutral_height(species,stage)
 	var lying=sample.get("action","") in ["sleep","rest","sniff"] and used.size.y<neutral*.94
+	# A curled fennec exposes tail and face, but no reliable garment-bearing torso.
+	if species==5 and lying: return
 	if lying:
 		# A curled animal's face occupies the right half. Put the fabric on
 		# its back, not across its eyes using the standing-neck transform.
@@ -95,7 +121,25 @@ func _draw() -> void:
 		scale=back.size/cloth.size
 		origin=back.position-cloth.position*scale
 		fit=Transform2D(Vector2(scale.x,0),Vector2(0,scale.y),origin)
+	var fox_neck=0.0
+	if species==5 and not lying:
+		var meta=JSON.parse_string(FileAccess.get_file_as_string("res://assets/outfits-varco-v1/fox/manifest.json"))
+		fox_neck=fennec_neck(fit_texture)
+		var cloth=Rect2(Metrics.used_rect(garment))
+		var torso_bottom=float(used.end.y)-12.0
+		var width=[94.0,54.0,68.0][style-1]
+		var height=minf([34.0,52.0,55.0][style-1],maxf(24.0,torso_bottom-fox_neck))
+		var destination=Rect2(Vector2(125.0-width*.5,fox_neck+1.0),Vector2(width,height))
+		scale=destination.size/cloth.size
+		origin=destination.position-cloth.position*scale
+		fit=Transform2D(Vector2(scale.x,0),Vector2(0,scale.y),origin)
 	if fitting_material:
+		fitting_material.set_shader_parameter("idle19_active",idle19 or view.generated_sample.get("idle19_transition",false))
+		fitting_material.set_shader_parameter("idle19_transition",view.generated_sample.get("idle19_transition",false))
+		if idle19 or view.generated_sample.get("idle19_transition",false):
+			fitting_material.set_shader_parameter("idle19_field",view.generated_sample.idle19_field)
+			fitting_material.set_shader_parameter("idle19_coefficients",view.generated_sample.idle19_coefficients)
+		fitting_material.set_shader_parameter("fennec_ribbon",species==5)
 		fitting_material.set_shader_parameter("body_texture",view.sprite.texture)
 		fitting_material.set_shader_parameter("body_size",view.sprite.texture.get_size())
 		fitting_material.set_shader_parameter("fit_origin",origin)
@@ -104,5 +148,6 @@ func _draw() -> void:
 		fitting_material.set_shader_parameter("lying",lying)
 		var mouth: Vector2=sample.get("mouth",Vector2(128,140))
 		fitting_material.set_shader_parameter("head_boundary",used.position.x+used.size.x*.43 if lying else mouth.y+used.size.y*.09)
+	if species==5 and not lying: fitting_material.set_shader_parameter("head_boundary",fox_neck-2)
 	draw_set_transform_matrix(view.sprite.transform*fit)
 	draw_texture(garment,Vector2.ZERO)

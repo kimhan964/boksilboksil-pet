@@ -2,6 +2,8 @@ extends Window
 const Catalog=preload("res://scripts/catalog.gd")
 const Pin=preload("res://scripts/pin.gd")
 const Cozy=preload("res://scripts/cozy_ui.gd")
+const GiftButton=preload("res://scripts/gift_button.gd")
+const ReportChart=preload("res://scripts/report_chart.gd")
 var app
 var content: Control
 var progress_text: Label
@@ -25,8 +27,8 @@ func _init() -> void:
 	title="복슬복슬메이트 · 설정과 작은 선물"
 func _ready() -> void:
 	theme=app.skin
-	var available=DisplayServer.screen_get_usable_rect(DisplayServer.get_primary_screen())
-	if available.size.y>0: size.y=mini(720,maxi(480,available.size.y-48))
+	var available=available_screen()
+	if available.size.y>0: size.y=mini(720,maxi(1,available.size.y-48))
 	close_requested.connect(hide)
 func label(text_: String,font_size: int=14) -> Label:
 	var result=Label.new()
@@ -276,7 +278,10 @@ func rebuild() -> void:
 		clear.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 		reset.add_child(clear)
 	build_cafe_tab()
-	tabs.current_tab=clampi(tab,0,2)
+	var reports=preload("res://scripts/report_view.gd").new()
+	reports.app=app
+	tabs.add_child(reports)
+	tabs.current_tab=clampi(tab,0,3)
 	tabs.set_tab_icon(0,Cozy.icon("paw"))
 	tabs.set_tab_icon(1,Cozy.icon("gift"))
 	tabs.set_tab_icon(2,Cozy.icon("coffee"))
@@ -383,6 +388,7 @@ func show_present(entry: Dictionary) -> void:
 	gift.scale=Vector2.ONE*1.6
 	gift.delivered=true
 	gift.effects=app.gift_effects
+	gift.text_scale=app.text_scale
 	gift.age=0
 	for style_ in ["normal","hover","pressed","focus"]: gift.add_theme_stylebox_override(style_,StyleBoxEmpty.new())
 	card.add_child(gift)
@@ -410,8 +416,7 @@ func show_present(entry: Dictionary) -> void:
 		item_icon.show()
 		subtitle.text=entry.name+" · 바로 장착했어요!"
 		if app.gift_effects:
-			particles.show()
-			particles.age=0
+			particles.restart()
 			item_icon.scale=Vector2.ONE*.6
 			create_tween().tween_property(item_icon,"scale",Vector2.ONE,.4).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT))
 	var name_=label("함께 보낸 시간이 선물이 되었어요",12)
@@ -425,6 +430,7 @@ func show_present(entry: Dictionary) -> void:
 	apply_text_size()
 
 func scale_text(node: Node) -> void:
+	if node is GiftButton or node is ReportChart: node.set("text_scale",app.text_scale)
 	if node is Control:
 		for property_ in ["font_size"]:
 			if node is Label or node is Button or node is TabContainer:
@@ -435,11 +441,16 @@ func scale_text(node: Node) -> void:
 func apply_text_size() -> void:
 	if is_instance_valid(content): scale_text(content)
 	if is_instance_valid(present): scale_text(present)
-	var available=DisplayServer.screen_get_usable_rect(DisplayServer.get_primary_screen())
+	var available=available_screen()
 	size.x=roundi(560+maxf(0,app.text_scale-1)*280)
-	if available.size.x>0:
-		size.x=mini(size.x,available.size.x-24)
-		position.x=clampi(position.x,available.position.x,available.end.x-size.x)
+	if available.size.x>0 and available.size.y>0:
+		size.x=mini(size.x,maxi(1,available.size.x-24))
+		size.y=mini(720,maxi(1,available.size.y-48))
+		position=position.clamp(available.position,(available.end-size).max(available.position))
+func available_screen() -> Rect2i:
+	if not visible and is_instance_valid(app.widget) and app.widget.screen_rect.size.x>0: return app.widget.screen_rect
+	var widget_script=preload("res://scripts/widget.gd")
+	return widget_script.screen_for_bounds(Rect2i(position,size),widget_script.usable_screens(),current_screen)
 
 func build_cafe_tab() -> void:
 	var scroll=ScrollContainer.new()
@@ -520,3 +531,4 @@ func refresh_cafe() -> void:
 	for child in find_children("*","Button",true,false):
 		if child.has_meta("light_price") and not child.get_meta("owned"):
 			child.disabled=app.collection.stamps<int(child.get_meta("light_price"))
+

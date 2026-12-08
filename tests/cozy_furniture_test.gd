@@ -21,8 +21,8 @@ func run() -> void:
 	app.pet.set_process(false)
 	var room=app.furniture_room
 	room.set_process(false)
-	check(Catalog.ITEMS.size()==21,"expected 21 furniture items")
-	for id in Catalog.ITEMS:
+	check(Catalog.SHARED_ITEMS.size()==21,"expected 21 shared furniture items")
+	for id in Catalog.SHARED_ITEMS:
 		check(Catalog.texture(id)!=null,"missing texture "+id)
 		check(app.state.UNLOCKS.has("home_"+id),"missing home progression "+id)
 		room.place(id,Vector2(500,400),false)
@@ -46,7 +46,7 @@ func run() -> void:
 	room.save()
 	check(app.state.furniture.wall_clock[1]==room.pieces.wall_clock.position.y,"wall position not saved")
 	room.open()
-	check(room.buttons.size()==21,"missing placement buttons")
+	check(room.buttons.keys().filter(func(id): return Catalog.owner(id)<0).size()==21,"missing shared placement buttons")
 	if OS.get_cmdline_user_args().has("--capture"):
 		for i in range(8): await process_frame
 		await RenderingServer.frame_post_draw

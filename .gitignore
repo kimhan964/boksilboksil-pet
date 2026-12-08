@@ -13,3 +13,37 @@ __pycache__/
 design/**/*.png
 design/**/*.jpg
 design/**/*.jpeg
+
+# Build outputs (Godot packs exceed GitHub's 100 MB limit; animal packs ship via the purchase site only)
+*.pck
+*.pck.r*
+~*
+*.TMP
+animal-packs/
+animal-packs-*/
+
+# Regenerable review captures written to the repository root by native review tools
+/acorn-native-review-*/
+/action-size-review/
+/dining-native*
+/eat-*.jpg
+/emotion-hold-native-*/
+/furniture-alpha-review.jpg
+/hold-bridges-*/
+/hold-drag-edge/
+/hold-koala-review/
+/hold-native-*/
+/hold-transitions-native/
+/home-life-review-*/
+/home-pilot-alpha.jpg
+/home-v2-native-*/
+/interior-eating-review-*/
+/pilot-playback*
+/pointer-carry-review/
+/quiet-style-review-*/
+/rabbit-frame-playback*
+/rabbit-world-review-*/
+/tool-delivery-review-*/
+/travel-native-review-*/
+/travel-rate-review.json
+/walk-native*

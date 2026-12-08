@@ -29,7 +29,7 @@ static func cycle_period(spec: Dictionary,variation: float=1.0) -> float:
 	return float(spec.cycle_seconds)/preload("res://scripts/gait_profile.gd").TRAVEL_RATE*variation+EXTRA_LANDING_SECONDS+PLANTED_HOLD_SECONDS
 
 static func stride_length(motion,spec: Dictionary) -> float:
-	var scale=110.0*preload("res://scripts/animal_catalog.gd").HEIGHTS[0]*motion.growth_scale/float(spec.reference_height)
+	var scale=preload("res://scripts/animal_catalog.gd").visual_height(0)*motion.growth_scale/float(spec.reference_height)
 	# A short 12 px desktop hop read as jumping on the spot. Translation can
 	# cover more ground during flight without changing the height or foot cels.
 	return float(spec.stride)*scale*TRAVEL_DISTANCE_SCALE

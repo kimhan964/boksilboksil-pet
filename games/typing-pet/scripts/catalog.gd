@@ -48,3 +48,6 @@ static func frames(species: int) -> Array[Texture2D]:
 	recent_species.append(species)
 	while recent_species.size()>2: frame_cache.erase(recent_species.pop_front())
 	return result
+
+# Measured centers in the original cels; species-specific facial animation anchors.
+const EYES=[Vector4(.396,.527,.633,.527),Vector4(.377,.461,.623,.461),Vector4(.412,.518,.654,.525),Vector4(.383,.525,.631,.525),Vector4(.398,.5,.627,.5),Vector4(.404,.498,.631,.498),Vector4(.379,.453,.629,.451),Vector4(.375,.453,.623,.453),Vector4(.381,.479,.631,.480),Vector4(.393,.455,.641,.459),Vector4(.375,.486,.621,.486),Vector4(.373,.486,.623,.486),Vector4(.395,.488,.645,.486),Vector4(.391,.477,.641,.480),Vector4(.379,.475,.617,.475),Vector4(.385,.459,.623,.463)]

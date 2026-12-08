@@ -15,9 +15,16 @@ var poll_timer: Timer
 var refresh_timer: Timer
 var lease_timer: Timer
 var panel: AcceptDialog
+var active_species=-1
+var preferred_species=-1
+var usage
 
 func begin() -> void:
 	site_url=String(ProjectSettings.get_setting("commerce/site_url","")).trim_suffix("/")
+	usage=preload("res://scripts/runtime_usage.gd").new()
+	add_child(usage)
+	usage.changed.connect(_usage_changed)
+	usage.begin(site_url)
 	request_node=HTTPRequest.new()
 	request_node.timeout=15
 	request_node.max_redirects=0
@@ -127,7 +134,7 @@ func refresh() -> void:
 	if access_token.is_empty():
 		show_account()
 		return
-	_request("rights","/api/game/entitlements",{},access_token,HTTPClient.METHOD_GET)
+	_request("rights","/api/game/entitlements?usageProtocol=1",{},access_token,HTTPClient.METHOD_GET)
 
 func _check_lease() -> void:
 	if verified_until>0 and Time.get_ticks_msec()>=verified_until:
@@ -142,7 +149,10 @@ func _accept_entitlements(data: Dictionary) -> bool:
 		if id is String and Catalog.IDS.has(id) and not result.has(id): result.append(id)
 	allowed=result
 	verified_until=Time.get_ticks_msec()+clampi(int(data.get("validForSeconds",0)),0,60)*1000
-	allowed_changed.emit(allowed)
+	if usage!=null:
+		if not permits(active_species): active_species=preferred_species if permits(preferred_species) else (Catalog.IDS.find(allowed[0]) if not allowed.is_empty() else -1)
+		_sync_usage()
+	else: allowed_changed.emit(allowed)
 	return true
 
 func _completed(result: int,status: int,_headers: PackedStringArray,response: PackedByteArray) -> void:
@@ -185,6 +195,7 @@ func _completed(result: int,status: int,_headers: PackedStringArray,response: Pa
 
 func _block(message: String) -> void:
 	allowed.clear()
+	if usage!=null: usage.stop()
 	verified_until=0
 	allowed_changed.emit(allowed)
 	show_account(message)
@@ -192,3 +203,27 @@ func _block(message: String) -> void:
 func _save_session() -> void:
 	var file=FileAccess.open(SESSION_PATH,FileAccess.WRITE)
 	if file!=null: file.store_string(JSON.stringify({"site_url":site_url,"access_token":access_token}))
+
+# Ownership permits selection; execution additionally requires a live usage lease.
+func can_run(species: int) -> bool:
+	return permits(species) and active_species==species and usage!=null and usage.valid()
+
+func activate(species: int) -> bool:
+	if not permits(species): return false
+	active_species=species
+	_sync_usage()
+	return can_run(species)
+
+func _sync_usage() -> void:
+	if usage==null: return
+	if not permits(active_species):
+		usage.stop()
+		return
+	usage.set_target(Catalog.IDS[active_species],access_token)
+
+func _usage_changed() -> void:
+	allowed_changed.emit(allowed if can_run(active_species) else PackedStringArray())
+	if usage!=null and not usage.last_error.is_empty(): show_account(usage.last_error)
+
+func shutdown_usage() -> void:
+	if usage!=null: await usage.finish()

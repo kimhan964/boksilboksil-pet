@@ -16,7 +16,7 @@ static func frames(species: int,stage: String,name: String) -> Array:
 		var path="res://assets/hold-transitions-v1/%s/%s/%s.png"%[Catalog.IDS[species],stage,name]
 		if not preload("res://scripts/asset_images.gd").exists(path): return []
 		var image=Image.new()
-		if preload("res://scripts/asset_images.gd").decode_into(image,path)!=OK: return []
+		if (image.load_png_from_buffer(FileAccess.get_file_as_bytes(path)) if species==5 else preload("res://scripts/asset_images.gd").decode_into(image,path))!=OK: return []
 		var sequence: Array=[]
 		for i in range(COUNT): sequence.append(ImageTexture.create_from_image(image.get_region(Rect2i(i%8*256,i/8*256,256,256))))
 		preload("res://scripts/animal_tone.gd").register(sequence,species,stage)
@@ -32,9 +32,10 @@ static func bridge(motion,name: String,progress: float,reverse: bool=false) -> D
 	var index=clampi(roundi(clampf(progress,0,1)*(COUNT-1)),0,COUNT-1)
 	if reverse: index=COUNT-1-index
 	var spec=Struggle.data(motion.species).stages[stage]
-	var grip=Vector2(128,232)+(Vector2(spec.grip[0],spec.grip[1])-Vector2(128,232))*200.0/float(spec.reference_height)
+	var height=197.0 if motion.species==5 else 200.0
+	var grip=Vector2(128,232)+(Vector2(spec.grip[0],spec.grip[1])-Vector2(128,232))*height/float(spec.reference_height)
 	return {"texture":frames(motion.species,stage,name)[index],"action":"carry","stage":stage,"index":index,
-		"height":200.0,"fixed_cels":true,"hold_transition":true,"hold_visual":true,"hold_loop_age":0.0,"bank":"hold-"+name,
+		"height":height,"fennec_authored":motion.species==5,"fixed_cels":true,"hold_transition":true,"hold_visual":true,"hold_loop_age":0.0,"bank":"hold-"+name,
 		"grip":grip,"mouth":Vector2(138,126),"hand":Vector2(154,171)}
 
 static func entry_start(motion,pickup: float) -> float:

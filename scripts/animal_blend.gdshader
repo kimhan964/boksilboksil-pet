@@ -1,5 +1,8 @@
 shader_type canvas_item;
 #include "res://scripts/cozy_palette.gdshaderinc"
+uniform bool idle19_transition=false;
+uniform sampler2D idle19_field : filter_linear, repeat_disable;
+uniform vec3 idle19_coefficients;
 uniform sampler2D next_frame : filter_linear;
 uniform float frame_mix = 0.0;
 uniform bool has_meal = false;
@@ -46,7 +49,14 @@ vec3 match_fur(vec3 color) {
 }
 void vertex() { vertex_tint=COLOR; }
 void fragment() {
- vec4 a=texture(TEXTURE,UV), b=texture(next_frame,UV);
+ vec2 sample_uv=UV;
+ if(idle19_transition){
+  vec3 field=texture(idle19_field,UV).rgb;
+  vec2 shift=field.r*idle19_coefficients.xy+field.gb*idle19_coefficients.z;
+  shift*=min(1.0,2.0/max(length(shift),0.00001));
+  sample_uv-=shift/256.0;
+ }
+ vec4 a=texture(TEXTURE,sample_uv), b=texture(next_frame,sample_uv);
  float alpha=mix(a.a,b.a,frame_mix);
  vec4 original=vec4(mix(a.rgb*a.a,b.rgb*b.a,frame_mix)/max(alpha,0.00001),alpha);
  if(fur_match) original.rgb=match_fur(original.rgb);

@@ -23,7 +23,7 @@ func run() -> void:
 	app.pet.set_process(false)
 	var room=app.furniture_room
 	room.set_process(false)
-	for id in room.Catalog.ITEMS: room.place(id,Vector2(550,600),false)
+	for id in room.Catalog.SHARED_ITEMS: room.place(id,Vector2(550,600),false)
 	for mode in ["floor","desktop"]:
 		app.set_activity_space(mode)
 		for mirrored in [false,true]:

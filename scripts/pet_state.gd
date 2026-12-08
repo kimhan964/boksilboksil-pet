@@ -63,6 +63,8 @@ func home_points() -> int:
 	for value in play_affection.values(): points+=int(value)
 	return points
 func furniture_available(id: String) -> bool:
+	# Visibility and live purchase authorization are enforced by FurnitureRoom.
+	if Furniture.owner(id)>=0: return Furniture.owner(id)==selected
 	return UNLOCKS.has("home_"+id) and (test_unlocks() or home_owned.get(id,false) or UNLOCKS["home_"+id]==0 or HomeUnlocks.achieved(self,id))
 func gift_name(id: String) -> String:
 	return Furniture.ITEMS.get(id.trim_prefix("home_"),{}).get("name",id)
@@ -147,6 +149,7 @@ var personal_layout: Dictionary={}
 var meals: Dictionary={}
 var favorite_foods: Dictionary={}
 var outfits: Dictionary={}
+var wardrobe_styles: Dictionary={}
 var outfit_colors: Dictionary={}
 var furniture: Dictionary={}
 var furniture_styles: Dictionary={}
@@ -223,9 +226,13 @@ func load_game() -> void:
 			activity_counts[str(i)]=clean
 	selected=clean_number(data.get("selected"),0,Catalog.IDS.size()-1)
 	palette=clean_number(data.get("palette"),0,2)
+	wardrobe_styles.clear()
 	for i in range(Catalog.IDS.size()):
 		var key=str(i)
 		if data.get("outfits") is Dictionary: outfits[key]=clean_number(data.outfits.get(key),0,3)
+		if data.get("wardrobe_styles") is Dictionary:
+			var style=data.wardrobe_styles.get(key,"")
+			if style is String and style in ["","vest","knit","apron"]: wardrobe_styles[key]=style
 		if data.get("outfit_colors") is Dictionary: outfit_colors[key]=clean_number(data.outfit_colors.get(key),0,5)
 		if data.get("growth") is Dictionary: growth[key]=clean_number(data.growth.get(key),0,9999)
 		if data.get("meals") is Dictionary: meals[key]=clean_number(data.meals.get(key,Catalog.DEFAULT_MEALS[i]),0,31)
@@ -264,7 +271,7 @@ func save_game() -> void:
 	if file==null:
 		save_failed=true
 		return
-	file.store_string(JSON.stringify({"version":8,"home_unlock_rules_version":1,"auto_delivery_limit":auto_delivery_limit,"auto_delivery_consumed":auto_delivery_consumed,"manual_tools":manual_tools,"starter_layout_version":starter_layout_version,"home_initialized":home_initialized,"home_owned":home_owned,"activity_space":activity_space,"guide_seen":guide_seen,"activity_counts":activity_counts,"growth":growth,"selected":selected,"palette":palette,"affection":play_affection,"layout":layout,"hidden":hidden,"discoveries":discoveries,"personal_layout":personal_layout,"meals":meals,"favorite_foods":favorite_foods,"outfits":outfits,"outfit_colors":outfit_colors,"furniture":furniture,"furniture_styles":furniture_styles,"arrival_seen":arrival_seen}))
+	file.store_string(JSON.stringify({"version":8,"home_unlock_rules_version":1,"auto_delivery_limit":auto_delivery_limit,"auto_delivery_consumed":auto_delivery_consumed,"manual_tools":manual_tools,"starter_layout_version":starter_layout_version,"home_initialized":home_initialized,"home_owned":home_owned,"activity_space":activity_space,"guide_seen":guide_seen,"activity_counts":activity_counts,"growth":growth,"selected":selected,"palette":palette,"affection":play_affection,"layout":layout,"hidden":hidden,"discoveries":discoveries,"personal_layout":personal_layout,"meals":meals,"favorite_foods":favorite_foods,"outfits":outfits,"wardrobe_styles":wardrobe_styles,"outfit_colors":outfit_colors,"furniture":furniture,"furniture_styles":furniture_styles,"arrival_seen":arrival_seen}))
 	file.close()
 	save_failed=DirAccess.rename_absolute(save_path+".tmp",save_path)!=OK
 

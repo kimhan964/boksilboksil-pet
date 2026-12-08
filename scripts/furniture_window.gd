@@ -89,8 +89,8 @@ func _ready() -> void:
 	menu.force_native=true
 	menu.theme=preload("res://scripts/cozy_ui.gd").theme()
 	menu.add_item(Catalog.use_label(item_id),1)
-	if item_id=="table": menu.add_item("물컵 내놓기",2)
-	if item_id=="table": menu.add_item("선택한 음식 차리기",3)
+	if Catalog.base_kind(item_id)=="table": menu.add_item("물컵 내놓기",2)
+	if Catalog.base_kind(item_id)=="table": menu.add_item("선택한 음식 차리기",3)
 	menu.add_separator()
 	menu.add_check_item("좌우 반전",12)
 	menu.add_item("맨 앞으로",20)
@@ -275,7 +275,7 @@ func art_point(fraction: Vector2) -> Vector2:
 	if mirrored: fraction.x=1.0-fraction.x
 	return Vector2(position)+art_origin+sprite.texture.get_size()*sprite.scale*fraction
 func set_food(texture: Texture2D,amount: float=1.0) -> void:
-	if item_id!="table": return
+	if Catalog.base_kind(item_id)!="table": return
 	food_sprite.texture=texture
 	food_sprite.visible=texture!=null and amount>.01
 	if not food_sprite.visible: return
@@ -293,7 +293,7 @@ func set_drop_hover(value: bool) -> void:
 func refresh_tint() -> void:
 	if not is_instance_valid(sprite): return
 	# Tint existing pixels so the shaped native window cannot clip a new halo.
-	sprite.modulate=Color(1.0,.88,.63) if drop_hover else (Color(1.0,.94,.81) if item_id=="lamp" and active else Color.WHITE)
+	sprite.modulate=Color(1.0,.88,.63) if drop_hover else (Color(1.0,.94,.81) if Catalog.base_kind(item_id)=="lamp" and active else Color.WHITE)
 func move_dragged_to(cursor: Vector2) -> void:
 	position=clamp_position(press_position+cursor-press_cursor)
 	if floor_locked: position.y=floor_top

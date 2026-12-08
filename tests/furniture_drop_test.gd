@@ -20,7 +20,7 @@ func run() -> void:
 	var picture=Image.create(100,80,false,Image.FORMAT_RGBA8)
 	picture.fill(Color.WHITE)
 	var texture=ImageTexture.create_from_image(picture)
-	for id in room.Catalog.ITEMS:
+	for id in room.Catalog.SHARED_ITEMS:
 		var piece=Piece.new()
 		piece.item_id=id
 		piece.sprite=Sprite2D.new()

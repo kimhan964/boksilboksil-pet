@@ -1,11 +1,21 @@
 extends Node2D
 var age=0.0
-func _process(delta: float) -> void:
-	if not visible: return
-	age+=delta
+func _ready() -> void:
+	set_process(visible and age<2)
+func restart() -> void:
+	age=0
+	show()
+	set_process(true)
 	queue_redraw()
+func _process(delta: float) -> void:
+	age+=delta
+	if age>=2:
+		hide()
+		set_process(false)
+		return
+	if is_visible_in_tree(): queue_redraw()
 func _draw() -> void:
-	if age>2: return
+	if age>=2: return
 	for i in range(8):
 		var angle=i*TAU/8-.2
 		var distance=20+65*(1-exp(-age*2))

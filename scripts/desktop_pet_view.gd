@@ -128,6 +128,7 @@ func prewarm_current_art() -> void:
 			Metrics.used_rect(cel)
 			Metrics.opaque_area(cel)
 			preload("res://scripts/animation_outline.gd").local_hull(cel)
+	GeneratedArt.sample_jump(motion,stage) # Calibrate before the first visible jump.
 	for kind in EmotionArt.KINDS:
 		var cel=EmotionArt.texture(motion.species,stage,kind)
 		if cel: Metrics.opaque_area(cel)
@@ -202,7 +203,7 @@ func refresh(delta: float=0.0) -> void:
 			next=int(sample.y)
 			blend=sample.z
 		sprite.texture=frames[index]
-		var dimensions=sprite.texture.get_size()*(Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]/sprite.texture.get_height())
+		var dimensions=sprite.texture.get_size()*(Art.visual_height(motion.species)/sprite.texture.get_height())
 		if not animated: dimensions*=Vector2(1+sin(motion.elapsed*TAU/4.8)*.004,1-sin(motion.elapsed*TAU/4.8)*.004)
 		var at=FEET-Vector2(dimensions.x*.5,dimensions.y)
 		if motion.facing<0:
@@ -277,7 +278,7 @@ func show_generated_species() -> void:
 	# During pointer capture, a small rub can precede a lift. Replacing the
 	# calibrated idle cel with a differently framed expression makes the body
 	# change size before pickup. Hearts already provide the petting feedback.
-	if motion.held and not motion.pointer_grab and not motion.carried and motion.joy_left>0:
+	if motion.species!=5 and motion.held and not motion.pointer_grab and not motion.carried and motion.joy_left>0:
 		var happy=EmotionArt.texture(motion.species,generated_sample.stage,"happy")
 		if happy:
 			generated_sample.texture=happy
@@ -308,22 +309,34 @@ func show_generated_species() -> void:
 			generated_sample.frame_mix=0.0
 			generated_sample.dressed=false
 			generated_sample.action="dizzy"
-			generated_sample.anchor=Vector2(128,Metrics.used_rect(dizzy).end.y)
+			generated_sample.anchor=Vector2(128,232) if motion.species==5 else Vector2(128,Metrics.used_rect(dizzy).end.y)
+			generated_sample.index=dizzy_index
+			if motion.species==5:
+				generated_sample.height=197.0
+				generated_sample.fennec_authored=true
 			generated_sample.fixed_cels=true
 	if motion.species==1 and generated_sample.action=="expression":
 		generated_sample.regenerated_expression=true
 		generated_sample.height=float(preload("res://scripts/smooth_species_art.gd").spec(motion).reference_height)
 		generated_sample.anchor=Vector2(128,232)
+	if motion.species==5:
+		# Preserve the fennec-only fallback, but allow its new expression strip.
+		if generated_sample.action not in ["expression","eat","drink","sleep","pet","carry","land","dizzy","look","sniff","wave","stretch","groom","rub","toy","rest","silly","home_use"]: generated_sample=GeneratedArt.sample(motion)
+		elif generated_sample.action=="expression":
+			generated_sample.height=197.0
+			generated_sample.anchor=Vector2(128,232)
+			generated_sample.regenerated_expression=true
+	preload("res://scripts/idle19_art.gd").bind_body(sprite.material,generated_sample)
 	sprite.texture=generated_sample.texture
 	preload("res://scripts/animal_tone.gd").apply(sprite.material,sprite.texture)
 	sprite.rotation=0
-	var factor=Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]/generated_sample.height*motion.growth_scale
+	var factor=Art.visual_height(motion.species)/generated_sample.height*motion.growth_scale
 	var expression=motion.phase=="dizzy" or (motion.phase=="react" and motion.reaction in EmotionArt.KINDS) or (motion.held and not motion.pointer_grab and not motion.carried and motion.joy_left>0)
 	var fixed_cels=generated_sample.get("pilot",false) or generated_sample.get("smooth_walk",false) or generated_sample.get("fixed_cels",false)
 	var pose={"scale":Vector2.ONE,"anchor":generated_sample.get("anchor",Vector2(128,232))} if fixed_cels else Presentation.pose(motion.species,generated_sample,expression)
 	sprite.scale=Vector2(factor*motion.facing,factor)*pose.scale
 	sprite.position=FEET-pose.anchor*sprite.scale
-	if generated_sample.get("pilot",false): sprite.position+=generated_sample.get("root_offset",Vector2.ZERO)*sprite.scale
+	sprite.position+=sample_root_translation(generated_sample,sprite.scale)
 	sprite.material.set_shader_parameter("next_frame",generated_sample.get("next_texture",sprite.texture))
 	sprite.material.set_shader_parameter("frame_mix",float(generated_sample.get("frame_mix",0.0)))
 	sprite.material.set_shader_parameter("fur_match",false)
@@ -370,15 +383,34 @@ func show_generated_species() -> void:
 	CharacterSize.apply(self)
 	if not fixed_cels: apply_weight_motion()
 	apply_generated_action_motion()
+	if motion.species==5 and generated_sample.action=="expression":
+		ground_fennec_expression()
 	if motion.visit_id=="home_sofa" and motion.phase=="relax":
 		var seated=smoothstep(0.0,.5,motion.elapsed)*smoothstep(0.0,.5,motion.action_left)
-		sprite.position.y-=18*seated
+		sprite.position.y-=18*seated*Art.size_ratio(motion.species,motion.growth_scale)
 	if generated_sample.get("home_animation",false):
 		var lift={"home_sofa":18.0,"home_reading_chair":22.0,"home_daybed":26.0,"home_window_seat":18.0}.get(motion.visit_id,0.0)
 		var settled=smoothstep(0.0,.6,motion.elapsed)*smoothstep(0.0,.6,motion.action_left)
-		sprite.position.y-=lift*settled
+		sprite.position.y-=lift*settled*Art.size_ratio(motion.species,motion.growth_scale)
 	sprite.position+=window_subpixel
 	preload("res://scripts/wardrobe_motion_art.gd").apply(self)
+
+func ground_fennec_expression() -> void:
+	# Keep authored eye scale/rotation; align the actual opaque sole after gestures.
+	var texture=sprite.texture
+	if not texture.has_meta("fennec_sole_points"):
+		var image=texture.get_image()
+		var points=PackedVector2Array()
+		for x in range(image.get_width()):
+			for y in range(image.get_height()-1,-1,-1):
+				if image.get_pixel(x,y).a>=.5:
+					points.append(Vector2(x+.5,y+1.0))
+					break
+		texture.set_meta("fennec_sole_points",points)
+	var lowest=-INF
+	for point in texture.get_meta("fennec_sole_points"):
+		lowest=maxf(lowest,(sprite.transform*point).y)
+	if is_finite(lowest):sprite.position.y+=FEET.y-lowest
 
 func apply_generated_action_motion() -> void:
 	if generated_sample.is_empty(): return
@@ -428,11 +460,7 @@ func apply_generated_action_motion() -> void:
 			apply_dizzy_transform(sway*.12*fade,Vector2(sway*6*fade,-absf(sin(age*TAU*2.08))*2*fade),Vector2.ONE)
 		return
 	if generated_sample.action=="jump":
-		var spec=GeneratedArt.data(motion.species).stages[generated_sample.stage].sequences.jump
-		var phase=fposmod(motion.elapsed/maxf(.01,float(spec.duration)),1.0)
-		var arc=pow(maxf(0.0,sin(phase*PI)),1.12)
-		var jump_height=lerpf(18.0,30.0,sqrt(clampf(motion.growth_scale,0.0,1.0)))
-		sprite.position.y-=arc*jump_height
+		sprite.position.y-=preload("res://scripts/jump_gait.gd").lift(motion.elapsed,motion.species,motion.growth_scale)
 
 func apply_dizzy_transform(angle: float,offset: Vector2,stretch: Vector2) -> void:
 	var pivot=Transform2D(angle,stretch,0.0,Vector2.ZERO)
@@ -443,13 +471,13 @@ func apply_dizzy_transform(angle: float,offset: Vector2,stretch: Vector2) -> voi
 func mouth_offset() -> Vector2:
 	if not generated_sample.is_empty():
 		return sprite.transform*generated_sample.mouth-FEET
-	var height=Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]*motion.growth_scale
+	var height=Art.visual_height(motion.species)*motion.growth_scale
 	return Vector2(motion.facing*8,-height*.55)
 
 func show_adult_special(index: int) -> void:
 	var sample=Special.sample(motion)
 	var texture: Texture2D=adult_special[index]
-	var factor=Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]/maxf(1,adult_special_bounds.size.y)
+	var factor=Art.visual_height(motion.species)/maxf(1,adult_special_bounds.size.y)
 	sprite.texture=texture
 	sprite.rotation=0
 	sprite.scale=Vector2(factor*motion.facing,factor)
@@ -474,7 +502,7 @@ func show_prop_interaction(baby: bool) -> bool:
 	var entry=interaction_cache[key]
 	var texture: Texture2D=entry.frames[Interactions.pose(motion)]
 	var used: Rect2i=entry.bounds
-	var factor=minf(Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]*1.35/maxf(1,used.size.y),184.0/maxf(1,used.size.x))
+	var factor=minf(Art.visual_height(motion.species)*1.35/maxf(1,used.size.y),184.0/maxf(1,used.size.x))
 	sprite.texture=texture
 	sprite.rotation=0
 	sprite.scale=Vector2.ONE*factor
@@ -508,7 +536,7 @@ func show_reaction() -> void:
 		blend=0
 	var neutral: Rect2i=Reactions.bounds[motion.species]
 	var texture: Texture2D=reaction_frames[row*8+index]
-	var factor=minf(Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]/maxf(1,neutral.size.y),174.0/maxf(1,neutral.size.x))
+	var factor=minf(Art.visual_height(motion.species)/maxf(1,neutral.size.y),174.0/maxf(1,neutral.size.x))
 	sprite.texture=texture
 	sprite.rotation=0
 	sprite.scale=Vector2(factor*motion.facing,factor)
@@ -529,7 +557,7 @@ func show_sleep_frame() -> void:
 		index=2
 		next=3
 		blend=1-smoothstep(.15,.8,motion.action_left)
-	var factor=minf(Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]*(.65 if motion.species==0 else .85)/maxf(1,sleep_bounds.size.y),170.0/maxf(1,sleep_bounds.size.x))
+	var factor=minf(Art.visual_height(motion.species)*(.65 if motion.species==0 else .85)/maxf(1,sleep_bounds.size.y),170.0/maxf(1,sleep_bounds.size.x))
 	var texture: Texture2D=sleep_frames[index]
 	var anchor=Vector2(texture.get_width()*.5,sleep_bounds.end.y)
 	sprite.texture=texture
@@ -545,7 +573,7 @@ func show_carry_frame() -> void:
 	if motion.carried:
 		index=0 if motion.carry_elapsed<.18 else 1+int((motion.carry_elapsed-.18)/.3)%2
 	var texture: Texture2D=carry_frames[index]
-	var factor=Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]/maxf(1,carry_bounds.size.y)
+	var factor=Art.visual_height(motion.species)/maxf(1,carry_bounds.size.y)
 	var direction=motion.facing
 	# First sheet's alternating pose was drawn facing the other direction.
 	if motion.species<4 and index==2: direction=-direction
@@ -564,7 +592,7 @@ func show_habit_frame() -> void:
 	var next=mini(7,index+1)
 	var texture: Texture2D=habit_frames[index]
 	var neutral: Rect2i=Habits.neutral_bounds[motion.species]
-	var scale_factor=Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]/maxf(1,neutral.size.y)
+	var scale_factor=Art.visual_height(motion.species)/maxf(1,neutral.size.y)
 	var anchor=Vector2(neutral.position.x+neutral.size.x*.5,neutral.end.y)
 	sprite.texture=texture
 	sprite.rotation=0
@@ -663,7 +691,7 @@ func voice_bubble_layout(words: String) -> Dictionary:
 	var center_x=clampf(pet.get_center().x,width*.5+6-position.x,canvas.x-position.x-width*.5-6)
 	var safe_top=4.0-position.y
 	var safe_bottom=maxf(safe_top,canvas.y-position.y-height-12)
-	var area_y=clampf(pet.position.y-height-22,safe_top,safe_bottom)
+	var area_y=clampf(pet.position.y-height-22*Art.size_ratio(motion.species,motion.growth_scale),safe_top,safe_bottom)
 	var area=Rect2(center_x-width*.5,area_y,width,height)
 	var tail_x=clampf(pet.get_center().x,area.position.x+16,area.end.x-16)
 	var tip_y=minf(pet.position.y-3,area.end.y+5)
@@ -730,7 +758,7 @@ func show_baby() -> void:
 			blend=0.0
 	var next_texture: Texture2D=baby_extra[next_extra] if next_extra>=0 else texture
 	var neutral: Rect2i=Metrics.used_rect(baby_extra[5]) if extra>=0 else Baby.bounds[motion.species]
-	var factor=Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]/maxf(1,neutral.size.y)
+	var factor=Art.visual_height(motion.species)/maxf(1,neutral.size.y)
 	var direction=motion.facing
 	# This atlas drew the opposite walking step mirrored for its last four species.
 	if extra<0 and motion.species>=12 and index==2: direction=-direction
@@ -767,7 +795,7 @@ func show_baby_walk() -> void:
 	var index=floori(phase)%8
 	var texture: Texture2D=baby_walk[index]
 	var neutral=Metrics.used_rect(baby_walk[0])
-	var factor=Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]/maxf(1,neutral.size.y)
+	var factor=Art.visual_height(motion.species)/maxf(1,neutral.size.y)
 	sprite.texture=texture
 	sprite.rotation=0
 	sprite.scale=Vector2(factor*motion.facing,factor)
@@ -843,7 +871,7 @@ func stabilize_pet_pose() -> void:
 	# Match visible artwork rather than each sheet's transparent canvas padding.
 	var used=Metrics.used_rect(sprite.texture)
 	if not used.has_area(): return
-	var height=Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]
+	var height=Art.visual_height(motion.species)
 	var factor=height/float(used.size.y)
 	sprite.rotation=0
 	sprite.scale=Vector2(factor*motion.facing,factor)
@@ -856,7 +884,7 @@ func show_crisp_idle() -> void:
 	# The old restaurant walking thumbnail has soft, baked-in raster edges.
 	var texture: Texture2D=reaction_frames[0] if reaction_frames.size()==64 else adult_special[1]
 	var used=Metrics.used_rect(texture)
-	var factor=Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]/maxf(1,used.size.y)
+	var factor=Art.visual_height(motion.species)/maxf(1,used.size.y)
 	var breath=sin(motion.elapsed*TAU/4.8)*.003
 	sprite.texture=texture
 	sprite.rotation=0
@@ -880,7 +908,7 @@ func show_consistent_social_pose() -> void:
 	var frame=int(t*2.2)%plan.size()
 	var texture: Texture2D=reaction_frames[row*8+plan[frame]]
 	var neutral=Metrics.used_rect(reaction_frames[0])
-	var factor=Art.DISPLAY_HEIGHT*Art.HEIGHTS[motion.species]/maxf(1,neutral.size.y)
+	var factor=Art.visual_height(motion.species)/maxf(1,neutral.size.y)
 	sprite.texture=texture
 	sprite.rotation=0
 	sprite.scale=Vector2(factor*motion.facing,factor)
@@ -888,3 +916,9 @@ func show_consistent_social_pose() -> void:
 	sprite.material.set_shader_parameter("has_meal",false)
 	sprite.material.set_shader_parameter("next_frame",texture)
 	sprite.material.set_shader_parameter("frame_mix",0.0)
+
+static func sample_root_translation(sample: Dictionary,scale: Vector2) -> Vector2:
+	# Multiplying by signed sprite scale mirrors the canvas offset with facing.
+	if sample.get("pilot",false) or (sample.get("smooth_walk",false) and sample.get("action","") in ["walk","idle"]):
+		return sample.get("root_offset",Vector2.ZERO)*scale
+	return Vector2.ZERO

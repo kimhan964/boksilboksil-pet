@@ -3,6 +3,8 @@ var socket: PacketPeerUDP
 var helper_pid=-1
 var token=""
 var count=0
+var key_count=0
+var key_delta=0
 var connected=false
 var last_packet=0
 var error=""
@@ -10,6 +12,8 @@ var error=""
 func start() -> void:
 	stop()
 	count=0
+	key_count=0
+	key_delta=0
 	error=""
 	if OS.get_name()!="Windows" or DisplayServer.get_name()=="headless":
 		error="Windows에서 사용할 수 있어요"
@@ -33,18 +37,21 @@ func start() -> void:
 
 func poll() -> int:
 	var before=count
+	var keys_before=key_count
 	if socket:
 		while socket.get_available_packet_count()>0:
 			var packet=socket.get_packet().get_string_from_ascii().split(":")
-			if packet.size()!=2 or packet[0]!=token or not packet[1].is_valid_int(): continue
+			if packet.size() not in [2,3] or packet[0]!=token or not packet[1].is_valid_int(): continue
 			var next=int(packet[1])
 			if next<count: continue
 			count=next
+			if packet.size()==3 and packet[2].is_valid_int(): key_count=maxi(key_count,int(packet[2]))
 			connected=true
 			last_packet=Time.get_ticks_msec()
 	if Time.get_ticks_msec()-last_packet>2500:
 		connected=false
 		if helper_pid>0: error="입력 연결이 끊겼어요 · 메뉴에서 다시 시작"
+	key_delta=key_count-keys_before
 	return count-before
 
 func stop() -> void:

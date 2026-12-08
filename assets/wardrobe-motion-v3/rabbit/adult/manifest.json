@@ -41,8 +41,14 @@
         "file": "vest/struggle.png",
         "count": 60,
         "columns": 8,
-        "sha256": "e9941d1cb0b79f7d63f85f508143a69a71fb179e689cccb40f7b1c1ada90c633",
-        "clipped_frames": 0
+        "cell_size": 256,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "30f6ddede439c66146dcc830e1046c098e87f1075caa675183a90d90ba9f5549",
+        "clipped_frames": 0,
+        "source_key_count": 16
       },
       "idle": {
         "file": "vest/idle.png",
@@ -83,7 +89,12 @@
         "file": "vest/hold-pickup.png",
         "count": 17,
         "columns": 8,
-        "sha256": "8dc50251c7d9eda0d5c9cb2b7d10b739d9b16b9c4ca25ea6ce1f0eeaa557a320",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "4e31dc2c153556082987b6a379f141b9a2a0e0734892c77066d3a292b7c850bf",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -92,7 +103,12 @@
         "file": "vest/hold-idle_entry.png",
         "count": 17,
         "columns": 8,
-        "sha256": "d39713638784ef1f9aa0605c95d03f180621a15682abcd9702c84b0c51c82a9f",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "ed1a982cee7d872392d1ceb68a0e0943d272100ea965d3a24bef6287b1c5d25e",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -101,7 +117,12 @@
         "file": "vest/hold-carry_entry.png",
         "count": 17,
         "columns": 8,
-        "sha256": "42bbda5811b4444b65cd17440151564dbb4049a9be4caed7cc2d0dfdb283d715",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "7f7433486bd6675ac4c61e8e77ba35c084ff5298ec4c721f0fa4f5b9494d94b6",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -110,7 +131,12 @@
         "file": "vest/hold-recover.png",
         "count": 17,
         "columns": 8,
-        "sha256": "9fb08c42d8de2c006b87ea434bfbb0ffa6c098dc303f4585f940c0f45792087b",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "bf39a359e7121f094649247197d6137d83d64878b68e73e48b490b585f55157f",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -119,7 +145,12 @@
         "file": "vest/hold-release0.png",
         "count": 17,
         "columns": 8,
-        "sha256": "eead6487aba51763f7c4573ffb848f5ccf1a7876cf69846de96b17c868f0ce12",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "d488dbb4576315d25ef36a8e7ca1ef8d4aa61318b5c4167c8227ce8edd9bc4fd",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -128,7 +159,12 @@
         "file": "vest/hold-release1.png",
         "count": 17,
         "columns": 8,
-        "sha256": "8edf975e83337226a27489ba78ae3ae045c4667536bab579c57b3eb56bb4c990",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "0f686236ce3b324e4bd9ee1aeb03009eb433109ed5afb1614c37b74168e463b5",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -137,7 +173,12 @@
         "file": "vest/hold-release2.png",
         "count": 17,
         "columns": 8,
-        "sha256": "6cfa7a0b5e1a88dbbf5e06b6f0a4c2ee1cb496c5a51f3f3d3b3bcf3f431e5162",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "b2e412bbee566613bba06845e27df4cc48d73716f506fe64af60f93aa9804f73",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -146,10 +187,230 @@
         "file": "vest/hold-release3.png",
         "count": 17,
         "columns": 8,
-        "sha256": "945a3ccddfd2aa717775c8af2cf79d0f568265278d2a43fab960d174dfbe2aa8",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "8276d7d926f3bfaf9e2d55fb600dc3225e7c6555de344bb95357fd4be36017d1",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
+      },
+      "home-rest": {
+        "file": "vest/home-rest.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "5d6a7c4458fb17baa15f9b513c6247a1f5b54d52e9a52e3dc6fe4664177c2ae2",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          3,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "home-tea": {
+        "file": "vest/home-tea.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "211947598cafe5895d3295738ecfb90bd21f204c6d18682148d6d6833320d7bd",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          4,
+          5,
+          0
+        ]
+      },
+      "home-read": {
+        "file": "vest/home-read.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "2deb0f7c4e20e475ab22985ea254b0b598960ab67e27931e670d82e1629861d6",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          2,
+          3,
+          4,
+          5,
+          0
+        ]
+      },
+      "home-nap": {
+        "file": "vest/home-nap.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "527fbfb834aba7302f61b3af420c4f990d814f29286a1d1047fc66d71ab2e78f",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 16,
+        "key_phases": [
+          0,
+          4,
+          7,
+          8,
+          9,
+          11,
+          15,
+          23,
+          30,
+          37,
+          45,
+          49,
+          50,
+          51,
+          53,
+          59
+        ]
+      },
+      "home-groom": {
+        "file": "vest/home-groom.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "abdbfbeaf1ccfd99817aa4313f48a1662faed6d4d15df91294f58eb39f69a90f",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          1,
+          3,
+          4,
+          3,
+          5,
+          0
+        ]
+      },
+      "home-music": {
+        "file": "vest/home-music.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "a2792d0a7371afa8b5d26fcf5d8d2809b595ef3b8c56df646ef40117f72db094",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          0,
+          3,
+          4,
+          3,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      "home-play": {
+        "file": "vest/home-play.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "0663cf44fbfd38c1ada6b1119e0893635c794d1687394159da552e94d3ed262b",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          4,
+          0
+        ]
       }
     },
     "knit": {
@@ -188,8 +449,14 @@
         "file": "knit/struggle.png",
         "count": 60,
         "columns": 8,
-        "sha256": "29e27a543f29ac875d26974b6046aa4475b3ed57585daed47f1fd45f3e803e72",
-        "clipped_frames": 0
+        "cell_size": 256,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "5f85aa69f893522c8ee3732dbee24af98bc5baab594a3327b24c37e84db98e05",
+        "clipped_frames": 0,
+        "source_key_count": 16
       },
       "idle": {
         "file": "knit/idle.png",
@@ -230,7 +497,12 @@
         "file": "knit/hold-pickup.png",
         "count": 17,
         "columns": 8,
-        "sha256": "e485bf56e159870fb7d0f2bcb2bd026dc792a5f92ffd5fc4244418a8f6566e57",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "59dc01f42b0d2691ed7c37b51da7bf8fff11f81caf4646ac0038cc154c9d8f00",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -239,7 +511,12 @@
         "file": "knit/hold-idle_entry.png",
         "count": 17,
         "columns": 8,
-        "sha256": "daf1e402e0a8357e2e35fc38b05ffa3967e1775275a3fa54c14029dd413e181b",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "bb2f62cd7cbd482c1659494099bedb0ff8f461d4ab69498d2862e90af5ea5563",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -248,7 +525,12 @@
         "file": "knit/hold-carry_entry.png",
         "count": 17,
         "columns": 8,
-        "sha256": "f8ae8ef91878c63224b442879692cda1a073176b00122aed353e779ada9bf888",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "f1f28bf13971c9820e6414845ec6de9d98bf548d3e6756a17073713ef244ed5b",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -257,7 +539,12 @@
         "file": "knit/hold-recover.png",
         "count": 17,
         "columns": 8,
-        "sha256": "3ce0facd8c9867413821ba3bdf0f5dcf42bb6f72088d4480ad8dd2ec332ebdec",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "8055a5a6b8f57dd70323c3b7e8527710ecffe57c0434db2d111c6a91f3f7bdc1",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -266,7 +553,12 @@
         "file": "knit/hold-release0.png",
         "count": 17,
         "columns": 8,
-        "sha256": "589ea62d361a8d7407bc81314b91c164f47681fd7143970d75bba1762cc7ef08",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "2ebe959bde28197f3871ad2f0aec0a8f75d1ed72a10a9595dd6e8871e390f13d",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -275,7 +567,12 @@
         "file": "knit/hold-release1.png",
         "count": 17,
         "columns": 8,
-        "sha256": "bf1119a4b1ec9f3cf4ff5f689ace5598ddb8b0beaec5eb1ad89dd0c93787c8fd",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "3b92b63e6b4fde77d01c85d57f311b96e75c131da8e0d7bed4c26a6ae70a471c",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -284,7 +581,12 @@
         "file": "knit/hold-release2.png",
         "count": 17,
         "columns": 8,
-        "sha256": "ac19f5601686ad46d6bb70e660b5bdf687d1ec262fd91e0839b6d62e9258db17",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "b4b907259fa295efd4db1f4048d6a787090750c3d1313d5ad7a108345579fb2c",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -293,10 +595,230 @@
         "file": "knit/hold-release3.png",
         "count": 17,
         "columns": 8,
-        "sha256": "426966cf859bbda00dda26b9f1f565d0e2e350494c9f7fbb71174b0d9bd7436a",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "2d0fbf2ebf2cec8d288a4dd8c90c83fb0b6488120c61bd96fa7a980c20bf1e41",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
+      },
+      "home-rest": {
+        "file": "knit/home-rest.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "7a277b1f69cd08fa7f948f4ef8db9f8073b3427dab1bee7ce6688000ff10d151",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          3,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "home-tea": {
+        "file": "knit/home-tea.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "49daf756dd11c92092e0aa4272ab8dcf89fe7befdcb0f436157dc3ebdbde0a56",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          4,
+          5,
+          0
+        ]
+      },
+      "home-read": {
+        "file": "knit/home-read.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "70b9dfdc4237fc867b65eafb2fc38b75d7cc83068fb427b0317e5b101ed81491",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          2,
+          3,
+          4,
+          5,
+          0
+        ]
+      },
+      "home-nap": {
+        "file": "knit/home-nap.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "8a8d41b5e35339696c1ddc398510b73a30205d16a675b3c57acc2fb63b1cb2b9",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 16,
+        "key_phases": [
+          0,
+          4,
+          7,
+          8,
+          9,
+          11,
+          15,
+          23,
+          30,
+          37,
+          45,
+          49,
+          50,
+          51,
+          53,
+          59
+        ]
+      },
+      "home-groom": {
+        "file": "knit/home-groom.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "da931b7a9c7d15fd0b1864a54b84640cb200e69943c261ea6483ebcfd74e2a43",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          1,
+          3,
+          4,
+          3,
+          5,
+          0
+        ]
+      },
+      "home-music": {
+        "file": "knit/home-music.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "18399c0407dde2e8b8e2dcd9ab5d1a0fe52551ef2f5c6b7b60af0336647c7b97",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          0,
+          3,
+          4,
+          3,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      "home-play": {
+        "file": "knit/home-play.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "91b109933ef5b07c9b1dc3d5092669937d8d424b2d53ffb0b64721619f506394",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          4,
+          0
+        ]
       }
     },
     "apron": {
@@ -334,8 +856,14 @@
         "file": "apron/struggle.png",
         "count": 60,
         "columns": 8,
-        "sha256": "ae574f8bfdff2404ece5b05af638ff1f8cfe0dfc86742e8bbe7bc53ad2a1c9f8",
-        "clipped_frames": 0
+        "cell_size": 256,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "336a53fe790917c956eebb029bc0ea8494102464c56f391508640ef7a29ac6aa",
+        "clipped_frames": 0,
+        "source_key_count": 16
       },
       "idle": {
         "file": "apron/idle.png",
@@ -376,7 +904,12 @@
         "file": "apron/hold-pickup.png",
         "count": 17,
         "columns": 8,
-        "sha256": "f6b98bb58f86ae048193a3b64c159653a8348d20cc450cadf19662e789406c0b",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "9cca7dd3a105c2af8f8b716eca6b5bca48547d397510a161938505faa889286e",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -385,7 +918,12 @@
         "file": "apron/hold-idle_entry.png",
         "count": 17,
         "columns": 8,
-        "sha256": "291a8929f9c8099db321875d52577893ab663d4229d9b77fd15961c420fe06f7",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "2fb8b6f41b8f9d46df06722cad872915de4460757d829d1b330d9fc1fcfa49ab",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -394,7 +932,12 @@
         "file": "apron/hold-carry_entry.png",
         "count": 17,
         "columns": 8,
-        "sha256": "44bc95722ce4416e77b8ca111e10d3384e02c48ddaf7b108c015abac20f7ad45",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "60365c01636e6c7f1bfbadfb9df311fe357cfa5eb28ac431737e1e0bf44faf4b",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -403,7 +946,12 @@
         "file": "apron/hold-recover.png",
         "count": 17,
         "columns": 8,
-        "sha256": "e70b982882016c71423184403d68cc138723247f40b73170de49c98930825e4e",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "890537aece6d5f33c7aad3625efc35a365e3c97b6ed837158ecc78530c99e3a3",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -412,7 +960,12 @@
         "file": "apron/hold-release0.png",
         "count": 17,
         "columns": 8,
-        "sha256": "676ea87185531f2240f4826d4105df4e42f27de2a65f0db4384dbf0c57b8d5ee",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "63a1fd6f87b8079a83e4411cfc8d92689b40fb8db18cadfaebe5342d0547541f",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -421,7 +974,12 @@
         "file": "apron/hold-release1.png",
         "count": 17,
         "columns": 8,
-        "sha256": "ff875d17b0790181c4e2c568c8f8aaadeae618a017add3b815b1431db321faf5",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "aa26d746ac0747a133e095f87d863ce28219e61b1981cf9618504535b6dc61f4",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -430,7 +988,12 @@
         "file": "apron/hold-release2.png",
         "count": 17,
         "columns": 8,
-        "sha256": "09b13ac5e248c50afa576f94fd306cabc1f356910908073d14bd02fe0f9d7a9c",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "23eba3b5a38e5ae52ccd5f3e05365b7be239cf50bcf8c250437f4274d1d33670",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
@@ -439,10 +1002,230 @@
         "file": "apron/hold-release3.png",
         "count": 17,
         "columns": 8,
-        "sha256": "811c403a074e18fddf974ec2cf9e7ddf0180ee9be01a22e67c7eae127ad9ed1b",
+        "cell_size": 320,
+        "padding": [
+          32,
+          32
+        ],
+        "sha256": "fb4c46a8e000bdfcbb8ecf756a4f9d3c0b07076aadc39108e7e665e57ca56fda",
         "clipped_frames": 0,
         "first_exact": true,
         "last_exact": true
+      },
+      "home-rest": {
+        "file": "apron/home-rest.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "fe5af4909b94c4177b35e430771ee914250d1a3a00c284069f9f5be16dffa38d",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          3,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "home-tea": {
+        "file": "apron/home-tea.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "7ce354d9c68cc8ac7557df5579f96e7a1ec03c91c83201d9509f8ba7070eb147",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          4,
+          5,
+          0
+        ]
+      },
+      "home-read": {
+        "file": "apron/home-read.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "94f466fc5b8384b189bfb6cca67d3cab0c1792fc3b2f4a429e07134b4372ee8e",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          2,
+          3,
+          4,
+          5,
+          0
+        ]
+      },
+      "home-nap": {
+        "file": "apron/home-nap.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "55c86a2c417dc819f19e7d5a04f4fa1961bb5f054a474e232814ecc1b832cd83",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 16,
+        "key_phases": [
+          0,
+          4,
+          7,
+          8,
+          9,
+          11,
+          15,
+          23,
+          30,
+          37,
+          45,
+          49,
+          50,
+          51,
+          53,
+          59
+        ]
+      },
+      "home-groom": {
+        "file": "apron/home-groom.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "d0ef1a709c1afbb0887139eff7913f919d22c2d327622aa628f8752908c84938",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          1,
+          3,
+          4,
+          3,
+          5,
+          0
+        ]
+      },
+      "home-music": {
+        "file": "apron/home-music.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "5aa325b86b31fbf011a6ab8442a9818e32e6729a7f6c1cd9dd726fc70aa87b41",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          0,
+          3,
+          4,
+          3,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      "home-play": {
+        "file": "apron/home-play.png",
+        "count": 60,
+        "columns": 8,
+        "cell_size": 320,
+        "padding": [
+          0,
+          0
+        ],
+        "sha256": "c581fb480e7ca81352519f667388ae2778892b50e3c241aa055c07ab4b6c646c",
+        "clipped_frames": 0,
+        "reference_height": 200,
+        "anchor": [
+          160,
+          276
+        ],
+        "source_key_count": 6,
+        "track": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          4,
+          0
+        ]
       }
     }
   },

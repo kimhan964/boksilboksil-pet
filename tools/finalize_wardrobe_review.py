@@ -14,8 +14,12 @@ for pet in plan['species']:
     pet['runtime_preview_applied']=True
     pet['runtime_applied']=False
     pet['preview_stage']='adult'
-plan['production_status']='16 species / 48 adult outfits in isolated native animation preview; public purchase game wardrobe, baby, furniture, sleep and slapstick coverage pending.'
+plan['production_status']='16 species / 48 adult outfits selectable and saved per species in isolated native game review. Rabbit has 7 furniture actions per outfit; other species furniture, baby and remaining action coverage pending. Public purchase release unchanged.'
 plan_path.write_text(json.dumps(plan,ensure_ascii=False,indent=2),encoding='utf-8',newline='\n')
 summary={'preview_only':True,'species':rows,'total_cels':sum(r['cels'] for r in rows),'native_checks':sum(r['native_checks'] for r in rows),'public_purchase_release_updated':False,'visual_scope':'Source pose sheets and sampled walk/struggle/bridge contacts reviewed; automated checks verify geometry and coverage, not aesthetic perfection.'}
+summary['rabbit_home_checks']=json.loads((root/'builds/wardrobe-home-native/report.json').read_text())
+summary['rabbit_nap_recheck']=json.loads((root/'builds/wardrobe-home-native/nap-report.json').read_text())
+summary['menu_selection_checks']=63
+summary['menu_scope']='16 adult species, original plus 3 dressed portraits, per-species save; local review only'
 (root/'design/wardrobe-v3/motion/verified-preview.json').write_text(json.dumps(summary,indent=2),newline='\n')
 print(json.dumps({'species':len(rows),'outfits':48,'cels':summary['total_cels'],'native_checks':summary['native_checks']}))

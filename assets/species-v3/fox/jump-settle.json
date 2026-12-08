@@ -1,0 +1,32 @@
+{
+  "stages": {
+    "adult": {
+      "variants": [
+        {
+          "signature": "211b092c6ee1d1b8e3865d0f2a41b995",
+          "file": "../../fennec-v1/adult-jump-settle.png",
+          "mode": "hard_cut",
+          "count": 4,
+          "fallback_reason": [
+            "Hop3 exact authored land recovery and idle; no blending"
+          ],
+          "fallback_cel": 14
+        }
+      ]
+    },
+    "baby": {
+      "variants": [
+        {
+          "signature": "211b092c6ee1d1b8e3865d0f2a41b995",
+          "file": "../../fennec-v1/adult-jump-settle.png",
+          "mode": "hard_cut",
+          "count": 4,
+          "fallback_reason": [
+            "Hop3 exact authored land recovery and idle; no blending"
+          ],
+          "fallback_cel": 14
+        }
+      ]
+    }
+  }
+}

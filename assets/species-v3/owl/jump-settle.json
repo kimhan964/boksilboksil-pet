@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "species": "owl",
+  "frozen_cel0": true,
+  "recovery_active_seconds": 0.12,
+  "idle_hold_seconds": 0.12,
+  "stages": {
+    "adult": {
+      "variants": [
+        {
+          "signature": "3042309093255672a3eca4560a679aca",
+          "file": "adult-jump-settle.png",
+          "count": 4,
+          "columns": 4,
+          "mode": "hard_cut",
+          "fallback_cel": 14,
+          "fallback_reason": [
+            "cel0: interior translucency 710",
+            "cel1: interior translucency 1005",
+            "cel2: interior translucency 1145"
+          ],
+          "rife_scores": [
+            {
+              "interior_translucent": 710,
+              "opaque_pixels": 22463,
+              "eye_like_components": 13,
+              "outline_components": 7,
+              "ground": 232,
+              "bbox": [
+                35,
+                37,
+                208,
+                233
+              ]
+            },
+            {
+              "interior_translucent": 1005,
+              "opaque_pixels": 23046,
+              "eye_like_components": 10,
+              "outline_components": 5,
+              "ground": 232,
+              "bbox": [
+                34,
+                36,
+                210,
+                233
+              ]
+            },
+            {
+              "interior_translucent": 1145,
+              "opaque_pixels": 23854,
+              "eye_like_components": 12,
+              "outline_components": 4,
+              "ground": 232,
+              "bbox": [
+                32,
+                35,
+                212,
+                233
+              ]
+            },
+            {
+              "interior_translucent": 0,
+              "opaque_pixels": 26080,
+              "eye_like_components": 13,
+              "outline_components": 4,
+              "ground": 232,
+              "bbox": [
+                30,
+                33,
+                214,
+                233
+              ]
+            }
+          ],
+          "endpoint_scores": [
+            {
+              "interior_translucent": 4,
+              "opaque_pixels": 22392,
+              "eye_like_components": 14,
+              "outline_components": 5,
+              "ground": 232,
+              "bbox": [
+                37,
+                39,
+                206,
+                233
+              ]
+            },
+            {
+              "interior_translucent": 0,
+              "opaque_pixels": 26080,
+              "eye_like_components": 13,
+              "outline_components": 4,
+              "ground": 232,
+              "bbox": [
+                30,
+                33,
+                214,
+                233
+              ]
+            }
+          ],
+          "final_idle_exact": true
+        },
+        {
+          "signature": "8ef2af4a47347c5dc73a5ce4293ab217",
+          "file": "adult-jump-settle-installed.png",
+          "count": 4,
+          "columns": 4,
+          "mode": "hard_cut",
+          "fallback_cel": 14,
+          "fallback_reason": [
+            "cel0: interior translucency 708",
+            "cel1: interior translucency 1000",
+            "cel2: interior translucency 1144"
+          ],
+          "rife_scores": [
+            {
+              "interior_translucent": 708,
+              "opaque_pixels": 22465,
+              "eye_like_components": 13,
+              "outline_components": 7,
+              "ground": 232,
+              "bbox": [
+                35,
+                37,
+                208,
+                233
+              ]
+            },
+            {
+              "interior_translucent": 1000,
+              "opaque_pixels": 23052,
+              "eye_like_components": 10,
+              "outline_components": 5,
+              "ground": 232,
+              "bbox": [
+                34,
+                36,
+                210,
+                233
+              ]
+            },
+            {
+              "interior_translucent": 1144,
+              "opaque_pixels": 23855,
+              "eye_like_components": 12,
+              "outline_components": 4,
+              "ground": 232,
+              "bbox": [
+                32,
+                35,
+                212,
+                233
+              ]
+            },
+            {
+              "interior_translucent": 0,
+              "opaque_pixels": 26080,
+              "eye_like_components": 13,
+              "outline_components": 4,
+              "ground": 232,
+              "bbox": [
+                30,
+                33,
+                214,
+                233
+              ]
+            }
+          ],
+          "endpoint_scores": [
+            {
+              "interior_translucent": 4,
+              "opaque_pixels": 22392,
+              "eye_like_components": 14,
+              "outline_components": 5,
+              "ground": 232,
+              "bbox": [
+                37,
+                39,
+                206,
+                233
+              ]
+            },
+            {
+              "interior_translucent": 0,
+              "opaque_pixels": 26080,
+              "eye_like_components": 13,
+              "outline_components": 4,
+              "ground": 232,
+              "bbox": [
+                30,
+                33,
+                214,
+                233
+              ]
+            }
+          ],
+          "final_idle_exact": true
+        }
+      ]
+    },
+    "baby": {
+      "variants": [
+        {
+          "signature": "689e0f6f5193cef03ccda2aa4ba5660a",
+          "file": "baby-jump-settle.png",
+          "count": 4,
+          "columns": 4,
+          "mode": "hard_cut",
+          "fallback_cel": 14,
+          "fallback_reason": [
+            "cel0: interior translucency 1308",
+            "cel1: interior translucency 1071",
+            "cel2: interior translucency 1021"
+          ],
+          "rife_scores": [
+            {
+              "interior_translucent": 1308,
+              "opaque_pixels": 24495,
+              "eye_like_components": 10,
+              "outline_components": 5,
+              "ground": 233,
+              "bbox": [
+                31,
+                28,
+                217,
+                234
+              ]
+            },
+            {
+              "interior_translucent": 1071,
+              "opaque_pixels": 24939,
+              "eye_like_components": 10,
+              "outline_components": 4,
+              "ground": 233,
+              "bbox": [
+                28,
+                29,
+                213,
+                234
+              ]
+            },
+            {
+              "interior_translucent": 1021,
+              "opaque_pixels": 25298,
+              "eye_like_components": 14,
+              "outline_components": 4,
+              "ground": 233,
+              "bbox": [
+                25,
+                31,
+                208,
+                234
+              ]
+            },
+            {
+              "interior_translucent": 0,
+              "opaque_pixels": 26722,
+              "eye_like_components": 14,
+              "outline_components": 4,
+              "ground": 233,
+              "bbox": [
+                22,
+                33,
+                205,
+                234
+              ]
+            }
+          ],
+          "endpoint_scores": [
+            {
+              "interior_translucent": 8,
+              "opaque_pixels": 25739,
+              "eye_like_components": 13,
+              "outline_components": 5,
+              "ground": 233,
+              "bbox": [
+                34,
+                26,
+                221,
+                234
+              ]
+            },
+            {
+              "interior_translucent": 0,
+              "opaque_pixels": 26722,
+              "eye_like_components": 14,
+              "outline_components": 4,
+              "ground": 233,
+              "bbox": [
+                22,
+                33,
+                205,
+                234
+              ]
+            }
+          ],
+          "final_idle_exact": true
+        },
+        {
+          "signature": "4eec98b7b66814efbcf1b3c3e3a0bf87",
+          "file": "baby-jump-settle-installed.png",
+          "count": 4,
+          "columns": 4,
+          "mode": "hard_cut",
+          "fallback_cel": 14,
+          "fallback_reason": [
+            "cel0: interior translucency 1305",
+            "cel1: interior translucency 1069",
+            "cel2: interior translucency 1020"
+          ],
+          "rife_scores": [
+            {
+              "interior_translucent": 1305,
+              "opaque_pixels": 24501,
+              "eye_like_components": 10,
+              "outline_components": 5,
+              "ground": 233,
+              "bbox": [
+                31,
+                28,
+                217,
+                234
+              ]
+            },
+            {
+              "interior_translucent": 1069,
+              "opaque_pixels": 24940,
+              "eye_like_components": 9,
+              "outline_components": 4,
+              "ground": 233,
+              "bbox": [
+                28,
+                29,
+                213,
+                234
+              ]
+            },
+            {
+              "interior_translucent": 1020,
+              "opaque_pixels": 25301,
+              "eye_like_components": 14,
+              "outline_components": 4,
+              "ground": 233,
+              "bbox": [
+                25,
+                31,
+                208,
+                234
+              ]
+            },
+            {
+              "interior_translucent": 0,
+              "opaque_pixels": 26722,
+              "eye_like_components": 14,
+              "outline_components": 4,
+              "ground": 233,
+              "bbox": [
+                22,
+                33,
+                205,
+                234
+              ]
+            }
+          ],
+          "endpoint_scores": [
+            {
+              "interior_translucent": 8,
+              "opaque_pixels": 25739,
+              "eye_like_components": 13,
+              "outline_components": 5,
+              "ground": 233,
+              "bbox": [
+                34,
+                26,
+                221,
+                234
+              ]
+            },
+            {
+              "interior_translucent": 0,
+              "opaque_pixels": 26722,
+              "eye_like_components": 14,
+              "outline_components": 4,
+              "ground": 233,
+              "bbox": [
+                22,
+                33,
+                205,
+                234
+              ]
+            }
+          ],
+          "final_idle_exact": true
+        }
+      ]
+    }
+  }
+}

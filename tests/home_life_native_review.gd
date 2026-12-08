@@ -17,7 +17,7 @@ func run() -> void:
 	var room=app.furniture_room
 	room.set_process(false)
 	var screen=app.usable_screen()
-	for id in room.Catalog.ITEMS:
+	for id in room.Catalog.SHARED_ITEMS:
 		room.place(id,Vector2(screen.position)+Vector2(screen.size)*.65,false)
 		room.pieces[id].position=Vector2i(Vector2(screen.position)+Vector2(screen.size)*.65)
 		room.pieces[id].hide()

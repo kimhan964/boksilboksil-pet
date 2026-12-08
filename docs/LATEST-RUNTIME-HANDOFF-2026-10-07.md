@@ -1,5 +1,9 @@
 # 최신 실행본 인수인계 · 2026-10-07
 
+> 2026-10-09 추가 수정: [짧은 이동의 자동 넘어짐 누락 수정](STUMBLE-ARRIVAL-FIX-2026-10-09.md). 현재 강아지 자동 플레이에서 31.1초 발동 확인. 로컬 플레이 실행은 같은 검수 런처에 `-- --play`를 추가한다.
+
+> 2026-10-09 로컬 작업: 강아지 short-v2와 의상 팔다리 수정은 `C:/Users/rlagk/Documents/바탕화면 친구`의 최신 소스로 실행한다. [현재 수정·실행 인수인계](PUPPY-SHORT-PAWS-AND-WARDROBE-AUDIT-2026-10-09.md). 아래 소형 배포본은 이번 수정이 들어 있지 않다.
+
 > 최신 업데이트: 0.33.0 소형판. 현재 실행 대상은 `C:/Users/rlagk/Documents/복슬복슬펫/0.33.0-small-preview/DesktopFriends.exe`와 같은 폴더의 PCK·animal-packs다. [소형팩 제작·검수·배포 인수인계](SMALL-PACK-HANDOFF-2026-10-07.md)를 우선한다. 아래 0.30.3 경로 설명은 이전 설치 사고의 기록이다.
 
 ## 이번 문제와 정정
