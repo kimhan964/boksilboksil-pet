@@ -1,0 +1,114 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../walk-v11/tone-baby-master.png",
+  "master_height": 737,
+  "master_ground": 898,
+  "sole_regions": [
+    [
+      270,
+      565
+    ],
+    [
+      565,
+      920
+    ]
+  ],
+  "keys": [
+    {
+      "file": "contact-right-1.png",
+      "ground": 910,
+      "soles": [
+        [
+          375.81720430107526,
+          910
+        ],
+        [
+          749.3101045296168,
+          910
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-support-1.png",
+      "ground": 908,
+      "soles": [
+        [
+          424.90123456790127,
+          867
+        ],
+        [
+          721.5117845117845,
+          908
+        ]
+      ],
+      "root_registration_x": -11.48717617026557
+    },
+    {
+      "file": "pose-06.png",
+      "ground": 923,
+      "soles": [
+        [
+          471.58273381294964,
+          923
+        ],
+        [
+          687.9336492890995,
+          913
+        ]
+      ],
+      "root_registration_x": -17.19453713567856
+    },
+    {
+      "file": "passing-09.png",
+      "ground": 887,
+      "soles": [
+        [
+          425.43150684931504,
+          887
+        ],
+        [
+          702.1352657004832,
+          865
+        ]
+      ],
+      "root_registration_x": -10.328806360141868
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      37.040673421109545,
+      24.31232520486992,
+      46.865722241733124,
+      48.92326388467899
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 95.78898612641211,
+      "far": 61.35299862597947
+    },
+    "contact_travel_ratio": 1.5612763560321075,
+    "passing_clearance_source_px": [
+      41,
+      22
+    ],
+    "ground_to_top_source_px": [
+      748,
+      768,
+      764,
+      775
+    ],
+    "passing_silhouette_rise_source_px": [
+      12.0,
+      19.0
+    ],
+    "warnings": []
+  }
+}

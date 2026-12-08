@@ -1,0 +1,79 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image manual visual review required before --approve; no foot-count claim from numeric metrics.",
+  "master_file": "../baby-master.png",
+  "master_height": 756,
+  "master_ground": 912,
+  "sole_regions": [
+    [
+      250,
+      580
+    ],
+    [
+      625,
+      945
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 912,
+      "soles": [
+        [
+          393.6336206896552,
+          909
+        ],
+        [
+          721.8596112311016,
+          912
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03-palette-nano.png",
+      "ground": 909,
+      "soles": [
+        [
+          568.6,
+          860
+        ],
+        [
+          687.2213114754098,
+          909
+        ]
+      ],
+      "root_registration_x": 7.740702192620574
+    },
+    {
+      "file": "pose-06.png",
+      "ground": 910,
+      "soles": [
+        [
+          465.53061224489795,
+          910
+        ],
+        [
+          686.1662125340599,
+          909
+        ]
+      ],
+      "root_registration_x": -18.101796429100602
+    },
+    {
+      "file": "passing-09-matched-1.png",
+      "ground": 908,
+      "soles": [
+        [
+          443.76243093922653,
+          908
+        ],
+        [
+          732.2868217054264,
+          880
+        ]
+      ],
+      "root_registration_x": -23.23121268650027
+    }
+  ]
+}

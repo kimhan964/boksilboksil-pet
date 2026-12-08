@@ -1,0 +1,21 @@
+{
+  "purpose": "Find the whole-image intermediate stance between two generated cels with identical torso/camera. No anatomical cutouts or manual mesh transforms.",
+  "inputs": [
+    "low-passing-right-adjusted.png",
+    "low-passing-support-fine.png"
+  ],
+  "output": "low-passing-support-between.png",
+  "method": "rife-ncnn-vulkan rife-v4.6",
+  "time_step": 0.33,
+  "options": [
+    "-z"
+  ],
+  "source_support_x": [
+    390.1931216931217,
+    422.8369230769231
+  ],
+  "result_support_x": 400.7796143250689,
+  "builtin_fine_prompt": "Precise tiny edit of this exact whole bear cel: Move ONLY the planted hind paw at BOTTOM LEFT and its short lower leg slightly RIGHT by11pixels on a1024square canvas, about one fifteenth of its paw width. Its bottom sole center should be x401,y928 instead of x390,y928. Preserve its sole height, flat contact, size, angle and toes. Keep the raised BOTTOM RIGHT foot exactly unchanged, and keep every other part exactly unchanged: head, eyes, face, torso, belly, bag, arms, colors, shading, camera and crop. Natural leg attachment, no body stretching. Output the complete intact original cel on cyan background. No text.",
+  "builtin_fine_output": "low-passing-support-fine.png",
+  "review": "Review complete output and final60bank for interpolation distortion before install. Numeric stance balance is not naturalness approval."
+}

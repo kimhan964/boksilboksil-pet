@@ -1,0 +1,67 @@
+{
+  "jobs": [
+    {
+      "name": "pose-06-stride-balanced",
+      "source": "/api/objects/502d25331b07c93870520d36f6cf1ee9.png",
+      "edit": "The screen-RIGHT hind foot is in the backward ground-contact position of a short walk. Move that foot and short ankle 35 pixels LEFT toward the belly center, sole center x670 instead of x705, y898. Keep BOTH paws flat on the ground and a clear small gap between them. Keep the LEFT foot centered x515,y898 unchanged. This is a narrow contact stance, not lifted legs.",
+      "prompt": "Edit this exact whole baby squirrel illustration to correct ONE foot placement for an animation cel. The screen-RIGHT hind foot is in the backward ground-contact position of a short walk. Move that foot and short ankle 35 pixels LEFT toward the belly center, sole center x670 instead of x705, y898. Keep BOTH paws flat on the ground and a clear small gap between them. Keep the LEFT foot centered x515,y898 unchanged. This is a narrow contact stance, not lifted legs. Keep paw sizes and toe details, no third foot, no crossed legs. Preserve the whole round face and huge glossy eyes, broad round tummy, short limbs, arms, huge curled tail and cream stripe. No slimming, stretching, camera change or scale change. Preserve exact tan fur and cream palette, pink cheeks, outline thickness, shading. Same 1024 cyan canvas. Change no other feature. Return one complete intact character image, not cutout parts.",
+      "input": "6166a74e-9397-4b21-a3ca-439d0a382b2e",
+      "text": "ac8d9148-27c3-4804-96c7-837af5157cb1",
+      "node": "304224f5-3960-4e23-b4ff-8fbcf5bdf3dc",
+      "downloads": [
+        {
+          "nodeId": "304224f5-3960-4e23-b4ff-8fbcf5bdf3dc",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/f8dd81514cccf36a7a0ecc8fe7013f94.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "304224f5-3960-4e23-b4ff-8fbcf5bdf3dc",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/f508be1eb8d281f78a28d7506230b8a5.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "passing-09-nano-balanced",
+      "source": "/api/objects/74a32d18760f49a7ce93883aafe5a1f9.png",
+      "edit": "The screen-LEFT hind paw is planted halfway through stance. Move that supporting paw LEFT 42 pixels toward the tail to sole center x472,y865, visibly behind its current x514. Naturally connect its short thick ankle. The OTHER screen-RIGHT paw MUST remain raised, its same compact shape and location x705,y838. Do not extend that raised leg or lower it.",
+      "prompt": "Edit this exact whole baby squirrel illustration to correct ONE foot placement for an animation cel. The screen-LEFT hind paw is planted halfway through stance. Move that supporting paw LEFT 42 pixels toward the tail to sole center x472,y865, visibly behind its current x514. Naturally connect its short thick ankle. The OTHER screen-RIGHT paw MUST remain raised, its same compact shape and location x705,y838. Do not extend that raised leg or lower it. Keep paw sizes and toe details, no third foot, no crossed legs. Preserve the whole round face and huge glossy eyes, broad round tummy, short limbs, arms, huge curled tail and cream stripe. No slimming, stretching, camera change or scale change. Preserve exact tan fur and cream palette, pink cheeks, outline thickness, shading. Same 1024 cyan canvas. Change no other feature. Return one complete intact character image, not cutout parts.",
+      "input": "7efbfb62-11cd-4f60-a6ed-b46953b70110",
+      "text": "823f7dac-638d-43df-9245-02f99711c080",
+      "node": "932560c9-351e-4afa-b123-4763c02afc3e",
+      "downloads": [
+        {
+          "nodeId": "932560c9-351e-4afa-b123-4763c02afc3e",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/cd9f17d9a80cfa895ec1a92ff6e91cc1.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "932560c9-351e-4afa-b123-4763c02afc3e",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/32e6c7c09e5d7389ebc7be7e5aedff11.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "84a43129-c881-4f5b-ab25-5d4285b85f67"
+  },
+  "review": "pose-06-stride-balanced both rejected: changed near foot instead of far foot and worsened contact balance. passing-09-nano-balanced-0 selected; index1 rejected for raised-arm/opposite-foot changes."
+}

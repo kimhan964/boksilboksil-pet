@@ -1,0 +1,53 @@
+{
+  "status": "PREPARED_NOT_INSTALLED",
+  "before_sha256": "44e4e5c26073f2bae6956934ad1086e0342510d86e498f50aeaaf47f1721a73c",
+  "candidate_sha256": "9791821cd072305c2d8df4d260cadb8ebcdd049261a8ae200c7039235a9fc0d0",
+  "changed": [
+    ".godot/imported/adult.png-dc917ba2a0c0db0de2587e18b507d777.ctex",
+    ".godot/imported/baby.png-ceb6bd84ffbcc3f70f938ff35d5b149e.ctex",
+    "assets/emotions-v1/fox/adult.png",
+    "assets/emotions-v1/fox/baby.png",
+    "scripts/desktop_pet_view.gd",
+    "scripts/smooth_species_art.gd"
+  ],
+  "added": [
+    ".godot/imported/adult-idle.png-aab84c3ae6e24a186c1784848592e931.ctex",
+    ".godot/imported/adult.png-328ca2874d0728733e19d305eccab54d.ctex",
+    ".godot/imported/baby-idle.png-3b107be0b0d5211498900c10a95955f5.ctex",
+    ".godot/imported/baby.png-d0c09f1745cb86d5c9d917b7977a6a68.ctex",
+    "design/fennec-v1/walk3/build/adult-idle.png",
+    "design/fennec-v1/walk3/build/adult-idle.png.import",
+    "design/fennec-v1/walk3/build/adult.png",
+    "design/fennec-v1/walk3/build/adult.png.import",
+    "design/fennec-v1/walk3/build/baby-idle.png",
+    "design/fennec-v1/walk3/build/baby-idle.png.import",
+    "design/fennec-v1/walk3/build/baby.png",
+    "design/fennec-v1/walk3/build/baby.png.import",
+    "design/fennec-v1/walk3/build/manifest.json"
+  ],
+  "other_species_resource_changes": 0,
+  "untouched_resources": 686,
+  "resource_sha256": {
+    ".godot/imported/adult-idle.png-aab84c3ae6e24a186c1784848592e931.ctex": "155d73f6439b037ad2cc78c73134f544f13d7b7f80969a224bb705895c4551d4",
+    ".godot/imported/adult.png-328ca2874d0728733e19d305eccab54d.ctex": "6debd45c8fd5e7b6fe12ff51165e743c73595fcae913a65e2d5ee8f8bf5e1019",
+    ".godot/imported/adult.png-dc917ba2a0c0db0de2587e18b507d777.ctex": "52784a3e6d414cdbc917c87a4bc7cff566233aaf78bfdfd108970516f94af536",
+    ".godot/imported/baby-idle.png-3b107be0b0d5211498900c10a95955f5.ctex": "155d73f6439b037ad2cc78c73134f544f13d7b7f80969a224bb705895c4551d4",
+    ".godot/imported/baby.png-ceb6bd84ffbcc3f70f938ff35d5b149e.ctex": "52784a3e6d414cdbc917c87a4bc7cff566233aaf78bfdfd108970516f94af536",
+    ".godot/imported/baby.png-d0c09f1745cb86d5c9d917b7977a6a68.ctex": "6debd45c8fd5e7b6fe12ff51165e743c73595fcae913a65e2d5ee8f8bf5e1019",
+    "assets/emotions-v1/fox/adult.png": "79816fcf43d4a750aa308207f4daf4f0ac62e08a7268e3cf7cd7679c898b98f6",
+    "assets/emotions-v1/fox/adult.png.import": "307500dd2e1b324bf280bbb23701a2ded133593e395765f9ef2f18c8d2e222fb",
+    "assets/emotions-v1/fox/baby.png": "79816fcf43d4a750aa308207f4daf4f0ac62e08a7268e3cf7cd7679c898b98f6",
+    "assets/emotions-v1/fox/baby.png.import": "f93b07318ea4da78539ad8cb6f00e95542952e344cc72aa8425d2fea3ec2222d",
+    "design/fennec-v1/walk3/build/adult-idle.png": "16ee00e5e3b49c8148159a1938069bd751c2f845c5804514c5cafb2f5ce4f219",
+    "design/fennec-v1/walk3/build/adult-idle.png.import": "1e32474b03854d23c978f7781fa1ac4c19652008b91c23d36cbce2d47ad1bba4",
+    "design/fennec-v1/walk3/build/adult.png": "95dc807c126662a6b20ed5a6512e837d55fc12a2208eb3a26654dfdf1420dd64",
+    "design/fennec-v1/walk3/build/adult.png.import": "67c19973bbe5bf0eb7a1e1040810b4887233d80abeb5f8105ff1579f3395bae9",
+    "design/fennec-v1/walk3/build/baby-idle.png": "16ee00e5e3b49c8148159a1938069bd751c2f845c5804514c5cafb2f5ce4f219",
+    "design/fennec-v1/walk3/build/baby-idle.png.import": "277277f87a1eee33a7569546fb99466650149aa2effbe7355cdf9363c3c99ece",
+    "design/fennec-v1/walk3/build/baby.png": "95dc807c126662a6b20ed5a6512e837d55fc12a2208eb3a26654dfdf1420dd64",
+    "design/fennec-v1/walk3/build/baby.png.import": "b553c75aa8e86ac8bdf493b22a768896f813e93388d060db3b4824ffa9120b8d",
+    "design/fennec-v1/walk3/build/manifest.json": "894d5ce72ac1a1c2874b86f37c1e118a14c8034be9685a2cb17b1dd87e4c7cdc",
+    "scripts/desktop_pet_view.gd": "f0fb99b4d55d33410016468a33168892578f553b471dc05475544963d10f2c21",
+    "scripts/smooth_species_art.gd": "87294589a4fe60ae0eea60c2e3d5c43d766d7a7c173e458c2fb8065b0fe77ee5"
+  }
+}

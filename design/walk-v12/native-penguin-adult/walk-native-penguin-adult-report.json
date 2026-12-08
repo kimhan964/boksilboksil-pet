@@ -1,0 +1,7717 @@
+{
+	"renderer": "d3d12",
+	"requested_stride_fraction": 3.0,
+	"results": [
+		{
+			"frames": [
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0104166666666667,
+					"feet": [
+						863.869750976563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0000.png",
+					"index": 0,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.0166666666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.02335125,
+					"feet": [
+						863.7080078125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0001.png",
+					"index": 1,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81544135855909,
+					"stride_active": true,
+					"time": 0.037362,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0337679166666667,
+					"feet": [
+						863.577758789063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0002.png",
+					"index": 2,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.0540286666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0443025,
+					"feet": [
+						863.446044921875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0003.png",
+					"index": 2,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81437332520864,
+					"stride_active": true,
+					"time": 0.070884,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0547191666666667,
+					"feet": [
+						863.315795898438,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0004.png",
+					"index": 3,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.0875506666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0651358333333333,
+					"feet": [
+						863.185546875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0005.png",
+					"index": 3,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.104217333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0755525,
+					"feet": [
+						863.055297851563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0006.png",
+					"index": 4,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.120884,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0859691666666667,
+					"feet": [
+						862.925048828125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0007.png",
+					"index": 5,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.137550666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.096489375,
+					"feet": [
+						862.793518066406,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0008.png",
+					"index": 5,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81417282524209,
+					"stride_active": true,
+					"time": 0.154383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.106906041666667,
+					"feet": [
+						862.663269042969,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0009.png",
+					"index": 6,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.171049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.117322708333333,
+					"feet": [
+						862.533020019531,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0010.png",
+					"index": 7,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.187716333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.127739375,
+					"feet": [
+						862.402770996094,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0011.png",
+					"index": 7,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.204383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.138156041666667,
+					"feet": [
+						862.272521972656,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0012.png",
+					"index": 8,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.221049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.148572708333333,
+					"feet": [
+						862.142272949219,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0013.png",
+					"index": 8,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.237716333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.158989375,
+					"feet": [
+						862.011962890625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0014.png",
+					"index": 9,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.818603515625,
+					"stride_active": true,
+					"time": 0.254383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.169406041666667,
+					"feet": [
+						861.881713867188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0015.png",
+					"index": 10,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.271049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.179822708333333,
+					"feet": [
+						861.75146484375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0016.png",
+					"index": 10,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.287716333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.190239375,
+					"feet": [
+						861.621215820313,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0017.png",
+					"index": 11,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.304383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.200656041666667,
+					"feet": [
+						861.490966796875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0018.png",
+					"index": 12,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.321049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.211072708333333,
+					"feet": [
+						861.360717773438,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0019.png",
+					"index": 12,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.337716333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.221489375,
+					"feet": [
+						861.23046875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0020.png",
+					"index": 13,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.354383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.231906041666667,
+					"feet": [
+						861.100219726563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0021.png",
+					"index": 13,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.371049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.242322708333333,
+					"feet": [
+						860.969970703125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0022.png",
+					"index": 14,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.387716333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.252739375,
+					"feet": [
+						860.839721679688,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0023.png",
+					"index": 15,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.404383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.263156041666667,
+					"feet": [
+						860.70947265625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0024.png",
+					"index": 15,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.421049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.273572708333333,
+					"feet": [
+						860.579223632813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0025.png",
+					"index": 16,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.437716333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.283989375,
+					"feet": [
+						860.448974609375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0026.png",
+					"index": 17,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.454383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.294406041666667,
+					"feet": [
+						860.318725585938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0027.png",
+					"index": 17,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.471049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.304822708333333,
+					"feet": [
+						860.1884765625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0028.png",
+					"index": 18,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.487716333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.315239375,
+					"feet": [
+						860.058227539063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0029.png",
+					"index": 18,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.504383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.325656041666667,
+					"feet": [
+						859.927978515625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0030.png",
+					"index": 19,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.521049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.336072708333333,
+					"feet": [
+						859.797729492188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0031.png",
+					"index": 20,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.537716333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.346489375,
+					"feet": [
+						859.66748046875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0032.png",
+					"index": 20,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.554383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.356906041666667,
+					"feet": [
+						859.537231445313,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0033.png",
+					"index": 21,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.571049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.367322708333333,
+					"feet": [
+						859.406982421875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0034.png",
+					"index": 22,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.587716333333334,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.377739375,
+					"feet": [
+						859.276733398438,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0035.png",
+					"index": 22,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.604383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.388156041666667,
+					"feet": [
+						859.146484375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0036.png",
+					"index": 23,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.621049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.398572708333334,
+					"feet": [
+						859.016235351563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0037.png",
+					"index": 23,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.637716333333334,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.408989375,
+					"feet": [
+						858.885986328125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0038.png",
+					"index": 24,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.654383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.419406041666667,
+					"feet": [
+						858.755737304688,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0039.png",
+					"index": 25,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.671049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.429822708333334,
+					"feet": [
+						858.62548828125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0040.png",
+					"index": 25,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.687716333333334,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.440239375,
+					"feet": [
+						858.495239257813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0041.png",
+					"index": 26,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.704383000000001,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.450656041666667,
+					"feet": [
+						858.364990234375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0042.png",
+					"index": 27,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.721049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.461072708333334,
+					"feet": [
+						858.234741210938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0043.png",
+					"index": 27,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.737716333333334,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.471489375,
+					"feet": [
+						858.1044921875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0044.png",
+					"index": 28,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.754383000000001,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.481906041666667,
+					"feet": [
+						857.974243164063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0045.png",
+					"index": 28,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.771049666666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.492322708333334,
+					"feet": [
+						857.843994140625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0046.png",
+					"index": 29,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.787716333333334,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.502739375000001,
+					"feet": [
+						857.713745117188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0047.png",
+					"index": 30,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.804383000000001,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.513156041666667,
+					"feet": [
+						857.58349609375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0048.png",
+					"index": 30,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.821049666666668,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.523572708333334,
+					"feet": [
+						857.453247070313,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0049.png",
+					"index": 31,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.837716333333334,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.533989375000001,
+					"feet": [
+						857.322998046875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0050.png",
+					"index": 32,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.854383000000001,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.544406041666667,
+					"feet": [
+						857.192749023438,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0051.png",
+					"index": 32,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.871049666666668,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.554822708333334,
+					"feet": [
+						857.0625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0052.png",
+					"index": 33,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.887716333333334,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.565239375000001,
+					"feet": [
+						856.932250976563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0053.png",
+					"index": 33,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.904383000000001,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.575656041666667,
+					"feet": [
+						856.802001953125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0054.png",
+					"index": 34,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.921049666666668,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.586072708333334,
+					"feet": [
+						856.671752929688,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0055.png",
+					"index": 35,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.937716333333335,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.596489375000001,
+					"feet": [
+						856.54150390625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0056.png",
+					"index": 35,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.954383000000001,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.606906041666668,
+					"feet": [
+						856.411254882813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0057.png",
+					"index": 36,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.971049666666668,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.617322708333334,
+					"feet": [
+						856.281005859375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0058.png",
+					"index": 37,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 0.987716333333335,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.627739375000001,
+					"feet": [
+						856.150756835938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0059.png",
+					"index": 37,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.004383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.638156041666667,
+					"feet": [
+						856.0205078125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0060.png",
+					"index": 38,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.02104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.648572708333334,
+					"feet": [
+						855.890258789063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0061.png",
+					"index": 38,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.03771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.658989375000001,
+					"feet": [
+						855.759948730469,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0062.png",
+					"index": 39,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.818603515625,
+					"stride_active": true,
+					"time": 1.054383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.669406041666667,
+					"feet": [
+						855.629699707031,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0063.png",
+					"index": 40,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.07104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.679822708333334,
+					"feet": [
+						855.499450683594,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0064.png",
+					"index": 40,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.08771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.690239375000001,
+					"feet": [
+						855.369201660156,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0065.png",
+					"index": 41,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.104383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.700656041666667,
+					"feet": [
+						855.238952636719,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0066.png",
+					"index": 42,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.12104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.711072708333334,
+					"feet": [
+						855.108703613281,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0067.png",
+					"index": 42,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.13771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.721489375,
+					"feet": [
+						854.978454589844,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0068.png",
+					"index": 43,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.154383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.731906041666667,
+					"feet": [
+						854.848205566406,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0069.png",
+					"index": 43,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.17104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.742322708333334,
+					"feet": [
+						854.717956542969,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0070.png",
+					"index": 44,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.18771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.752739375,
+					"feet": [
+						854.587707519531,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0071.png",
+					"index": 45,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.204383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.763156041666667,
+					"feet": [
+						854.457458496094,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0072.png",
+					"index": 45,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.22104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.773572708333334,
+					"feet": [
+						854.327209472656,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0073.png",
+					"index": 46,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.23771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.783989375,
+					"feet": [
+						854.196960449219,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0074.png",
+					"index": 47,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.254383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.794406041666667,
+					"feet": [
+						854.066711425781,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0075.png",
+					"index": 47,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.27104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.804822708333333,
+					"feet": [
+						853.936462402344,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0076.png",
+					"index": 48,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.28771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.815239375,
+					"feet": [
+						853.806213378906,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0077.png",
+					"index": 48,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.304383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.825656041666667,
+					"feet": [
+						853.675964355469,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0078.png",
+					"index": 49,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.32104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.836072708333333,
+					"feet": [
+						853.545715332031,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0079.png",
+					"index": 50,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.33771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.846489375,
+					"feet": [
+						853.415466308594,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0080.png",
+					"index": 50,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.354383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.856906041666667,
+					"feet": [
+						853.285217285156,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0081.png",
+					"index": 51,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.37104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.867322708333333,
+					"feet": [
+						853.154968261719,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0082.png",
+					"index": 52,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.38771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.877739375,
+					"feet": [
+						853.024719238281,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0083.png",
+					"index": 52,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.404383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.888156041666667,
+					"feet": [
+						852.894470214844,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0084.png",
+					"index": 53,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.42104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.898572708333333,
+					"feet": [
+						852.764221191406,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0085.png",
+					"index": 53,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.43771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.908989375,
+					"feet": [
+						852.633972167969,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0086.png",
+					"index": 54,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.454383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.919406041666666,
+					"feet": [
+						852.503723144531,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0087.png",
+					"index": 55,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.47104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.929822708333333,
+					"feet": [
+						852.373474121094,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0088.png",
+					"index": 55,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.48771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.940239375,
+					"feet": [
+						852.243225097656,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0089.png",
+					"index": 56,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.504383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.950656041666666,
+					"feet": [
+						852.112976074219,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0090.png",
+					"index": 57,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.52104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.961072708333333,
+					"feet": [
+						851.982727050781,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0091.png",
+					"index": 57,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.53771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.971489375,
+					"feet": [
+						851.852478027344,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0092.png",
+					"index": 58,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.554383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.981906041666666,
+					"feet": [
+						851.722229003906,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0093.png",
+					"index": 58,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.57104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.992322708333333,
+					"feet": [
+						851.591979980469,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0094.png",
+					"index": 59,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.58771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0,
+					"feet": [
+						851.495971679688,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0095.png",
+					"index": 0,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 5.760498046875,
+					"stride_active": false,
+					"time": 1.604383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0104166666666667,
+					"feet": [
+						851.36572265625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0096.png",
+					"index": 0,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.62104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0208333333333333,
+					"feet": [
+						851.235473632813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0097.png",
+					"index": 1,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.63771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.03125,
+					"feet": [
+						851.105224609375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0098.png",
+					"index": 1,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.654383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0416666666666667,
+					"feet": [
+						850.974975585938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0099.png",
+					"index": 2,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.67104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0520833333333333,
+					"feet": [
+						850.8447265625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0100.png",
+					"index": 3,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.68771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0625,
+					"feet": [
+						850.714477539063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0101.png",
+					"index": 3,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.704383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0729166666666667,
+					"feet": [
+						850.584228515625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0102.png",
+					"index": 4,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.72104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0833333333333333,
+					"feet": [
+						850.453979492188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0103.png",
+					"index": 5,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.73771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.09375,
+					"feet": [
+						850.32373046875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0104.png",
+					"index": 5,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.754383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.104166666666667,
+					"feet": [
+						850.193481445313,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0105.png",
+					"index": 6,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.77104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.114583333333333,
+					"feet": [
+						850.063232421875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0106.png",
+					"index": 6,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.78771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.125,
+					"feet": [
+						849.932983398438,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0107.png",
+					"index": 7,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.804383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.135416666666667,
+					"feet": [
+						849.802734375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0108.png",
+					"index": 8,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.82104966666667,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.145833333333333,
+					"feet": [
+						849.672485351563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0109.png",
+					"index": 8,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.83771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.15625,
+					"feet": [
+						849.542236328125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0110.png",
+					"index": 9,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.854383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.166666666666667,
+					"feet": [
+						849.411987304688,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0111.png",
+					"index": 10,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.87104966666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.177083333333333,
+					"feet": [
+						849.28173828125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0112.png",
+					"index": 10,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.88771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.1875,
+					"feet": [
+						849.151489257813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0113.png",
+					"index": 11,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.904383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.197916666666667,
+					"feet": [
+						849.021240234375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0114.png",
+					"index": 11,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.92104966666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.208333333333333,
+					"feet": [
+						848.890991210938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0115.png",
+					"index": 12,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.93771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.21875,
+					"feet": [
+						848.7607421875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0116.png",
+					"index": 13,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.954383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.229166666666667,
+					"feet": [
+						848.630493164063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0117.png",
+					"index": 13,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.97104966666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.239583333333333,
+					"feet": [
+						848.500244140625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0118.png",
+					"index": 14,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 1.98771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.25,
+					"feet": [
+						848.369995117188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0119.png",
+					"index": 14,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.004383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.260416666666667,
+					"feet": [
+						848.239685058594,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0120.png",
+					"index": 15,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.818603515625,
+					"stride_active": true,
+					"time": 2.02104966666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.270833333333333,
+					"feet": [
+						848.109436035156,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0121.png",
+					"index": 16,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.03771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.28125,
+					"feet": [
+						847.979187011719,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0122.png",
+					"index": 16,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.054383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.291666666666667,
+					"feet": [
+						847.848937988281,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0123.png",
+					"index": 17,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.07104966666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.302083333333333,
+					"feet": [
+						847.718688964844,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0124.png",
+					"index": 18,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.08771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.3125,
+					"feet": [
+						847.588439941406,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0125.png",
+					"index": 18,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.104383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.322916666666667,
+					"feet": [
+						847.458190917969,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0126.png",
+					"index": 19,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.12104966666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.333333333333333,
+					"feet": [
+						847.327941894531,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0127.png",
+					"index": 20,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.13771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.34375,
+					"feet": [
+						847.197692871094,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0128.png",
+					"index": 20,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.154383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.354166666666667,
+					"feet": [
+						847.067443847656,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0129.png",
+					"index": 21,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.17104966666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.364583333333333,
+					"feet": [
+						846.937194824219,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0130.png",
+					"index": 21,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.18771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.375,
+					"feet": [
+						846.806945800781,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0131.png",
+					"index": 22,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.204383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.385416666666667,
+					"feet": [
+						846.676696777344,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0132.png",
+					"index": 23,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.22104966666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.395833333333333,
+					"feet": [
+						846.546447753906,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0133.png",
+					"index": 23,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.23771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.40625,
+					"feet": [
+						846.416198730469,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0134.png",
+					"index": 24,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.254383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.416666666666667,
+					"feet": [
+						846.285949707031,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0135.png",
+					"index": 25,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.27104966666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.427083333333334,
+					"feet": [
+						846.155700683594,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0136.png",
+					"index": 25,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.28771633333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.4375,
+					"feet": [
+						846.025451660156,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0137.png",
+					"index": 26,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.304383,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.451335625,
+					"feet": [
+						845.852478027344,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0138.png",
+					"index": 27,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81377932025566,
+					"stride_active": true,
+					"time": 2.32652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.461752291666667,
+					"feet": [
+						845.722229003906,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0139.png",
+					"index": 27,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.34318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.472168958333334,
+					"feet": [
+						845.591979980469,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0140.png",
+					"index": 28,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.35985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.482585625,
+					"feet": [
+						845.461730957031,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0141.png",
+					"index": 28,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.37652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.493002291666667,
+					"feet": [
+						845.331481933594,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0142.png",
+					"index": 29,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.39318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.503418958333334,
+					"feet": [
+						845.201232910156,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0143.png",
+					"index": 30,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.40985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.513835625000001,
+					"feet": [
+						845.070983886719,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0144.png",
+					"index": 30,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.42652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.524252291666667,
+					"feet": [
+						844.940734863281,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0145.png",
+					"index": 31,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.44318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.534668958333334,
+					"feet": [
+						844.810485839844,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0146.png",
+					"index": 32,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.45985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.545085625000001,
+					"feet": [
+						844.68017578125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0147.png",
+					"index": 32,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.818603515625,
+					"stride_active": true,
+					"time": 2.47652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.555502291666667,
+					"feet": [
+						844.549926757813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0148.png",
+					"index": 33,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.49318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.565918958333334,
+					"feet": [
+						844.419677734375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0149.png",
+					"index": 33,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.50985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.576335625000001,
+					"feet": [
+						844.289428710938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0150.png",
+					"index": 34,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.52652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.586752291666667,
+					"feet": [
+						844.1591796875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0151.png",
+					"index": 35,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.54318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.597168958333334,
+					"feet": [
+						844.028930664063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0152.png",
+					"index": 35,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.55985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.607585625000001,
+					"feet": [
+						843.898681640625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0153.png",
+					"index": 36,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.57652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.618002291666668,
+					"feet": [
+						843.768432617188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0154.png",
+					"index": 37,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.59318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.628418958333334,
+					"feet": [
+						843.63818359375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0155.png",
+					"index": 37,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.60985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.638835625000001,
+					"feet": [
+						843.507934570313,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0156.png",
+					"index": 38,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.62652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.649252291666667,
+					"feet": [
+						843.377685546875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0157.png",
+					"index": 38,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.64318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.659668958333334,
+					"feet": [
+						843.247436523438,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0158.png",
+					"index": 39,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.65985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.670085625000001,
+					"feet": [
+						843.1171875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0159.png",
+					"index": 40,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.67652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.680502291666667,
+					"feet": [
+						842.986938476563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0160.png",
+					"index": 40,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.69318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.690918958333334,
+					"feet": [
+						842.856689453125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0161.png",
+					"index": 41,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.70985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.701335625000001,
+					"feet": [
+						842.726440429688,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0162.png",
+					"index": 42,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.72652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.711752291666667,
+					"feet": [
+						842.59619140625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0163.png",
+					"index": 42,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.74318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.722168958333334,
+					"feet": [
+						842.465942382813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0164.png",
+					"index": 43,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.75985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.732585625,
+					"feet": [
+						842.335693359375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0165.png",
+					"index": 43,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.77652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.743002291666667,
+					"feet": [
+						842.205444335938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0166.png",
+					"index": 44,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.79318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.753418958333334,
+					"feet": [
+						842.0751953125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0167.png",
+					"index": 45,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.80985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.763835625,
+					"feet": [
+						841.944946289063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0168.png",
+					"index": 45,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.82652,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.774252291666667,
+					"feet": [
+						841.814697265625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0169.png",
+					"index": 46,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.84318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.784668958333334,
+					"feet": [
+						841.684448242188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0170.png",
+					"index": 47,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.85985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.795085625,
+					"feet": [
+						841.55419921875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0171.png",
+					"index": 47,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.87651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.805502291666667,
+					"feet": [
+						841.423950195313,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0172.png",
+					"index": 48,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.89318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.815918958333334,
+					"feet": [
+						841.293701171875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0173.png",
+					"index": 48,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.90985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.826335625,
+					"feet": [
+						841.163452148438,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0174.png",
+					"index": 49,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.92651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.836752291666667,
+					"feet": [
+						841.033203125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0175.png",
+					"index": 50,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.94318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.847168958333333,
+					"feet": [
+						840.902954101563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0176.png",
+					"index": 50,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.95985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.857585625,
+					"feet": [
+						840.772705078125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0177.png",
+					"index": 51,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.97651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.868002291666667,
+					"feet": [
+						840.642456054688,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0178.png",
+					"index": 52,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 2.99318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.878418958333333,
+					"feet": [
+						840.51220703125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0179.png",
+					"index": 52,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.00985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.888835625,
+					"feet": [
+						840.381958007813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0180.png",
+					"index": 53,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.02651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.899252291666667,
+					"feet": [
+						840.251708984375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0181.png",
+					"index": 53,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.04318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.909668958333333,
+					"feet": [
+						840.121459960938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0182.png",
+					"index": 54,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.05985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.920085625,
+					"feet": [
+						839.9912109375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0183.png",
+					"index": 55,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.07651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.930502291666666,
+					"feet": [
+						839.860961914063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0184.png",
+					"index": 55,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.09318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.940918958333333,
+					"feet": [
+						839.730712890625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0185.png",
+					"index": 56,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.10985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.951335625,
+					"feet": [
+						839.600463867188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0186.png",
+					"index": 57,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.12651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.961752291666666,
+					"feet": [
+						839.47021484375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0187.png",
+					"index": 57,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.14318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.972168958333333,
+					"feet": [
+						839.339965820313,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0188.png",
+					"index": 58,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.15985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.982585625,
+					"feet": [
+						839.209716796875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0189.png",
+					"index": 58,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.17651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.993002291666666,
+					"feet": [
+						839.079467773438,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0190.png",
+					"index": 59,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.19318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0,
+					"feet": [
+						838.991943359375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0191.png",
+					"index": 0,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 5.25146484375,
+					"stride_active": false,
+					"time": 3.20985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0104166666666667,
+					"feet": [
+						838.861694335938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0192.png",
+					"index": 0,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.22651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0208333333333333,
+					"feet": [
+						838.7314453125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0193.png",
+					"index": 1,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.24318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.03125,
+					"feet": [
+						838.601196289063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0194.png",
+					"index": 1,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.25985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0416666666666667,
+					"feet": [
+						838.470947265625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0195.png",
+					"index": 2,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.27651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0520833333333333,
+					"feet": [
+						838.340698242188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0196.png",
+					"index": 3,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.29318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0625,
+					"feet": [
+						838.21044921875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0197.png",
+					"index": 3,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.30985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0729166666666667,
+					"feet": [
+						838.080200195313,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0198.png",
+					"index": 4,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.32651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.0833333333333333,
+					"feet": [
+						837.949951171875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0199.png",
+					"index": 5,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.34318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.09375,
+					"feet": [
+						837.819702148438,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0200.png",
+					"index": 5,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.35985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.104166666666667,
+					"feet": [
+						837.689453125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0201.png",
+					"index": 6,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.37651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.114583333333333,
+					"feet": [
+						837.559204101563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0202.png",
+					"index": 6,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.39318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.125,
+					"feet": [
+						837.428955078125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0203.png",
+					"index": 7,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.40985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.135416666666667,
+					"feet": [
+						837.298706054688,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0204.png",
+					"index": 8,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.42651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.145833333333333,
+					"feet": [
+						837.16845703125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0205.png",
+					"index": 8,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.44318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.15625,
+					"feet": [
+						837.038208007813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0206.png",
+					"index": 9,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.45985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.166666666666667,
+					"feet": [
+						836.907958984375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0207.png",
+					"index": 10,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.47651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.177083333333333,
+					"feet": [
+						836.777709960938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0208.png",
+					"index": 10,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.49318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.1875,
+					"feet": [
+						836.6474609375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0209.png",
+					"index": 11,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.50985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.197916666666667,
+					"feet": [
+						836.517211914063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0210.png",
+					"index": 11,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.52651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.208333333333333,
+					"feet": [
+						836.386962890625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0211.png",
+					"index": 12,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.54318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.21875,
+					"feet": [
+						836.256713867188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0212.png",
+					"index": 13,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.55985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.229166666666667,
+					"feet": [
+						836.12646484375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0213.png",
+					"index": 13,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.57651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.239583333333333,
+					"feet": [
+						835.996215820313,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0214.png",
+					"index": 14,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.59318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.25,
+					"feet": [
+						835.865966796875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0215.png",
+					"index": 14,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.60985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.260416666666667,
+					"feet": [
+						835.735656738281,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0216.png",
+					"index": 15,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.818603515625,
+					"stride_active": true,
+					"time": 3.62651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.270833333333333,
+					"feet": [
+						835.605407714844,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0217.png",
+					"index": 16,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.64318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.28125,
+					"feet": [
+						835.475158691406,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0218.png",
+					"index": 16,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.65985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.291666666666667,
+					"feet": [
+						835.344909667969,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0219.png",
+					"index": 17,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.67651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.302083333333333,
+					"feet": [
+						835.214660644531,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0220.png",
+					"index": 18,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.69318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.3125,
+					"feet": [
+						835.084411621094,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0221.png",
+					"index": 18,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.70985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.322916666666667,
+					"feet": [
+						834.954162597656,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0222.png",
+					"index": 19,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.72651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.333333333333333,
+					"feet": [
+						834.823913574219,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0223.png",
+					"index": 20,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.74318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.34375,
+					"feet": [
+						834.693664550781,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0224.png",
+					"index": 20,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.75985333333333,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.354166666666667,
+					"feet": [
+						834.563415527344,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0225.png",
+					"index": 21,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.77651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.364583333333333,
+					"feet": [
+						834.433166503906,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0226.png",
+					"index": 21,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.79318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.375,
+					"feet": [
+						834.302917480469,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0227.png",
+					"index": 22,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.80985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.385416666666667,
+					"feet": [
+						834.172668457031,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0228.png",
+					"index": 23,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.82651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.395833333333333,
+					"feet": [
+						834.042419433594,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0229.png",
+					"index": 23,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.84318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.40625,
+					"feet": [
+						833.912170410156,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0230.png",
+					"index": 24,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.85985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.416666666666667,
+					"feet": [
+						833.781921386719,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0231.png",
+					"index": 25,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.87651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.427083333333334,
+					"feet": [
+						833.651672363281,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0232.png",
+					"index": 25,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.89318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.4375,
+					"feet": [
+						833.521423339844,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0233.png",
+					"index": 26,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.90985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.447916666666667,
+					"feet": [
+						833.391174316406,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0234.png",
+					"index": 26,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.92651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.458333333333334,
+					"feet": [
+						833.260925292969,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0235.png",
+					"index": 27,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.94318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.46875,
+					"feet": [
+						833.130676269531,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0236.png",
+					"index": 28,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.95985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.479166666666667,
+					"feet": [
+						833.000427246094,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0237.png",
+					"index": 28,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.97651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.489583333333334,
+					"feet": [
+						832.870178222656,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0238.png",
+					"index": 29,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 3.99318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.5,
+					"feet": [
+						832.739929199219,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0239.png",
+					"index": 30,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.00985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.510416666666667,
+					"feet": [
+						832.609680175781,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0240.png",
+					"index": 30,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.02651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.520833333333334,
+					"feet": [
+						832.479431152344,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0241.png",
+					"index": 31,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.04318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.531250000000001,
+					"feet": [
+						832.349182128906,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0242.png",
+					"index": 31,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.05985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.541666666666667,
+					"feet": [
+						832.218933105469,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0243.png",
+					"index": 32,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.07651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.552083333333334,
+					"feet": [
+						832.088684082031,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0244.png",
+					"index": 33,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.09318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.562500000000001,
+					"feet": [
+						831.958435058594,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0245.png",
+					"index": 33,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.10985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.572916666666667,
+					"feet": [
+						831.828186035156,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0246.png",
+					"index": 34,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.12651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.583333333333334,
+					"feet": [
+						831.697937011719,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0247.png",
+					"index": 35,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.14318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.593750000000001,
+					"feet": [
+						831.567687988281,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0248.png",
+					"index": 35,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.15985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.604166666666668,
+					"feet": [
+						831.437438964844,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0249.png",
+					"index": 36,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.17651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.614583333333334,
+					"feet": [
+						831.307189941406,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0250.png",
+					"index": 36,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.19318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.625000000000001,
+					"feet": [
+						831.176940917969,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0251.png",
+					"index": 37,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.20985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.635416666666667,
+					"feet": [
+						831.046691894531,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0252.png",
+					"index": 38,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.22651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.645833333333334,
+					"feet": [
+						830.916442871094,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0253.png",
+					"index": 38,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.24318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.656250000000001,
+					"feet": [
+						830.786193847656,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0254.png",
+					"index": 39,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.25985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.666666666666667,
+					"feet": [
+						830.655944824219,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0255.png",
+					"index": 40,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.27651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.677083333333334,
+					"feet": [
+						830.525695800781,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0256.png",
+					"index": 40,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.29318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.687500000000001,
+					"feet": [
+						830.395446777344,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0257.png",
+					"index": 41,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.30985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.697916666666667,
+					"feet": [
+						830.265197753906,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0258.png",
+					"index": 41,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.32651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.708333333333334,
+					"feet": [
+						830.134948730469,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0259.png",
+					"index": 42,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.34318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.71875,
+					"feet": [
+						830.004699707031,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0260.png",
+					"index": 43,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.35985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.729166666666667,
+					"feet": [
+						829.874450683594,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0261.png",
+					"index": 43,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.37651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.739583333333334,
+					"feet": [
+						829.744201660156,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0262.png",
+					"index": 44,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.39318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.75,
+					"feet": [
+						829.613891601563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0263.png",
+					"index": 45,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.818603515625,
+					"stride_active": true,
+					"time": 4.40985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.760416666666667,
+					"feet": [
+						829.483642578125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0264.png",
+					"index": 45,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.42651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.770833333333334,
+					"feet": [
+						829.353393554688,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0265.png",
+					"index": 46,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.44318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.78125,
+					"feet": [
+						829.22314453125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0266.png",
+					"index": 46,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.45985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.791666666666667,
+					"feet": [
+						829.092895507813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0267.png",
+					"index": 47,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.47651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.802083333333333,
+					"feet": [
+						828.962646484375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0268.png",
+					"index": 48,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.49318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.8125,
+					"feet": [
+						828.832397460938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0269.png",
+					"index": 48,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.50985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.822916666666667,
+					"feet": [
+						828.7021484375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0270.png",
+					"index": 49,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.52651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.833333333333333,
+					"feet": [
+						828.571899414063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0271.png",
+					"index": 50,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.54318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.84375,
+					"feet": [
+						828.441650390625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0272.png",
+					"index": 50,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.55985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.854166666666667,
+					"feet": [
+						828.311401367188,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0273.png",
+					"index": 51,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.57651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.864583333333333,
+					"feet": [
+						828.18115234375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0274.png",
+					"index": 51,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.59318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.875,
+					"feet": [
+						828.050903320313,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0275.png",
+					"index": 52,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.60985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.885416666666667,
+					"feet": [
+						827.920654296875,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0276.png",
+					"index": 53,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.62651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.895833333333333,
+					"feet": [
+						827.790405273438,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0277.png",
+					"index": 53,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.64318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.90625,
+					"feet": [
+						827.66015625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0278.png",
+					"index": 54,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.65985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.916666666666666,
+					"feet": [
+						827.529907226563,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0279.png",
+					"index": 54,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.67651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.927083333333333,
+					"feet": [
+						827.399658203125,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0280.png",
+					"index": 55,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.69318666666666,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.9375,
+					"feet": [
+						827.269409179688,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0281.png",
+					"index": 56,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.70985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.947916666666666,
+					"feet": [
+						827.13916015625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0282.png",
+					"index": 56,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.72651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.958333333333333,
+					"feet": [
+						827.008911132813,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0283.png",
+					"index": 57,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.74318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.96875,
+					"feet": [
+						826.878662109375,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0284.png",
+					"index": 58,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.75985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.979166666666666,
+					"feet": [
+						826.748413085938,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0285.png",
+					"index": 58,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.77651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.989583333333333,
+					"feet": [
+						826.6181640625,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0286.png",
+					"index": 59,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.79318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "walk",
+					"bank": "walk",
+					"cycle_phase": 0.999999,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0287.png",
+					"index": 59,
+					"phase": "wander",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 7.81494140625,
+					"stride_active": true,
+					"time": 4.80985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0288.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.82651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0289.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.84318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0290.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.85985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0291.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.87651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0292.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.89318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0293.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.90985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0294.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.92651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0295.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.94318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0296.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.95985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0297.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.97651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0298.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 4.99318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0299.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.00985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0300.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.02651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0301.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.04318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0302.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.05985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0303.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.07651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0304.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.09318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0305.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.10985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0306.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.12651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0307.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.14318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0308.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.15985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0309.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.17651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0310.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.19318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0311.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.20985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0312.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.22651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0313.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.24318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0314.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.25985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0315.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.27651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0316.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.29318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0317.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.30985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0318.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.32651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0319.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.34318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0320.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.35985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0321.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.37651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0322.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.39318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0323.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.40985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0324.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.42651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0325.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.44318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0326.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.45985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0327.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.47651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0328.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.49318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0329.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.50985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0330.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.52651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0331.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.54318666666665,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0332.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.55985333333332,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0333.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.57651999999999,
+					"window": [
+						496,
+						408
+					]
+				},
+				{
+					"action": "idle",
+					"bank": "idle",
+					"cycle_phase": 0,
+					"feet": [
+						826.487915039063,
+						598.559997558594
+					],
+					"file": "walk-native-penguin-adult/penguin-adult-0334.png",
+					"index": 0,
+					"phase": "idle",
+					"scale": [
+						-0.363000005483627,
+						0.363000005483627
+					],
+					"speed": 0.0,
+					"stride_active": false,
+					"time": 5.59318666666665,
+					"window": [
+						496,
+						408
+					]
+				}
+			],
+			"species": "penguin",
+			"stage": "adult"
+		}
+	]
+}

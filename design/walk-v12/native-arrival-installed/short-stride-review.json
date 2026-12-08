@@ -1,0 +1,28 @@
+{
+  "requested_stride_fraction": 0.25,
+  "renderer": "d3d12",
+  "results": [
+    {
+      "species": "owl",
+      "stage": "adult",
+      "native_captures": 143,
+      "observed_walk_cels": 0,
+      "stride_screen_px": 5.641865312616158,
+      "captured_root_displacement_px": 0.0,
+      "planted_sole_drift_px": [
+        null,
+        null
+      ],
+      "same_cels_full_stride_drift_px": [
+        null,
+        null
+      ],
+      "track_source": "design\\walk-v12\\owl\\adult\\owl-adult\\validation.json",
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true
+    }
+  ],
+  "finding": "Nearest-contact arrival review; inspect measured drift and contact sheets. Final target error is intentionally allowed within half a stride (up to one stride at bounds).",
+  "limits": "World drift uses generated sole silhouettes and actual captured root positions; small raster/contact shifts are not anatomical tracking. Captured displacement excludes the first simulation step."
+}

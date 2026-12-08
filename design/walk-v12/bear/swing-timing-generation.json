@@ -1,0 +1,88 @@
+{
+  "jobs": [
+    {
+      "name": "swing-left-timing",
+      "url": "https://3d.varco.ai/api/objects/f44d77ea0d24a10f2e2fe56f972652e2.png",
+      "prompt": "Precise full-image animation correction. Edit the supplied exact chubby adult bear walking cel. The lifted hind paw on IMAGE LEFT currently reaches too far right. Move that lifted paw and its short bent leg 18 pixels LEFT, so its sole center is around x400,y907 on the 1024 canvas. Preserve its compact paw volume and downward-facing toes; keep it raised. The planted IMAGE RIGHT paw stays exactly at x667,y926, same outline and position. Preserve the exact existing small body lean, head, face, huge eyes, broad round tummy, ears, arms, olive satchel and strap, soft tan/cream colors and shading. Do not change the camera, scale, cyan background or any other geometry. One intact full-body cel, no additional or crossed limbs, no floor/shadow/text.",
+      "source": {
+        "kind": "nodeCreated",
+        "nodeId": "8e533767-e2b1-4af3-875d-8065a5c2fd2b"
+      },
+      "text": {
+        "kind": "nodeCreated",
+        "nodeId": "c132fb34-ed82-497d-a004-8c52b3c79094"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "859ab38c-692e-4837-9697-6a2be2281678"
+      },
+      "downloads": {
+        "kind": "outputDownloads",
+        "downloads": [
+          {
+            "nodeId": "859ab38c-692e-4837-9697-6a2be2281678",
+            "outputIndex": 0,
+            "type": "image",
+            "url": "/api/objects/b52d130df845edeff4c0a7d740470a8c.png",
+            "taskId": null,
+            "exportType": null,
+            "error": null
+          },
+          {
+            "nodeId": "859ab38c-692e-4837-9697-6a2be2281678",
+            "outputIndex": 1,
+            "type": "image",
+            "url": "/api/objects/0adae317eac217256dfd89610da937ba.png",
+            "taskId": null,
+            "exportType": null,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "swing-right-rebuilt",
+      "url": "https://3d.varco.ai/api/objects/17e3855f6afa57a2170350defb34defb.png",
+      "prompt": "Create ONE full-body passing pose for a very gentle short walking cycle by editing this exact chubby bear contact cel. Plant the IMAGE LEFT foot flat at sole center x401,y932. Lift the IMAGE RIGHT foot only 23 pixels off the floor, sole center x668,y909, with a short bent knee and toes gently pointing right. That lifted right foot must stay directly below the right side of the belly, not tuck leftward underneath the body. Subtle coherent body weight transfer over the planted left leg; head and broad belly rise only 5 pixels, with at most a tiny 1-degree lean and natural close-to-body arm response. Preserve the large round head, big shiny eyes, smile, soft cheeks, wide plump belly, short thick limbs, ears and complete olive satchel/diagonal strap. The bag follows the chest. Keep exact tan/cream/pink/olive palette and soft shading, no increased orange saturation. No slim or tall body, no high bounce or strongly rotated paw sole. Exactly two feet and two arms, no crossing. Same1024 framing and size, cyan background, no floor/shadow/text. Complete illustrated animal, no separate parts.",
+      "source": {
+        "kind": "nodeCreated",
+        "nodeId": "29ee3ccc-3cb3-4dbd-8012-22727952811f"
+      },
+      "text": {
+        "kind": "nodeCreated",
+        "nodeId": "1db867c5-b96c-44c8-8c87-f0d7473f3c89"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "ca6d8174-4d60-4a47-a714-be6b66421efe"
+      },
+      "downloads": {
+        "kind": "outputDownloads",
+        "downloads": [
+          {
+            "nodeId": "ca6d8174-4d60-4a47-a714-be6b66421efe",
+            "outputIndex": 0,
+            "type": "image",
+            "url": "/api/objects/4f95d560183f69310424bf68d4a9cf4a.png",
+            "taskId": null,
+            "exportType": null,
+            "error": null
+          },
+          {
+            "nodeId": "ca6d8174-4d60-4a47-a714-be6b66421efe",
+            "outputIndex": 1,
+            "type": "image",
+            "url": "/api/objects/d02eec2bb05b7d89f19b6e3a35838222.png",
+            "taskId": null,
+            "exportType": null,
+            "error": null
+          }
+        ]
+      }
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "c61bf5a0-0775-4fe1-9c9a-a1423f3c737b"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/bear/adult.png",
+  "master_height": 817,
+  "master_ground": 931,
+  "sole_regions": [
+    [
+      250,
+      545
+    ],
+    [
+      555,
+      860
+    ]
+  ],
+  "keys": [
+    {
+      "file": "contact-wide-balanced-1.png",
+      "ground": 931,
+      "soles": [
+        [
+          386.76351351351354,
+          930
+        ],
+        [
+          681.4364161849711,
+          931
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03-1.png",
+      "ground": 926,
+      "soles": [
+        [
+          418.094674556213,
+          907
+        ],
+        [
+          666.7206266318537,
+          926
+        ]
+      ],
+      "root_registration_x": 0.8703739548394651
+    },
+    {
+      "file": "contact-narrow-1.png",
+      "ground": 932,
+      "soles": [
+        [
+          415.06590257879657,
+          932
+        ],
+        [
+          654.3571428571429,
+          932
+        ]
+      ],
+      "root_registration_x": -0.6115578687274592
+    },
+    {
+      "file": "passing-09-lift-1.png",
+      "ground": 934,
+      "soles": [
+        [
+          408.4418604651163,
+          934
+        ],
+        [
+          636.6326530612245,
+          899
+        ]
+      ],
+      "root_registration_x": -7.832931353324966
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      14.922881852352816,
+      11.773364457314983,
+      8.226163140197968,
+      20.459252943245474
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 28.685416083443442,
+      "far": 26.6962463096678
+    },
+    "contact_travel_ratio": 1.0745112159478123,
+    "passing_clearance_source_px": [
+      19,
+      35
+    ],
+    "ground_to_top_source_px": [
+      816,
+      823,
+      819,
+      840
+    ],
+    "passing_silhouette_rise_source_px": [
+      5.5,
+      22.5
+    ],
+    "warnings": [
+      "Opposite passing silhouettes rise by different amounts (>10 source pixels). Inspect head/body weight transfer; ear motion also affects this proxy."
+    ]
+  }
+}

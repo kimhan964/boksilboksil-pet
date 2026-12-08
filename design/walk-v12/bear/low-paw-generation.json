@@ -1,0 +1,30 @@
+{
+  "job": {
+    "name": "passing-09-low-paw",
+    "input": {
+      "kind": "nodeCreated",
+      "nodeId": "4cc3b6bb-4e4d-45bd-98e1-9b8f8a3d8dd7"
+    },
+    "txt": {
+      "kind": "nodeCreated",
+      "nodeId": "78ac09e8-0a6e-4e87-bd53-b02dc2789240"
+    },
+    "act": {
+      "kind": "nodeCreated",
+      "nodeId": "aabe57b6-6df8-4566-8e8b-c8d4b8544c55"
+    },
+    "prompt": "Correct just the raised SCREEN-RIGHT paw of this cute bear. It is lifted too high and tilted too much. Make it almost horizontal and lower it closer to the floor, leaving a small visible cyan gap of about HALF the current gap under this right paw. The planted screen-left paw and the entire rest of the illustration MUST remain in the same positions and shapes. No changes to head, body, arms, expression, satchel, colors or frame. The right paw should be a small flat oval-like paw seen from the side, toes pointing gently right, slightly bent short knee, no underside paw pads. Keep its width and short limb length. Exactly two feet: left planted, right barely lifted (20px separation). Keep the original full intact character on cyan.",
+    "downloads": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"aabe57b6-6df8-4566-8e8b-c8d4b8544c55\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/6954194b64c2dc592ff14acf4b5f8b45.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"aabe57b6-6df8-4566-8e8b-c8d4b8544c55\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/5361825a0d5e957fa7dec40a98044d1c.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+        }
+      ]
+    }
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "814116e5-acb2-4582-afa1-6b52dfe4f056"
+  }
+}

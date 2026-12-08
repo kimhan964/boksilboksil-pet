@@ -1,0 +1,38 @@
+{
+  "species": "fox",
+  "stage": "baby",
+  "before": {
+    "root_speed": 5.805947163016753,
+    "head_offset_range_px": 4.75841321778762,
+    "head_100ms_travel_min_px": -0.139449555515057,
+    "head_100ms_travel_max_px": 1.9957328513567063,
+    "reversal_windows_over_quarter_pixel": 0,
+    "slow_window_fraction": 0.3745583038869258,
+    "fast_window_fraction": 0.24381625441696114,
+    "loop_head_jumps_px": [
+      -0.22526902317895292,
+      -0.22743224192493017
+    ],
+    "stop_head_jumps_px": [
+      -0.25917245390519383
+    ]
+  },
+  "after": {
+    "root_speed": 7.878271210029812,
+    "head_offset_range_px": 2.3847510446266824,
+    "head_100ms_travel_min_px": 0.179000661447958,
+    "head_100ms_travel_max_px": 1.355370337128761,
+    "reversal_windows_over_quarter_pixel": 0,
+    "slow_window_fraction": 0.01060070671378092,
+    "fast_window_fraction": 0.0,
+    "loop_head_jumps_px": [
+      0.014504405771504025,
+      0.01923986399071964
+    ],
+    "stop_head_jumps_px": [
+      0.019178139104951697
+    ]
+  },
+  "relative_head_excursion_reduction": 0.49883481415356146,
+  "limits": "Silhouette proxy; support travel increased and cycle duration is unchanged, so root speed increased. Palette variation and final gait polish remain."
+}

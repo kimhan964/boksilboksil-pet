@@ -1,0 +1,9234 @@
+{
+	"emotions": [
+		{
+			"action": "expression",
+			"file": "emotions/adult-surprised.png",
+			"height": 197.0,
+			"kind": "surprised"
+		},
+		{
+			"action": "expression",
+			"file": "emotions/adult-happy.png",
+			"height": 197.0,
+			"kind": "happy"
+		},
+		{
+			"action": "expression",
+			"file": "emotions/adult-angry.png",
+			"height": 197.0,
+			"kind": "angry"
+		},
+		{
+			"action": "expression",
+			"file": "emotions/adult-sleepy.png",
+			"height": 197.0,
+			"kind": "sleepy"
+		}
+	],
+	"emotions_baby": [
+		{
+			"action": "expression",
+			"file": "emotions/baby-surprised.png",
+			"height": 197.0,
+			"kind": "surprised"
+		},
+		{
+			"action": "expression",
+			"file": "emotions/baby-happy.png",
+			"height": 197.0,
+			"kind": "happy"
+		},
+		{
+			"action": "expression",
+			"file": "emotions/baby-angry.png",
+			"height": 197.0,
+			"kind": "angry"
+		},
+		{
+			"action": "expression",
+			"file": "emotions/baby-sleepy.png",
+			"height": 197.0,
+			"kind": "sleepy"
+		}
+	],
+	"fox": {
+		"completed_cycles": 3,
+		"cycle_seconds": 0.527921279631356,
+		"frames": [
+			{
+				"action": "walk",
+				"active": false,
+				"cel": 0,
+				"cycle": 0,
+				"feet_x": 90.0,
+				"feet_y": 190.0,
+				"file": "fox/0000.png",
+				"frame": 0,
+				"left_screen": [
+					85.8456802368164,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.0,
+				"right_screen": [
+					96.0237579345703,
+					189.169128417969
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					85.891845703125,
+					190.415435791016
+				],
+				"support_segment": 0.0,
+				"time": 0.0,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 0,
+				"cycle": 0,
+				"feet_x": 90.0,
+				"feet_y": 190.0,
+				"file": "fox/0001.png",
+				"frame": 1,
+				"left_screen": [
+					85.8456802368164,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.00351900811911551,
+				"right_screen": [
+					96.0237579345703,
+					189.169128417969
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					85.891845703125,
+					190.415435791016
+				],
+				"support_segment": 0.0,
+				"time": 0.0333333333333333,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 1,
+				"cycle": 0,
+				"feet_x": 90.1125030517578,
+				"feet_y": 190.0,
+				"file": "fox/0002.png",
+				"frame": 2,
+				"left_screen": [
+					85.9581832885742,
+					190.410522460938
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.0240831531687538,
+				"right_screen": [
+					96.1362609863281,
+					189.16423034668
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					86.0043487548828,
+					190.410522460938
+				],
+				"support_segment": 0.0,
+				"time": 0.0666666666666667,
+				"travel_speed": 3.37509155273438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 4,
+				"cycle": 0,
+				"feet_x": 90.4499969482422,
+				"feet_y": 190.0,
+				"file": "fox/0003.png",
+				"frame": 3,
+				"left_screen": [
+					86.2956771850586,
+					190.341094970703
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.0675480646729693,
+				"right_screen": [
+					96.6814651489258,
+					188.679382324219
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					86.3418426513672,
+					190.341094970703
+				],
+				"support_segment": 0.0,
+				"time": 0.1,
+				"travel_speed": 10.1248168945313
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 7,
+				"cycle": 0,
+				"feet_x": 90.7874984741211,
+				"feet_y": 190.0,
+				"file": "fox/0004.png",
+				"frame": 4,
+				"left_screen": [
+					86.4254608154297,
+					190.214263916016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.127562907535076,
+				"right_screen": [
+					96.8112487792969,
+					188.552551269531
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					86.593994140625,
+					190.214263916016
+				],
+				"support_segment": 0.0,
+				"time": 0.133333333333333,
+				"travel_speed": 10.1250457763672
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 11,
+				"cycle": 0,
+				"feet_x": 91.2375030517578,
+				"feet_y": 190.0,
+				"file": "fox/0005.png",
+				"frame": 5,
+				"left_screen": [
+					86.6677551269531,
+					190.040496826172
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.190703634418845,
+				"right_screen": [
+					97.4689712524414,
+					187.963333129883
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					86.9228439331055,
+					190.040496826172
+				],
+				"support_segment": 0.0,
+				"time": 0.166666666666667,
+				"travel_speed": 13.5001373291016
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 15,
+				"cycle": 0,
+				"feet_x": 91.6875,
+				"feet_y": 190.0,
+				"file": "fox/0006.png",
+				"frame": 6,
+				"left_screen": [
+					87.1177520751953,
+					189.966156005859
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.253844361302614,
+				"right_screen": [
+					97.5035400390625,
+					187.889007568359
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					87.2968139648438,
+					189.966156005859
+				],
+				"support_segment": 0.0,
+				"time": 0.2,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 19,
+				"cycle": 0,
+				"feet_x": 92.1374969482422,
+				"feet_y": 190.0,
+				"file": "fox/0007.png",
+				"frame": 7,
+				"left_screen": [
+					86.9445953369141,
+					190.040496826172
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.316985088186383,
+				"right_screen": [
+					98.1612548828125,
+					188.378753662109
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					87.0644378662109,
+					190.040496826172
+				],
+				"support_segment": 0.0,
+				"time": 0.233333333333333,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 22,
+				"cycle": 0,
+				"feet_x": 92.4749984741211,
+				"feet_y": 190.0,
+				"file": "fox/0008.png",
+				"frame": 8,
+				"left_screen": [
+					86.0358123779297,
+					189.751892089844
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.380125815070152,
+				"right_screen": [
+					98.9141845703125,
+					188.921020507813
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					85.9552612304688,
+					189.751892089844
+				],
+				"support_segment": 0.0,
+				"time": 0.266666666666667,
+				"travel_speed": 10.1250457763672
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 26,
+				"cycle": 0,
+				"feet_x": 92.9250030517578,
+				"feet_y": 190.0,
+				"file": "fox/0009.png",
+				"frame": 9,
+				"left_screen": [
+					85.0317993164063,
+					189.925674438477
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.443266541953921,
+				"right_screen": [
+					99.5718994140625,
+					189.510238647461
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					97.2870330810547,
+					189.925674438477
+				],
+				"support_segment": 1.0,
+				"time": 0.3,
+				"travel_speed": 13.5001373291016
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 30,
+				"cycle": 0,
+				"feet_x": 93.375,
+				"feet_y": 190.0,
+				"file": "fox/0010.png",
+				"frame": 10,
+				"left_screen": [
+					84.8586502075195,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.50640726883769,
+				"right_screen": [
+					100.021896362305,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					97.7370300292969,
+					190.415435791016
+				],
+				"support_segment": 1.0,
+				"time": 0.333333333333333,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 34,
+				"cycle": 0,
+				"feet_x": 93.8249969482422,
+				"feet_y": 190.0,
+				"file": "fox/0011.png",
+				"frame": 11,
+				"left_screen": [
+					86.1395111083984,
+					189.728912353516
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.569547995721459,
+				"right_screen": [
+					100.264175415039,
+					189.728912353516
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					97.9896926879883,
+					189.728912353516
+				],
+				"support_segment": 1.0,
+				"time": 0.366666666666667,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 37,
+				"cycle": 0,
+				"feet_x": 94.1624984741211,
+				"feet_y": 190.0,
+				"file": "fox/0012.png",
+				"frame": 12,
+				"left_screen": [
+					87.5155944824219,
+					189.266311645508
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.632688722605228,
+				"right_screen": [
+					100.186248779297,
+					188.850875854492
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					97.9258117675781,
+					189.266311645508
+				],
+				"support_segment": 1.0,
+				"time": 0.4,
+				"travel_speed": 10.1250457763672
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 41,
+				"cycle": 0,
+				"feet_x": 94.387825012207,
+				"feet_y": 190.0,
+				"file": "fox/0013.png",
+				"frame": 13,
+				"left_screen": [
+					90.0257873535156,
+					189.0478515625
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.695829449488998,
+				"right_screen": [
+					100.203857421875,
+					187.386138916016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					90.2767791748047,
+					189.0478515625
+				],
+				"support_segment": 2.0,
+				"time": 0.433333333333333,
+				"travel_speed": 6.75979614257813
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 45,
+				"cycle": 0,
+				"feet_x": 94.387825012207,
+				"feet_y": 190.0,
+				"file": "fox/0014.png",
+				"frame": 14,
+				"left_screen": [
+					90.6489410400391,
+					188.776763916016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.758970176372767,
+				"right_screen": [
+					99.9961471557617,
+					186.699615478516
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					90.8151092529297,
+					188.776763916016
+				],
+				"support_segment": 2.0,
+				"time": 0.466666666666667,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 49,
+				"cycle": 0,
+				"feet_x": 94.387825012207,
+				"feet_y": 190.0,
+				"file": "fox/0015.png",
+				"frame": 15,
+				"left_screen": [
+					90.6489410400391,
+					189.0478515625
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.822110903256536,
+				"right_screen": [
+					100.203857421875,
+					186.970703125
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					90.8151092529297,
+					189.0478515625
+				],
+				"support_segment": 2.0,
+				"time": 0.5,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 53,
+				"cycle": 0,
+				"feet_x": 94.5,
+				"feet_y": 190.0,
+				"file": "fox/0016.png",
+				"frame": 16,
+				"left_screen": [
+					90.5533981323242,
+					189.681732177734
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.885251630140305,
+				"right_screen": [
+					100.316040039063,
+					188.02001953125
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					90.721923828125,
+					189.681732177734
+				],
+				"support_segment": 2.0,
+				"time": 0.533333333333333,
+				"travel_speed": 3.36524963378906
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 56,
+				"cycle": 0,
+				"feet_x": 94.5,
+				"feet_y": 190.0,
+				"file": "fox/0017.png",
+				"frame": 17,
+				"left_screen": [
+					90.5533981323242,
+					190.144348144531
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.948392357024074,
+				"right_screen": [
+					100.52375793457,
+					188.898040771484
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					90.4789276123047,
+					190.144348144531
+				],
+				"support_segment": 2.0,
+				"time": 0.566666666666667,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 94.5,
+				"feet_y": 190.0,
+				"file": "fox/0018.png",
+				"frame": 18,
+				"left_screen": [
+					90.3456802368164,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					100.52375793457,
+					189.169128417969
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					90.391845703125,
+					190.415435791016
+				],
+				"support_segment": 0.0,
+				"time": 0.6,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 4,
+				"cycle": 1,
+				"feet_x": 94.9499969482422,
+				"feet_y": 190.0,
+				"file": "fox/0019.png",
+				"frame": 19,
+				"left_screen": [
+					90.7956771850586,
+					190.341094970703
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.0746738107916118,
+				"right_screen": [
+					101.181465148926,
+					188.679382324219
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					90.8418426513672,
+					190.341094970703
+				],
+				"support_segment": 0.0,
+				"time": 0.633333333333333,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 8,
+				"cycle": 1,
+				"feet_x": 95.4000015258789,
+				"feet_y": 190.0,
+				"file": "fox/0020.png",
+				"frame": 20,
+				"left_screen": [
+					91.0379638671875,
+					190.16731262207
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.137814537675381,
+				"right_screen": [
+					101.423751831055,
+					188.505584716797
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					91.2064971923828,
+					190.16731262207
+				],
+				"support_segment": 0.0,
+				"time": 0.666666666666667,
+				"travel_speed": 13.5001373291016
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 12,
+				"cycle": 1,
+				"feet_x": 95.8499984741211,
+				"feet_y": 190.0,
+				"file": "fox/0021.png",
+				"frame": 21,
+				"left_screen": [
+					91.2802429199219,
+					190.009063720703
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.20095526455915,
+				"right_screen": [
+					101.873748779297,
+					187.931915283203
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					91.4508666992188,
+					190.009063720703
+				],
+				"support_segment": 0.0,
+				"time": 0.7,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 15,
+				"cycle": 1,
+				"feet_x": 96.1875,
+				"feet_y": 190.0,
+				"file": "fox/0022.png",
+				"frame": 22,
+				"left_screen": [
+					91.6177520751953,
+					189.966156005859
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.264095991442919,
+				"right_screen": [
+					102.003540039063,
+					187.889007568359
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					91.7968139648438,
+					189.966156005859
+				],
+				"support_segment": 0.0,
+				"time": 0.733333333333333,
+				"travel_speed": 10.1250457763672
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 19,
+				"cycle": 1,
+				"feet_x": 96.6374969482422,
+				"feet_y": 190.0,
+				"file": "fox/0023.png",
+				"frame": 23,
+				"left_screen": [
+					91.4445953369141,
+					190.040496826172
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.327236718326688,
+				"right_screen": [
+					102.661254882813,
+					188.378753662109
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					91.5644378662109,
+					190.040496826172
+				],
+				"support_segment": 0.0,
+				"time": 0.766666666666667,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 23,
+				"cycle": 1,
+				"feet_x": 97.0875015258789,
+				"feet_y": 190.0,
+				"file": "fox/0024.png",
+				"frame": 24,
+				"left_screen": [
+					90.2328796386719,
+					189.798843383789
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.390377445210457,
+				"right_screen": [
+					103.734405517578,
+					188.967987060547
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					90.3412475585938,
+					189.798843383789
+				],
+				"support_segment": 0.0,
+				"time": 0.8,
+				"travel_speed": 13.5001373291016
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 27,
+				"cycle": 1,
+				"feet_x": 97.5374984741211,
+				"feet_y": 190.0,
+				"file": "fox/0025.png",
+				"frame": 25,
+				"left_screen": [
+					89.4365844726563,
+					189.957092285156
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.453518172094226,
+				"right_screen": [
+					104.18440246582,
+					189.957092285156
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					102.018218994141,
+					189.957092285156
+				],
+				"support_segment": 1.0,
+				"time": 0.833333333333333,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 30,
+				"cycle": 1,
+				"feet_x": 97.875,
+				"feet_y": 190.0,
+				"file": "fox/0026.png",
+				"frame": 26,
+				"left_screen": [
+					89.3586502075195,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.516658898977995,
+				"right_screen": [
+					104.521896362305,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					102.237030029297,
+					190.415435791016
+				],
+				"support_segment": 1.0,
+				"time": 0.866666666666667,
+				"travel_speed": 10.1250457763672
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 34,
+				"cycle": 1,
+				"feet_x": 98.3249969482422,
+				"feet_y": 190.0,
+				"file": "fox/0027.png",
+				"frame": 27,
+				"left_screen": [
+					90.6395111083984,
+					189.728912353516
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.579799625861764,
+				"right_screen": [
+					104.764175415039,
+					189.728912353516
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					102.489692687988,
+					189.728912353516
+				],
+				"support_segment": 1.0,
+				"time": 0.9,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 38,
+				"cycle": 1,
+				"feet_x": 98.7750015258789,
+				"feet_y": 190.0,
+				"file": "fox/0028.png",
+				"frame": 28,
+				"left_screen": [
+					92.5435256958008,
+					189.095031738281
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.642940352745533,
+				"right_screen": [
+					105.006469726563,
+					188.26416015625
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					102.513885498047,
+					189.095031738281
+				],
+				"support_segment": 1.0,
+				"time": 0.933333333333333,
+				"travel_speed": 13.5001373291016
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 42,
+				"cycle": 1,
+				"feet_x": 98.887825012207,
+				"feet_y": 190.0,
+				"file": "fox/0029.png",
+				"frame": 29,
+				"left_screen": [
+					94.9412231445313,
+					188.933242797852
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.706081079629302,
+				"right_screen": [
+					104.703857421875,
+					187.271514892578
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					94.9860229492188,
+					188.933242797852
+				],
+				"support_segment": 2.0,
+				"time": 0.966666666666667,
+				"travel_speed": 3.38470458984375
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 46,
+				"cycle": 1,
+				"feet_x": 98.887825012207,
+				"feet_y": 190.0,
+				"file": "fox/0030.png",
+				"frame": 30,
+				"left_screen": [
+					95.1489410400391,
+					188.794677734375
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.769221806513071,
+				"right_screen": [
+					104.496147155762,
+					186.717514038086
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					95.3151092529297,
+					188.794677734375
+				],
+				"support_segment": 2.0,
+				"time": 1.0,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 49,
+				"cycle": 1,
+				"feet_x": 98.887825012207,
+				"feet_y": 190.0,
+				"file": "fox/0031.png",
+				"frame": 31,
+				"left_screen": [
+					95.1489410400391,
+					189.0478515625
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.83236253339684,
+				"right_screen": [
+					104.703857421875,
+					186.970703125
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					95.3151092529297,
+					189.0478515625
+				],
+				"support_segment": 2.0,
+				"time": 1.03333333333333,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 53,
+				"cycle": 1,
+				"feet_x": 99.0,
+				"feet_y": 190.0,
+				"file": "fox/0032.png",
+				"frame": 32,
+				"left_screen": [
+					95.0533981323242,
+					189.681732177734
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.895503260280609,
+				"right_screen": [
+					104.816040039063,
+					188.02001953125
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					95.221923828125,
+					189.681732177734
+				],
+				"support_segment": 2.0,
+				"time": 1.06666666666667,
+				"travel_speed": 3.36524963378906
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 57,
+				"cycle": 1,
+				"feet_x": 99.0,
+				"feet_y": 190.0,
+				"file": "fox/0033.png",
+				"frame": 33,
+				"left_screen": [
+					95.0533981323242,
+					190.258941650391
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.958643987164378,
+				"right_screen": [
+					105.02375793457,
+					189.012664794922
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					94.9789276123047,
+					190.258941650391
+				],
+				"support_segment": 2.0,
+				"time": 1.1,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": false,
+				"cel": 0,
+				"cycle": 2,
+				"feet_x": 99.0,
+				"feet_y": 190.0,
+				"file": "fox/0034.png",
+				"frame": 34,
+				"left_screen": [
+					94.8456802368164,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					105.02375793457,
+					189.169128417969
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					94.891845703125,
+					190.415435791016
+				],
+				"support_segment": 0.0,
+				"time": 1.13333333333333,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 5,
+				"cycle": 2,
+				"feet_x": 99.5625,
+				"feet_y": 190.0,
+				"file": "fox/0035.png",
+				"frame": 35,
+				"left_screen": [
+					95.2004699707031,
+					190.303100585938
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.0849254409319166,
+				"right_screen": [
+					105.58625793457,
+					188.641387939453
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					95.454345703125,
+					190.303100585938
+				],
+				"support_segment": 0.0,
+				"time": 1.16666666666667,
+				"travel_speed": 16.875
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 8,
+				"cycle": 2,
+				"feet_x": 99.9000015258789,
+				"feet_y": 190.0,
+				"file": "fox/0036.png",
+				"frame": 36,
+				"left_screen": [
+					95.5379638671875,
+					190.16731262207
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.148066167815686,
+				"right_screen": [
+					105.923751831055,
+					188.505584716797
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					95.7064971923828,
+					190.16731262207
+				],
+				"support_segment": 0.0,
+				"time": 1.2,
+				"travel_speed": 10.1250457763672
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 12,
+				"cycle": 2,
+				"feet_x": 100.349998474121,
+				"feet_y": 190.0,
+				"file": "fox/0037.png",
+				"frame": 37,
+				"left_screen": [
+					95.7802429199219,
+					190.009063720703
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.211206894699455,
+				"right_screen": [
+					106.373748779297,
+					187.931915283203
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					95.9508666992188,
+					190.009063720703
+				],
+				"support_segment": 0.0,
+				"time": 1.23333333333333,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 16,
+				"cycle": 2,
+				"feet_x": 100.800003051758,
+				"feet_y": 190.0,
+				"file": "fox/0038.png",
+				"frame": 38,
+				"left_screen": [
+					96.2302551269531,
+					189.971069335938
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.274347621583224,
+				"right_screen": [
+					106.823760986328,
+					187.893920898438
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					96.40087890625,
+					189.971069335938
+				],
+				"support_segment": 0.0,
+				"time": 1.26666666666667,
+				"travel_speed": 13.5001373291016
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 20,
+				"cycle": 2,
+				"feet_x": 101.25,
+				"feet_y": 190.0,
+				"file": "fox/0039.png",
+				"frame": 39,
+				"left_screen": [
+					95.8493881225586,
+					190.078475952148
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.337488348466993,
+				"right_screen": [
+					107.481468200684,
+					188.416748046875
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					95.7847595214844,
+					190.078475952148
+				],
+				"support_segment": 0.0,
+				"time": 1.3,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 24,
+				"cycle": 2,
+				"feet_x": 101.699996948242,
+				"feet_y": 190.0,
+				"file": "fox/0040.png",
+				"frame": 40,
+				"left_screen": [
+					94.4299468994141,
+					189.844787597656
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.400629075350762,
+				"right_screen": [
+					108.346893310547,
+					189.429351806641
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					105.923553466797,
+					189.844787597656
+				],
+				"support_segment": 1.0,
+				"time": 1.33333333333333,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 27,
+				"cycle": 2,
+				"feet_x": 102.037498474121,
+				"feet_y": 190.0,
+				"file": "fox/0041.png",
+				"frame": 41,
+				"left_screen": [
+					93.9365844726563,
+					189.957092285156
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.463769802234531,
+				"right_screen": [
+					108.68440246582,
+					189.957092285156
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					106.518218994141,
+					189.957092285156
+				],
+				"support_segment": 1.0,
+				"time": 1.36666666666667,
+				"travel_speed": 10.1250457763672
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 31,
+				"cycle": 2,
+				"feet_x": 102.487503051758,
+				"feet_y": 190.0,
+				"file": "fox/0042.png",
+				"frame": 42,
+				"left_screen": [
+					93.9711532592773,
+					189.982086181641
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.5269105291183,
+				"right_screen": [
+					109.134399414063,
+					190.397521972656
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					106.936988830566,
+					190.397521972656
+				],
+				"support_segment": 1.0,
+				"time": 1.4,
+				"travel_speed": 13.5001373291016
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 35,
+				"cycle": 2,
+				"feet_x": 102.9375,
+				"feet_y": 190.0,
+				"file": "fox/0043.png",
+				"frame": 43,
+				"left_screen": [
+					95.4597320556641,
+					189.59033203125
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.590051256002069,
+				"right_screen": [
+					109.376678466797,
+					189.174896240234
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					107.091812133789,
+					189.59033203125
+				],
+				"support_segment": 1.0,
+				"time": 1.43333333333333,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 39,
+				"cycle": 2,
+				"feet_x": 103.387496948242,
+				"feet_y": 190.0,
+				"file": "fox/0044.png",
+				"frame": 44,
+				"left_screen": [
+					98.1945953369141,
+					189.342910766602
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.653191982885838,
+				"right_screen": [
+					109.411254882813,
+					188.096618652344
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					98.1886672973633,
+					189.342910766602
+				],
+				"support_segment": 2.0,
+				"time": 1.46666666666667,
+				"travel_speed": 13.4999084472656
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 42,
+				"cycle": 2,
+				"feet_x": 103.387825012207,
+				"feet_y": 190.0,
+				"file": "fox/0045.png",
+				"frame": 45,
+				"left_screen": [
+					99.4412231445313,
+					188.933242797852
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.716332709769607,
+				"right_screen": [
+					109.203857421875,
+					187.271514892578
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					99.4860229492188,
+					188.933242797852
+				],
+				"support_segment": 2.0,
+				"time": 1.5,
+				"travel_speed": 0.0098419189453125
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 46,
+				"cycle": 2,
+				"feet_x": 103.387825012207,
+				"feet_y": 190.0,
+				"file": "fox/0046.png",
+				"frame": 46,
+				"left_screen": [
+					99.6489410400391,
+					188.794677734375
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.779473436653376,
+				"right_screen": [
+					108.996147155762,
+					186.717514038086
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					99.8151092529297,
+					188.794677734375
+				],
+				"support_segment": 2.0,
+				"time": 1.53333333333333,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 50,
+				"cycle": 2,
+				"feet_x": 103.387825012207,
+				"feet_y": 190.0,
+				"file": "fox/0047.png",
+				"frame": 47,
+				"left_screen": [
+					99.6489410400391,
+					189.186431884766
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.842614163537145,
+				"right_screen": [
+					108.996147155762,
+					187.524703979492
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					99.8151092529297,
+					189.186431884766
+				],
+				"support_segment": 2.0,
+				"time": 1.56666666666667,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 54,
+				"cycle": 2,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0048.png",
+				"frame": 48,
+				"left_screen": [
+					99.5533981323242,
+					189.849273681641
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.905318080709391,
+				"right_screen": [
+					109.52375793457,
+					188.187561035156
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					99.5533981323242,
+					189.849273681641
+				],
+				"support_segment": 2.0,
+				"time": 1.6,
+				"travel_speed": 3.36524963378906
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 57,
+				"cycle": 2,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0049.png",
+				"frame": 49,
+				"left_screen": [
+					99.5533981323242,
+					190.258941650391
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.958137813507788,
+				"right_screen": [
+					109.52375793457,
+					189.012664794922
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					99.4789276123047,
+					190.258941650391
+				],
+				"support_segment": 2.0,
+				"time": 1.63333333333333,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 59,
+				"cycle": 2,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0050.png",
+				"frame": 50,
+				"left_screen": [
+					99.3456802368164,
+					190.397521972656
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.989535397177814,
+				"right_screen": [
+					109.52375793457,
+					189.151229858398
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					99.391845703125,
+					190.397521972656
+				],
+				"support_segment": 2.0,
+				"time": 1.66666666666667,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 59,
+				"cycle": 2,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0051.png",
+				"frame": 51,
+				"left_screen": [
+					99.3456802368164,
+					190.397521972656
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.99960091784824,
+				"right_screen": [
+					109.52375793457,
+					189.151229858398
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					99.391845703125,
+					190.397521972656
+				],
+				"support_segment": 2.0,
+				"time": 1.7,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0052.png",
+				"frame": 52,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.73333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0053.png",
+				"frame": 53,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.76666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0054.png",
+				"frame": 54,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.8,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0055.png",
+				"frame": 55,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.83333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0056.png",
+				"frame": 56,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.86666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0057.png",
+				"frame": 57,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.9,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0058.png",
+				"frame": 58,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.93333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0059.png",
+				"frame": 59,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.96666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0060.png",
+				"frame": 60,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.0,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0061.png",
+				"frame": 61,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.03333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0062.png",
+				"frame": 62,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.06666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0063.png",
+				"frame": 63,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.1,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0064.png",
+				"frame": 64,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.13333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0065.png",
+				"frame": 65,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.16666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 103.5,
+				"feet_y": 190.0,
+				"file": "fox/0066.png",
+				"frame": 66,
+				"left_screen": [
+					95.6067962646484,
+					190.415435791016
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					110.977767944336,
+					190.415435791016
+				],
+				"sprite_scale": [
+					0.415431469678879,
+					0.415431469678879
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.2,
+				"travel_speed": 0
+			}
+		],
+		"species": 5,
+		"stop_frame": 52,
+		"stride_screen": 4.5
+	},
+	"fox_baby": {
+		"completed_cycles": 3,
+		"cycle_seconds": 0.527921279631356,
+		"frames": [
+			{
+				"action": "walk",
+				"active": false,
+				"cel": 0,
+				"cycle": 0,
+				"feet_x": 90.0,
+				"feet_y": 190.0,
+				"file": "fox_baby/0000.png",
+				"frame": 0,
+				"left_screen": [
+					87.299690246582,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.0,
+				"right_screen": [
+					93.9154357910156,
+					189.459945678711
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					87.3296966552734,
+					190.270034790039
+				],
+				"support_segment": 0.0,
+				"time": 0.0,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 0,
+				"cycle": 0,
+				"feet_x": 90.0,
+				"feet_y": 190.0,
+				"file": "fox_baby/0001.png",
+				"frame": 1,
+				"left_screen": [
+					87.299690246582,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.00351900811911551,
+				"right_screen": [
+					93.9154357910156,
+					189.459945678711
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					87.3296966552734,
+					190.270034790039
+				],
+				"support_segment": 0.0,
+				"time": 0.0333333333333333,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 1,
+				"cycle": 0,
+				"feet_x": 90.073127746582,
+				"feet_y": 190.0,
+				"file": "fox_baby/0002.png",
+				"frame": 2,
+				"left_screen": [
+					87.3728179931641,
+					190.266845703125
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.0240831531687538,
+				"right_screen": [
+					93.9885711669922,
+					189.456756591797
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					87.4028244018555,
+					190.266845703125
+				],
+				"support_segment": 0.0,
+				"time": 0.0666666666666667,
+				"travel_speed": 2.19383239746094
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 4,
+				"cycle": 0,
+				"feet_x": 90.2925033569336,
+				"feet_y": 190.0,
+				"file": "fox_baby/0003.png",
+				"frame": 3,
+				"left_screen": [
+					87.5921936035156,
+					190.221725463867
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.0675480646729693,
+				"right_screen": [
+					94.3429565429688,
+					189.1416015625
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					87.622200012207,
+					190.221725463867
+				],
+				"support_segment": 0.0,
+				"time": 0.1,
+				"travel_speed": 6.58126831054688
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 7,
+				"cycle": 0,
+				"feet_x": 90.5118789672852,
+				"feet_y": 190.0,
+				"file": "fox_baby/0004.png",
+				"frame": 4,
+				"left_screen": [
+					87.6765594482422,
+					190.139282226563
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.127562907535076,
+				"right_screen": [
+					94.4273223876953,
+					189.059158325195
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					87.7860946655273,
+					190.139282226563
+				],
+				"support_segment": 0.0,
+				"time": 0.133333333333333,
+				"travel_speed": 6.58126831054688
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 11,
+				"cycle": 0,
+				"feet_x": 90.8043746948242,
+				"feet_y": 190.0,
+				"file": "fox_baby/0005.png",
+				"frame": 5,
+				"left_screen": [
+					87.8340377807617,
+					190.026321411133
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.190703634418845,
+				"right_screen": [
+					94.8548278808594,
+					188.676177978516
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					87.9998474121094,
+					190.026321411133
+				],
+				"support_segment": 0.0,
+				"time": 0.166666666666667,
+				"travel_speed": 8.77487182617188
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 15,
+				"cycle": 0,
+				"feet_x": 91.0968780517578,
+				"feet_y": 190.0,
+				"file": "fox_baby/0006.png",
+				"frame": 6,
+				"left_screen": [
+					88.1265411376953,
+					189.978012084961
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.253844361302614,
+				"right_screen": [
+					94.8773040771484,
+					188.627868652344
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					88.2429351806641,
+					189.978012084961
+				],
+				"support_segment": 0.0,
+				"time": 0.2,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 19,
+				"cycle": 0,
+				"feet_x": 91.3893737792969,
+				"feet_y": 190.0,
+				"file": "fox_baby/0007.png",
+				"frame": 7,
+				"left_screen": [
+					88.0139923095703,
+					190.026321411133
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.316985088186383,
+				"right_screen": [
+					95.3048095703125,
+					188.946197509766
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					88.0918807983398,
+					190.026321411133
+				],
+				"support_segment": 0.0,
+				"time": 0.233333333333333,
+				"travel_speed": 8.77487182617188
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 22,
+				"cycle": 0,
+				"feet_x": 91.6087493896484,
+				"feet_y": 190.0,
+				"file": "fox_baby/0008.png",
+				"frame": 8,
+				"left_screen": [
+					87.4232711791992,
+					189.838729858398
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.380125815070152,
+				"right_screen": [
+					95.7942199707031,
+					189.29866027832
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					87.3709182739258,
+					189.838729858398
+				],
+				"support_segment": 0.0,
+				"time": 0.266666666666667,
+				"travel_speed": 6.58126831054688
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 26,
+				"cycle": 0,
+				"feet_x": 91.901252746582,
+				"feet_y": 190.0,
+				"file": "fox_baby/0009.png",
+				"frame": 9,
+				"left_screen": [
+					86.7706680297852,
+					189.951690673828
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.443266541953921,
+				"right_screen": [
+					96.2217407226563,
+					189.681671142578
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					94.736572265625,
+					189.951690673828
+				],
+				"support_segment": 1.0,
+				"time": 0.3,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 30,
+				"cycle": 0,
+				"feet_x": 92.1937561035156,
+				"feet_y": 190.0,
+				"file": "fox_baby/0010.png",
+				"frame": 10,
+				"left_screen": [
+					86.6581268310547,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.50640726883769,
+				"right_screen": [
+					96.5142364501953,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					95.0290679931641,
+					190.270034790039
+				],
+				"support_segment": 1.0,
+				"time": 0.333333333333333,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 34,
+				"cycle": 0,
+				"feet_x": 92.4862518310547,
+				"feet_y": 190.0,
+				"file": "fox_baby/0011.png",
+				"frame": 11,
+				"left_screen": [
+					87.4906845092773,
+					189.823791503906
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.569547995721459,
+				"right_screen": [
+					96.6717224121094,
+					189.823791503906
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					95.1932983398438,
+					189.823791503906
+				],
+				"support_segment": 1.0,
+				"time": 0.366666666666667,
+				"travel_speed": 8.77487182617188
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 37,
+				"cycle": 0,
+				"feet_x": 92.7056274414063,
+				"feet_y": 190.0,
+				"file": "fox_baby/0012.png",
+				"frame": 12,
+				"left_screen": [
+					88.3851318359375,
+					189.523101806641
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.632688722605228,
+				"right_screen": [
+					96.6210632324219,
+					189.253082275391
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					95.1517791748047,
+					189.523101806641
+				],
+				"support_segment": 1.0,
+				"time": 0.4,
+				"travel_speed": 6.58126831054688
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 41,
+				"cycle": 0,
+				"feet_x": 92.8520889282227,
+				"feet_y": 190.0,
+				"file": "fox_baby/0013.png",
+				"frame": 13,
+				"left_screen": [
+					90.0167694091797,
+					189.381103515625
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.695829449488998,
+				"right_screen": [
+					96.6325073242188,
+					188.300994873047
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					90.1799087524414,
+					189.381103515625
+				],
+				"support_segment": 2.0,
+				"time": 0.433333333333333,
+				"travel_speed": 4.39384460449219
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 45,
+				"cycle": 0,
+				"feet_x": 92.8520889282227,
+				"feet_y": 190.0,
+				"file": "fox_baby/0014.png",
+				"frame": 14,
+				"left_screen": [
+					90.4218139648438,
+					189.204895019531
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.758970176372767,
+				"right_screen": [
+					96.4974975585938,
+					187.854751586914
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					90.5298233032227,
+					189.204895019531
+				],
+				"support_segment": 2.0,
+				"time": 0.466666666666667,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 49,
+				"cycle": 0,
+				"feet_x": 92.8520889282227,
+				"feet_y": 190.0,
+				"file": "fox_baby/0015.png",
+				"frame": 15,
+				"left_screen": [
+					90.4218139648438,
+					189.381103515625
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.822110903256536,
+				"right_screen": [
+					96.6325073242188,
+					188.030960083008
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					90.5298233032227,
+					189.381103515625
+				],
+				"support_segment": 2.0,
+				"time": 0.5,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 53,
+				"cycle": 0,
+				"feet_x": 92.9250030517578,
+				"feet_y": 190.0,
+				"file": "fox_baby/0016.png",
+				"frame": 16,
+				"left_screen": [
+					90.3597106933594,
+					189.79313659668
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.885251630140305,
+				"right_screen": [
+					96.7054290771484,
+					188.713012695313
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					90.4692535400391,
+					189.79313659668
+				],
+				"support_segment": 2.0,
+				"time": 0.533333333333333,
+				"travel_speed": 2.18742370605469
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 56,
+				"cycle": 0,
+				"feet_x": 92.9250030517578,
+				"feet_y": 190.0,
+				"file": "fox_baby/0017.png",
+				"frame": 17,
+				"left_screen": [
+					90.3597106933594,
+					190.093826293945
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.948392357024074,
+				"right_screen": [
+					96.8404388427734,
+					189.283737182617
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					90.3113098144531,
+					190.093826293945
+				],
+				"support_segment": 2.0,
+				"time": 0.566666666666667,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 92.9250030517578,
+				"feet_y": 190.0,
+				"file": "fox_baby/0018.png",
+				"frame": 18,
+				"left_screen": [
+					90.2246932983398,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					96.8404388427734,
+					189.459945678711
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					90.2546997070313,
+					190.270034790039
+				],
+				"support_segment": 0.0,
+				"time": 0.6,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 4,
+				"cycle": 1,
+				"feet_x": 93.2175064086914,
+				"feet_y": 190.0,
+				"file": "fox_baby/0019.png",
+				"frame": 19,
+				"left_screen": [
+					90.5171966552734,
+					190.221725463867
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.0746738107916118,
+				"right_screen": [
+					97.2679595947266,
+					189.1416015625
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					90.5472030639648,
+					190.221725463867
+				],
+				"support_segment": 0.0,
+				"time": 0.633333333333333,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 8,
+				"cycle": 1,
+				"feet_x": 93.5100021362305,
+				"feet_y": 190.0,
+				"file": "fox_baby/0020.png",
+				"frame": 20,
+				"left_screen": [
+					90.6746826171875,
+					190.108764648438
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.137814537675381,
+				"right_screen": [
+					97.4254455566406,
+					189.02864074707
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					90.7842178344727,
+					190.108764648438
+				],
+				"support_segment": 0.0,
+				"time": 0.666666666666667,
+				"travel_speed": 8.77487182617188
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 12,
+				"cycle": 1,
+				"feet_x": 93.8025054931641,
+				"feet_y": 190.0,
+				"file": "fox_baby/0021.png",
+				"frame": 21,
+				"left_screen": [
+					90.8321685791016,
+					190.005889892578
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.20095526455915,
+				"right_screen": [
+					97.7179412841797,
+					188.655746459961
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					90.9430694580078,
+					190.005889892578
+				],
+				"support_segment": 0.0,
+				"time": 0.7,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 15,
+				"cycle": 1,
+				"feet_x": 94.0218811035156,
+				"feet_y": 190.0,
+				"file": "fox_baby/0022.png",
+				"frame": 22,
+				"left_screen": [
+					91.0515441894531,
+					189.978012084961
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.264095991442919,
+				"right_screen": [
+					97.8023071289063,
+					188.627868652344
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					91.1679382324219,
+					189.978012084961
+				],
+				"support_segment": 0.0,
+				"time": 0.733333333333333,
+				"travel_speed": 6.58126831054688
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 19,
+				"cycle": 1,
+				"feet_x": 94.3143768310547,
+				"feet_y": 190.0,
+				"file": "fox_baby/0023.png",
+				"frame": 23,
+				"left_screen": [
+					90.9389953613281,
+					190.026321411133
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.327236718326688,
+				"right_screen": [
+					98.2298126220703,
+					188.946197509766
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					91.0168838500977,
+					190.026321411133
+				],
+				"support_segment": 0.0,
+				"time": 0.766666666666667,
+				"travel_speed": 8.77487182617188
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 23,
+				"cycle": 1,
+				"feet_x": 94.6068801879883,
+				"feet_y": 190.0,
+				"file": "fox_baby/0024.png",
+				"frame": 24,
+				"left_screen": [
+					90.1513748168945,
+					189.869247436523
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.390377445210457,
+				"right_screen": [
+					98.9273681640625,
+					189.329193115234
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					90.2218170166016,
+					189.869247436523
+				],
+				"support_segment": 0.0,
+				"time": 0.8,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 27,
+				"cycle": 1,
+				"feet_x": 94.8993835449219,
+				"feet_y": 190.0,
+				"file": "fox_baby/0025.png",
+				"frame": 25,
+				"left_screen": [
+					89.6337890625,
+					189.972122192383
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.453518172094226,
+				"right_screen": [
+					99.2198638916016,
+					189.972122192383
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					97.8118515014648,
+					189.972122192383
+				],
+				"support_segment": 1.0,
+				"time": 0.833333333333333,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 30,
+				"cycle": 1,
+				"feet_x": 95.1187591552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0026.png",
+				"frame": 26,
+				"left_screen": [
+					89.5831298828125,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.516658898977995,
+				"right_screen": [
+					99.4392395019531,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					97.9540710449219,
+					190.270034790039
+				],
+				"support_segment": 1.0,
+				"time": 0.866666666666667,
+				"travel_speed": 6.58126831054688
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 34,
+				"cycle": 1,
+				"feet_x": 95.4112548828125,
+				"feet_y": 190.0,
+				"file": "fox_baby/0027.png",
+				"frame": 27,
+				"left_screen": [
+					90.4156875610352,
+					189.823791503906
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.579799625861764,
+				"right_screen": [
+					99.5967254638672,
+					189.823791503906
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					98.1183013916016,
+					189.823791503906
+				],
+				"support_segment": 1.0,
+				"time": 0.9,
+				"travel_speed": 8.77487182617188
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 38,
+				"cycle": 1,
+				"feet_x": 95.7037582397461,
+				"feet_y": 190.0,
+				"file": "fox_baby/0028.png",
+				"frame": 28,
+				"left_screen": [
+					91.6532974243164,
+					189.411773681641
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.642940352745533,
+				"right_screen": [
+					99.7542114257813,
+					188.871704101563
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					98.134033203125,
+					189.411773681641
+				],
+				"support_segment": 1.0,
+				"time": 0.933333333333333,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 42,
+				"cycle": 1,
+				"feet_x": 95.7770919799805,
+				"feet_y": 190.0,
+				"file": "fox_baby/0029.png",
+				"frame": 29,
+				"left_screen": [
+					93.211799621582,
+					189.306610107422
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.706081079629302,
+				"right_screen": [
+					99.5575103759766,
+					188.226501464844
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					93.2409210205078,
+					189.306610107422
+				],
+				"support_segment": 2.0,
+				"time": 0.966666666666667,
+				"travel_speed": 2.20001220703125
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 46,
+				"cycle": 1,
+				"feet_x": 95.7770919799805,
+				"feet_y": 190.0,
+				"file": "fox_baby/0030.png",
+				"frame": 30,
+				"left_screen": [
+					93.3468170166016,
+					189.216552734375
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.769221806513071,
+				"right_screen": [
+					99.4225006103516,
+					187.866394042969
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					93.4548263549805,
+					189.216552734375
+				],
+				"support_segment": 2.0,
+				"time": 1.0,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 49,
+				"cycle": 1,
+				"feet_x": 95.7770919799805,
+				"feet_y": 190.0,
+				"file": "fox_baby/0031.png",
+				"frame": 31,
+				"left_screen": [
+					93.3468170166016,
+					189.381103515625
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.83236253339684,
+				"right_screen": [
+					99.5575103759766,
+					188.030960083008
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					93.4548263549805,
+					189.381103515625
+				],
+				"support_segment": 2.0,
+				"time": 1.03333333333333,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 53,
+				"cycle": 1,
+				"feet_x": 95.8500061035156,
+				"feet_y": 190.0,
+				"file": "fox_baby/0032.png",
+				"frame": 32,
+				"left_screen": [
+					93.2847137451172,
+					189.79313659668
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.895503260280609,
+				"right_screen": [
+					99.6304321289063,
+					188.713012695313
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					93.3942565917969,
+					189.79313659668
+				],
+				"support_segment": 2.0,
+				"time": 1.06666666666667,
+				"travel_speed": 2.18742370605469
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 57,
+				"cycle": 1,
+				"feet_x": 95.8500061035156,
+				"feet_y": 190.0,
+				"file": "fox_baby/0033.png",
+				"frame": 33,
+				"left_screen": [
+					93.2847137451172,
+					190.168334960938
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.958643987164378,
+				"right_screen": [
+					99.7654418945313,
+					189.35823059082
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					93.2363128662109,
+					190.168334960938
+				],
+				"support_segment": 2.0,
+				"time": 1.1,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": false,
+				"cel": 0,
+				"cycle": 2,
+				"feet_x": 95.8500061035156,
+				"feet_y": 190.0,
+				"file": "fox_baby/0034.png",
+				"frame": 34,
+				"left_screen": [
+					93.1496963500977,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					99.7654418945313,
+					189.459945678711
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					93.1797027587891,
+					190.270034790039
+				],
+				"support_segment": 0.0,
+				"time": 1.13333333333333,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 5,
+				"cycle": 2,
+				"feet_x": 96.2156295776367,
+				"feet_y": 190.0,
+				"file": "fox_baby/0035.png",
+				"frame": 35,
+				"left_screen": [
+					93.3803100585938,
+					190.197021484375
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.0849254409319166,
+				"right_screen": [
+					100.131072998047,
+					189.116912841797
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					93.5453262329102,
+					190.197021484375
+				],
+				"support_segment": 0.0,
+				"time": 1.16666666666667,
+				"travel_speed": 10.9687042236328
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 8,
+				"cycle": 2,
+				"feet_x": 96.4350051879883,
+				"feet_y": 190.0,
+				"file": "fox_baby/0036.png",
+				"frame": 36,
+				"left_screen": [
+					93.5996856689453,
+					190.108764648438
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.148066167815686,
+				"right_screen": [
+					100.350448608398,
+					189.02864074707
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					93.7092208862305,
+					190.108764648438
+				],
+				"support_segment": 0.0,
+				"time": 1.2,
+				"travel_speed": 6.58126831054688
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 12,
+				"cycle": 2,
+				"feet_x": 96.7275085449219,
+				"feet_y": 190.0,
+				"file": "fox_baby/0037.png",
+				"frame": 37,
+				"left_screen": [
+					93.7571716308594,
+					190.005889892578
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.211206894699455,
+				"right_screen": [
+					100.642944335938,
+					188.655746459961
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					93.8680725097656,
+					190.005889892578
+				],
+				"support_segment": 0.0,
+				"time": 1.23333333333333,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 16,
+				"cycle": 2,
+				"feet_x": 97.0200042724609,
+				"feet_y": 190.0,
+				"file": "fox_baby/0038.png",
+				"frame": 38,
+				"left_screen": [
+					94.0496673583984,
+					189.981201171875
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.274347621583224,
+				"right_screen": [
+					100.935440063477,
+					188.631042480469
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					94.1605682373047,
+					189.981201171875
+				],
+				"support_segment": 0.0,
+				"time": 1.26666666666667,
+				"travel_speed": 8.77487182617188
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 20,
+				"cycle": 2,
+				"feet_x": 97.3125076293945,
+				"feet_y": 190.0,
+				"file": "fox_baby/0039.png",
+				"frame": 39,
+				"left_screen": [
+					93.8021087646484,
+					190.051025390625
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.337488348466993,
+				"right_screen": [
+					101.36296081543,
+					188.970901489258
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					93.7601013183594,
+					190.051025390625
+				],
+				"support_segment": 0.0,
+				"time": 1.3,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 24,
+				"cycle": 2,
+				"feet_x": 97.6050109863281,
+				"feet_y": 190.0,
+				"file": "fox_baby/0040.png",
+				"frame": 40,
+				"left_screen": [
+					92.8794708251953,
+					189.899108886719
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.400629075350762,
+				"right_screen": [
+					101.925491333008,
+					189.629089355469
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					100.350318908691,
+					189.899108886719
+				],
+				"support_segment": 1.0,
+				"time": 1.33333333333333,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 27,
+				"cycle": 2,
+				"feet_x": 97.8243865966797,
+				"feet_y": 190.0,
+				"file": "fox_baby/0041.png",
+				"frame": 41,
+				"left_screen": [
+					92.5587921142578,
+					189.972122192383
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.463769802234531,
+				"right_screen": [
+					102.144866943359,
+					189.972122192383
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					100.736854553223,
+					189.972122192383
+				],
+				"support_segment": 1.0,
+				"time": 1.36666666666667,
+				"travel_speed": 6.58126831054688
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 31,
+				"cycle": 2,
+				"feet_x": 98.1168823242188,
+				"feet_y": 190.0,
+				"file": "fox_baby/0042.png",
+				"frame": 42,
+				"left_screen": [
+					92.5812530517578,
+					189.988372802734
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.5269105291183,
+				"right_screen": [
+					102.437362670898,
+					190.258392333984
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					101.009048461914,
+					190.258392333984
+				],
+				"support_segment": 1.0,
+				"time": 1.4,
+				"travel_speed": 8.77487182617188
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 35,
+				"cycle": 2,
+				"feet_x": 98.4093856811523,
+				"feet_y": 190.0,
+				"file": "fox_baby/0043.png",
+				"frame": 43,
+				"left_screen": [
+					93.5488357543945,
+					189.73371887207
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.590051256002069,
+				"right_screen": [
+					102.594848632813,
+					189.463684082031
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					101.109687805176,
+					189.73371887207
+				],
+				"support_segment": 1.0,
+				"time": 1.43333333333333,
+				"travel_speed": 8.77510070800781
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 39,
+				"cycle": 2,
+				"feet_x": 98.7018814086914,
+				"feet_y": 190.0,
+				"file": "fox_baby/0044.png",
+				"frame": 44,
+				"left_screen": [
+					95.3264923095703,
+					189.572906494141
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.653191982885838,
+				"right_screen": [
+					102.617324829102,
+					188.762802124023
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					95.322639465332,
+					189.572906494141
+				],
+				"support_segment": 2.0,
+				"time": 1.46666666666667,
+				"travel_speed": 8.77487182617188
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 42,
+				"cycle": 2,
+				"feet_x": 98.7020950317383,
+				"feet_y": 190.0,
+				"file": "fox_baby/0045.png",
+				"frame": 45,
+				"left_screen": [
+					96.1368026733398,
+					189.306610107422
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.716332709769607,
+				"right_screen": [
+					102.482513427734,
+					188.226501464844
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					96.1659240722656,
+					189.306610107422
+				],
+				"support_segment": 2.0,
+				"time": 1.5,
+				"travel_speed": 0.00640869140625
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 46,
+				"cycle": 2,
+				"feet_x": 98.7020950317383,
+				"feet_y": 190.0,
+				"file": "fox_baby/0046.png",
+				"frame": 46,
+				"left_screen": [
+					96.2718200683594,
+					189.216552734375
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.779473436653376,
+				"right_screen": [
+					102.347503662109,
+					187.866394042969
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					96.3798294067383,
+					189.216552734375
+				],
+				"support_segment": 2.0,
+				"time": 1.53333333333333,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 50,
+				"cycle": 2,
+				"feet_x": 98.7020950317383,
+				"feet_y": 190.0,
+				"file": "fox_baby/0047.png",
+				"frame": 47,
+				"left_screen": [
+					96.2718200683594,
+					189.47119140625
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.842614163537145,
+				"right_screen": [
+					102.347503662109,
+					188.391067504883
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					96.3798294067383,
+					189.47119140625
+				],
+				"support_segment": 2.0,
+				"time": 1.56666666666667,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 54,
+				"cycle": 2,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0048.png",
+				"frame": 48,
+				"left_screen": [
+					96.209716796875,
+					189.902038574219
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.905318080709391,
+				"right_screen": [
+					102.690444946289,
+					188.821914672852
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					96.209716796875,
+					189.902038574219
+				],
+				"support_segment": 2.0,
+				"time": 1.6,
+				"travel_speed": 2.18742370605469
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 57,
+				"cycle": 2,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0049.png",
+				"frame": 49,
+				"left_screen": [
+					96.209716796875,
+					190.168334960938
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.958137813507788,
+				"right_screen": [
+					102.690444946289,
+					189.35823059082
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					96.1613159179688,
+					190.168334960938
+				],
+				"support_segment": 2.0,
+				"time": 1.63333333333333,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 59,
+				"cycle": 2,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0050.png",
+				"frame": 50,
+				"left_screen": [
+					96.0746994018555,
+					190.258392333984
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.989535397177814,
+				"right_screen": [
+					102.690444946289,
+					189.448303222656
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					96.1047058105469,
+					190.258392333984
+				],
+				"support_segment": 2.0,
+				"time": 1.66666666666667,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 59,
+				"cycle": 2,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0051.png",
+				"frame": 51,
+				"left_screen": [
+					96.0746994018555,
+					190.258392333984
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0.99960091784824,
+				"right_screen": [
+					102.690444946289,
+					189.448303222656
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					96.1047058105469,
+					190.258392333984
+				],
+				"support_segment": 2.0,
+				"time": 1.7,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0052.png",
+				"frame": 52,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.73333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0053.png",
+				"frame": 53,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.76666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0054.png",
+				"frame": 54,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.8,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0055.png",
+				"frame": 55,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.83333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0056.png",
+				"frame": 56,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.86666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0057.png",
+				"frame": 57,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.9,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0058.png",
+				"frame": 58,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.93333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0059.png",
+				"frame": 59,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 1.96666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0060.png",
+				"frame": 60,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.0,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0061.png",
+				"frame": 61,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.03333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0062.png",
+				"frame": 62,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.06666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0063.png",
+				"frame": 63,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.1,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0064.png",
+				"frame": 64,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.13333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0065.png",
+				"frame": 65,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.16666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 3,
+				"feet_x": 98.7750091552734,
+				"feet_y": 190.0,
+				"file": "fox_baby/0066.png",
+				"frame": 66,
+				"left_screen": [
+					93.6444244384766,
+					190.270034790039
+				],
+				"paw_roi": [
+					98,
+					138,
+					178
+				],
+				"phase": 0,
+				"right_screen": [
+					103.635559082031,
+					190.270034790039
+				],
+				"sprite_scale": [
+					0.270030468702316,
+					0.270030468702316
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": 0.0,
+				"time": 2.2,
+				"travel_speed": 0
+			}
+		],
+		"species": 5,
+		"stop_frame": 52,
+		"stride_screen": 2.925
+	},
+	"metadata": {
+		"floor_y": 190,
+		"fps": 30,
+		"motion_script": "res://scripts/desktop_pet_motion.gd",
+		"renderer": "NVIDIA GeForce RTX 3070",
+		"rendering_method": "gl_compatibility",
+		"save_access": "No PetState or desktop_pet root; APPDATA and LOCALAPPDATA isolated",
+		"support_method": "Bottom 4px longest paw silhouette run, projected through actual Sprite2D global transform; anatomical support is an authored phase assumption.",
+		"view_script": "res://scripts/desktop_pet_view.gd",
+		"viewport": [
+			320,
+			224
+		]
+	},
+	"motion_cels": [
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 0,
+			"cycle": 0,
+			"feet_x": 90.0,
+			"feet_y": 190.0,
+			"file": "motion_cels/0000.png",
+			"frame": 0,
+			"left_screen": [
+				85.8456802368164,
+				190.415435791016
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.00166666666666667,
+			"right_screen": [
+				96.0237579345703,
+				189.169128417969
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				85.891845703125,
+				190.415435791016
+			],
+			"support_segment": 0.0,
+			"time": 0.0,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 2,
+			"cycle": 0,
+			"feet_x": 90.2249984741211,
+			"feet_y": 190.0,
+			"file": "motion_cels/0002.png",
+			"frame": 2,
+			"left_screen": [
+				86.0706787109375,
+				190.396011352539
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.035,
+			"right_screen": [
+				96.2487487792969,
+				189.149719238281
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				86.1168365478516,
+				190.396011352539
+			],
+			"support_segment": 0.0,
+			"time": 0.0666666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 4,
+			"cycle": 0,
+			"feet_x": 90.4499969482422,
+			"feet_y": 190.0,
+			"file": "motion_cels/0004.png",
+			"frame": 4,
+			"left_screen": [
+				86.2956771850586,
+				190.341094970703
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.0683333333333333,
+			"right_screen": [
+				96.6814651489258,
+				188.679382324219
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				86.3418426513672,
+				190.341094970703
+			],
+			"support_segment": 0.0,
+			"time": 0.133333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 6,
+			"cycle": 0,
+			"feet_x": 90.6750030517578,
+			"feet_y": 190.0,
+			"file": "motion_cels/0006.png",
+			"frame": 6,
+			"left_screen": [
+				86.3129730224609,
+				190.260208129883
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.101666666666667,
+			"right_screen": [
+				96.6987609863281,
+				188.598480224609
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				86.5668487548828,
+				190.260208129883
+			],
+			"support_segment": 0.0,
+			"time": 0.2,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 8,
+			"cycle": 0,
+			"feet_x": 90.9000015258789,
+			"feet_y": 190.0,
+			"file": "motion_cels/0008.png",
+			"frame": 8,
+			"left_screen": [
+				86.5379638671875,
+				190.16731262207
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.135,
+			"right_screen": [
+				96.9237518310547,
+				188.505584716797
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				86.7064971923828,
+				190.16731262207
+			],
+			"support_segment": 0.0,
+			"time": 0.266666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 10,
+			"cycle": 0,
+			"feet_x": 91.125,
+			"feet_y": 190.0,
+			"file": "motion_cels/0010.png",
+			"frame": 10,
+			"left_screen": [
+				86.5552520751953,
+				190.078475952148
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.168333333333333,
+			"right_screen": [
+				97.3564682006836,
+				188.001312255859
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				86.8103408813477,
+				190.078475952148
+			],
+			"support_segment": 0.0,
+			"time": 0.333333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 12,
+			"cycle": 0,
+			"feet_x": 91.3499984741211,
+			"feet_y": 190.0,
+			"file": "motion_cels/0012.png",
+			"frame": 12,
+			"left_screen": [
+				86.7802429199219,
+				190.009063720703
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.201666666666667,
+			"right_screen": [
+				97.3737487792969,
+				187.931915283203
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				86.9508666992188,
+				190.009063720703
+			],
+			"support_segment": 0.0,
+			"time": 0.4,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 14,
+			"cycle": 0,
+			"feet_x": 91.5749969482422,
+			"feet_y": 190.0,
+			"file": "motion_cels/0014.png",
+			"frame": 14,
+			"left_screen": [
+				87.0052490234375,
+				189.971069335938
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.235,
+			"right_screen": [
+				97.3910369873047,
+				187.893920898438
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				87.129150390625,
+				189.971069335938
+			],
+			"support_segment": 0.0,
+			"time": 0.466666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 16,
+			"cycle": 0,
+			"feet_x": 91.8000030517578,
+			"feet_y": 190.0,
+			"file": "motion_cels/0016.png",
+			"frame": 16,
+			"left_screen": [
+				87.2302551269531,
+				189.971069335938
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.268333333333333,
+			"right_screen": [
+				97.8237609863281,
+				187.893920898438
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				87.40087890625,
+				189.971069335938
+			],
+			"support_segment": 0.0,
+			"time": 0.533333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 18,
+			"cycle": 0,
+			"feet_x": 92.0250015258789,
+			"feet_y": 190.0,
+			"file": "motion_cels/0018.png",
+			"frame": 18,
+			"left_screen": [
+				87.2475357055664,
+				190.009063720703
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.301666666666667,
+			"right_screen": [
+				98.2564697265625,
+				187.931915283203
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				87.296630859375,
+				190.009063720703
+			],
+			"support_segment": 0.0,
+			"time": 0.6,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 20,
+			"cycle": 0,
+			"feet_x": 92.25,
+			"feet_y": 190.0,
+			"file": "motion_cels/0020.png",
+			"frame": 20,
+			"left_screen": [
+				86.8493881225586,
+				190.078475952148
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.335,
+			"right_screen": [
+				98.4814682006836,
+				188.416748046875
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				86.7847595214844,
+				190.078475952148
+			],
+			"support_segment": 0.0,
+			"time": 0.666666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 22,
+			"cycle": 0,
+			"feet_x": 92.4749984741211,
+			"feet_y": 190.0,
+			"file": "motion_cels/0022.png",
+			"frame": 22,
+			"left_screen": [
+				86.0358123779297,
+				189.751892089844
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.368333333333333,
+			"right_screen": [
+				98.9141845703125,
+				188.921020507813
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				85.9552612304688,
+				189.751892089844
+			],
+			"support_segment": 0.0,
+			"time": 0.733333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 24,
+			"cycle": 0,
+			"feet_x": 92.6999969482422,
+			"feet_y": 190.0,
+			"file": "motion_cels/0024.png",
+			"frame": 24,
+			"left_screen": [
+				85.4299468994141,
+				189.844787597656
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.401666666666667,
+			"right_screen": [
+				99.3468933105469,
+				189.429351806641
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				96.9235534667969,
+				189.844787597656
+			],
+			"support_segment": 1.0,
+			"time": 0.8,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 26,
+			"cycle": 0,
+			"feet_x": 92.9250030517578,
+			"feet_y": 190.0,
+			"file": "motion_cels/0026.png",
+			"frame": 26,
+			"left_screen": [
+				85.0317993164063,
+				189.925674438477
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.435,
+			"right_screen": [
+				99.5718994140625,
+				189.510238647461
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				97.2870330810547,
+				189.925674438477
+			],
+			"support_segment": 1.0,
+			"time": 0.866666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 28,
+			"cycle": 0,
+			"feet_x": 93.1500015258789,
+			"feet_y": 190.0,
+			"file": "motion_cels/0028.png",
+			"frame": 28,
+			"left_screen": [
+				84.8413696289063,
+				189.980590820313
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.468333333333333,
+			"right_screen": [
+				99.7969055175781,
+				189.980590820313
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				97.3573455810547,
+				189.980590820313
+			],
+			"support_segment": 1.0,
+			"time": 0.933333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 30,
+			"cycle": 0,
+			"feet_x": 93.375,
+			"feet_y": 190.0,
+			"file": "motion_cels/0030.png",
+			"frame": 30,
+			"left_screen": [
+				84.8586502075195,
+				190.415435791016
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.501666666666667,
+			"right_screen": [
+				100.021896362305,
+				190.415435791016
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				97.7370300292969,
+				190.415435791016
+			],
+			"support_segment": 1.0,
+			"time": 1.0,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 32,
+			"cycle": 0,
+			"feet_x": 93.5999984741211,
+			"feet_y": 190.0,
+			"file": "motion_cels/0032.png",
+			"frame": 32,
+			"left_screen": [
+				85.4990844726563,
+				189.929168701172
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.535,
+			"right_screen": [
+				100.24690246582,
+				189.929168701172
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				97.8259353637695,
+				189.929168701172
+			],
+			"support_segment": 1.0,
+			"time": 1.06666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 34,
+			"cycle": 0,
+			"feet_x": 93.8249969482422,
+			"feet_y": 190.0,
+			"file": "motion_cels/0034.png",
+			"frame": 34,
+			"left_screen": [
+				86.1395111083984,
+				189.728912353516
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.568333333333333,
+			"right_screen": [
+				100.264175415039,
+				189.728912353516
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				97.9896926879883,
+				189.728912353516
+			],
+			"support_segment": 1.0,
+			"time": 1.13333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 36,
+			"cycle": 0,
+			"feet_x": 94.0500030517578,
+			"feet_y": 190.0,
+			"file": "motion_cels/0036.png",
+			"frame": 36,
+			"left_screen": [
+				86.987663269043,
+				189.433853149414
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.601666666666667,
+			"right_screen": [
+				100.281471252441,
+				189.018417358398
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				97.9965972900391,
+				189.433853149414
+			],
+			"support_segment": 1.0,
+			"time": 1.2,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 38,
+			"cycle": 0,
+			"feet_x": 94.2750015258789,
+			"feet_y": 190.0,
+			"file": "motion_cels/0038.png",
+			"frame": 38,
+			"left_screen": [
+				88.0435256958008,
+				189.095031738281
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.635,
+			"right_screen": [
+				100.506469726563,
+				188.26416015625
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				98.0138854980469,
+				189.095031738281
+			],
+			"support_segment": 1.0,
+			"time": 1.26666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 40,
+			"cycle": 0,
+			"feet_x": 94.387825012207,
+			"feet_y": 190.0,
+			"file": "motion_cels/0040.png",
+			"frame": 40,
+			"left_screen": [
+				89.6103591918945,
+				189.186431884766
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.668333333333333,
+			"right_screen": [
+				100.411575317383,
+				187.524703979492
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				89.6519012451172,
+				189.186431884766
+			],
+			"support_segment": 2.0,
+			"time": 1.33333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 42,
+			"cycle": 0,
+			"feet_x": 94.387825012207,
+			"feet_y": 190.0,
+			"file": "motion_cels/0042.png",
+			"frame": 42,
+			"left_screen": [
+				90.4412231445313,
+				188.933242797852
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.701666666666667,
+			"right_screen": [
+				100.203857421875,
+				187.271514892578
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				90.4860229492188,
+				188.933242797852
+			],
+			"support_segment": 2.0,
+			"time": 1.4,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 44,
+			"cycle": 0,
+			"feet_x": 94.387825012207,
+			"feet_y": 190.0,
+			"file": "motion_cels/0044.png",
+			"frame": 44,
+			"left_screen": [
+				90.6489410400391,
+				188.794677734375
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.735,
+			"right_screen": [
+				99.9961471557617,
+				186.717514038086
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				90.8151092529297,
+				188.794677734375
+			],
+			"support_segment": 2.0,
+			"time": 1.46666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 46,
+			"cycle": 0,
+			"feet_x": 94.387825012207,
+			"feet_y": 190.0,
+			"file": "motion_cels/0046.png",
+			"frame": 46,
+			"left_screen": [
+				90.6489410400391,
+				188.794677734375
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.768333333333333,
+			"right_screen": [
+				99.9961471557617,
+				186.717514038086
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				90.8151092529297,
+				188.794677734375
+			],
+			"support_segment": 2.0,
+			"time": 1.53333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 48,
+			"cycle": 0,
+			"feet_x": 94.387825012207,
+			"feet_y": 190.0,
+			"file": "motion_cels/0048.png",
+			"frame": 48,
+			"left_screen": [
+				90.6489410400391,
+				188.933242797852
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.801666666666667,
+			"right_screen": [
+				99.9961471557617,
+				186.856079101563
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				90.8151092529297,
+				188.933242797852
+			],
+			"support_segment": 2.0,
+			"time": 1.6,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 50,
+			"cycle": 0,
+			"feet_x": 94.387825012207,
+			"feet_y": 190.0,
+			"file": "motion_cels/0050.png",
+			"frame": 50,
+			"left_screen": [
+				90.6489410400391,
+				189.186431884766
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.835,
+			"right_screen": [
+				99.9961471557617,
+				187.524703979492
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				90.8151092529297,
+				189.186431884766
+			],
+			"support_segment": 2.0,
+			"time": 1.66666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 52,
+			"cycle": 0,
+			"feet_x": 94.5,
+			"feet_y": 190.0,
+			"file": "motion_cels/0052.png",
+			"frame": 52,
+			"left_screen": [
+				90.5533981323242,
+				189.510452270508
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.868333333333333,
+			"right_screen": [
+				100.316040039063,
+				187.848724365234
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				90.721923828125,
+				189.510452270508
+			],
+			"support_segment": 2.0,
+			"time": 1.73333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 54,
+			"cycle": 0,
+			"feet_x": 94.5,
+			"feet_y": 190.0,
+			"file": "motion_cels/0054.png",
+			"frame": 54,
+			"left_screen": [
+				90.5533981323242,
+				189.849273681641
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.901666666666667,
+			"right_screen": [
+				100.52375793457,
+				188.187561035156
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				90.5533981323242,
+				189.849273681641
+			],
+			"support_segment": 2.0,
+			"time": 1.8,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 56,
+			"cycle": 0,
+			"feet_x": 94.5,
+			"feet_y": 190.0,
+			"file": "motion_cels/0056.png",
+			"frame": 56,
+			"left_screen": [
+				90.5533981323242,
+				190.144348144531
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.935,
+			"right_screen": [
+				100.52375793457,
+				188.898040771484
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				90.4789276123047,
+				190.144348144531
+			],
+			"support_segment": 2.0,
+			"time": 1.86666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 58,
+			"cycle": 0,
+			"feet_x": 94.5,
+			"feet_y": 190.0,
+			"file": "motion_cels/0058.png",
+			"frame": 58,
+			"left_screen": [
+				90.3456802368164,
+				190.344604492188
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.968333333333333,
+			"right_screen": [
+				100.52375793457,
+				189.098297119141
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				90.391845703125,
+				190.344604492188
+			],
+			"support_segment": 2.0,
+			"time": 1.93333333333333,
+			"travel_speed": 0
+		}
+	],
+	"raccoon": {
+		"completed_cycles": 1,
+		"cycle_seconds": 1.46666666666667,
+		"frames": [
+			{
+				"action": "walk",
+				"active": false,
+				"cel": 0,
+				"cycle": 0,
+				"feet_x": 90.0,
+				"feet_y": 190.0,
+				"file": "raccoon/0000.png",
+				"frame": 0,
+				"left_screen": [
+					77.4305267333984,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.0,
+				"right_screen": [
+					101.485893249512,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.0,
+				"travel_speed": 0.0
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 0,
+				"cycle": 0,
+				"feet_x": 90.0022430419922,
+				"feet_y": 190.0,
+				"file": "raccoon/0001.png",
+				"frame": 1,
+				"left_screen": [
+					77.4327697753906,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.000179291032033331,
+				"right_screen": [
+					101.488136291504,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.0333333333333333,
+				"travel_speed": 0.067291259765625
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 0,
+				"cycle": 0,
+				"feet_x": 90.0170745849609,
+				"feet_y": 190.0,
+				"file": "raccoon/0002.png",
+				"frame": 2,
+				"left_screen": [
+					77.4476013183594,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.00136602691073014,
+				"right_screen": [
+					101.502967834473,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.0666666666666667,
+				"travel_speed": 0.4449462890625
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 0,
+				"cycle": 0,
+				"feet_x": 90.0547561645508,
+				"feet_y": 190.0,
+				"file": "raccoon/0003.png",
+				"frame": 3,
+				"left_screen": [
+					77.4852828979492,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.00437982378252851,
+				"right_screen": [
+					101.540649414063,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.1,
+				"travel_speed": 1.13044738769531
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 0,
+				"cycle": 0,
+				"feet_x": 90.1229629516602,
+				"feet_y": 190.0,
+				"file": "raccoon/0004.png",
+				"frame": 4,
+				"left_screen": [
+					77.5534896850586,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.00983539375725702,
+				"right_screen": [
+					101.608856201172,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.133333333333333,
+				"travel_speed": 2.04620361328125
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 1,
+				"cycle": 0,
+				"feet_x": 90.2268142700195,
+				"feet_y": 190.0,
+				"file": "raccoon/0005.png",
+				"frame": 5,
+				"left_screen": [
+					77.8740539550781,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.0181425449081347,
+				"right_screen": [
+					101.495994567871,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.166666666666667,
+				"travel_speed": 3.11553955078125
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 1,
+				"cycle": 0,
+				"feet_x": 90.3688812255859,
+				"feet_y": 190.0,
+				"file": "raccoon/0006.png",
+				"frame": 6,
+				"left_screen": [
+					78.0161209106445,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.029506181271771,
+				"right_screen": [
+					101.638061523438,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.2,
+				"travel_speed": 4.26200866699219
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 2,
+				"cycle": 0,
+				"feet_x": 90.5491638183594,
+				"feet_y": 190.0,
+				"file": "raccoon/0007.png",
+				"frame": 7,
+				"left_screen": [
+					78.196403503418,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.0439263028481661,
+				"right_screen": [
+					101.818344116211,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.233333333333333,
+				"travel_speed": 5.40847778320313
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 3,
+				"cycle": 0,
+				"feet_x": 90.7650909423828,
+				"feet_y": 190.0,
+				"file": "raccoon/0008.png",
+				"frame": 8,
+				"left_screen": [
+					78.6290435791016,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.0611980056007103,
+				"right_screen": [
+					102.034271240234,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.266666666666667,
+				"travel_speed": 6.47781372070313
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 4,
+				"cycle": 0,
+				"feet_x": 91.0115432739258,
+				"feet_y": 190.0,
+				"file": "raccoon/0009.png",
+				"frame": 9,
+				"left_screen": [
+					79.3089294433594,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.0809114814561847,
+				"right_screen": [
+					102.064002990723,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.3,
+				"travel_speed": 7.39356994628906
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 6,
+				"cycle": 0,
+				"feet_x": 91.2808380126953,
+				"feet_y": 190.0,
+				"file": "raccoon/0010.png",
+				"frame": 10,
+				"left_screen": [
+					80.8785095214844,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.102452018304761,
+				"right_screen": [
+					102.116584777832,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.333333333333333,
+				"travel_speed": 8.07884216308594
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 7,
+				"cycle": 0,
+				"feet_x": 91.5627288818359,
+				"feet_y": 190.0,
+				"file": "raccoon/0011.png",
+				"frame": 11,
+				"left_screen": [
+					82.0272674560547,
+					189.133148193359
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.125,
+				"right_screen": [
+					102.398475646973,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.366666666666667,
+				"travel_speed": 8.45672607421875
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 8,
+				"cycle": 0,
+				"feet_x": 91.8468627929688,
+				"feet_y": 190.0,
+				"file": "raccoon/0012.png",
+				"frame": 12,
+				"left_screen": [
+					82.5281143188477,
+					189.133148193359
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.147727272727273,
+				"right_screen": [
+					102.465896606445,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.4,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 10,
+				"cycle": 0,
+				"feet_x": 92.1309967041016,
+				"feet_y": 190.0,
+				"file": "raccoon/0013.png",
+				"frame": 13,
+				"left_screen": [
+					84.1125335693359,
+					188.69970703125
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.170454545454545,
+				"right_screen": [
+					102.316596984863,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.433333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 11,
+				"cycle": 0,
+				"feet_x": 92.4151306152344,
+				"feet_y": 190.0,
+				"file": "raccoon/0014.png",
+				"frame": 14,
+				"left_screen": [
+					85.0468139648438,
+					188.69970703125
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.193181818181818,
+				"right_screen": [
+					102.384017944336,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.466666666666667,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 12,
+				"cycle": 0,
+				"feet_x": 92.6992645263672,
+				"feet_y": 190.0,
+				"file": "raccoon/0015.png",
+				"frame": 15,
+				"left_screen": [
+					85.9810943603516,
+					188.69970703125
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.215909090909091,
+				"right_screen": [
+					102.451438903809,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.5,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 14,
+				"cycle": 0,
+				"feet_x": 92.9833984375,
+				"feet_y": 190.0,
+				"file": "raccoon/0016.png",
+				"frame": 16,
+				"left_screen": [
+					86.6986541748047,
+					188.69970703125
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.238636363636364,
+				"right_screen": [
+					102.302139282227,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.533333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 15,
+				"cycle": 0,
+				"feet_x": 93.2675323486328,
+				"feet_y": 190.0,
+				"file": "raccoon/0017.png",
+				"frame": 17,
+				"left_screen": [
+					87.6329345703125,
+					188.26628112793
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.261363636363636,
+				"right_screen": [
+					102.369560241699,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.566666666666667,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 17,
+				"cycle": 0,
+				"feet_x": 93.5516662597656,
+				"feet_y": 190.0,
+				"file": "raccoon/0018.png",
+				"frame": 18,
+				"left_screen": [
+					87.7003555297852,
+					188.69970703125
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.284090909090909,
+				"right_screen": [
+					102.220260620117,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.6,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 18,
+				"cycle": 0,
+				"feet_x": 93.8358001708984,
+				"feet_y": 190.0,
+				"file": "raccoon/0019.png",
+				"frame": 19,
+				"left_screen": [
+					88.2012023925781,
+					188.69970703125
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.306818181818182,
+				"right_screen": [
+					102.50439453125,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.633333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 19,
+				"cycle": 0,
+				"feet_x": 94.1199340820313,
+				"feet_y": 190.0,
+				"file": "raccoon/0020.png",
+				"frame": 20,
+				"left_screen": [
+					88.2686233520508,
+					188.69970703125
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.329545454545454,
+				"right_screen": [
+					102.355102539063,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.666666666666667,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 21,
+				"cycle": 0,
+				"feet_x": 94.4040679931641,
+				"feet_y": 190.0,
+				"file": "raccoon/0021.png",
+				"frame": 21,
+				"left_screen": [
+					88.5527572631836,
+					189.133148193359
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.352272727272727,
+				"right_screen": [
+					102.422515869141,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.7,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 22,
+				"cycle": 0,
+				"feet_x": 94.6882019042969,
+				"feet_y": 190.0,
+				"file": "raccoon/0022.png",
+				"frame": 22,
+				"left_screen": [
+					88.4034576416016,
+					189.133148193359
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.375,
+				"right_screen": [
+					102.273223876953,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.733333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 23,
+				"cycle": 0,
+				"feet_x": 94.9723281860352,
+				"feet_y": 190.0,
+				"file": "raccoon/0023.png",
+				"frame": 23,
+				"left_screen": [
+					88.6875915527344,
+					189.133148193359
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.397727272727273,
+				"right_screen": [
+					102.340637207031,
+					190.0
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.766666666666667,
+				"travel_speed": 8.52378845214844
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 25,
+				"cycle": 0,
+				"feet_x": 95.256462097168,
+				"feet_y": 190.0,
+				"file": "raccoon/0024.png",
+				"frame": 24,
+				"left_screen": [
+					88.7550048828125,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.420454545454545,
+				"right_screen": [
+					102.191337585449,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.8,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 26,
+				"cycle": 0,
+				"feet_x": 95.5405960083008,
+				"feet_y": 190.0,
+				"file": "raccoon/0025.png",
+				"frame": 25,
+				"left_screen": [
+					89.0391387939453,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.443181818181818,
+				"right_screen": [
+					102.042037963867,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.833333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 27,
+				"cycle": 0,
+				"feet_x": 95.8247299194336,
+				"feet_y": 190.0,
+				"file": "raccoon/0026.png",
+				"frame": 26,
+				"left_screen": [
+					89.106559753418,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.465909090909091,
+				"right_screen": [
+					102.109466552734,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.866666666666667,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 29,
+				"cycle": 0,
+				"feet_x": 96.1088638305664,
+				"feet_y": 190.0,
+				"file": "raccoon/0027.png",
+				"frame": 27,
+				"left_screen": [
+					89.3906936645508,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.488636363636364,
+				"right_screen": [
+					102.393600463867,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.9,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 30,
+				"cycle": 0,
+				"feet_x": 96.3929977416992,
+				"feet_y": 190.0,
+				"file": "raccoon/0028.png",
+				"frame": 28,
+				"left_screen": [
+					89.4581146240234,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.511363636363636,
+				"right_screen": [
+					102.244300842285,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.933333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 32,
+				"cycle": 0,
+				"feet_x": 96.677131652832,
+				"feet_y": 190.0,
+				"file": "raccoon/0029.png",
+				"frame": 29,
+				"left_screen": [
+					89.7422485351563,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.534090909090909,
+				"right_screen": [
+					103.178573608398,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 0.966666666666667,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 33,
+				"cycle": 0,
+				"feet_x": 96.9612655639648,
+				"feet_y": 190.0,
+				"file": "raccoon/0030.png",
+				"frame": 30,
+				"left_screen": [
+					89.5929565429688,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.556818181818182,
+				"right_screen": [
+					103.896141052246,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.0,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 34,
+				"cycle": 0,
+				"feet_x": 97.2453994750977,
+				"feet_y": 190.0,
+				"file": "raccoon/0031.png",
+				"frame": 31,
+				"left_screen": [
+					89.4436492919922,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.579545454545454,
+				"right_screen": [
+					104.613708496094,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.03333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 36,
+				"cycle": 0,
+				"feet_x": 97.5295333862305,
+				"feet_y": 190.0,
+				"file": "raccoon/0032.png",
+				"frame": 32,
+				"left_screen": [
+					89.2943572998047,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.602272727272727,
+				"right_screen": [
+					105.981414794922,
+					189.133148193359
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.06666666666667,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 37,
+				"cycle": 0,
+				"feet_x": 97.8136596679688,
+				"feet_y": 190.0,
+				"file": "raccoon/0033.png",
+				"frame": 33,
+				"left_screen": [
+					89.578483581543,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.625,
+				"right_screen": [
+					106.698974609375,
+					189.133148193359
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.1,
+				"travel_speed": 8.52378845214844
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 38,
+				"cycle": 0,
+				"feet_x": 98.0977935791016,
+				"feet_y": 190.0,
+				"file": "raccoon/0034.png",
+				"frame": 34,
+				"left_screen": [
+					89.6459045410156,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.647727272727273,
+				"right_screen": [
+					106.983108520508,
+					189.133148193359
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.13333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 40,
+				"cycle": 0,
+				"feet_x": 98.3819274902344,
+				"feet_y": 190.0,
+				"file": "raccoon/0035.png",
+				"frame": 35,
+				"left_screen": [
+					89.4966125488281,
+					189.566558837891
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.670454545454546,
+				"right_screen": [
+					108.350814819336,
+					188.69970703125
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.16666666666667,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 41,
+				"cycle": 0,
+				"feet_x": 98.6660614013672,
+				"feet_y": 190.0,
+				"file": "raccoon/0036.png",
+				"frame": 36,
+				"left_screen": [
+					89.7807464599609,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.693181818181818,
+				"right_screen": [
+					109.068382263184,
+					188.69970703125
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.2,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 42,
+				"cycle": 0,
+				"feet_x": 98.9501953125,
+				"feet_y": 190.0,
+				"file": "raccoon/0037.png",
+				"frame": 37,
+				"left_screen": [
+					89.6314468383789,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.715909090909091,
+				"right_screen": [
+					109.785942077637,
+					188.69970703125
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.23333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 44,
+				"cycle": 0,
+				"feet_x": 99.2343292236328,
+				"feet_y": 190.0,
+				"file": "raccoon/0038.png",
+				"frame": 38,
+				"left_screen": [
+					89.4821472167969,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.738636363636364,
+				"right_screen": [
+					110.720222473145,
+					188.69970703125
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.26666666666667,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 45,
+				"cycle": 0,
+				"feet_x": 99.5184631347656,
+				"feet_y": 190.0,
+				"file": "raccoon/0039.png",
+				"frame": 39,
+				"left_screen": [
+					89.7662811279297,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.761363636363637,
+				"right_screen": [
+					111.654502868652,
+					188.26628112793
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.3,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 47,
+				"cycle": 0,
+				"feet_x": 99.8025970458984,
+				"feet_y": 190.0,
+				"file": "raccoon/0040.png",
+				"frame": 40,
+				"left_screen": [
+					89.6169891357422,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.78409090909091,
+				"right_screen": [
+					111.72191619873,
+					188.69970703125
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.33333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 48,
+				"cycle": 0,
+				"feet_x": 100.086730957031,
+				"feet_y": 190.0,
+				"file": "raccoon/0041.png",
+				"frame": 41,
+				"left_screen": [
+					89.4676895141602,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.806818181818182,
+				"right_screen": [
+					112.222770690918,
+					188.69970703125
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.36666666666667,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 49,
+				"cycle": 0,
+				"feet_x": 100.370864868164,
+				"feet_y": 190.0,
+				"file": "raccoon/0042.png",
+				"frame": 42,
+				"left_screen": [
+					89.751823425293,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.829545454545455,
+				"right_screen": [
+					112.506904602051,
+					188.69970703125
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.4,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 51,
+				"cycle": 0,
+				"feet_x": 100.654998779297,
+				"feet_y": 190.0,
+				"file": "raccoon/0043.png",
+				"frame": 43,
+				"left_screen": [
+					89.3858184814453,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.852272727272728,
+				"right_screen": [
+					112.574317932129,
+					189.133148193359
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.43333333333333,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 52,
+				"cycle": 0,
+				"feet_x": 100.93913269043,
+				"feet_y": 190.0,
+				"file": "raccoon/0044.png",
+				"frame": 44,
+				"left_screen": [
+					89.4532318115234,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.875000000000001,
+				"right_screen": [
+					113.075172424316,
+					189.133148193359
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.46666666666667,
+				"travel_speed": 8.52401733398438
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 53,
+				"cycle": 0,
+				"feet_x": 101.22102355957,
+				"feet_y": 190.0,
+				"file": "raccoon/0045.png",
+				"frame": 45,
+				"left_screen": [
+					89.5184097290039,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.89754798169524,
+				"right_screen": [
+					113.140342712402,
+					189.133148193359
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.5,
+				"travel_speed": 8.45672607421875
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 55,
+				"cycle": 0,
+				"feet_x": 101.49031829834,
+				"feet_y": 190.0,
+				"file": "raccoon/0046.png",
+				"frame": 46,
+				"left_screen": [
+					89.5709838867188,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.919088518543816,
+				"right_screen": [
+					113.192924499512,
+					189.133148193359
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.53333333333333,
+				"travel_speed": 8.07884216308594
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 56,
+				"cycle": 0,
+				"feet_x": 101.736770629883,
+				"feet_y": 190.0,
+				"file": "raccoon/0047.png",
+				"frame": 47,
+				"left_screen": [
+					89.6007232666016,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.93880199439929,
+				"right_screen": [
+					113.656089782715,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.56666666666667,
+				"travel_speed": 7.39356994628906
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 57,
+				"cycle": 0,
+				"feet_x": 101.952697753906,
+				"feet_y": 190.0,
+				"file": "raccoon/0048.png",
+				"frame": 48,
+				"left_screen": [
+					89.816650390625,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.956073697151835,
+				"right_screen": [
+					113.655303955078,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.6,
+				"travel_speed": 6.47781372070313
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 58,
+				"cycle": 0,
+				"feet_x": 102.13298034668,
+				"feet_y": 190.0,
+				"file": "raccoon/0049.png",
+				"frame": 49,
+				"left_screen": [
+					89.7802200317383,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.97049381872823,
+				"right_screen": [
+					113.835586547852,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.63333333333333,
+				"travel_speed": 5.40847778320313
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 58,
+				"cycle": 0,
+				"feet_x": 102.275047302246,
+				"feet_y": 190.0,
+				"file": "raccoon/0050.png",
+				"frame": 50,
+				"left_screen": [
+					89.9222869873047,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.981857455091866,
+				"right_screen": [
+					113.977653503418,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.66666666666667,
+				"travel_speed": 4.26200866699219
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 59,
+				"cycle": 0,
+				"feet_x": 102.378898620605,
+				"feet_y": 190.0,
+				"file": "raccoon/0051.png",
+				"frame": 51,
+				"left_screen": [
+					90.0261383056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.990164606242743,
+				"right_screen": [
+					114.081504821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.7,
+				"travel_speed": 3.11553955078125
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 59,
+				"cycle": 0,
+				"feet_x": 102.447105407715,
+				"feet_y": 190.0,
+				"file": "raccoon/0052.png",
+				"frame": 52,
+				"left_screen": [
+					90.0943450927734,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.995620176217472,
+				"right_screen": [
+					114.149711608887,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.73333333333333,
+				"travel_speed": 2.04620361328125
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 59,
+				"cycle": 0,
+				"feet_x": 102.484786987305,
+				"feet_y": 190.0,
+				"file": "raccoon/0053.png",
+				"frame": 53,
+				"left_screen": [
+					90.1320266723633,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.99863397308927,
+				"right_screen": [
+					114.187393188477,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.76666666666667,
+				"travel_speed": 1.13044738769531
+			},
+			{
+				"action": "walk",
+				"active": true,
+				"cel": 59,
+				"cycle": 0,
+				"feet_x": 102.499618530273,
+				"feet_y": 190.0,
+				"file": "raccoon/0054.png",
+				"frame": 54,
+				"left_screen": [
+					90.146858215332,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0.999820708967967,
+				"right_screen": [
+					114.202224731445,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.8,
+				"travel_speed": 0.4449462890625
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0055.png",
+				"frame": 55,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.83333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0056.png",
+				"frame": 56,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.86666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0057.png",
+				"frame": 57,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.9,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0058.png",
+				"frame": 58,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.93333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0059.png",
+				"frame": 59,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 1.96666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0060.png",
+				"frame": 60,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 2.0,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0061.png",
+				"frame": 61,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 2.03333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0062.png",
+				"frame": 62,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 2.06666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0063.png",
+				"frame": 63,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 2.1,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0064.png",
+				"frame": 64,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 2.13333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0065.png",
+				"frame": 65,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 2.16666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0066.png",
+				"frame": 66,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 2.2,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0067.png",
+				"frame": 67,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 2.23333333333333,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0068.png",
+				"frame": 68,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 2.26666666666667,
+				"travel_speed": 0
+			},
+			{
+				"action": "idle",
+				"active": false,
+				"cel": 0,
+				"cycle": 1,
+				"feet_x": 102.501861572266,
+				"feet_y": 190.0,
+				"file": "raccoon/0069.png",
+				"frame": 69,
+				"left_screen": [
+					89.9323883056641,
+					190.0
+				],
+				"paw_roi": [
+					88,
+					128,
+					168
+				],
+				"phase": 0,
+				"right_screen": [
+					113.987754821777,
+					189.566558837891
+				],
+				"sprite_scale": [
+					0.433430045843124,
+					0.433430045843124
+				],
+				"support_screen": [
+					0.0,
+					0.0
+				],
+				"support_segment": -1,
+				"time": 2.3,
+				"travel_speed": 0
+			}
+		],
+		"species": 4,
+		"stop_frame": 55,
+		"stride_screen": 12.5018639229863
+	},
+	"warp_legs": [
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 9,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0009.png",
+			"frame": 9,
+			"left_screen": [
+				155.637969970703,
+				190.121368408203
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.151666666666667,
+			"right_screen": [
+				166.231475830078,
+				188.044219970703
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.771499633789,
+				190.121368408203
+			],
+			"support_segment": 0.0,
+			"time": 0.3,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 10,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0010.png",
+			"frame": 10,
+			"left_screen": [
+				155.430252075195,
+				190.078475952148
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.168333333333333,
+			"right_screen": [
+				166.231475830078,
+				188.001312255859
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.685333251953,
+				190.078475952148
+			],
+			"support_segment": 0.0,
+			"time": 0.333333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 11,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0011.png",
+			"frame": 11,
+			"left_screen": [
+				155.430252075195,
+				190.040496826172
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.185,
+			"right_screen": [
+				166.231475830078,
+				187.963333129883
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.685333251953,
+				190.040496826172
+			],
+			"support_segment": 0.0,
+			"time": 0.366666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 12,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0012.png",
+			"frame": 12,
+			"left_screen": [
+				155.430252075195,
+				190.009063720703
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.201666666666667,
+			"right_screen": [
+				166.02375793457,
+				187.931915283203
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.600875854492,
+				190.009063720703
+			],
+			"support_segment": 0.0,
+			"time": 0.4,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 13,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0013.png",
+			"frame": 13,
+			"left_screen": [
+				155.430252075195,
+				189.985580444336
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.218333333333333,
+			"right_screen": [
+				166.02375793457,
+				187.908416748047
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.554153442383,
+				189.985580444336
+			],
+			"support_segment": 0.0,
+			"time": 0.433333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 14,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0014.png",
+			"frame": 14,
+			"left_screen": [
+				155.430252075195,
+				189.971069335938
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.235,
+			"right_screen": [
+				165.816040039063,
+				187.893920898438
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.554153442383,
+				189.971069335938
+			],
+			"support_segment": 0.0,
+			"time": 0.466666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 15,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0015.png",
+			"frame": 15,
+			"left_screen": [
+				155.430252075195,
+				189.966156005859
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.251666666666667,
+			"right_screen": [
+				165.816040039063,
+				187.889007568359
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.609313964844,
+				189.966156005859
+			],
+			"support_segment": 0.0,
+			"time": 0.5,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 16,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0016.png",
+			"frame": 16,
+			"left_screen": [
+				155.430252075195,
+				189.971069335938
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.268333333333333,
+			"right_screen": [
+				166.02375793457,
+				187.893920898438
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.600875854492,
+				189.971069335938
+			],
+			"support_segment": 0.0,
+			"time": 0.533333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 17,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0017.png",
+			"frame": 17,
+			"left_screen": [
+				155.222534179688,
+				189.985580444336
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.285,
+			"right_screen": [
+				166.231475830078,
+				187.908416748047
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.482177734375,
+				189.985580444336
+			],
+			"support_segment": 0.0,
+			"time": 0.566666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 18,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0018.png",
+			"frame": 18,
+			"left_screen": [
+				155.222534179688,
+				190.009063720703
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.301666666666667,
+			"right_screen": [
+				166.231475830078,
+				187.931915283203
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.271636962891,
+				190.009063720703
+			],
+			"support_segment": 0.0,
+			"time": 0.6,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 19,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0019.png",
+			"frame": 19,
+			"left_screen": [
+				154.807098388672,
+				190.040496826172
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.318333333333333,
+			"right_screen": [
+				166.02375793457,
+				188.378753662109
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				154.926940917969,
+				190.040496826172
+			],
+			"support_segment": 0.0,
+			"time": 0.633333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 20,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0020.png",
+			"frame": 20,
+			"left_screen": [
+				154.599395751953,
+				190.078475952148
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.335,
+			"right_screen": [
+				166.231475830078,
+				188.416748046875
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				154.534759521484,
+				190.078475952148
+			],
+			"support_segment": 0.0,
+			"time": 0.666666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 21,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0021.png",
+			"frame": 21,
+			"left_screen": [
+				154.391662597656,
+				190.121368408203
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.351666666666667,
+			"right_screen": [
+				166.439178466797,
+				188.459655761719
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				154.2265625,
+				190.121368408203
+			],
+			"support_segment": 0.0,
+			"time": 0.7,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 22,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0022.png",
+			"frame": 22,
+			"left_screen": [
+				153.560806274414,
+				189.751892089844
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.368333333333333,
+			"right_screen": [
+				166.439178466797,
+				188.921020507813
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				153.480270385742,
+				189.751892089844
+			],
+			"support_segment": 0.0,
+			"time": 0.733333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 40,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0040.png",
+			"frame": 40,
+			"left_screen": [
+				155.222534179688,
+				189.186431884766
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.668333333333333,
+			"right_screen": [
+				166.02375793457,
+				187.524703979492
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.264068603516,
+				189.186431884766
+			],
+			"support_segment": 2.0,
+			"time": 1.33333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 41,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0041.png",
+			"frame": 41,
+			"left_screen": [
+				155.637969970703,
+				189.0478515625
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.685,
+			"right_screen": [
+				165.816040039063,
+				187.386138916016
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				155.888946533203,
+				189.0478515625
+			],
+			"support_segment": 2.0,
+			"time": 1.36666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 42,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0042.png",
+			"frame": 42,
+			"left_screen": [
+				156.053405761719,
+				188.933242797852
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.701666666666667,
+			"right_screen": [
+				165.816040039063,
+				187.271514892578
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.098205566406,
+				188.933242797852
+			],
+			"support_segment": 2.0,
+			"time": 1.4,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 43,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0043.png",
+			"frame": 43,
+			"left_screen": [
+				156.053405761719,
+				188.847595214844
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.718333333333333,
+			"right_screen": [
+				165.816040039063,
+				186.770446777344
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.261108398438,
+				188.847595214844
+			],
+			"support_segment": 2.0,
+			"time": 1.43333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 44,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0044.png",
+			"frame": 44,
+			"left_screen": [
+				156.261108398438,
+				188.794677734375
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.735,
+			"right_screen": [
+				165.608322143555,
+				186.717514038086
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.427291870117,
+				188.794677734375
+			],
+			"support_segment": 2.0,
+			"time": 1.46666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 45,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0045.png",
+			"frame": 45,
+			"left_screen": [
+				156.261108398438,
+				188.776763916016
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.751666666666667,
+			"right_screen": [
+				165.608322143555,
+				186.699615478516
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.427291870117,
+				188.776763916016
+			],
+			"support_segment": 2.0,
+			"time": 1.5,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 46,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0046.png",
+			"frame": 46,
+			"left_screen": [
+				156.261108398438,
+				188.794677734375
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.768333333333333,
+			"right_screen": [
+				165.608322143555,
+				186.717514038086
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.427291870117,
+				188.794677734375
+			],
+			"support_segment": 2.0,
+			"time": 1.53333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 47,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0047.png",
+			"frame": 47,
+			"left_screen": [
+				156.261108398438,
+				188.847595214844
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.785,
+			"right_screen": [
+				165.608322143555,
+				186.770446777344
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.427291870117,
+				188.847595214844
+			],
+			"support_segment": 2.0,
+			"time": 1.56666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 48,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0048.png",
+			"frame": 48,
+			"left_screen": [
+				156.261108398438,
+				188.933242797852
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.801666666666667,
+			"right_screen": [
+				165.608322143555,
+				186.856079101563
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.427291870117,
+				188.933242797852
+			],
+			"support_segment": 2.0,
+			"time": 1.6,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 49,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0049.png",
+			"frame": 49,
+			"left_screen": [
+				156.261108398438,
+				189.0478515625
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.818333333333333,
+			"right_screen": [
+				165.816040039063,
+				186.970703125
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.427291870117,
+				189.0478515625
+			],
+			"support_segment": 2.0,
+			"time": 1.63333333333333,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 50,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0050.png",
+			"frame": 50,
+			"left_screen": [
+				156.261108398438,
+				189.186431884766
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.835,
+			"right_screen": [
+				165.608322143555,
+				187.524703979492
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.427291870117,
+				189.186431884766
+			],
+			"support_segment": 2.0,
+			"time": 1.66666666666667,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 51,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0051.png",
+			"frame": 51,
+			"left_screen": [
+				156.261108398438,
+				189.342910766602
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.851666666666667,
+			"right_screen": [
+				165.608322143555,
+				187.681182861328
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.427291870117,
+				189.342910766602
+			],
+			"support_segment": 2.0,
+			"time": 1.7,
+			"travel_speed": 0
+		},
+		{
+			"action": "walk",
+			"active": false,
+			"cel": 52,
+			"cycle": 0,
+			"feet_x": 160.0,
+			"feet_y": 190.0,
+			"file": "warp_legs/0052.png",
+			"frame": 52,
+			"left_screen": [
+				156.053405761719,
+				189.510452270508
+			],
+			"paw_roi": [
+				98,
+				138,
+				178
+			],
+			"phase": 0.868333333333333,
+			"right_screen": [
+				165.816040039063,
+				187.848724365234
+			],
+			"sprite_scale": [
+				0.415431469678879,
+				0.415431469678879
+			],
+			"support_screen": [
+				156.221923828125,
+				189.510452270508
+			],
+			"support_segment": 2.0,
+			"time": 1.73333333333333,
+			"travel_speed": 0
+		}
+	]
+}

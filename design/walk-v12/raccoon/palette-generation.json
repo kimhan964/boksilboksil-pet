@@ -1,0 +1,28 @@
+{
+  "run": {
+    "kind": "runStarted",
+    "executionId": "f5db4600-c5c4-4eb2-ae00-27c343b31b06"
+  },
+  "jobs": [
+    {
+      "name": "passing-03-palette",
+      "stage": "baby",
+      "source": "https://3d.varco.ai/api/objects/ff169a3311292dac9641bc2e2d0f9aef.png",
+      "reference": "https://3d.varco.ai/api/objects/8ac36122a138a166941fd3ec6840f089.png",
+      "node": "47387c60-c2ca-46b4-8a1b-53e1a51b2cbc",
+      "prompt": "COLOR CORRECTION ONLY. Source image is the walking pose to preserve exactly. The reference image is the neutral SAME baby raccoon and is the ONLY color palette reference. Match every region to the reference: muted taupe gray-brown forehead, cheeks mask, arms, tummy sides and tail rings; pale ivory cream; dusty blue bandana; quiet dusty rose blush. Remove the extra orange/red saturation and high contrast in the source. Same flat painted texture and dark chocolate linework as reference. Keep source pose, leg bends, lifted paw, planted paw coordinates, body contour, eyes, head width, camera and cyan background EXACTLY unchanged. Do not copy the reference's neutral leg pose. Do not add details, change anatomy or move any pixel boundary intentionally. Output ONE complete walking cel with corrected palette.",
+      "url": "/api/objects/6e6b800d9c3ae979157fbd73fa327848.png",
+      "status": "success"
+    },
+    {
+      "name": "passing-09-palette",
+      "stage": "baby",
+      "source": "https://3d.varco.ai/api/objects/2a01b003f994c41b4ad2eaa1ff10a7b8.png",
+      "reference": "https://3d.varco.ai/api/objects/8ac36122a138a166941fd3ec6840f089.png",
+      "node": "32b9e2ab-c338-4926-8d62-585257647699",
+      "prompt": "COLOR CORRECTION ONLY. Source image is the walking pose to preserve exactly. The reference image is the neutral SAME baby raccoon and is the ONLY color palette reference. Match every region to the reference: muted taupe gray-brown forehead, cheeks mask, arms, tummy sides and tail rings; pale ivory cream; dusty blue bandana; quiet dusty rose blush. Remove the extra orange/red saturation and high contrast in the source. Same flat painted texture and dark chocolate linework as reference. Keep source pose, leg bends, lifted paw, planted paw coordinates, body contour, eyes, head width, camera and cyan background EXACTLY unchanged. Do not copy the reference's neutral leg pose. Do not add details, change anatomy or move any pixel boundary intentionally. Output ONE complete walking cel with corrected palette.",
+      "url": "/api/objects/6399d557cfce54bb6cd10f251d76dec7.png",
+      "status": "success"
+    }
+  ]
+}

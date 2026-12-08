@@ -1,0 +1,29 @@
+{
+  "job": {
+    "input": {
+      "kind": "nodeCreated",
+      "nodeId": "b45b6a82-c9c2-45f6-805c-485ada38f974"
+    },
+    "txt": {
+      "kind": "nodeCreated",
+      "nodeId": "a3e95bcb-cdea-456e-98cd-97b4eaf3e80c"
+    },
+    "act": {
+      "kind": "nodeCreated",
+      "nodeId": "19c87332-ddb2-41fc-b669-e0a0b5c80d4c"
+    },
+    "prompt": "Edit ONLY the bear's SCREEN-RIGHT foot in this full image. Bend that short knee and lift the screen-right paw gently, so its lowest outline is 25 pixels higher than the planted screen-left foot. Right paw sole lowest point y907 instead of y933; keep its horizontal position near x670. Point its toes gently to screen right, no large paw-pad sole exposed. The SCREEN-LEFT foot is the support: preserve that foot and leg EXACTLY, at same x407 y932. Do not move, redraw or reshape the left support foot. Preserve all pixels of head, body, arms, satchel and strap, same tan fur/cream colors and rounded proportions, same size and position. Exactly two feet, one flat planted left foot and one lifted right foot. Whole intact cyan-background character, no cuts or separate pieces.",
+    "downloads": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"19c87332-ddb2-41fc-b669-e0a0b5c80d4c\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/e2079d594158cc5d5d23ee37b865d510.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"19c87332-ddb2-41fc-b669-e0a0b5c80d4c\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/4bdb73639360d114271cefb72325d2ef.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+        }
+      ]
+    }
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "65031021-3373-44f8-8951-1c8535083fdd"
+  }
+}

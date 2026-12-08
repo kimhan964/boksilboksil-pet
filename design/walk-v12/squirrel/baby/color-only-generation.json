@@ -1,0 +1,41 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "prompt": "Use case: precise-object-edit. Edit target is the FIRST image, the baby squirrel with the revised feet. The SECOND image is COLOR REFERENCE ONLY. Change ONLY the color of the tan fur in the first image to exactly match the softer muted caramel tan of the second image: reduce the orange/red saturation and match the original soft brown shading. Do not alter the ivory face/belly/tail stripe or pink cheeks. Preserve every contour and the EXACT pose and paw locations of the FIRST image, particularly the left paw around x500 y900 and right paw around x691 y900 on a1024 canvas. Do not copy the feet/pose from the reference. Keep the same round face, very big eyes, chubby broad body, short legs, curled tail, outlines and cyan background. No relighting, new detail, texture, resizing, recentering, text or diagrams. Return one intact full-body animation cel.",
+  "src": {
+    "kind": "nodeCreated",
+    "nodeId": "07ef0ece-cef3-4c75-9fc1-2448db941399"
+  },
+  "ref": {
+    "kind": "nodeCreated",
+    "nodeId": "0e7eaa5e-6f90-4f1d-a04a-f184d1ac58dc"
+  },
+  "txt": {
+    "kind": "nodeCreated",
+    "nodeId": "85bae4cd-aa1c-4fd7-8972-b592263d6171"
+  },
+  "edit": {
+    "kind": "nodeCreated",
+    "nodeId": "b5f7ed53-4979-4829-a8dd-e8c13ab43fb9"
+  },
+  "executionId": "0083924c-9d66-4e07-b300-60a4647a868b",
+  "downloads": [
+    {
+      "nodeId": "b5f7ed53-4979-4829-a8dd-e8c13ab43fb9",
+      "outputIndex": 0,
+      "type": "image",
+      "url": "/api/objects/c061ea220bc37856f21d9d6643dd7b8e.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    },
+    {
+      "nodeId": "b5f7ed53-4979-4829-a8dd-e8c13ab43fb9",
+      "outputIndex": 1,
+      "type": "image",
+      "url": "/api/objects/c2e96e30b1db42578fc450d4f58400ac.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    }
+  ]
+}

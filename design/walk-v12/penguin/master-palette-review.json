@@ -1,0 +1,62 @@
+{
+  "masters": [
+    {
+      "stage": "baby",
+      "median_rgb": {
+        "feathers": [
+          106.0,
+          93.0,
+          90.0
+        ],
+        "white": [
+          254.0,
+          253.0,
+          250.0
+        ],
+        "scarf": [
+          213.0,
+          184.0,
+          233.0
+        ]
+      }
+    },
+    {
+      "stage": "adult",
+      "median_rgb": {
+        "feathers": [
+          106.0,
+          94.0,
+          91.0
+        ],
+        "white": [
+          253.0,
+          254.0,
+          253.0
+        ],
+        "scarf": [
+          212.0,
+          183.0,
+          233.0
+        ]
+      }
+    }
+  ],
+  "difference_baby_minus_adult": {
+    "feathers": [
+      0.0,
+      -1.0,
+      -1.0
+    ],
+    "white": [
+      1.0,
+      -1.0,
+      -3.0
+    ],
+    "scarf": [
+      1.0,
+      1.0,
+      0.0
+    ]
+  },
+  "limits": "Colour-region medians only; highlight/texture/scarf placement still require visual comparison."
+}

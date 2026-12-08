@@ -1,0 +1,64 @@
+{
+  "jobs": [
+    {
+      "name": "passing-03-balanced-final",
+      "source": "https://3d.varco.ai/api/objects/47adc903f927dd7579ba0226c8eab6fd.png",
+      "prompt": "Make ONE tiny edit to this exact whole fox image. Move ONLY the planted brown RIGHT HIND PAW at the bottom-right of the image horizontally LEFT by 20 pixels. Its sole midpoint should be x=705,y=920 on this 1024x1024 image. Same paw size, same flat ground height, same short ankle. This is the lower-right paw below the cream tummy, NOT a hand. The left lifted paw stays exactly unchanged. All other geometry, pixels and colors of the fox, including head, torso, legs above the ankle, arms, bow and tail, remain visually unchanged. No additional limb, body movement, raised support foot, saturated color shift or camera change. Return the complete character on the same cyan background.",
+      "input": "d2ab164a-43b3-4e45-83a2-72e20d3259ae",
+      "text": "f599889b-8278-4277-8b21-3be80219cfa5",
+      "node": "d70f2cbf-b148-4484-a17e-efadf2cb831b",
+      "downloads": [
+        {
+          "nodeId": "d70f2cbf-b148-4484-a17e-efadf2cb831b",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/b6e76b415fb8cf7d7dc65b59a74d7f67.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "d70f2cbf-b148-4484-a17e-efadf2cb831b",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/65e986f2b37344d145153546c824a9aa.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "passing-09-balanced-final",
+      "source": "https://3d.varco.ai/api/objects/83973279bcd6a1843a47e58f45afa484.png",
+      "prompt": "Make ONE tiny edit to this exact whole fox image. The planted LEFT HIND PAW at bottom-left is slightly too high. Move that whole paw DOWN 8 pixels and LEFT 6 pixels. Its lowest flat sole edge must lie at y=920, with midpoint x=460 on this 1024x1024 canvas. Same paw width and height, naturally connected short ankle. Keep the raised RIGHT hind paw exactly unchanged. Keep every other feature and coordinate unchanged: face, round tummy, arms, bow, huge tail and head. Same orange/cream/brown/pink colors and gradients without saturation shift. No extra paw, no crossing, no camera or scale change. Return the complete fox on its unchanged cyan background.",
+      "input": "5e52e0f6-a4e0-46d4-acd8-3bdfbcaa699d",
+      "text": "37495c60-8bc4-4827-8c11-98645450e5d2",
+      "node": "9011719e-f934-4787-9691-c1d11078c095",
+      "downloads": [
+        {
+          "nodeId": "9011719e-f934-4787-9691-c1d11078c095",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/1b2d4135593d6a970ad1d95db1957622.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "9011719e-f934-4787-9691-c1d11078c095",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/d5177403e63f0dbb4e4d385e2bd69f37.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "fb4686fe-0133-4f57-b9ae-77f59c41816d"
+  }
+}

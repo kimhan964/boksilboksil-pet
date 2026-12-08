@@ -1,0 +1,41 @@
+{
+  "run": {
+    "kind": "runStarted",
+    "executionId": "222b8ec5-5faa-4baf-a238-8eeca233e3ab"
+  },
+  "jobs": [
+    {
+      "stage": "adult",
+      "name": "passing-09-v3",
+      "source": "https://3d.varco.ai/api/objects/2a867ba7938364521cdfc01890913ace.png",
+      "side": "RIGHT",
+      "ground": 914,
+      "prompt": "Modify ONE thing in this complete adult raccoon walking drawing: LIFT the RIGHT HIND FOOT CLEARLY HIGHER. Its WHOLE sole must be approximately 45 pixels ABOVE the other planted foot's sole, not only curl the toe upward. Bend the short leg at the knee and tuck the paw toward the belly. Keep exactly two hind legs and two front arms. Erase the old lifted foot position completely, no duplicate foot. The other hind paw remains planted in its EXACT CURRENT position; all head, torso, tail, scarf, front arms, colors and camera remain unchanged. Do not lengthen the supporting leg, move the body up, thin the torso, or turn the foot into a hand. One whole animal on same cyan.",
+      "node": "6f9ac405-4c5b-44b0-a007-f4b15c275674",
+      "url": "/api/objects/66a8d796b287a61aca4a74e5b669855b.png",
+      "status": "success"
+    },
+    {
+      "stage": "baby",
+      "name": "passing-03-v2",
+      "source": "https://3d.varco.ai/api/objects/7ac85ef08cf19b4782c4b1e69ea37505.png",
+      "side": "LEFT beside the tail",
+      "ground": 909,
+      "prompt": "Modify ONE thing in this complete baby raccoon walking drawing: LIFT the LEFT beside the tail HIND FOOT CLEARLY HIGHER. Its WHOLE sole must be approximately 45 pixels ABOVE the other planted foot's sole, not only curl the toe upward. Bend the short leg at the knee and tuck the paw toward the belly. Keep exactly two hind legs and two front arms. Erase the old lifted foot position completely, no duplicate foot. The other hind paw remains planted in its EXACT CURRENT position; all head, torso, tail, scarf, front arms, colors and camera remain unchanged. Do not lengthen the supporting leg, move the body up, thin the torso, or turn the foot into a hand. One whole animal on same cyan.",
+      "node": "8a9409b0-5fbc-47f2-a341-2ac53bb0af9a",
+      "url": "/api/objects/ff169a3311292dac9641bc2e2d0f9aef.png",
+      "status": "success"
+    },
+    {
+      "stage": "baby",
+      "name": "passing-09-v2",
+      "source": "https://3d.varco.ai/api/objects/a3b1a18d3963eb07ca8c507b93d381a2.png",
+      "side": "RIGHT",
+      "ground": 915,
+      "prompt": "Modify ONE thing in this complete baby raccoon walking drawing: LIFT the RIGHT HIND FOOT CLEARLY HIGHER. Its WHOLE sole must be approximately 45 pixels ABOVE the other planted foot's sole, not only curl the toe upward. Bend the short leg at the knee and tuck the paw toward the belly. Keep exactly two hind legs and two front arms. Erase the old lifted foot position completely, no duplicate foot. The other hind paw remains planted in its EXACT CURRENT position; all head, torso, tail, scarf, front arms, colors and camera remain unchanged. Do not lengthen the supporting leg, move the body up, thin the torso, or turn the foot into a hand. One whole animal on same cyan.",
+      "node": "9af4ffee-d334-432d-9134-b6c3271c5462",
+      "url": "/api/objects/5f5710f9ae3a2b80708054b93131d3d6.png",
+      "status": "success"
+    }
+  ]
+}

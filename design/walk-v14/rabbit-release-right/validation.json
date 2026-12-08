@@ -1,0 +1,27 @@
+{
+  "renderer": "d3d12",
+  "banks": 1,
+  "captures": 315,
+  "failures": [],
+  "results": [
+    {
+      "species": "rabbit",
+      "stage": "adult",
+      "captures": 315,
+      "seen_frames": 60,
+      "expected_walk_frames": 60,
+      "playback_cycle_seconds": 1.5,
+      "missing": [],
+      "unexpected": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.509259283542633,
+          0.509259283542633
+        ]
+      ],
+      "pass": true
+    }
+  ]
+}

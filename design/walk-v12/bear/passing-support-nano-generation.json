@@ -1,0 +1,29 @@
+{
+  "job": {
+    "input": {
+      "kind": "nodeCreated",
+      "nodeId": "3fe61fbd-d0a8-45bb-b2ab-b0d01052d3c1"
+    },
+    "txt": {
+      "kind": "nodeCreated",
+      "nodeId": "9d829480-f293-41e4-b4a7-a8d665ee83bd"
+    },
+    "act": {
+      "kind": "nodeCreated",
+      "nodeId": "11d88817-23c3-4173-a5a8-e168d261ad3d"
+    },
+    "prompt": "Edit the SOURCE bear as one complete illustration. Its LEFT SCREEN planted paw is too far toward its belly center. Shift that planted left paw and short lower leg visibly LEFT by about 35 pixels (roughly one fifth of the paw width). The center of the sole must be x400, not x433, at the SAME y934. Extend the outer left ankle silhouette to the left and move the inner ankle equally left, while keeping the paw the SAME width and height. Naturally connect the shifted leg to the broad plump body. Preserve the raised RIGHT SCREEN paw exactly. Keep the full head, round body, face, upper arms, satchel/strap and all colors pixel-aligned to the source. No resizing, new pose, missing limb, crossing feet or extra paw. Keep cyan background and camera.",
+    "downloads": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"11d88817-23c3-4173-a5a8-e168d261ad3d\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/db12670ed42fc3c3f451f653198ec725.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"11d88817-23c3-4173-a5a8-e168d261ad3d\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/f7ed85a3ea1a4fa267eefb36a1d48294.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+        }
+      ]
+    }
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "0691eacd-463d-4087-8a5d-2eb35d63bff1"
+  }
+}

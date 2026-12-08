@@ -1,0 +1,46 @@
+{
+  "job": {
+    "name": "swing-left-forward",
+    "url": "https://3d.varco.ai/api/objects/d7c1445a83979c3f7cf7d154a0ca6a79.png",
+    "prompt": "Precise animation cel edit of this exact whole cute owl. Shift ONLY the lifted ORANGE bird foot at the BOTTOM LEFT about one sixth of its foot width toward the RIGHT (20 pixels on1024canvas), from sole center x426,y909 to x446,y909. Keep its foot width, thickness, toe lines and lift unchanged. Its tiny hidden ankle should still connect naturally beneath the white feather belly. Keep the planted BOTTOM RIGHT orange foot EXACTLY at x694,y936, same shape. Preserve every other drawing detail and position: round head and plump belly, eyes, beak, two folded lilac wings, complete yellow checkered scarf and ear tufts. Preserve exact lilac/white/yellow colors and shading, do not increase saturation. No rescaling or recentering. Same intact full-body image on cyan background, no extra foot, no exposed long leg, no floor or text.",
+    "source": {
+      "kind": "nodeCreated",
+      "nodeId": "4abbbb81-c302-4e69-9588-615e5adc5d15"
+    },
+    "text": {
+      "kind": "nodeCreated",
+      "nodeId": "4bf5410e-60c6-4fc6-be25-73f358f1c260"
+    },
+    "action": {
+      "kind": "nodeCreated",
+      "nodeId": "5a0838ba-732e-4bce-8e78-4ceec7bc2a17"
+    },
+    "downloads": {
+      "kind": "outputDownloads",
+      "downloads": [
+        {
+          "nodeId": "5a0838ba-732e-4bce-8e78-4ceec7bc2a17",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/8ce1769c9ed24972507fd6bb80965a99.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "5a0838ba-732e-4bce-8e78-4ceec7bc2a17",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/1b88eb1780b8e292e3634a390ac5e1c2.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    }
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "ed3de585-5155-4a18-aaa1-b0fb71345b59"
+  }
+}

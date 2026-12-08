@@ -1,0 +1,25 @@
+{
+  "status": "PREPARED_NOT_INSTALLED",
+  "before_sha256": "4dae8f21275d3a26f2d725a3c0ead0020015f12fd74a72e2a3925939d9dfeb74",
+  "candidate_sha256": "a53a8ca90f5bb27b6feee8843cc4595410e62bfb746491c9aeca70e68bd679aa",
+  "changed": [
+    "scripts/desktop_pet_view.gd",
+    "scripts/generated_species_art.gd",
+    "scripts/home_animation.gd"
+  ],
+  "added": [
+    "assets/home-v2/fox/adult.png",
+    "assets/home-v2/fox/baby.png",
+    "assets/home-v2/fox/manifest.json"
+  ],
+  "other_species_resource_changes": 0,
+  "all_other_resources_unchanged": true,
+  "resource_sha256": {
+    "scripts/home_animation.gd": "8fd6bc1b0c14156894f046af7af46290b6428285110ae570c8e5dc76b427523e",
+    "scripts/generated_species_art.gd": "fd5973e2c053043dae32c56033d4b842865b0aae18af64b0eac3af4dc5b68cf0",
+    "scripts/desktop_pet_view.gd": "4dd13174454b0849f06b49dc5f6a0bb6c3635d12a479d5f867dc1f26fd18bedd",
+    "assets/home-v2/fox/manifest.json": "f8826de49b1d8789d267c7febe7417a291bdbba420d4af1289e94809109f1f73",
+    "assets/home-v2/fox/adult.png": "d9b622fe69d2785d9a71ba2a615415022ff795e1b4a1581e2af10d91621eb11e",
+    "assets/home-v2/fox/baby.png": "d9b622fe69d2785d9a71ba2a615415022ff795e1b4a1581e2af10d91621eb11e"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "jobs": [
+    {
+      "name": "passing-09-low",
+      "x": 985000,
+      "url": "/api/objects/4bdb73639360d114271cefb72325d2ef.png",
+      "model": "gpt-image-2.5-flare",
+      "prompt": "Make this exact bear's mid-step pose LOWER and gentler, a tiny careful toddle. Preserve the planted SCREEN-LEFT foot EXACTLY at center x408, sole y934. Lower the lifted SCREEN-RIGHT foot by 15 pixels: sole bottom y914, only 20 pixels above the planted left foot. Keep the lifted right paw compact and nearly level, same x637, without huge visible paw pads. Lower the intact head, shoulders and plump belly by about 12 pixels by slightly bending the support knee; never scale or elongate the head/body. The top of the right ear should be y106 rather than y94. The satchel and strap follow the torso, attached naturally. No other pose, camera or color changes. Preserve big round head, huge eyes, smile, broad round tummy, two feet/two arms. Complete intact image on cyan, not separated parts.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "545bd959-c90f-42c4-88b2-db3d30c40a1a"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "544075b4-53a1-432a-8e21-4761ef3fc617"
+      },
+      "act": {
+        "kind": "nodeCreated",
+        "nodeId": "f4ec1c35-d741-4421-b6e7-0c74ce0ab0a9"
+      },
+      "downloads": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"f4ec1c35-d741-4421-b6e7-0c74ce0ab0a9\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/48ef9b565dd02b7b4c8fd216b00fa616.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"f4ec1c35-d741-4421-b6e7-0c74ce0ab0a9\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/196bc943c8c11bfd50e4aa01ae4c96a9.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "passing-03-color",
+      "x": 987000,
+      "url": "/api/objects/f44d77ea0d24a10f2e2fe56f972652e2.png",
+      "model": "nano-banana-pro",
+      "reference": true,
+      "prompt": "Color correction of the SOURCE walking bear only. Match tan fur and cream belly/muzzle hue and brightness to the REFERENCE adult master. The source forehead is currently too saturated orange. Preserve every source pose and silhouette: left screen foot lifted, right foot planted, body/head position unchanged. Preserve ALL small glossy eye marks, ear rim highlights, soft shading gradients, pink cheeks, outlines and olive satchel details. Do NOT remove highlights or flatten the art. Do not copy the standing pose of the reference. Do not move any body part, add a foot, change anatomy, resize, or change the camera. Whole intact source illustration, same cyan background.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "2a2591c5-31cb-47c2-b9e0-a2c26f8ab690"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "254ed199-2e67-4568-b881-32cf9a02b824"
+      },
+      "act": {
+        "kind": "nodeCreated",
+        "nodeId": "82cc06e7-8875-410d-930a-8a676766b607"
+      },
+      "ref": {
+        "kind": "nodeCreated",
+        "nodeId": "274e6774-89f7-4257-b790-e27fb2013b69"
+      },
+      "downloads": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"82cc06e7-8875-410d-930a-8a676766b607\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/8c5a7ead86bbc72983798483d11aad9d.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"82cc06e7-8875-410d-930a-8a676766b607\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/582d706dbad01b6196151099d55e9753.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "contact-wide-color",
+      "x": 989000,
+      "url": "/api/objects/a41d605cd0cf438d9d59f2883fc22546.png",
+      "model": "nano-banana-pro",
+      "reference": true,
+      "prompt": "Color correction ONLY. Match the SOURCE bear's tan fur and cream belly/muzzle to the REFERENCE master bear, preserving all source poses, outlines, ear rim highlights, soft shading gradients, glossy eyes, pink cheeks and olive satchel details exactly. The source is slightly too orange. Preserve both feet and legs at exactly their current positions, the wide contact stance. Do not copy the reference pose, change anatomy or proportions, shift any part, resize or flatten shading. Same framing and cyan background. Complete intact source character.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "68bb4f75-0ee8-4dad-9d65-69c1f469ff2d"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "ac0a9e61-e7b0-4e28-b8ba-782c6b4c728e"
+      },
+      "act": {
+        "kind": "nodeCreated",
+        "nodeId": "f89ab035-60f3-4b9c-b9ac-6223ac47e798"
+      },
+      "ref": {
+        "kind": "nodeCreated",
+        "nodeId": "55831acf-df93-4eff-a997-b21314c43fc8"
+      },
+      "downloads": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"f89ab035-60f3-4b9c-b9ac-6223ac47e798\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/424d733f8a6b7facc1894878b0b90d25.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"f89ab035-60f3-4b9c-b9ac-6223ac47e798\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/59fb3818fbba3f64578ec12a33748964.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "6a20d22f-2169-425a-8fca-b265ef87718e"
+  }
+}

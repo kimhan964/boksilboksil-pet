@@ -1,0 +1,51 @@
+{
+  "status": "PREPARED_NOT_INSTALLED",
+  "before_sha256": "463ba6c34c1eca5e50e699f328f440b9d0758e918b2b513e58a5ece454c48f3f",
+  "candidate_sha256": "62ba48384e3d50f07abe7bf762f4db436f8833c6c1f58e637eec1e6d2e98bc1e",
+  "changed": [
+    "assets/fennec-v1/adult-idle.png",
+    "assets/fennec-v1/adult-jump.png",
+    "assets/fennec-v1/hop.json",
+    "design/fennec-v1/walk5/build/adult-idle.png",
+    "design/fennec-v1/walk5/build/baby-idle.png",
+    "scripts/character_size.gd",
+    "scripts/desktop_pet_view.gd",
+    "scripts/fennec_prototype.gd",
+    "scripts/generated_species_art.gd",
+    "scripts/jump_gait.gd"
+  ],
+  "added": [
+    "assets/species-v3/fox/adult-drink.png",
+    "assets/species-v3/fox/adult-eat.png",
+    "assets/species-v3/fox/adult-pet.png",
+    "assets/species-v3/fox/adult-sleep.png",
+    "assets/species-v3/fox/baby-drink.png",
+    "assets/species-v3/fox/baby-eat.png",
+    "assets/species-v3/fox/baby-pet.png",
+    "assets/species-v3/fox/baby-sleep.png",
+    "assets/species-v3/fox/manifest.json"
+  ],
+  "other_species_resource_changes": 0,
+  "all_other_resources_unchanged": true,
+  "resource_sha256": {
+    "scripts/generated_species_art.gd": "8941772977912894347fd1dfc38812a0fffc13c6f7e5523cacbebd30b9cd4805",
+    "scripts/desktop_pet_view.gd": "f04538d7ba09c51a4d71d3d5b9a033c2a36da8d5a5b06594fd9e325927aeab2e",
+    "scripts/character_size.gd": "d826dce82cceb80b0a313f62cd7d29356aa1d3b097c3460d930b551f1e208508",
+    "scripts/fennec_prototype.gd": "ab208eb78bcdd97f73744824fdadfb73141e681ca609494bb319292da73ad078",
+    "scripts/jump_gait.gd": "608057d6bb3e51d15179117684d7e0745079c0bd0bf68f3060496d27ff89b26e",
+    "assets/fennec-v1/adult-idle.png": "8f1d8520f04590cc0efc79a4bdc2ac8ca858a447a56d875697f8f422e6a2c9ef",
+    "assets/fennec-v1/adult-jump.png": "e5f557d42d9d58e50af7f2abd5adcaf4ac2903afeac5e0ca86aebad621c70469",
+    "assets/fennec-v1/hop.json": "0156279732833aa7198f4355d6609b6691828041071973a45575a324f35312aa",
+    "assets/species-v3/fox/manifest.json": "0731c39a87443bbf042b3f47d46c60df893d55819991f13ce73436280758a2b1",
+    "assets/species-v3/fox/adult-eat.png": "aa83a97dc086213348eb95f5d3d98ca60eedddb94a44a3fe138aa7ddc0b6049b",
+    "assets/species-v3/fox/adult-drink.png": "259b38c14cd195c6dc0c39781992502d8a16d668812208b626d21ce677c6db5c",
+    "assets/species-v3/fox/adult-sleep.png": "79dc056fb72375aa7c946e99a4ccbdfa071dd849f64766e14cf6a9780c0b8057",
+    "assets/species-v3/fox/adult-pet.png": "973140f938dccee76bca116d4e2154d4db48242d915886bce20bd54ce9cad69b",
+    "assets/species-v3/fox/baby-eat.png": "aa83a97dc086213348eb95f5d3d98ca60eedddb94a44a3fe138aa7ddc0b6049b",
+    "assets/species-v3/fox/baby-drink.png": "259b38c14cd195c6dc0c39781992502d8a16d668812208b626d21ce677c6db5c",
+    "assets/species-v3/fox/baby-sleep.png": "79dc056fb72375aa7c946e99a4ccbdfa071dd849f64766e14cf6a9780c0b8057",
+    "assets/species-v3/fox/baby-pet.png": "973140f938dccee76bca116d4e2154d4db48242d915886bce20bd54ce9cad69b",
+    "design/fennec-v1/walk5/build/adult-idle.png": "8f1d8520f04590cc0efc79a4bdc2ac8ca858a447a56d875697f8f422e6a2c9ef",
+    "design/fennec-v1/walk5/build/baby-idle.png": "8f1d8520f04590cc0efc79a4bdc2ac8ca858a447a56d875697f8f422e6a2c9ef"
+  }
+}

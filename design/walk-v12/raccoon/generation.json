@@ -1,0 +1,63 @@
+{
+  "refs": {
+    "adult": {
+      "node": "559baa0b-4da7-4366-8726-7ea28c3200ae",
+      "url": "https://3d.varco.ai/api/objects/11f7d80e5947040d2baf4803c56be942.png"
+    },
+    "baby": {
+      "node": "2cbc8691-3461-4756-a3fd-af47bf08cf23",
+      "url": "https://3d.varco.ai/api/objects/6f8897ce86d291bf288544e1c627c7de.png"
+    }
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "a3890227-6b7b-44c8-acb1-899152e80da9"
+  },
+  "jobs": [
+    {
+      "name": "strong-00",
+      "stage": "adult",
+      "prompt": "This EXACT adult raccoon in a slow small walk to the RIGHT. Keep two hind feet total, two front arms tucked near chest, short thick limbs, plump broad tummy, huge round head and glossy eyes. Keep striped tail's shape and every stripe, muted taupe/cream fur and dusty blue bandana. No slimming or stretching. Same full-body scale and camera, cyan background. Complete animal, no text, shadows or floor. Clearly change the hind legs to a WIDE grounded stride: tail-side LEFT hind leg angles back LEFT and its paw sticks out from left hip, centered x=380. RIGHT hind leg reaches forward RIGHT to x=825. Both soles flat at y=905. Preserve short rounded paws, both legs remain visibly connected. Tiny whole-body forward weight lean, no rotation.",
+      "node": "2cc81ba9-7e3c-4346-adb4-da8b13f0c1c8",
+      "source": "https://3d.varco.ai/api/objects/11f7d80e5947040d2baf4803c56be942.png",
+      "url": "/api/objects/46e997578a924b71690d965c37121e42.png",
+      "status": "success"
+    },
+    {
+      "name": "passing-03",
+      "stage": "adult",
+      "prompt": "This EXACT adult raccoon in a slow small walk to the RIGHT. Keep two hind feet total, two front arms tucked near chest, short thick limbs, plump broad tummy, huge round head and glossy eyes. Keep striped tail's shape and every stripe, muted taupe/cream fur and dusty blue bandana. No slimming or stretching. Same full-body scale and camera, cyan background. Complete animal, no text, shadows or floor. Passing pose: LIFT the tail-side LEFT hind paw 40px, sole y=865 and center x=500, short leg bends gently. RIGHT hind paw planted at x=740,y=905. Remove the lifted paw's old position. Head and broad tummy rise together by only 10px as the body passes over the supporting leg. Keep arm outlines intact, no extra limbs.",
+      "node": "27d9f9eb-c321-4bc7-a239-2052ea9aa257",
+      "source": "https://3d.varco.ai/api/objects/11f7d80e5947040d2baf4803c56be942.png",
+      "url": "/api/objects/bf0018e10cdfd6eeca6e75923f600c85.png",
+      "status": "success"
+    },
+    {
+      "name": "pose-06",
+      "stage": "adult",
+      "prompt": "This EXACT adult raccoon in a slow small walk to the RIGHT. Keep two hind feet total, two front arms tucked near chest, short thick limbs, plump broad tummy, huge round head and glossy eyes. Keep striped tail's shape and every stripe, muted taupe/cream fur and dusty blue bandana. No slimming or stretching. Same full-body scale and camera, cyan background. Complete animal, no text, shadows or floor. Opposite NARROW grounded stride: tail-side LEFT hind paw reaches forward RIGHT to x=560; RIGHT hind paw sweeps backward LEFT to x=690. Both soles flat y=905, keep a visible small gap and correct depth order, never cross feet. Keep the legs short and the tummy broad. Slight natural weight lean onto the forward left-image leg.",
+      "node": "d6bc0337-b451-4394-a040-d27c936d31aa",
+      "source": "https://3d.varco.ai/api/objects/11f7d80e5947040d2baf4803c56be942.png",
+      "url": "/api/objects/0ea3a760749c41a273fb50267276f2c9.png",
+      "status": "success"
+    },
+    {
+      "name": "passing-09",
+      "stage": "adult",
+      "prompt": "This EXACT adult raccoon in a slow small walk to the RIGHT. Keep two hind feet total, two front arms tucked near chest, short thick limbs, plump broad tummy, huge round head and glossy eyes. Keep striped tail's shape and every stripe, muted taupe/cream fur and dusty blue bandana. No slimming or stretching. Same full-body scale and camera, cyan background. Complete animal, no text, shadows or floor. Opposite passing pose: LIFT the RIGHT hind paw 40px, sole y=865 and center x=730. The tail-side LEFT hind paw stays planted x=465,y=905. Remove the lifted paw's old position. Head and broad tummy rise together only 10px above the planted foot. Small leg bend, two feet visible, no crossing.",
+      "node": "bb5d8e95-5127-4281-af9f-f2468053ffae",
+      "source": "https://3d.varco.ai/api/objects/11f7d80e5947040d2baf4803c56be942.png",
+      "url": "/api/objects/58e3881d80997e45ce087ec44c3fd0e2.png",
+      "status": "success"
+    },
+    {
+      "name": "baby-master",
+      "stage": "baby",
+      "prompt": "Edit this EXACT baby raccoon: preserve its large glossy eyes, round cute face, ears, taupe and cream fur, tail and rings. Make the lower torso a little rounder and more compact, short thick legs, no skinny waist. Change only the bright blue bandana to the muted dusty blue of the ADULT reference: midtone RGB around (136,174,203). Preserve the scarf's full dark outline and bow. Same upright two-foot neutral pose, feet size and baseline, same framing, pure cyan background. One complete cute baby raccoon.",
+      "node": "37907814-97f4-4a82-a38f-a8bc357f4db1",
+      "source": "https://3d.varco.ai/api/objects/6f8897ce86d291bf288544e1c627c7de.png",
+      "url": "/api/objects/8ac36122a138a166941fd3ec6840f089.png",
+      "status": "success"
+    }
+  ]
+}

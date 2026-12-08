@@ -1,0 +1,277 @@
+{
+  "allow_trial_bake": false,
+  "master_file": "../../../all-species-v3/masters/otter/adult.png",
+  "master_height": 734,
+  "master_ground": 894,
+  "sole_regions": [
+    [
+      270,
+      565
+    ],
+    [
+      565,
+      920
+    ]
+  ],
+  "keys": [
+    {
+      "file": "contact-wide.png",
+      "phase_frame": 0,
+      "ground": 902,
+      "soles": [
+        [
+          316.2671480144404,
+          902
+        ],
+        [
+          750.6627906976744,
+          902
+        ]
+      ],
+      "root_registration_x": 0.0
+    },
+    {
+      "file": "recoil-left.png",
+      "phase_frame": 3,
+      "ground": 895,
+      "soles": [
+        [
+          366.0837209302326,
+          890
+        ],
+        [
+          744.6851851851852,
+          895
+        ]
+      ],
+      "root_registration_x": -2.2340893932922654
+    },
+    {
+      "file": "passing-left-tone-2.png",
+      "phase_frame": 15,
+      "ground": 907,
+      "soles": [
+        [
+          385.25,
+          872
+        ],
+        [
+          712.5503080082135,
+          907
+        ]
+      ],
+      "root_registration_x": -2.945991839446492
+    },
+    {
+      "file": "contact-narrow-0.png",
+      "phase_frame": 30,
+      "ground": 901,
+      "soles": [
+        [
+          403.9172932330827,
+          901
+        ],
+        [
+          674.0790378006873,
+          899
+        ]
+      ],
+      "root_registration_x": -5.533196160827572
+    },
+    {
+      "file": "recoil-right.png",
+      "phase_frame": 33,
+      "ground": 904,
+      "soles": [
+        [
+          396.3954154727794,
+          904
+        ],
+        [
+          697.3284313725491,
+          882
+        ]
+      ],
+      "root_registration_x": -6.223013306305745
+    },
+    {
+      "file": "passing-right-color-only.png",
+      "phase_frame": 45,
+      "ground": 895,
+      "soles": [
+        [
+          369.15263157894736,
+          895
+        ],
+        [
+          701.8544303797469,
+          865
+        ]
+      ],
+      "root_registration_x": -11.827009035599588
+    }
+  ],
+  "source_gait_review": {
+    "support_intervals": [
+      {
+        "source_interval": [
+          0,
+          3
+        ],
+        "runtime_interval": [
+          30,
+          33
+        ],
+        "support": 1,
+        "source_travel": 6.243488235777704,
+        "expected_travel": 8.21169490578147
+      },
+      {
+        "source_interval": [
+          3,
+          15
+        ],
+        "runtime_interval": [
+          33,
+          45
+        ],
+        "support": 1,
+        "source_travel": 32.23956159342379,
+        "expected_travel": 32.84677962312588
+      },
+      {
+        "source_interval": [
+          15,
+          30
+        ],
+        "runtime_interval": [
+          45,
+          0
+        ],
+        "support": 1,
+        "source_travel": 38.13212224867084,
+        "expected_travel": 41.058474528907354
+      },
+      {
+        "source_interval": [
+          30,
+          33
+        ],
+        "runtime_interval": [
+          0,
+          3
+        ],
+        "support": 0,
+        "source_travel": 7.589538658328877,
+        "expected_travel": 8.21169490578147
+      },
+      {
+        "source_interval": [
+          33,
+          45
+        ],
+        "runtime_interval": [
+          3,
+          15
+        ],
+        "support": 0,
+        "source_travel": 27.81236212275627,
+        "expected_travel": 32.84677962312588
+      },
+      {
+        "source_interval": [
+          45,
+          0
+        ],
+        "runtime_interval": [
+          15,
+          30
+        ],
+        "support": 0,
+        "source_travel": 52.21682525667194,
+        "expected_travel": 41.058474528907354
+      }
+    ],
+    "swing_intervals": [
+      {
+        "source_interval": [
+          0,
+          3
+        ],
+        "foot": 0,
+        "dx_source_px": 49.55069019250362,
+        "dy_source_px": -12,
+        "interval_seconds": 0.08000000000000002,
+        "fraction_of_half_swing": 0.5655262571513651
+      },
+      {
+        "source_interval": [
+          3,
+          15
+        ],
+        "foot": 0,
+        "dx_source_px": 19.061594653315353,
+        "dy_source_px": -18,
+        "interval_seconds": 0.32000000000000006,
+        "fraction_of_half_swing": 0.2175516070058042
+      },
+      {
+        "source_interval": [
+          15,
+          30
+        ],
+        "foot": 0,
+        "dx_source_px": 19.00644119193811,
+        "dy_source_px": 29,
+        "interval_seconds": 0.4,
+        "fraction_of_half_swing": 0.21692213584283068
+      },
+      {
+        "source_interval": [
+          30,
+          33
+        ],
+        "foot": 1,
+        "dx_source_px": 23.181732673836223,
+        "dy_source_px": -17,
+        "interval_seconds": 0.08000000000000002,
+        "fraction_of_half_swing": 0.3025736553887017
+      },
+      {
+        "source_interval": [
+          33,
+          45
+        ],
+        "foot": 1,
+        "dx_source_px": 3.956420778273582,
+        "dy_source_px": -17,
+        "interval_seconds": 0.32000000000000006,
+        "fraction_of_half_swing": 0.05164017349268943
+      },
+      {
+        "source_interval": [
+          45,
+          0
+        ],
+        "foot": 1,
+        "dx_source_px": 49.477018625762526,
+        "dy_source_px": 37,
+        "interval_seconds": 0.4,
+        "fraction_of_half_swing": 0.6457861711186089
+      }
+    ],
+    "contact_travel_source_px": [
+      87.61872603775709,
+      76.61517207787233
+    ],
+    "contact_ratio": 1.14362108263231,
+    "passing_clearance": [
+      35,
+      30
+    ],
+    "issues": [
+      "Premature swing at source phase 0..3: 56.6% of half-cycle recovery"
+    ],
+    "limits": "Silhouette and sole proxies only. Whole-image visual and native runtime review are required."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "job": {
+    "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+    "prompt": "Edit this complete animation cel into a LOW right-foot passing pose for this same cute chubby bear. Preserve its exact soft tan palette, large glossy eyes, round face, plump tummy, olive satchel, line style, camera and framing. The paw at BOTTOM LEFT is the support: move its center slightly LEFT, from x415 to x401, keep its sole flat at y932. The BOTTOM RIGHT paw swings forward: center x669 with its sole at y908 (24 pixels above the floor); keep the sole nearly horizontal, toes gently forward/right, no visible dark underside and no extreme rotation. Coordinates refer to the1024square source. Give only a tiny natural weight shift over the planted left leg: head and round torso rise about6pixels, not a tall bounce. Do not shrink, stretch or slim the body. Arms and bag follow subtly. Exactly two short thick hind legs with correct attachment, no crossing, no extra feet, no foot turned backward. One intact whole-character frame on the same cyan background. Preserve every facial highlight and the reference color; no text, floor or shadow.",
+    "sourceUrl": "https://3d.varco.ai/api/objects/17e3855f6afa57a2170350defb34defb.png",
+    "files": [
+      "adult/low-passing-right-0.png",
+      "adult/low-passing-right-1.png"
+    ],
+    "source": {
+      "kind": "nodeCreated",
+      "nodeId": "ab4ef391-0632-4706-ad99-924c8e0b0aa6"
+    },
+    "text": {
+      "kind": "nodeCreated",
+      "nodeId": "20b30eaf-5982-4857-a435-99c6873a1a84"
+    },
+    "action": {
+      "kind": "nodeCreated",
+      "nodeId": "83510c90-17dc-4804-91a1-a2556f29c523"
+    }
+  },
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"5eb92848-14e9-47ce-9a4d-51f93795ea7e\"\n}"
+      }
+    ]
+  },
+  "status": "completed and downloaded; both VARCO candidates need support/swing geometry correction; no active jobs",
+  "downloads": [
+    "https://3d.varco.ai/api/objects/7b561d2cb90901f54e066679b1a1309f.png",
+    "https://3d.varco.ai/api/objects/46f0fbbe35b328b1b9218bf8102d278c.png"
+  ]
+}

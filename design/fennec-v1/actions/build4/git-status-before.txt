@@ -1,0 +1,787 @@
+﻿ M assets/dizzy-v1/fox/adult.png
+ M assets/dizzy-v1/fox/baby.png
+ M assets/emotions-v1/fox/adult.png
+ M assets/emotions-v1/fox/baby.png
+ M assets/hold-transitions-v1/fox/adult/carry_entry.png
+ M assets/hold-transitions-v1/fox/adult/idle_entry.png
+ M assets/hold-transitions-v1/fox/adult/pickup.png
+ M assets/hold-transitions-v1/fox/adult/recover.png
+ M assets/hold-transitions-v1/fox/adult/release0.png
+ M assets/hold-transitions-v1/fox/adult/release1.png
+ M assets/hold-transitions-v1/fox/adult/release2.png
+ M assets/hold-transitions-v1/fox/adult/release3.png
+ M assets/hold-transitions-v1/fox/baby/carry_entry.png
+ M assets/hold-transitions-v1/fox/baby/idle_entry.png
+ M assets/hold-transitions-v1/fox/baby/pickup.png
+ M assets/hold-transitions-v1/fox/baby/recover.png
+ M assets/hold-transitions-v1/fox/baby/release0.png
+ M assets/hold-transitions-v1/fox/baby/release1.png
+ M assets/hold-transitions-v1/fox/baby/release2.png
+ M assets/hold-transitions-v1/fox/baby/release3.png
+ M assets/slapstick-varco-v1/fox/adult-sneeze.png
+ M assets/slapstick-varco-v1/fox/adult-stumble.png
+ M assets/slapstick-varco-v1/fox/adult.json
+ M assets/slapstick-varco-v1/fox/baby-sneeze.png
+ M assets/slapstick-varco-v1/fox/baby-stumble.png
+ M assets/slapstick-varco-v1/fox/baby.json
+ M assets/species-v3/fox/adult-carry.png
+ M assets/species-v3/fox/adult-drink.png
+ M assets/species-v3/fox/adult-eat.png
+ M assets/species-v3/fox/adult-groom.png
+ M assets/species-v3/fox/adult-look.png
+ M assets/species-v3/fox/adult-pet.png
+ M assets/species-v3/fox/adult-rest.png
+ M assets/species-v3/fox/adult-rub.png
+ M assets/species-v3/fox/adult-sleep.png
+ M assets/species-v3/fox/adult-sniff.png
+ M assets/species-v3/fox/adult-stretch.png
+ M assets/species-v3/fox/adult-toy.png
+ M assets/species-v3/fox/adult-wave.png
+ M assets/species-v3/fox/baby-carry.png
+ M assets/species-v3/fox/baby-drink.png
+ M assets/species-v3/fox/baby-eat.png
+ M assets/species-v3/fox/baby-groom.png
+ M assets/species-v3/fox/baby-look.png
+ M assets/species-v3/fox/baby-pet.png
+ M assets/species-v3/fox/baby-rest.png
+ M assets/species-v3/fox/baby-rub.png
+ M assets/species-v3/fox/baby-sleep.png
+ M assets/species-v3/fox/baby-sniff.png
+ M assets/species-v3/fox/baby-stretch.png
+ M assets/species-v3/fox/baby-toy.png
+ M assets/species-v3/fox/baby-wave.png
+ M assets/species-v3/fox/manifest.json
+ M assets/struggle-v1/fox/adult.png
+ M assets/struggle-v1/fox/baby.png
+ M assets/struggle-v1/fox/manifest.json
+ M assets/walk-v14/bear/manifest.json
+ M assets/walk-v14/cat/manifest.json
+ M assets/walk-v14/fox/manifest.json
+ M assets/walk-v14/hedgehog/manifest.json
+ M assets/walk-v14/owl/manifest.json
+ M assets/walk-v14/panda/manifest.json
+ M assets/walk-v14/penguin/manifest.json
+ M assets/walk-v14/puppy/manifest.json
+ M assets/wardrobe-motion-v3/hedgehog/adult/manifest.json
+ M assets/wardrobe-motion-v3/lamb/adult/manifest.json
+ M assets/wardrobe-motion-v3/owl/adult/manifest.json
+ M assets/wardrobe-motion-v3/penguin/adult/manifest.json
+ M assets/wardrobe-motion-v3/puppy/adult/manifest.json
+ M assets/wardrobe-motion-v3/rabbit/adult/apron/hold-carry_entry.png
+ M assets/wardrobe-motion-v3/rabbit/adult/apron/hold-idle_entry.png
+ M assets/wardrobe-motion-v3/rabbit/adult/apron/hold-pickup.png
+ M assets/wardrobe-motion-v3/rabbit/adult/apron/hold-recover.png
+ M assets/wardrobe-motion-v3/rabbit/adult/apron/hold-release0.png
+ M assets/wardrobe-motion-v3/rabbit/adult/apron/hold-release1.png
+ M assets/wardrobe-motion-v3/rabbit/adult/apron/hold-release2.png
+ M assets/wardrobe-motion-v3/rabbit/adult/apron/hold-release3.png
+ M assets/wardrobe-motion-v3/rabbit/adult/apron/struggle.png
+ M assets/wardrobe-motion-v3/rabbit/adult/knit/hold-carry_entry.png
+ M assets/wardrobe-motion-v3/rabbit/adult/knit/hold-idle_entry.png
+ M assets/wardrobe-motion-v3/rabbit/adult/knit/hold-pickup.png
+ M assets/wardrobe-motion-v3/rabbit/adult/knit/hold-recover.png
+ M assets/wardrobe-motion-v3/rabbit/adult/knit/hold-release0.png
+ M assets/wardrobe-motion-v3/rabbit/adult/knit/hold-release1.png
+ M assets/wardrobe-motion-v3/rabbit/adult/knit/hold-release2.png
+ M assets/wardrobe-motion-v3/rabbit/adult/knit/hold-release3.png
+ M assets/wardrobe-motion-v3/rabbit/adult/knit/struggle.png
+ M assets/wardrobe-motion-v3/rabbit/adult/manifest.json
+ M assets/wardrobe-motion-v3/rabbit/adult/vest/hold-carry_entry.png
+ M assets/wardrobe-motion-v3/rabbit/adult/vest/hold-idle_entry.png
+ M assets/wardrobe-motion-v3/rabbit/adult/vest/hold-pickup.png
+ M assets/wardrobe-motion-v3/rabbit/adult/vest/hold-recover.png
+ M assets/wardrobe-motion-v3/rabbit/adult/vest/hold-release0.png
+ M assets/wardrobe-motion-v3/rabbit/adult/vest/hold-release1.png
+ M assets/wardrobe-motion-v3/rabbit/adult/vest/hold-release2.png
+ M assets/wardrobe-motion-v3/rabbit/adult/vest/hold-release3.png
+ M assets/wardrobe-motion-v3/rabbit/adult/vest/struggle.png
+ M assets/wardrobe-motion-v3/squirrel/adult/manifest.json
+ M design/hold-transitions-v1/fox/adult/carry.png
+ M design/hold-transitions-v1/fox/adult/poses.json
+ M design/wardrobe-v3/catalog-plan.json
+ M design/wardrobe-v3/motion/verified-preview.json
+ M docs/LATEST-RUNTIME-HANDOFF-2026-10-07.md
+ M games/typing-pet/addons/typing_input/TypingInput.cs
+ M games/typing-pet/addons/typing_input/TypingInput.exe
+ M games/typing-pet/scripts/catalog.gd
+ M games/typing-pet/scripts/commerce_access.gd
+ M games/typing-pet/scripts/gift_button.gd
+ M games/typing-pet/scripts/gift_sparkles.gd
+ M games/typing-pet/scripts/main.gd
+ M games/typing-pet/scripts/settings.gd
+ M games/typing-pet/scripts/tone.gdshader
+ M games/typing-pet/scripts/tutorial.gd
+ M games/typing-pet/scripts/typing_input.gd
+ M games/typing-pet/scripts/widget.gd
+ M games/typing-pet/tests/commerce_ui.gd
+ M games/typing-pet/tests/package.gd
+ M scripts/animal_catalog.gd
+ M scripts/animal_tone.gd
+ M scripts/character_size.gd
+ M scripts/commerce_access.gd
+ M scripts/cozy_ui.gd
+ M scripts/desktop_pet.gd
+ M scripts/desktop_pet_motion.gd
+ M scripts/desktop_pet_view.gd
+ M scripts/dizzy_art.gd
+ M scripts/emotion_art.gd
+ M scripts/expression_behavior.gd
+ M scripts/friend_menu.gd
+ M scripts/furniture_catalog.gd
+ M scripts/furniture_room.gd
+ M scripts/furniture_window.gd
+ M scripts/gait_profile.gd
+ M scripts/generated_species_art.gd
+ M scripts/hold_transition_art.gd
+ M scripts/home_animation.gd
+ M scripts/main.gd
+ M scripts/outfit_layer.gd
+ M scripts/pet_state.gd
+ M scripts/rabbit_hop_motion.gd
+ M scripts/slapstick.gd
+ M scripts/smooth_species_art.gd
+ M scripts/smooth_species_motion.gd
+ M scripts/struggle_art.gd
+ M scripts/toy_play.gd
+ M scripts/ui_icons.gd
+ M scripts/wardrobe_motion_art.gd
+ M tests/cozy_furniture_test.gd
+ M tests/furniture_controls_review.gd
+ M tests/furniture_drop_test.gd
+ M tests/furniture_front_test.gd
+ M tests/furniture_placement_test.gd
+ M tests/furniture_styles_test.gd
+ M tests/home_furniture_native_matrix.gd
+ M tests/home_life_native_review.gd
+ M tests/interior_eating_test.gd
+ M tests/interior_native_review.gd
+ M tests/walk_cadence_test.gd
+ M tests/walk_presentation_stability_test.gd
+ M tools/build_species_prop_review.py
+ M tools/finalize_wardrobe_review.py
+?? acorn-native-review-2026-10-05/
+?? action-size-review/
+?? addons/typing_input/
+?? addons/windows_mouse_passthrough/bin/~mouse_passthrough.windows.template_debug.x86_64.dll
+?? addons/windows_mouse_passthrough/bin/~mouse_passthrough.windows.template_debug.x86_64.dll~RF36f2595.TMP
+?? addons/windows_mouse_passthrough/bin/~mouse_passthrough.windows.template_debug.x86_64.dll~RF5dced6d.TMP
+?? addons/windows_mouse_passthrough/windows_mouse_passthrough.gdextension.uid
+?? assets/fennec-v1/
+?? assets/furniture-signature-v1/
+?? assets/furniture-v7/
+?? assets/species-v3/bear/adult-jump-settle-installed.png
+?? assets/species-v3/bear/adult-jump-settle.png
+?? assets/species-v3/bear/baby-jump-settle-installed.png
+?? assets/species-v3/bear/baby-jump-settle.png
+?? assets/species-v3/bear/jump-settle.json
+?? assets/species-v3/cat/adult-jump-settle-installed.png
+?? assets/species-v3/cat/adult-jump-settle.png
+?? assets/species-v3/cat/baby-jump-settle-installed.png
+?? assets/species-v3/cat/baby-jump-settle.png
+?? assets/species-v3/cat/jump-settle.json
+?? assets/species-v3/fox/adult-jump-settle-installed.png
+?? assets/species-v3/fox/adult-jump-settle.png
+?? assets/species-v3/fox/baby-jump-settle-installed.png
+?? assets/species-v3/fox/baby-jump-settle.png
+?? assets/species-v3/fox/jump-settle.json
+?? assets/species-v3/hamster/adult-jump-settle-installed.png
+?? assets/species-v3/hamster/adult-jump-settle.png
+?? assets/species-v3/hamster/baby-jump-settle-installed.png
+?? assets/species-v3/hamster/baby-jump-settle.png
+?? assets/species-v3/hamster/jump-settle.json
+?? assets/species-v3/hedgehog/adult-jump-settle-installed.png
+?? assets/species-v3/hedgehog/adult-jump-settle.png
+?? assets/species-v3/hedgehog/baby-jump-settle-installed.png
+?? assets/species-v3/hedgehog/baby-jump-settle.png
+?? assets/species-v3/hedgehog/jump-settle.json
+?? assets/species-v3/koala/adult-jump-settle-installed.png
+?? assets/species-v3/koala/adult-jump-settle.png
+?? assets/species-v3/koala/baby-jump-settle-installed.png
+?? assets/species-v3/koala/baby-jump-settle.png
+?? assets/species-v3/koala/jump-settle.json
+?? assets/species-v3/lamb/adult-jump-settle-installed.png
+?? assets/species-v3/lamb/adult-jump-settle.png
+?? assets/species-v3/lamb/baby-jump-settle-installed.png
+?? assets/species-v3/lamb/baby-jump-settle.png
+?? assets/species-v3/lamb/jump-settle.json
+?? assets/species-v3/otter/adult-jump-settle-installed.png
+?? assets/species-v3/otter/adult-jump-settle.png
+?? assets/species-v3/otter/baby-jump-settle-installed.png
+?? assets/species-v3/otter/baby-jump-settle.png
+?? assets/species-v3/otter/jump-settle.json
+?? assets/species-v3/owl/adult-jump-settle-installed.png
+?? assets/species-v3/owl/adult-jump-settle.png
+?? assets/species-v3/owl/baby-jump-settle-installed.png
+?? assets/species-v3/owl/baby-jump-settle.png
+?? assets/species-v3/owl/jump-settle.json
+?? assets/species-v3/panda/adult-jump-settle-installed.png
+?? assets/species-v3/panda/adult-jump-settle.png
+?? assets/species-v3/panda/baby-jump-settle-installed.png
+?? assets/species-v3/panda/baby-jump-settle.png
+?? assets/species-v3/panda/jump-settle.json
+?? assets/species-v3/penguin/adult-jump-settle-installed.png
+?? assets/species-v3/penguin/adult-jump-settle.png
+?? assets/species-v3/penguin/baby-jump-settle-installed.png
+?? assets/species-v3/penguin/baby-jump-settle.png
+?? assets/species-v3/penguin/jump-settle.json
+?? assets/species-v3/puppy/adult-jump-settle-installed.png
+?? assets/species-v3/puppy/adult-jump-settle.png
+?? assets/species-v3/puppy/baby-jump-settle-installed.png
+?? assets/species-v3/puppy/baby-jump-settle.png
+?? assets/species-v3/puppy/jump-settle.json
+?? assets/species-v3/rabbit/adult-jump-settle-installed.png
+?? assets/species-v3/rabbit/adult-jump-settle.png
+?? assets/species-v3/rabbit/baby-jump-settle-installed.png
+?? assets/species-v3/rabbit/baby-jump-settle.png
+?? assets/species-v3/rabbit/jump-settle.json
+?? assets/species-v3/raccoon/adult-jump-settle-installed.png
+?? assets/species-v3/raccoon/adult-jump-settle.png
+?? assets/species-v3/raccoon/baby-jump-settle-installed.png
+?? assets/species-v3/raccoon/baby-jump-settle.png
+?? assets/species-v3/raccoon/jump-settle.json
+?? assets/species-v3/red_panda/adult-jump-settle-installed.png
+?? assets/species-v3/red_panda/adult-jump-settle.png
+?? assets/species-v3/red_panda/baby-jump-settle-installed.png
+?? assets/species-v3/red_panda/baby-jump-settle.png
+?? assets/species-v3/red_panda/jump-settle.json
+?? assets/species-v3/squirrel/adult-jump-settle-installed.png
+?? assets/species-v3/squirrel/adult-jump-settle.png
+?? assets/species-v3/squirrel/baby-jump-settle-installed.png
+?? assets/species-v3/squirrel/baby-jump-settle.png
+?? assets/species-v3/squirrel/jump-settle.json
+?? assets/typing-animals-v1/PROMPTS.md
+?? assets/typing-rabbit-v1/
+?? assets/ui-cozy-v1/MEAL-ICON-PROMPTS.md
+?? assets/ui-cozy-v1/meal-basic.png
+?? assets/ui-cozy-v1/meal-hearty.png
+?? assets/ui-cozy-v1/meal-snack.png
+?? assets/ui-cozy-v1/meal-special.png
+?? assets/walk-v14/puppy/adult-grounded-v1.png
+?? assets/walk-v14/puppy/adult-short-v2.png
+?? assets/walk-v14/puppy/adult-short-v3.png
+?? assets/walk-v14/puppy/baby-grounded-v1.png
+?? assets/walk-v14/puppy/baby-short-v2.png
+?? assets/wardrobe-motion-v3/hedgehog/adult/apron-activities-v1/
+?? assets/wardrobe-motion-v3/hedgehog/adult/apron-no-arms-v1/
+?? assets/wardrobe-motion-v3/hedgehog/adult/knit-activities-v1/
+?? assets/wardrobe-motion-v3/hedgehog/adult/knit-no-arms-v1/
+?? assets/wardrobe-motion-v3/hedgehog/adult/vest-activities-v1/
+?? assets/wardrobe-motion-v3/hedgehog/adult/vest-no-arms-v1/
+?? assets/wardrobe-motion-v3/lamb/adult/apron-no-arms-v1/
+?? assets/wardrobe-motion-v3/lamb/adult/knit-no-arms-v1/
+?? assets/wardrobe-motion-v3/lamb/adult/vest-no-arms-v1/
+?? assets/wardrobe-motion-v3/owl/adult/apron-clean-feet-v2/
+?? assets/wardrobe-motion-v3/owl/adult/knit-clean-feet-v2/
+?? assets/wardrobe-motion-v3/owl/adult/vest-clean-feet-v2/
+?? assets/wardrobe-motion-v3/penguin/adult/apron-clean-feet-v2/
+?? assets/wardrobe-motion-v3/penguin/adult/knit-clean-feet-v2/
+?? assets/wardrobe-motion-v3/penguin/adult/vest-clean-feet-v2/
+?? assets/wardrobe-motion-v3/puppy/adult/apron-grounded-v1/
+?? assets/wardrobe-motion-v3/puppy/adult/apron-no-arms-v1/
+?? assets/wardrobe-motion-v3/puppy/adult/apron-short-v2/
+?? assets/wardrobe-motion-v3/puppy/adult/knit-grounded-v1/
+?? assets/wardrobe-motion-v3/puppy/adult/knit-no-arms-v1/
+?? assets/wardrobe-motion-v3/puppy/adult/knit-short-v2/
+?? assets/wardrobe-motion-v3/puppy/adult/vest-grounded-v1/
+?? assets/wardrobe-motion-v3/puppy/adult/vest-no-arms-v1/
+?? assets/wardrobe-motion-v3/puppy/adult/vest-short-v2/
+?? assets/wardrobe-motion-v3/rabbit/adult/apron/home-groom.png
+?? assets/wardrobe-motion-v3/rabbit/adult/apron/home-music.png
+?? assets/wardrobe-motion-v3/rabbit/adult/apron/home-nap.png
+?? assets/wardrobe-motion-v3/rabbit/adult/apron/home-play.png
+?? assets/wardrobe-motion-v3/rabbit/adult/apron/home-read.png
+?? assets/wardrobe-motion-v3/rabbit/adult/apron/home-rest.png
+?? assets/wardrobe-motion-v3/rabbit/adult/apron/home-tea.png
+?? assets/wardrobe-motion-v3/rabbit/adult/knit/home-groom.png
+?? assets/wardrobe-motion-v3/rabbit/adult/knit/home-music.png
+?? assets/wardrobe-motion-v3/rabbit/adult/knit/home-nap.png
+?? assets/wardrobe-motion-v3/rabbit/adult/knit/home-play.png
+?? assets/wardrobe-motion-v3/rabbit/adult/knit/home-read.png
+?? assets/wardrobe-motion-v3/rabbit/adult/knit/home-rest.png
+?? assets/wardrobe-motion-v3/rabbit/adult/knit/home-tea.png
+?? assets/wardrobe-motion-v3/rabbit/adult/vest/home-groom.png
+?? assets/wardrobe-motion-v3/rabbit/adult/vest/home-music.png
+?? assets/wardrobe-motion-v3/rabbit/adult/vest/home-nap.png
+?? assets/wardrobe-motion-v3/rabbit/adult/vest/home-play.png
+?? assets/wardrobe-motion-v3/rabbit/adult/vest/home-read.png
+?? assets/wardrobe-motion-v3/rabbit/adult/vest/home-rest.png
+?? assets/wardrobe-motion-v3/rabbit/adult/vest/home-tea.png
+?? assets/wardrobe-motion-v3/squirrel/adult/apron-no-arms-v1/
+?? design/all-animal-motion-review/
+?? design/archived-walks-20261007/
+?? design/dining-v13/
+?? design/fennec-v1/
+?? design/fox-jump-settle-v1/
+?? design/furniture-v7/
+?? design/gameplay-audit-2026-10-02/source-cutoff-report.json
+?? design/hold-transitions-v1/asset-audit.json
+?? design/hold-transitions-v1/bear/adult/bake-review.json
+?? design/hold-transitions-v1/bear/adult/carry_entry/
+?? design/hold-transitions-v1/bear/adult/idle_entry/
+?? design/hold-transitions-v1/bear/adult/pickup/
+?? design/hold-transitions-v1/bear/adult/recover/
+?? design/hold-transitions-v1/bear/adult/release0/
+?? design/hold-transitions-v1/bear/adult/release1/
+?? design/hold-transitions-v1/bear/adult/release2/
+?? design/hold-transitions-v1/bear/adult/release3/
+?? design/hold-transitions-v1/bear/baby/
+?? design/hold-transitions-v1/cat/adult/bake-review.json
+?? design/hold-transitions-v1/cat/adult/carry_entry/
+?? design/hold-transitions-v1/cat/adult/idle_entry/
+?? design/hold-transitions-v1/cat/adult/pickup/
+?? design/hold-transitions-v1/cat/adult/recover/
+?? design/hold-transitions-v1/cat/adult/release0/
+?? design/hold-transitions-v1/cat/adult/release1/
+?? design/hold-transitions-v1/cat/adult/release2/
+?? design/hold-transitions-v1/cat/adult/release3/
+?? design/hold-transitions-v1/cat/baby/
+?? design/hold-transitions-v1/fox/adult/bake-review.json
+?? design/hold-transitions-v1/fox/adult/carry_entry/
+?? design/hold-transitions-v1/fox/adult/idle_entry/
+?? design/hold-transitions-v1/fox/adult/pickup/
+?? design/hold-transitions-v1/fox/adult/recover/
+?? design/hold-transitions-v1/fox/adult/release0/
+?? design/hold-transitions-v1/fox/adult/release1/
+?? design/hold-transitions-v1/fox/adult/release2/
+?? design/hold-transitions-v1/fox/adult/release3/
+?? design/hold-transitions-v1/fox/baby/
+?? design/hold-transitions-v1/hamster/adult/bake-review.json
+?? design/hold-transitions-v1/hamster/adult/carry_entry/
+?? design/hold-transitions-v1/hamster/adult/idle_entry/
+?? design/hold-transitions-v1/hamster/adult/pickup/
+?? design/hold-transitions-v1/hamster/adult/recover/
+?? design/hold-transitions-v1/hamster/adult/release0/
+?? design/hold-transitions-v1/hamster/adult/release1/
+?? design/hold-transitions-v1/hamster/adult/release2/
+?? design/hold-transitions-v1/hamster/adult/release3/
+?? design/hold-transitions-v1/hamster/baby/
+?? design/hold-transitions-v1/hedgehog/adult/bake-review.json
+?? design/hold-transitions-v1/hedgehog/adult/carry_entry/
+?? design/hold-transitions-v1/hedgehog/adult/idle_entry/
+?? design/hold-transitions-v1/hedgehog/adult/pickup/
+?? design/hold-transitions-v1/hedgehog/adult/recover/
+?? design/hold-transitions-v1/hedgehog/adult/release0/
+?? design/hold-transitions-v1/hedgehog/adult/release1/
+?? design/hold-transitions-v1/hedgehog/adult/release2/
+?? design/hold-transitions-v1/hedgehog/adult/release3/
+?? design/hold-transitions-v1/hedgehog/baby/
+?? design/hold-transitions-v1/installed-evidence.json
+?? design/hold-transitions-v1/koala/adult/bake-review.json
+?? design/hold-transitions-v1/koala/adult/carry_entry/
+?? design/hold-transitions-v1/koala/adult/idle_entry/
+?? design/hold-transitions-v1/koala/adult/pickup/
+?? design/hold-transitions-v1/koala/adult/recover/
+?? design/hold-transitions-v1/koala/adult/release0/
+?? design/hold-transitions-v1/koala/adult/release1/
+?? design/hold-transitions-v1/koala/adult/release2/
+?? design/hold-transitions-v1/koala/adult/release3/
+?? design/hold-transitions-v1/koala/baby/
+?? design/hold-transitions-v1/lamb/adult/bake-review.json
+?? design/hold-transitions-v1/lamb/adult/carry_entry/
+?? design/hold-transitions-v1/lamb/adult/idle_entry/
+?? design/hold-transitions-v1/lamb/adult/pickup/
+?? design/hold-transitions-v1/lamb/adult/recover/
+?? design/hold-transitions-v1/lamb/adult/release0/
+?? design/hold-transitions-v1/lamb/adult/release1/
+?? design/hold-transitions-v1/lamb/adult/release2/
+?? design/hold-transitions-v1/lamb/adult/release3/
+?? design/hold-transitions-v1/lamb/baby/
+?? design/hold-transitions-v1/otter/adult/bake-review.json
+?? design/hold-transitions-v1/otter/adult/carry_entry/
+?? design/hold-transitions-v1/otter/adult/idle_entry/
+?? design/hold-transitions-v1/otter/adult/pickup/
+?? design/hold-transitions-v1/otter/adult/recover/
+?? design/hold-transitions-v1/otter/adult/release0/
+?? design/hold-transitions-v1/otter/adult/release1/
+?? design/hold-transitions-v1/otter/adult/release2/
+?? design/hold-transitions-v1/otter/adult/release3/
+?? design/hold-transitions-v1/otter/baby/
+?? design/hold-transitions-v1/owl/adult/bake-review.json
+?? design/hold-transitions-v1/owl/adult/carry_entry/
+?? design/hold-transitions-v1/owl/adult/idle_entry/
+?? design/hold-transitions-v1/owl/adult/pickup/
+?? design/hold-transitions-v1/owl/adult/recover/
+?? design/hold-transitions-v1/owl/adult/release0/
+?? design/hold-transitions-v1/owl/adult/release1/
+?? design/hold-transitions-v1/owl/adult/release2/
+?? design/hold-transitions-v1/owl/adult/release3/
+?? design/hold-transitions-v1/owl/baby/
+?? design/hold-transitions-v1/panda/adult/bake-review.json
+?? design/hold-transitions-v1/panda/adult/carry_entry/
+?? design/hold-transitions-v1/panda/adult/idle_entry/
+?? design/hold-transitions-v1/panda/adult/pickup/
+?? design/hold-transitions-v1/panda/adult/recover/
+?? design/hold-transitions-v1/panda/adult/release0/
+?? design/hold-transitions-v1/panda/adult/release1/
+?? design/hold-transitions-v1/panda/adult/release2/
+?? design/hold-transitions-v1/panda/adult/release3/
+?? design/hold-transitions-v1/panda/baby/
+?? design/hold-transitions-v1/penguin/adult/bake-review.json
+?? design/hold-transitions-v1/penguin/adult/carry_entry/
+?? design/hold-transitions-v1/penguin/adult/idle_entry/
+?? design/hold-transitions-v1/penguin/adult/pickup/
+?? design/hold-transitions-v1/penguin/adult/recover/
+?? design/hold-transitions-v1/penguin/adult/release0/
+?? design/hold-transitions-v1/penguin/adult/release1/
+?? design/hold-transitions-v1/penguin/adult/release2/
+?? design/hold-transitions-v1/penguin/adult/release3/
+?? design/hold-transitions-v1/penguin/baby/
+?? design/hold-transitions-v1/puppy/adult/bake-review.json
+?? design/hold-transitions-v1/puppy/adult/carry_entry/
+?? design/hold-transitions-v1/puppy/adult/idle_entry/
+?? design/hold-transitions-v1/puppy/adult/pickup/
+?? design/hold-transitions-v1/puppy/adult/recover/
+?? design/hold-transitions-v1/puppy/adult/release0/
+?? design/hold-transitions-v1/puppy/adult/release1/
+?? design/hold-transitions-v1/puppy/adult/release2/
+?? design/hold-transitions-v1/puppy/adult/release3/
+?? design/hold-transitions-v1/puppy/baby/
+?? design/hold-transitions-v1/rabbit/adult/bake-review.json
+?? design/hold-transitions-v1/rabbit/adult/carry_entry/
+?? design/hold-transitions-v1/rabbit/adult/idle_entry/
+?? design/hold-transitions-v1/rabbit/adult/pickup/
+?? design/hold-transitions-v1/rabbit/adult/recover/
+?? design/hold-transitions-v1/rabbit/adult/release0/
+?? design/hold-transitions-v1/rabbit/adult/release1/
+?? design/hold-transitions-v1/rabbit/adult/release2/
+?? design/hold-transitions-v1/rabbit/adult/release3/
+?? design/hold-transitions-v1/rabbit/baby/
+?? design/hold-transitions-v1/raccoon/adult/bake-review.json
+?? design/hold-transitions-v1/raccoon/adult/carry_entry/
+?? design/hold-transitions-v1/raccoon/adult/idle_entry/
+?? design/hold-transitions-v1/raccoon/adult/pickup/
+?? design/hold-transitions-v1/raccoon/adult/recover/
+?? design/hold-transitions-v1/raccoon/adult/release0/
+?? design/hold-transitions-v1/raccoon/adult/release1/
+?? design/hold-transitions-v1/raccoon/adult/release2/
+?? design/hold-transitions-v1/raccoon/adult/release3/
+?? design/hold-transitions-v1/raccoon/baby/
+?? design/hold-transitions-v1/red_panda/adult/bake-review.json
+?? design/hold-transitions-v1/red_panda/adult/carry_entry/
+?? design/hold-transitions-v1/red_panda/adult/idle_entry/
+?? design/hold-transitions-v1/red_panda/adult/pickup/
+?? design/hold-transitions-v1/red_panda/adult/recover/
+?? design/hold-transitions-v1/red_panda/adult/release0/
+?? design/hold-transitions-v1/red_panda/adult/release1/
+?? design/hold-transitions-v1/red_panda/adult/release2/
+?? design/hold-transitions-v1/red_panda/adult/release3/
+?? design/hold-transitions-v1/red_panda/baby/
+?? design/hold-transitions-v1/squirrel/adult/bake-review.json
+?? design/hold-transitions-v1/squirrel/adult/carry_entry/
+?? design/hold-transitions-v1/squirrel/adult/idle_entry/
+?? design/hold-transitions-v1/squirrel/adult/pickup/
+?? design/hold-transitions-v1/squirrel/adult/recover/
+?? design/hold-transitions-v1/squirrel/adult/release0/
+?? design/hold-transitions-v1/squirrel/adult/release1/
+?? design/hold-transitions-v1/squirrel/adult/release2/
+?? design/hold-transitions-v1/squirrel/adult/release3/
+?? design/hold-transitions-v1/squirrel/baby/
+?? design/local-full-review/
+?? design/mbti-mascots/index.html
+?? design/motion-reanalysis-2026-10-02/
+?? design/otter-cute-master-v1/
+?? design/otter-original-refinement-v1/
+?? design/puppy-grounded-walk-v1/
+?? design/puppy-short-walk-v2/
+?? design/puppy-short-walk-v3/
+?? design/rabbit-actions-v9/
+?? design/rabbit-frame-pilot-v2/
+?? design/rabbit-frame-pilot-v3/
+?? design/rabbit-frame-pilot-v4/
+?? design/rabbit-frame-pilot-v5/
+?? design/rabbit-frame-pilot-v6/
+?? design/rabbit-frame-pilot-v7/
+?? design/rabbit-frame-pilot-v8/
+?? design/rabbit-pilot-v1-rejected/
+?? design/rabbit-v2-rejected/bake_rabbit.gd
+?? design/rabbit-v2-rejected/bake_rabbit.gd.uid
+?? design/rabbit-v2-rejected/extract_rabbit_parts.cjs
+?? design/rabbit-v2-rejected/rabbit_rig.gd
+?? design/rabbit-v2-rejected/rabbit_rig.gd.uid
+?? design/rabbit-v3/rabbit-animations.gif
+?? design/rabbit-watercolor-pilot-v1/
+?? design/signature-furniture-v1/
+?? design/slapstick-varco-v1/
+?? design/species-props-v2/
+?? design/struggle-v1/
+?? design/varco-mascots/index.html
+?? design/varco-mascots/v2/index.html
+?? design/walk-cadence-review/
+?? design/walk-v10/
+?? design/walk-v11/
+?? design/walk-v12/
+?? design/walk-v13/
+?? design/walk-v14/
+?? design/walk-v5/
+?? design/walk-v6/
+?? design/walk-v7/
+?? design/walk-v8/
+?? design/walk-v9/
+?? design/wardrobe-v3/actions/
+?? design/wardrobe-v3/arm-cleanup-v1/
+?? design/wardrobe-v3/build_gallery.py
+?? design/wardrobe-v3/finalize_catalog.py
+?? design/wardrobe-v3/index.html
+?? design/wardrobe-v3/limb-audit-v2/
+?? design/wardrobe-v3/motion/bear/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/cat/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/fox/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/hamster/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/hedgehog/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/koala/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/lamb/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/otter/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/owl/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/panda/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/penguin/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/puppy/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/rabbit/adult/apron/
+?? design/wardrobe-v3/motion/rabbit/adult/bake-report.json
+?? design/wardrobe-v3/motion/rabbit/adult/extra-source.json
+?? design/wardrobe-v3/motion/rabbit/adult/knit/
+?? design/wardrobe-v3/motion/rabbit/adult/paw-continuity-v4/before/
+?? design/wardrobe-v3/motion/rabbit/adult/paw-continuity-v4/direct-flow/
+?? design/wardrobe-v3/motion/rabbit/adult/paw-continuity-v4/flow/
+?? design/wardrobe-v3/motion/rabbit/adult/paw-continuity-v4/jobs.json
+?? design/wardrobe-v3/motion/rabbit/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/rabbit/adult/source-poses.json
+?? design/wardrobe-v3/motion/rabbit/adult/vest/
+?? design/wardrobe-v3/motion/raccoon/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/red_panda/adult/short-paws-baked/
+?? design/wardrobe-v3/motion/squirrel/adult/short-paws-baked/
+?? design/wardrobe-v3/varco-arms-revision.json
+?? design/wardrobe-v3/varco-jobs-current.json
+?? design/wardrobe-v3/varco-jobs.json
+?? design/wardrobe-v3/varco-short-arms-revision.json
+?? dining-native-all-v1-report.json
+?? dining-native-all-v1/
+?? dining-native-owl-v13-report.json
+?? dining-native-owl-v13/
+?? dining-native-report.json
+?? dining-native/
+?? docs/COMBO-REPORT-HANDOFF-2026-10-14.md
+?? docs/FOOD-MENU-ICONS-2026-10-09.md
+?? docs/FURNITURE-VARIANTS-2026-10-09.md
+?? docs/PUPPY-GROUNDED-WALK-2026-10-09.md
+?? docs/PUPPY-SHORT-PAWS-AND-WARDROBE-AUDIT-2026-10-09.md
+?? docs/SIGNATURE-FURNITURE-2026-10-09.md
+?? docs/STUMBLE-ARRIVAL-FIX-2026-10-09.md
+?? docs/WARDROBE-ARM-CLEANUP-2026-10-09.md
+?? docs/WARDROBE-LIMBS-AND-STUMBLE-2026-10-09.md
+?? docs/WARDROBE-MENU-ACTIONS-2026-10-09.md
+?? docs/WARDROBE-UI-HANDOFF-2026-10-09.md
+?? eat-anchors-review.jpg
+?? eat-before-review.jpg
+?? eat-mouths-adult.jpg
+?? eat-mouths-baby.jpg
+?? emotion-hold-native-v2/
+?? furniture-alpha-review.jpg
+?? games/typing-pet-haru/
+?? games/typing-pet/assets/combo-actions-v1/
+?? games/typing-pet/assets/combo-v2/
+?? games/typing-pet/scripts/combo_actions.gd
+?? games/typing-pet/scripts/combo_fx.gd
+?? games/typing-pet/scripts/combo_number.gd
+?? games/typing-pet/scripts/combo_timer.gd
+?? games/typing-pet/scripts/commerce_access.gd.uid
+?? games/typing-pet/scripts/gift_button.gd.uid
+?? games/typing-pet/scripts/gift_sparkles.gd.uid
+?? games/typing-pet/scripts/report_chart.gd
+?? games/typing-pet/scripts/report_view.gd
+?? games/typing-pet/scripts/runtime_usage.gd
+?? games/typing-pet/scripts/tutorial.gd.uid
+?? games/typing-pet/scripts/typing_report.gd
+?? games/typing-pet/tests/accessories_review.gd.uid
+?? games/typing-pet/tests/accessory_pilot.gd.uid
+?? games/typing-pet/tests/actions.gd
+?? games/typing-pet/tests/audit_fixes.gd
+?? games/typing-pet/tests/check.gd.uid
+?? games/typing-pet/tests/combo_report.gd
+?? games/typing-pet/tests/commerce.gd.uid
+?? games/typing-pet/tests/commerce_species_matrix.gd
+?? games/typing-pet/tests/expressions.gd
+?? games/typing-pet/tests/fake_runtime_usage.gd
+?? games/typing-pet/tests/fake_typing_bridge.gd
+?? games/typing-pet/tests/import_accessories.gd.uid
+?? games/typing-pet/tests/import_actions.gd
+?? games/typing-pet/tests/import_combo.gd
+?? games/typing-pet/tests/package.gd.uid
+?? games/typing-pet/tests/performance.gd.uid
+?? games/typing-pet/tests/pose_motion.gd
+?? games/typing-pet/tests/pose_species.gd
+?? games/typing-pet/tests/save_recovery.gd
+?? games/typing-pet/tests/tone_review.gd.uid
+?? games/typing-pet/tests/visual_app.gd.uid
+?? hold-bridges-otter/
+?? hold-drag-edge/
+?? hold-koala-review/
+?? hold-native-edge-fix/
+?? hold-native-v1/
+?? hold-transitions-native/
+?? home-life-review-2026-10-05/
+?? home-pilot-alpha.jpg
+?? home-v2-native-matrix/
+?? home-v2-native-review-new/
+?? home-v2-native-review/
+?? interior-eating-review-2026-10-05/
+?? pilot-playback-report.json
+?? pilot-playback/
+?? pointer-carry-review/
+?? quiet-style-review-2026-10-05/
+?? rabbit-frame-playback-report.json
+?? rabbit-frame-playback/
+?? rabbit-world-review-2026-10-05/
+?? scripts/fennec_prototype.gd
+?? scripts/furniture_style_editor.gd
+?? scripts/jump_gait.gd
+?? scripts/mouse_toy_motion.gd
+?? scripts/runtime_usage.gd
+?? scripts/signature_furniture.gd
+?? scripts/v1_action_album.gd
+?? scripts/v1_action_album_data.gd
+?? tests/cute_jump_v1_test.gd
+?? tests/fennec_actions10_boundaries_test.gd
+?? tests/fennec_actions10_regression_test.gd
+?? tests/fennec_actions10_test.gd
+?? tests/fennec_actions11_hold_test.gd
+?? tests/fennec_actions11_previous_test.gd
+?? tests/fennec_actions11_test.gd
+?? tests/fennec_actions9_test.gd
+?? tests/fennec_revision2_test.gd
+?? tests/fennec_routing_test.gd
+?? tests/furniture_variants_test.gd
+?? tests/mouse_toy_motor_test.gd
+?? tests/puppy_grounded_native.gd
+?? tests/puppy_grounded_realtime.gd
+?? tests/signature_art_audit.py
+?? tests/signature_furniture_test.gd
+?? tests/signature_native_review.gd
+?? tests/slapstick_live_gameplay.gd
+?? tests/slapstick_route_native.gd
+?? tests/slapstick_routes_test.gd
+?? tests/slapstick_short_route_test.gd
+?? tests/walk_gait_v1_test.gd
+?? tests/wardrobe_home_native_test.gd
+?? tests/wardrobe_menu_ui_test.gd
+?? tests/wardrobe_release_pose_test.gd
+?? tests/wardrobe_selection_v3_test.gd
+?? tests/wardrobe_slapstick_native.gd
+?? tool-delivery-review-2026-10-05/
+?? tools/audit_wardrobe_limbs.py
+?? tools/bake_bird_struggle_v2.py
+?? tools/bake_hedgehog_wardrobe_actions.py
+?? tools/bake_puppy_grounded_walk.py
+?? tools/bake_puppy_short_walk_v2.py
+?? tools/bake_wardrobe_actions.py
+?? tools/bake_wardrobe_arm_cleanup.py
+?? tools/bake_wardrobe_nap_cleanup.py
+?? tools/install_bird_struggle_v2.py
+?? tools/install_hedgehog_wardrobe_actions.py
+?? tools/install_puppy_grounded_walk.py
+?? tools/install_puppy_short_walk_v2.py
+?? tools/install_wardrobe_arm_cleanup.py
+?? tools/prepare_wardrobe_actions.py
+?? tools/prepare_wardrobe_slapstick.py
+?? tools/puppy_gait_pose_guide.py
+?? travel-native-review-2026-10-05/
+?? travel-rate-review.json
+?? walk-native-audit-left-report.json
+?? walk-native-audit-left/
+?? walk-native-audit-right-report.json
+?? walk-native-audit-right/
+?? walk-native-bear-low-left-report.json
+?? walk-native-bear-low-left/
+?? walk-native-bear-low-right-report.json
+?? walk-native-bear-low-right/
+?? walk-native-cadence-legacy-report.json
+?? walk-native-cadence-legacy/
+?? walk-native-cadence-v12-report.json
+?? walk-native-cadence-v12/
+?? walk-native-current-detail-left-report.json
+?? walk-native-current-detail-left/
+?? walk-native-current-detail-right-report.json
+?? walk-native-current-detail-right/
+?? walk-native-detailed-current-left-report.json
+?? walk-native-detailed-current-left/
+?? walk-native-detailed-current-right-report.json
+?? walk-native-detailed-current-right/
+?? walk-native-fox-exact-left-report.json
+?? walk-native-fox-exact-left/
+?? walk-native-fox-exact-right-report.json
+?? walk-native-fox-exact-right/
+?? walk-native-fox-forward-left-report.json
+?? walk-native-fox-forward-left/
+?? walk-native-fox-forward-right-report.json
+?? walk-native-fox-forward-right/
+?? walk-native-koala-cadence-fixed-left-report.json
+?? walk-native-koala-cadence-fixed-left/
+?? walk-native-koala-cadence-fixed-right-report.json
+?? walk-native-koala-cadence-fixed-right/
+?? walk-native-koala-cadence-gl-report.json
+?? walk-native-koala-cadence-gl/
+?? walk-native-koala-round-trip-final-report.json
+?? walk-native-koala-round-trip-final/
+?? walk-native-koala-v13-final-left-report.json
+?? walk-native-koala-v13-final-left/
+?? walk-native-koala-v13-final-right-report.json
+?? walk-native-koala-v13-final-right/
+?? walk-native-koala-v13-right-report.json
+?? walk-native-koala-v13-right/
+?? walk-native-naturalness-short-left-report.json
+?? walk-native-naturalness-short-left/
+?? walk-native-naturalness-short-right-report.json
+?? walk-native-naturalness-short-right/
+?? walk-native-otter-adult-rebuild-left-report.json
+?? walk-native-otter-adult-rebuild-left/
+?? walk-native-otter-adult-rebuild-right-report.json
+?? walk-native-otter-adult-rebuild-right/
+?? walk-native-otter-baby-balanced-report.json
+?? walk-native-otter-baby-balanced/
+?? walk-native-otter-baby-tone-report.json
+?? walk-native-otter-baby-tone/
+?? walk-native-otter-toe-repair-left-report.json
+?? walk-native-otter-toe-repair-left/
+?? walk-native-otter-toe-repair-right-report.json
+?? walk-native-otter-toe-repair-right/
+?? walk-native-owl-palette-left-report.json
+?? walk-native-owl-palette-left/
+?? walk-native-owl-palette-right-report.json
+?? walk-native-owl-palette-right/
+?? walk-native-penguin-adult-report.json
+?? walk-native-penguin-adult/
+?? walk-native-raccoon-sole-left-report.json
+?? walk-native-raccoon-sole-left/
+?? walk-native-raccoon-sole-right-report.json
+?? walk-native-raccoon-sole-right/
+?? walk-native-report.json
+?? walk-native-short-stride-025-report.json
+?? walk-native-short-stride-025/
+?? walk-native-short-stride-075-arrival-report.json
+?? walk-native-short-stride-075-arrival/
+?? walk-native-squirrel-baby-contact-left-report.json
+?? walk-native-squirrel-baby-contact-left/
+?? walk-native-squirrel-baby-contact-right-report.json
+?? walk-native-squirrel-baby-contact-right/
+?? walk-native-squirrel-contact-left-report.json
+?? walk-native-squirrel-contact-left/
+?? walk-native-squirrel-contact-right-report.json
+?? walk-native-squirrel-contact-right/
+?? walk-native-squirrel-swing-left-report.json
+?? walk-native-squirrel-swing-left/
+?? walk-native-squirrel-swing-right-report.json
+?? walk-native-squirrel-swing-right/
+?? walk-native-squirrel-tone-left-report.json
+?? walk-native-squirrel-tone-left/
+?? walk-native-squirrel-tone-right-report.json
+?? walk-native-squirrel-tone-right/
+?? walk-native-v14-left-base-report.json
+?? walk-native-v14-left-base/
+?? walk-native-v14-otter-right-report.json
+?? walk-native-v14-otter-right/
+?? walk-native-v14-owl-left-report.json
+?? walk-native-v14-owl-left/
+?? walk-native-v14-owl-right-report.json
+?? walk-native-v14-owl-right/
+?? walk-native-v14-right-report.json
+?? walk-native-v14-right/
+?? walk-native/

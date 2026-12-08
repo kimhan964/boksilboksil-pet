@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "species": "fox",
+  "method": "Approved short struggle_1; ordinary RIFE v4.6; shared adult/baby; original root/grip/cycle preserved",
+  "stages": {
+    "adult": {
+      "file": "adult.png",
+      "count": 60,
+      "columns": 8,
+      "reference_height": 197,
+      "cycle_seconds": 1.4,
+      "root": [
+        128,
+        232
+      ],
+      "grip": [
+        128,
+        164
+      ]
+    },
+    "baby": {
+      "file": "baby.png",
+      "count": 60,
+      "columns": 8,
+      "reference_height": 197,
+      "cycle_seconds": 1.4,
+      "root": [
+        128,
+        232
+      ],
+      "grip": [
+        128,
+        164
+      ]
+    }
+  }
+}

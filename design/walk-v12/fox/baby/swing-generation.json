@@ -1,0 +1,274 @@
+{
+  "date": "2026-10-04",
+  "status": "diagnostic candidates, not installed",
+  "groups": {
+    "foxSwingJobs": [
+      {
+        "name": "swing-right",
+        "url": "https://3d.varco.ai/api/objects/826074595903a73a31f24733a573661d.png",
+        "prompt": "Edit this EXACT complete baby fox walking image. The raised brown hind paw on the IMAGE RIGHT is too far back. Move this ENTIRE lifted paw FORWARD to the RIGHT by one third of its paw width (about28pixels), so its sole center is around x695,y865 on this1024canvas. Keep its width, height, brown color, sole angle and lift unchanged. Its short leg should naturally bend forward from the same chubby hip. Do NOT move the planted LEFT paw or change its sole. Preserve the exact existing body lean, round head, face, big eyes, plump tummy, tail, bow, front arms, color palette, camera and cyan background. Only this small forward placement of the lifted paw. Exactly two hind paws, no crossed or extra legs. Full intact animal, no cropped parts or text.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "c58ff86f-ee4a-4110-8136-a50167157a74"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "acd99253-e621-498b-a696-37098dd770cc"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "3c887ce6-c72d-4277-bad8-b0d3f1fd01cb"
+        }
+      },
+      {
+        "name": "swing-left",
+        "url": "https://3d.varco.ai/api/objects/c6262b34cb96acd363b3c979664ebdcc.png",
+        "prompt": "Edit this EXACT complete baby fox walking image. The raised brown hind paw on the IMAGE LEFT below the tail is already too far forward. Move this ENTIRE lifted paw BACKWARD to the LEFT by one quarter of its width (about23pixels), sole center around x440,y882 on this1024canvas. Keep the paw's exact size, toe shape, color and height. Its short bent leg joins the unchanged rounded hip. Do NOT move the planted RIGHT paw or change its sole. Keep the round head, eyes, chubby body, front arms, tail and bow at the exact same positions and sizes. Preserve original orange/ivory/brown/pink palette, outline and cyan background. Exactly two paws, no extra limb, no crossing. Return the whole intact animal with only that lifted-paw position changed.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "f3939c22-832a-431c-a826-6696f0a35d6f"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "84cd13d5-7225-4b18-b90e-c617a1f9b46a"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "fd340cf6-edb6-43fc-bf40-61ae124ccf00"
+        }
+      }
+    ],
+    "foxSwingDownloads": [
+      {
+        "name": "swing-right",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"3c887ce6-c72d-4277-bad8-b0d3f1fd01cb\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/edd6c07d1bd83070630ace9dcd130ea4.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"3c887ce6-c72d-4277-bad8-b0d3f1fd01cb\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/866f88be11b8155d8b9ebcf240de904f.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      },
+      {
+        "name": "swing-left",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"fd340cf6-edb6-43fc-bf40-61ae124ccf00\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/c93181d704d10b8928b6c7884a462992.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"fd340cf6-edb6-43fc-bf40-61ae124ccf00\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/b663b610f001300b8e01e259b3dff7c7.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "foxSwingToneJobs": [
+      {
+        "name": "swing-left-tone",
+        "url": "https://3d.varco.ai/api/objects/c93181d704d10b8928b6c7884a462992.png",
+        "prompt": "Color matching ONLY. The FIRST image is the exact animation cel to preserve. The SECOND image is the master COLOR REFERENCE only. Match the fox fur to the softer, lighter yellow-orange of the second image, removing the overly deep orange saturation in the first. Match the ivory, brown paws and pink bow to the reference too, while retaining the same shading placement. Do NOT change any pose or contour: preserve the exact raised paw, planted paw, sole coordinates, head/body proportions, ears, eyes, tail, bow, camera and cyan background of the FIRST image. No pose copied from the color reference. One intact full-body cel, no text or new details.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "d7e4c6f8-a704-4d0a-996d-aa9ec34d9ecc"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "30a7bb3a-fd66-4269-9652-6d67a3ee3208"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "c7b3b194-1a91-4e1a-870e-3ed9413fdf4d"
+        },
+        "ref": {
+          "kind": "nodeCreated",
+          "nodeId": "38266d6a-1dde-490c-8a56-a75db3478601"
+        }
+      },
+      {
+        "name": "swing-right-tone",
+        "url": "https://3d.varco.ai/api/objects/866f88be11b8155d8b9ebcf240de904f.png",
+        "prompt": "Color matching ONLY. The FIRST image is the exact animation cel to preserve. The SECOND image is the master COLOR REFERENCE only. Match the fox fur to the softer, lighter yellow-orange of the second image, removing the overly deep orange saturation in the first. Match the ivory, brown paws and pink bow to the reference too, while retaining the same shading placement. Do NOT change any pose or contour: preserve the exact raised paw, planted paw, sole coordinates, head/body proportions, ears, eyes, tail, bow, camera and cyan background of the FIRST image. No pose copied from the color reference. One intact full-body cel, no text or new details.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "b7268db7-fc07-42ed-aa9f-539d19b2f29e"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "75735ec0-e43e-457c-bc96-70c83bba15da"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "4e4a8b2a-1b0f-47ba-a918-63a609cbc30a"
+        },
+        "ref": {
+          "kind": "nodeCreated",
+          "nodeId": "38266d6a-1dde-490c-8a56-a75db3478601"
+        }
+      }
+    ],
+    "foxSwingToneDownloads": [
+      {
+        "name": "swing-left-tone",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"c7b3b194-1a91-4e1a-870e-3ed9413fdf4d\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/2798eb44018e735fa3dc7756ee998940.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"c7b3b194-1a91-4e1a-870e-3ed9413fdf4d\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/f927eb2506817b59bb14fc7d46029374.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      },
+      {
+        "name": "swing-right-tone",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"4e4a8b2a-1b0f-47ba-a918-63a609cbc30a\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/d5f7b808907c945fb6b19ed5085f7a83.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"4e4a8b2a-1b0f-47ba-a918-63a609cbc30a\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/36eb280a368eca40ab6829de76848988.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "foxSwingFinalJobs": [
+      {
+        "name": "swing-left-match",
+        "url": "https://3d.varco.ai/api/objects/c93181d704d10b8928b6c7884a462992.png",
+        "model": "nano-banana-2",
+        "color": true,
+        "prompt": "Match the FIRST image's existing orange fur color to the SECOND image's orange fur color exactly. Target soft orange midtones approximately RGB253,166,82; do not make the image yellower or brighter. The second image is a palette reference ONLY. All outlines and shapes, the pose and feet and positions in the FIRST image must remain unchanged. Preserve its brown feet, ivory markings and pink bow. No relighting. Return the intact full animal on its same cyan background.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "ac3dd790-25ad-47d9-bb09-a6668ae58f74"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "058011f3-3227-4a0c-a4ff-169bae3162ef"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "6cce1fed-6bc7-4c0c-9fb9-0eed92741ae1"
+        },
+        "ref": {
+          "nodeId": "38266d6a-1dde-490c-8a56-a75db3478601"
+        }
+      },
+      {
+        "name": "swing-right-forward",
+        "url": "https://3d.varco.ai/api/objects/866f88be11b8155d8b9ebcf240de904f.png",
+        "model": "gpt-image-2.5-flare",
+        "color": false,
+        "prompt": "Small animation pose correction on this exact complete baby fox. Move the AIRBORNE IMAGE-RIGHT brown paw farther to the RIGHT by about one quarter of its width. Its sole center changes from x678 to x698, while its lowest edge stays at y866 on this1024canvas. The lifted paw must advance ahead of its current position, with a short bent ankle reaching naturally from the hip. Preserve the full paw's size, shape, toe angle and color. The planted LEFT foot stays at its exact current place and height. Everything else including head, plump tummy, tail, arms, eyes, bow, orange/ivory/brown/pink colors and cyan background stays unchanged. No lengthening legs, crossing feet, resizing or new parts. Full-body drawing only.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "c2fe1a91-42d1-46a7-91b3-6541ba5d2429"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "9d8abeb2-9860-4236-bf1d-1b0bc1f1d407"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "a328c880-08d8-4680-b109-0af069e3b1e4"
+        }
+      }
+    ],
+    "foxSwingFinalDownloads": [
+      {
+        "name": "swing-left-match",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"6cce1fed-6bc7-4c0c-9fb9-0eed92741ae1\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/b7c8bf3c3eff45e6513adb0154ebb32e.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"6cce1fed-6bc7-4c0c-9fb9-0eed92741ae1\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/1d7a581c968272e44775b12c9536d375.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      },
+      {
+        "name": "swing-right-forward",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"a328c880-08d8-4680-b109-0af069e3b1e4\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/26b970a2a4b686140e196a1cecf6c861.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"a328c880-08d8-4680-b109-0af069e3b1e4\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/983321f3dc0705457930374f10bb0133.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "foxPaletteJobs": [
+      {
+        "name": "left-palette",
+        "url": "https://3d.varco.ai/api/objects/c93181d704d10b8928b6c7884a462992.png",
+        "prompt": "First image: edit target animation cel. Second image: exact color reference. Restore the original color palette from the second image onto the first image. Keep the first image's exact complete drawing and animation pose, especially both paw positions and all outlines. Keep the original gradients, only correct their hue and saturation to match the reference. Do not increase brightness or turn the orange into yellow, pink or brown. No new texture, shadows, details, pose changes, resizing, recentering or text. Preserve cyan background. Output the first image with the reference colors.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "5f56dc7c-3da8-4386-8909-c3681155ef9d"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "a2b8d3e2-142b-4fbf-9ee6-128adca8be33"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "f3e54846-ba2e-40de-b375-a5c5c89916e0"
+        },
+        "ref": {
+          "kind": "nodeCreated",
+          "nodeId": "38266d6a-1dde-490c-8a56-a75db3478601"
+        }
+      },
+      {
+        "name": "right-palette",
+        "url": "https://3d.varco.ai/api/objects/26b970a2a4b686140e196a1cecf6c861.png",
+        "prompt": "First image: edit target animation cel. Second image: exact color reference. Restore the original color palette from the second image onto the first image. Keep the first image's exact complete drawing and animation pose, especially both paw positions and all outlines. Keep the original gradients, only correct their hue and saturation to match the reference. Do not increase brightness or turn the orange into yellow, pink or brown. No new texture, shadows, details, pose changes, resizing, recentering or text. Preserve cyan background. Output the first image with the reference colors.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "18a72776-3419-479c-9b66-676307364b4b"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "1cfb0aa9-7cd0-4772-866e-4e4c56d8c097"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "c3da95a0-e94b-4dd4-98f2-eab50b23ab28"
+        },
+        "ref": {
+          "kind": "nodeCreated",
+          "nodeId": "38266d6a-1dde-490c-8a56-a75db3478601"
+        }
+      }
+    ],
+    "foxPaletteDownloads": [
+      {
+        "name": "left-palette",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"f3e54846-ba2e-40de-b375-a5c5c89916e0\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/ba1a800de213d28ee5cb964f097d2cb6.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"f3e54846-ba2e-40de-b375-a5c5c89916e0\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/0ef9fdcda0890e1eeeec1bf55bbbf65a.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      },
+      {
+        "name": "right-palette",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"c3da95a0-e94b-4dd4-98f2-eab50b23ab28\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/93495d7f272a522d8a78dbc71d85a689.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"c3da95a0-e94b-4dd4-98f2-eab50b23ab28\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/d051ba79a75a872a42dafeacf534e491.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "builtin": {
+    "file": "swing-right-builtin-palette.png",
+    "source": "builtin image generation",
+    "status": "not installed; geometry and palette review pending"
+  }
+}

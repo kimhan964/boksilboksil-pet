@@ -1,0 +1,114 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/penguin/adult.png",
+  "master_height": 749,
+  "master_ground": 901,
+  "sole_regions": [
+    [
+      260,
+      550
+    ],
+    [
+      560,
+      860
+    ]
+  ],
+  "keys": [
+    {
+      "file": "contact-wide-1.png",
+      "ground": 897,
+      "soles": [
+        [
+          342.5529010238908,
+          896
+        ],
+        [
+          681.2680412371134,
+          897
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-left-support-0.png",
+      "ground": 906,
+      "soles": [
+        [
+          365.74242424242425,
+          880
+        ],
+        [
+          634.8567251461989,
+          906
+        ]
+      ],
+      "root_registration_x": 14.164183140124806
+    },
+    {
+      "file": "narrow-foot-1.png",
+      "ground": 898,
+      "soles": [
+        [
+          405.49830508474577,
+          898
+        ],
+        [
+          615.2249134948097,
+          897
+        ]
+      ],
+      "root_registration_x": 1.548861840724328
+    },
+    {
+      "file": "passing-right-lift-0.png",
+      "ground": 903,
+      "soles": [
+        [
+          372.93732193732194,
+          903
+        ],
+        [
+          645.5022624434389,
+          877
+        ]
+      ],
+      "root_registration_x": 1.8627120373585058
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      46.43976457478959,
+      19.936422396755574,
+      32.22672644815293,
+      30.385618383460553
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 62.612344831613484,
+      "far": 66.37618697154517
+    },
+    "contact_travel_ratio": 1.0601134193273543,
+    "passing_clearance_source_px": [
+      26,
+      26
+    ],
+    "ground_to_top_source_px": [
+      746,
+      755,
+      745,
+      752
+    ],
+    "passing_silhouette_rise_source_px": [
+      9.5,
+      6.5
+    ],
+    "warnings": []
+  }
+}

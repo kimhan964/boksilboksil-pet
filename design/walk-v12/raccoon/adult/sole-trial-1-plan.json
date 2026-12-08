@@ -1,0 +1,116 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/raccoon/adult.png",
+  "master_height": 701,
+  "master_ground": 908,
+  "sole_regions": [
+    [
+      250,
+      580
+    ],
+    [
+      625,
+      945
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 907,
+      "soles": [
+        [
+          427.89082969432314,
+          907
+        ],
+        [
+          761.7331670822942,
+          907
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "sole-down-1.png",
+      "ground": 907,
+      "soles": [
+        [
+          451.31060606060606,
+          876
+        ],
+        [
+          747.9137466307277,
+          907
+        ]
+      ],
+      "root_registration_x": -0.03748985525328408
+    },
+    {
+      "file": "pose-06.png",
+      "ground": 904,
+      "soles": [
+        [
+          461.42105263157896,
+          904
+        ],
+        [
+          739.8357487922706,
+          905
+        ]
+      ],
+      "root_registration_x": -5.816402323616103
+    },
+    {
+      "file": "swing-forward-1.png",
+      "ground": 908,
+      "soles": [
+        [
+          443.4881516587678,
+          908
+        ],
+        [
+          758.9742268041236,
+          873
+        ]
+      ],
+      "root_registration_x": -1.7404116576247475
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      14.0968180014263,
+      7.891537002169912,
+      18.103549017744683,
+      15.335737205938585
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 33.43928622368327,
+      "far": 21.98835500359621
+    },
+    "contact_travel_ratio": 1.5207725279228141,
+    "quarter_progress_ratio": 2.2940460157212472,
+    "passing_clearance_source_px": [
+      31,
+      35
+    ],
+    "ground_to_top_source_px": [
+      700,
+      700,
+      697,
+      701
+    ],
+    "passing_silhouette_rise_source_px": [
+      1.5,
+      2.5
+    ],
+    "warnings": []
+  },
+  "reference_height": 190
+}

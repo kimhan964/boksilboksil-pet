@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "ab9e8c19005fd5c5684c1c386f10e7f648363d9b9d5ad3b11722280e9a7cdc5c",
+  "sequences": {
+    "fox": {
+      "projected_slip_px": 1.5258788991445726e-05,
+      "gpu_sole_slip_px": 1.0,
+      "stop_frame": 54,
+      "completed_cycles": 3,
+      "frames": 69
+    },
+    "fox_baby": {
+      "projected_slip_px": 1.5258789105132564e-05,
+      "gpu_sole_slip_px": 1.0,
+      "stop_frame": 54,
+      "completed_cycles": 3,
+      "frames": 69
+    }
+  },
+  "comparisons": {},
+  "holds": {
+    "7": 6,
+    "8": 9,
+    "22": 21,
+    "23": 24,
+    "35": 34,
+    "36": 34,
+    "37": 34,
+    "38": 41,
+    "39": 41,
+    "40": 41,
+    "50": 49,
+    "51": 49,
+    "52": 49,
+    "53": 56,
+    "54": 56,
+    "55": 56
+  },
+  "speed_px_s": {
+    "adult": 24,
+    "baby": 15.6
+  },
+  "authored_cycle_seconds": 0.8187434776907123,
+  "runtime_cycle_seconds": 0.5458289851271415,
+  "unwarped_cels_verified": 60,
+  "max_interior_translucent_pixels": 6,
+  "reverse_travel_canvas": [
+    {
+      "cel": 15,
+      "delta_canvas": -1.0
+    },
+    {
+      "cel": 16,
+      "delta_canvas": -0.6379471592237564
+    },
+    {
+      "cel": 17,
+      "delta_canvas": -1.0
+    },
+    {
+      "cel": 18,
+      "delta_canvas": -1.1246253746253956
+    },
+    {
+      "cel": 19,
+      "delta_canvas": -0.6504085801838642
+    },
+    {
+      "cel": 20,
+      "delta_canvas": -1.0337078651685374
+    },
+    {
+      "cel": 22,
+      "delta_canvas": -2.994454983219015
+    },
+    {
+      "cel": 24,
+      "delta_canvas": -0.9811255411255502
+    },
+    {
+      "cel": 25,
+      "delta_canvas": -1.1740350877192895
+    },
+    {
+      "cel": 42,
+      "delta_canvas": -0.6414212248714364
+    },
+    {
+      "cel": 44,
+      "delta_canvas": -0.49555335968379666
+    },
+    {
+      "cel": 48,
+      "delta_canvas": -1.0599543825350253
+    }
+  ],
+  "backward_distance_screen_per_cycle": 5.314711849826536,
+  "max_root_step_screen_px": 6.802713161185904,
+  "support_handoffs": [
+    27,
+    30,
+    38
+  ]
+}

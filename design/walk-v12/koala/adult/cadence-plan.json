@@ -1,0 +1,117 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/koala/adult.png",
+  "master_height": 769,
+  "master_ground": 919,
+  "sole_regions": [
+    [
+      300,
+      540
+    ],
+    [
+      560,
+      820
+    ]
+  ],
+  "keys": [
+    {
+      "file": "cadence-key-0.png",
+      "ground": 924,
+      "soles": [
+        [
+          411.17241379310343,
+          917
+        ],
+        [
+          649.7462686567164,
+          924
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "cadence-key-1.png",
+      "ground": 922,
+      "soles": [
+        [
+          426.76363636363635,
+          907
+        ],
+        [
+          645.9532967032967,
+          922
+        ]
+      ],
+      "root_registration_x": -2.265749230083429
+    },
+    {
+      "file": "cadence-key-2.png",
+      "ground": 928,
+      "soles": [
+        [
+          424.95744680851067,
+          928
+        ],
+        [
+          639.2964169381107,
+          915
+        ]
+      ],
+      "root_registration_x": -1.6675906484007328
+    },
+    {
+      "file": "cadence-key-3.png",
+      "ground": 925,
+      "soles": [
+        [
+          422.01003344481603,
+          925
+        ],
+        [
+          651.081081081081,
+          912
+        ]
+      ],
+      "root_registration_x": -4.778898468209377
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      4.4526662667688015,
+      6.464293074525131,
+      3.2040255647704043,
+      10.113899827948615
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 13.317925392719019,
+      "far": 10.916959341293932
+    },
+    "contact_travel_ratio": 1.219929925207591,
+    "quarter_progress_ratio": 3.156622699629852,
+    "passing_clearance_source_px": [
+      15,
+      13
+    ],
+    "ground_to_top_source_px": [
+      778,
+      771,
+      777,
+      776
+    ],
+    "passing_silhouette_rise_source_px": [
+      -6.5,
+      -1.5
+    ],
+    "warnings": [
+      "Quarter-step progress differs by more than 3x. Inspect hesitation followed by a rushed step even when the minimum-progress gate passes; this ratio is diagnostic, not universal naturalness approval."
+    ]
+  }
+}

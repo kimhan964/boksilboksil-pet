@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-04",
+  "species": "squirrel",
+  "stage": "baby",
+  "metrics": {
+    "head_offset_range_px": {
+      "before": 5.468944244802401,
+      "after": 2.4358370341924456
+    },
+    "slow_window_fraction": {
+      "before": 0.3723404255319149,
+      "after": 0.0353356890459364
+    },
+    "fast_window_fraction": {
+      "before": 0.23049645390070922,
+      "after": 0
+    },
+    "root_speed": {
+      "before": 7.284040992333631,
+      "after": 7.263660799251783
+    }
+  },
+  "vertical": {
+    "before": {
+      "head_offset_range_px": 0.6319817419711171,
+      "max_adjacent_head_offset_jump_px": 0.08034482900541207,
+      "body_bbox_width_range_px": [
+        70,
+        71
+      ],
+      "body_bbox_height_range_px": [
+        70,
+        72
+      ],
+      "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+    },
+    "after": {
+      "head_offset_range_px": 0.6296611024256435,
+      "max_adjacent_head_offset_jump_px": 0.07145241351304321,
+      "body_bbox_width_range_px": [
+        70,
+        71
+      ],
+      "body_bbox_height_range_px": [
+        70,
+        72
+      ],
+      "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+    }
+  },
+  "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion."
+}

@@ -1,0 +1,26 @@
+{
+  "version": 14,
+  "species": "rabbit",
+  "method": "Built-in image generation whole poses; offline RIFE to 60 cels; no runtime crossfade",
+  "stages": {
+    "baby": {
+      "file": "baby.png",
+      "idle_file": "baby-idle.png",
+      "count": 60,
+      "columns": 8,
+      "reference_height": 200.0,
+      "cycle_seconds": 1.5,
+      "stride": 24.0,
+      "source_key_count": 4,
+      "gait": "biped",
+      "root": [
+        128,
+        232
+      ],
+      "locomotion": "short_hop",
+      "launch_phase": 0.16666666666666666,
+      "land_phase": 0.7,
+      "lift_canvas": 10
+    }
+  }
+}

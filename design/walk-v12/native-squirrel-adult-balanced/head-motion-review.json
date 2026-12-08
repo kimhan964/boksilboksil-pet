@@ -1,0 +1,5262 @@
+[
+  {
+    "species": "squirrel",
+    "stage": "baby",
+    "captures": 288,
+    "head_band": [
+      120,
+      150
+    ],
+    "root_speed": 7.284040992333631,
+    "head_offset_range_px": 5.468944244802401,
+    "head_100ms_travel_min_px": -0.13407303598182807,
+    "head_100ms_travel_max_px": 2.3050355109586462,
+    "head_100ms_speed_min": -1.3407303598182854,
+    "head_100ms_speed_max": 22.52677922974613,
+    "reversal_windows_over_quarter_pixel": 0,
+    "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+    "samples": [
+      {
+        "time": 0.0166666666666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0000.png",
+        "head_x": 864.3559234882765,
+        "root_x": 863.87841796875,
+        "head_offset": 0.47750551952651676
+      },
+      {
+        "time": 0.0333333333333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0001.png",
+        "head_x": 864.5418598867742,
+        "root_x": 863.756896972656,
+        "head_offset": 0.7849629141181822
+      },
+      {
+        "time": 0.05,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0002.png",
+        "head_x": 864.4167553533629,
+        "root_x": 863.635375976563,
+        "head_offset": 0.7813793767999186
+      },
+      {
+        "time": 0.0666666666666667,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0003.png",
+        "head_x": 864.3318010073733,
+        "root_x": 863.513793945313,
+        "head_offset": 0.8180070620603601
+      },
+      {
+        "time": 0.0833333333333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0004.png",
+        "head_x": 864.3356870633995,
+        "root_x": 863.392211914063,
+        "head_offset": 0.9434751493365638
+      },
+      {
+        "time": 0.1,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0005.png",
+        "head_x": 864.2143995486509,
+        "root_x": 863.270690917969,
+        "head_offset": 0.9437086306819538
+      },
+      {
+        "time": 0.116666666666667,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0006.png",
+        "head_x": 864.320837044148,
+        "root_x": 863.149169921875,
+        "head_offset": 1.1716671222729929
+      },
+      {
+        "time": 0.133333333333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0007.png",
+        "head_x": 864.3599248096457,
+        "root_x": 863.027587890625,
+        "head_offset": 1.3323369190206904
+      },
+      {
+        "time": 0.15,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0008.png",
+        "head_x": 864.2494522980421,
+        "root_x": 862.906005859375,
+        "head_offset": 1.3434464386671152
+      },
+      {
+        "time": 0.166666666666667,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0009.png",
+        "head_x": 864.3281841200214,
+        "root_x": 862.784484863281,
+        "head_offset": 1.5436992567404104
+      },
+      {
+        "time": 0.183333333333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0010.png",
+        "head_x": 864.2067291943242,
+        "root_x": 862.662963867188,
+        "head_offset": 1.5437653271362706
+      },
+      {
+        "time": 0.2,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0011.png",
+        "head_x": 864.3043572661097,
+        "root_x": 862.541381835938,
+        "head_offset": 1.762975430171764
+      },
+      {
+        "time": 0.216666666666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0012.png",
+        "head_x": 864.2492207307023,
+        "root_x": 862.419799804688,
+        "head_offset": 1.8294209260143361
+      },
+      {
+        "time": 0.233333333333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0013.png",
+        "head_x": 864.1338327746976,
+        "root_x": 862.298278808594,
+        "head_offset": 1.8355539661035891
+      },
+      {
+        "time": 0.25,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0014.png",
+        "head_x": 864.2409610542791,
+        "root_x": 862.1767578125,
+        "head_offset": 2.0642032417790688
+      },
+      {
+        "time": 0.266666666666667,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0015.png",
+        "head_x": 864.2870073660406,
+        "root_x": 862.05517578125,
+        "head_offset": 2.231831584790598
+      },
+      {
+        "time": 0.283333333333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0016.png",
+        "head_x": 864.175151788992,
+        "root_x": 861.93359375,
+        "head_offset": 2.241558038992025
+      },
+      {
+        "time": 0.300021,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0017.png",
+        "head_x": 864.2248498065424,
+        "root_x": 861.811889648438,
+        "head_offset": 2.412960158104397
+      },
+      {
+        "time": 0.316687666666667,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0018.png",
+        "head_x": 864.109383002313,
+        "root_x": 861.690368652344,
+        "head_offset": 2.419014349969075
+      },
+      {
+        "time": 0.333354333333333,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0019.png",
+        "head_x": 864.1630257233555,
+        "root_x": 861.568786621094,
+        "head_offset": 2.594239102261554
+      },
+      {
+        "time": 0.350021,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0020.png",
+        "head_x": 864.1475629321959,
+        "root_x": 861.447265625,
+        "head_offset": 2.7002973071959104
+      },
+      {
+        "time": 0.366687666666667,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0021.png",
+        "head_x": 864.032425073452,
+        "root_x": 861.32568359375,
+        "head_offset": 2.706741479702032
+      },
+      {
+        "time": 0.383354333333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0022.png",
+        "head_x": 863.9945380534236,
+        "root_x": 861.204162597656,
+        "head_offset": 2.7903754557676166
+      },
+      {
+        "time": 0.400021,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0023.png",
+        "head_x": 864.1477829918039,
+        "root_x": 861.082580566406,
+        "head_offset": 3.0652024253978425
+      },
+      {
+        "time": 0.416687666666667,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0024.png",
+        "head_x": 864.0344147905422,
+        "root_x": 860.961059570313,
+        "head_offset": 3.073355220229246
+      },
+      {
+        "time": 0.433354333333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0025.png",
+        "head_x": 863.4208288252019,
+        "root_x": 860.839477539063,
+        "head_offset": 2.581351286138897
+      },
+      {
+        "time": 0.450021,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0026.png",
+        "head_x": 863.2975344533586,
+        "root_x": 860.717956542969,
+        "head_offset": 2.5795779103896166
+      },
+      {
+        "time": 0.466687666666667,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0027.png",
+        "head_x": 862.9937678401523,
+        "root_x": 860.596374511719,
+        "head_offset": 2.3973933284332816
+      },
+      {
+        "time": 0.483354333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0028.png",
+        "head_x": 862.5803344136547,
+        "root_x": 860.474853515625,
+        "head_offset": 2.1054808980296684
+      },
+      {
+        "time": 0.500021,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0029.png",
+        "head_x": 862.4546004944417,
+        "root_x": 860.353271484375,
+        "head_offset": 2.1013290100667064
+      },
+      {
+        "time": 0.516687666666667,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0030.png",
+        "head_x": 862.0158130328182,
+        "root_x": 860.231750488281,
+        "head_offset": 1.7840625445371643
+      },
+      {
+        "time": 0.533354333333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0031.png",
+        "head_x": 861.5069861857318,
+        "root_x": 860.110168457031,
+        "head_offset": 1.3968177287007393
+      },
+      {
+        "time": 0.550021,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0032.png",
+        "head_x": 861.3939240892059,
+        "root_x": 859.988647460938,
+        "head_offset": 1.405276628267984
+      },
+      {
+        "time": 0.566687666666667,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0033.png",
+        "head_x": 860.9523283418035,
+        "root_x": 859.867065429688,
+        "head_offset": 1.0852629121155815
+      },
+      {
+        "time": 0.583354333333334,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0034.png",
+        "head_x": 860.8167935686616,
+        "root_x": 859.745544433594,
+        "head_offset": 1.07124913506766
+      },
+      {
+        "time": 0.600021,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0035.png",
+        "head_x": 860.2879252914923,
+        "root_x": 859.623962402344,
+        "head_offset": 0.6639628891483653
+      },
+      {
+        "time": 0.616687666666667,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0036.png",
+        "head_x": 860.0241873837693,
+        "root_x": 859.50244140625,
+        "head_offset": 0.5217459775193447
+      },
+      {
+        "time": 0.633354333333334,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0037.png",
+        "head_x": 859.8876215039529,
+        "root_x": 859.380859375,
+        "head_offset": 0.5067621289529143
+      },
+      {
+        "time": 0.650021,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0038.png",
+        "head_x": 859.3495711933567,
+        "root_x": 859.259338378906,
+        "head_offset": 0.09023281445070097
+      },
+      {
+        "time": 0.666687666666667,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0039.png",
+        "head_x": 858.8328963689266,
+        "root_x": 859.137756347656,
+        "head_offset": -0.3048599787293824
+      },
+      {
+        "time": 0.683354333333334,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0040.png",
+        "head_x": 858.7091181038945,
+        "root_x": 859.016235351563,
+        "head_offset": -0.3071172476684296
+      },
+      {
+        "time": 0.700021000000001,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0041.png",
+        "head_x": 858.2673806220373,
+        "root_x": 858.894653320313,
+        "head_offset": -0.6272726982756467
+      },
+      {
+        "time": 0.716687666666667,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0042.png",
+        "head_x": 858.1509921972417,
+        "root_x": 858.773132324219,
+        "head_offset": -0.6221401269772286
+      },
+      {
+        "time": 0.733354333333334,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0043.png",
+        "head_x": 857.6349435809783,
+        "root_x": 858.651550292969,
+        "head_offset": -1.0166067119906756
+      },
+      {
+        "time": 0.750021000000001,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0044.png",
+        "head_x": 857.2796274805617,
+        "root_x": 858.530029296875,
+        "head_offset": -1.2504018163133424
+      },
+      {
+        "time": 0.766687666666667,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0045.png",
+        "head_x": 857.1581210112447,
+        "root_x": 858.408447265625,
+        "head_offset": -1.2503262543802975
+      },
+      {
+        "time": 0.783354333333334,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0046.png",
+        "head_x": 856.9021345475295,
+        "root_x": 858.286926269531,
+        "head_offset": -1.3847917220015233
+      },
+      {
+        "time": 0.800021000000001,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0047.png",
+        "head_x": 856.2159263989128,
+        "root_x": 858.165344238281,
+        "head_offset": -1.949417839368266
+      },
+      {
+        "time": 0.816687666666668,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0048.png",
+        "head_x": 856.1019300308817,
+        "root_x": 858.043823242188,
+        "head_offset": -1.941893211306251
+      },
+      {
+        "time": 0.833354333333334,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0049.png",
+        "head_x": 855.9927890213796,
+        "root_x": 857.922241210938,
+        "head_offset": -1.929452189558333
+      },
+      {
+        "time": 0.850021000000001,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0050.png",
+        "head_x": 855.8756244817201,
+        "root_x": 857.800720214844,
+        "head_offset": -1.9250957331238396
+      },
+      {
+        "time": 0.866687666666668,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0051.png",
+        "head_x": 855.6993015100136,
+        "root_x": 857.679138183594,
+        "head_offset": -1.9798366735803938
+      },
+      {
+        "time": 0.883354333333334,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0052.png",
+        "head_x": 855.5404649772856,
+        "root_x": 857.5576171875,
+        "head_offset": -2.0171522102143626
+      },
+      {
+        "time": 0.900021000000001,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0053.png",
+        "head_x": 855.433403143467,
+        "root_x": 857.43603515625,
+        "head_offset": -2.0026320127830104
+      },
+      {
+        "time": 0.916687666666668,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0054.png",
+        "head_x": 855.2771892695762,
+        "root_x": 857.314514160156,
+        "head_offset": -2.037324890579839
+      },
+      {
+        "time": 0.933354333333335,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0055.png",
+        "head_x": 855.1361655184962,
+        "root_x": 857.192932128906,
+        "head_offset": -2.0567666104097952
+      },
+      {
+        "time": 0.950021000000001,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0056.png",
+        "head_x": 855.0259117055218,
+        "root_x": 857.071411132813,
+        "head_offset": -2.0454994272911335
+      },
+      {
+        "time": 0.966687666666668,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0057.png",
+        "head_x": 854.8632763121057,
+        "root_x": 856.949829101563,
+        "head_offset": -2.0865527894573006
+      },
+      {
+        "time": 0.983354333333335,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0058.png",
+        "head_x": 854.722805688704,
+        "root_x": 856.828308105469,
+        "head_offset": -2.105502416764921
+      },
+      {
+        "time": 1.000021,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0059.png",
+        "head_x": 854.5515325874424,
+        "root_x": 856.706726074219,
+        "head_offset": -2.155193486776625
+      },
+      {
+        "time": 1.01668766666667,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0060.png",
+        "head_x": 854.4219367865273,
+        "root_x": 856.585205078125,
+        "head_offset": -2.16326829159766
+      },
+      {
+        "time": 1.03335433333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0061.png",
+        "head_x": 854.3016548119379,
+        "root_x": 856.463623046875,
+        "head_offset": -2.1619682349371487
+      },
+      {
+        "time": 1.050021,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0062.png",
+        "head_x": 854.164524136093,
+        "root_x": 856.342102050781,
+        "head_offset": -2.1775779146880723
+      },
+      {
+        "time": 1.06668766666667,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0063.png",
+        "head_x": 854.008060658181,
+        "root_x": 856.220520019531,
+        "head_offset": -2.2124593613500565
+      },
+      {
+        "time": 1.08335433333333,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0064.png",
+        "head_x": 853.878950744255,
+        "root_x": 856.098999023438,
+        "head_offset": -2.2200482791829472
+      },
+      {
+        "time": 1.100021,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0065.png",
+        "head_x": 853.7165269382175,
+        "root_x": 855.977416992188,
+        "head_offset": -2.2608900539704564
+      },
+      {
+        "time": 1.11668766666667,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0066.png",
+        "head_x": 853.585979332827,
+        "root_x": 855.855895996094,
+        "head_offset": -2.2699166632669403
+      },
+      {
+        "time": 1.13335433333333,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0067.png",
+        "head_x": 853.4498263571559,
+        "root_x": 855.734313964844,
+        "head_offset": -2.2844876076881064
+      },
+      {
+        "time": 1.150021,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0068.png",
+        "head_x": 853.345449562296,
+        "root_x": 855.61279296875,
+        "head_offset": -2.2673434064539606
+      },
+      {
+        "time": 1.166951,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0069.png",
+        "head_x": 853.2330104995642,
+        "root_x": 855.489318847656,
+        "head_offset": -2.2563083480918067
+      },
+      {
+        "time": 1.18361766666667,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0070.png",
+        "head_x": 853.0571161657189,
+        "root_x": 855.367797851563,
+        "head_offset": -2.310681685844088
+      },
+      {
+        "time": 1.20028433333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0071.png",
+        "head_x": 852.9246303710137,
+        "root_x": 855.246215820313,
+        "head_offset": -2.3215854492992776
+      },
+      {
+        "time": 1.216951,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0072.png",
+        "head_x": 852.7814109573951,
+        "root_x": 855.124694824219,
+        "head_offset": -2.3432838668238674
+      },
+      {
+        "time": 1.23361766666667,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0073.png",
+        "head_x": 852.9848505401608,
+        "root_x": 855.003112792969,
+        "head_offset": -2.0182622528081993
+      },
+      {
+        "time": 1.25028433333333,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0074.png",
+        "head_x": 852.846491311315,
+        "root_x": 854.881591796875,
+        "head_offset": -2.0351004855599513
+      },
+      {
+        "time": 1.266951,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0075.png",
+        "head_x": 852.7938630294609,
+        "root_x": 854.760009765625,
+        "head_offset": -1.9661467361640916
+      },
+      {
+        "time": 1.28361766666667,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0076.png",
+        "head_x": 852.795029426712,
+        "root_x": 854.638488769531,
+        "head_offset": -1.8434593428190738
+      },
+      {
+        "time": 1.30028433333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0077.png",
+        "head_x": 852.6644939581781,
+        "root_x": 854.516906738281,
+        "head_offset": -1.8524127801028953
+      },
+      {
+        "time": 1.316951,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0078.png",
+        "head_x": 852.7504894897208,
+        "root_x": 854.395385742188,
+        "head_offset": -1.644896252467106
+      },
+      {
+        "time": 1.33361766666667,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0079.png",
+        "head_x": 852.8331859376169,
+        "root_x": 854.273803710938,
+        "head_offset": -1.440617773321037
+      },
+      {
+        "time": 1.35028433333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0080.png",
+        "head_x": 852.703366183147,
+        "root_x": 854.152282714844,
+        "head_offset": -1.448916531697023
+      },
+      {
+        "time": 1.366951,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0081.png",
+        "head_x": 852.749725264789,
+        "root_x": 854.030700683594,
+        "head_offset": -1.2809754188049283
+      },
+      {
+        "time": 1.38361766666667,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0082.png",
+        "head_x": 852.6263706932982,
+        "root_x": 853.9091796875,
+        "head_offset": -1.2828089942017868
+      },
+      {
+        "time": 1.40028433333333,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0083.png",
+        "head_x": 852.7927069165139,
+        "root_x": 853.78759765625,
+        "head_offset": -0.9948907397360927
+      },
+      {
+        "time": 1.416951,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0084.png",
+        "head_x": 852.7499401838116,
+        "root_x": 853.666076660156,
+        "head_offset": -0.9161364763443771
+      },
+      {
+        "time": 1.43361766666667,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0085.png",
+        "head_x": 852.6310692457765,
+        "root_x": 853.544494628906,
+        "head_offset": -0.9134253831294927
+      },
+      {
+        "time": 1.45028433333333,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0086.png",
+        "head_x": 852.784374813624,
+        "root_x": 853.422973632813,
+        "head_offset": -0.6385988191889282
+      },
+      {
+        "time": 1.466951,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0087.png",
+        "head_x": 852.8276412530397,
+        "root_x": 853.301391601563,
+        "head_offset": -0.4737503485232537
+      },
+      {
+        "time": 1.48361766666667,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0088.png",
+        "head_x": 852.6984802779247,
+        "root_x": 853.179870605469,
+        "head_offset": -0.4813903275443181
+      },
+      {
+        "time": 1.50028433333333,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0089.png",
+        "head_x": 852.786835892909,
+        "root_x": 853.058288574219,
+        "head_offset": -0.27145268130993827
+      },
+      {
+        "time": 1.516951,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0090.png",
+        "head_x": 852.6535017129194,
+        "root_x": 852.936767578125,
+        "head_offset": -0.28326586520563524
+      },
+      {
+        "time": 1.53361766666667,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0091.png",
+        "head_x": 852.7484506120842,
+        "root_x": 852.815185546875,
+        "head_offset": -0.06673493479081571
+      },
+      {
+        "time": 1.55028433333333,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0092.png",
+        "head_x": 852.7814424512457,
+        "root_x": 852.693664550781,
+        "head_offset": 0.08777790046462997
+      },
+      {
+        "time": 1.566951,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0093.png",
+        "head_x": 852.6558227361206,
+        "root_x": 852.572082519531,
+        "head_offset": 0.08374021658960373
+      },
+      {
+        "time": 1.58361766666667,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0094.png",
+        "head_x": 852.6222173583144,
+        "root_x": 852.450561523438,
+        "head_offset": 0.17165583487644653
+      },
+      {
+        "time": 1.60028433333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0095.png",
+        "head_x": 852.8167140913026,
+        "root_x": 852.3310546875,
+        "head_offset": 0.48565940380262873
+      },
+      {
+        "time": 1.616951,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0096.png",
+        "head_x": 852.6935620649447,
+        "root_x": 852.20947265625,
+        "head_offset": 0.4840894086946719
+      },
+      {
+        "time": 1.63361766666667,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0097.png",
+        "head_x": 852.8650426966819,
+        "root_x": 852.087951660156,
+        "head_offset": 0.7770910365259169
+      },
+      {
+        "time": 1.65028433333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0098.png",
+        "head_x": 852.752482385904,
+        "root_x": 851.966430664063,
+        "head_offset": 0.7860517218410905
+      },
+      {
+        "time": 1.666951,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0099.png",
+        "head_x": 852.66848513345,
+        "root_x": 851.844848632813,
+        "head_offset": 0.8236365006370079
+      },
+      {
+        "time": 1.68361766666667,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0100.png",
+        "head_x": 852.6708590440564,
+        "root_x": 851.723266601563,
+        "head_offset": 0.9475924424934874
+      },
+      {
+        "time": 1.70028433333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0101.png",
+        "head_x": 852.5506471286576,
+        "root_x": 851.601745605469,
+        "head_offset": 0.9489015231886242
+      },
+      {
+        "time": 1.716951,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0102.png",
+        "head_x": 852.635281469955,
+        "root_x": 851.480224609375,
+        "head_offset": 1.1550568605799754
+      },
+      {
+        "time": 1.73361766666667,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0103.png",
+        "head_x": 852.6877847006184,
+        "root_x": 851.358642578125,
+        "head_offset": 1.3291421224934084
+      },
+      {
+        "time": 1.75028433333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0104.png",
+        "head_x": 852.565249135687,
+        "root_x": 851.237060546875,
+        "head_offset": 1.3281885888120541
+      },
+      {
+        "time": 1.766951,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0105.png",
+        "head_x": 852.642214823618,
+        "root_x": 851.115539550781,
+        "head_offset": 1.5266752728369966
+      },
+      {
+        "time": 1.78361766666667,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0106.png",
+        "head_x": 852.5227415136098,
+        "root_x": 850.994018554688,
+        "head_offset": 1.5287229589218896
+      },
+      {
+        "time": 1.80028433333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0107.png",
+        "head_x": 852.6140523558411,
+        "root_x": 850.872436523438,
+        "head_offset": 1.741615832403113
+      },
+      {
+        "time": 1.816951,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0108.png",
+        "head_x": 852.5646727877654,
+        "root_x": 850.750854492188,
+        "head_offset": 1.8138182955774482
+      },
+      {
+        "time": 1.83361766666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0109.png",
+        "head_x": 852.4510982942693,
+        "root_x": 850.629333496094,
+        "head_offset": 1.821764798175309
+      },
+      {
+        "time": 1.85028433333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0110.png",
+        "head_x": 852.5516916466345,
+        "root_x": 850.5078125,
+        "head_offset": 2.043879146634481
+      },
+      {
+        "time": 1.866951,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0111.png",
+        "head_x": 852.6093069183671,
+        "root_x": 850.38623046875,
+        "head_offset": 2.2230764496171105
+      },
+      {
+        "time": 1.88361766666667,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0112.png",
+        "head_x": 852.4891103383936,
+        "root_x": 850.2646484375,
+        "head_offset": 2.2244619008936297
+      },
+      {
+        "time": 1.90028433333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0113.png",
+        "head_x": 852.5475765392328,
+        "root_x": 850.143127441406,
+        "head_offset": 2.4044490978267277
+      },
+      {
+        "time": 1.916951,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0114.png",
+        "head_x": 852.4264433864788,
+        "root_x": 850.021606445313,
+        "head_offset": 2.404836941165854
+      },
+      {
+        "time": 1.93361766666666,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0115.png",
+        "head_x": 852.4912446864255,
+        "root_x": 849.900024414063,
+        "head_offset": 2.591220272362534
+      },
+      {
+        "time": 1.95028433333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0116.png",
+        "head_x": 852.4843764415134,
+        "root_x": 849.778442382813,
+        "head_offset": 2.70593405870045
+      },
+      {
+        "time": 1.966951,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0117.png",
+        "head_x": 852.3609266802159,
+        "root_x": 849.656921386719,
+        "head_offset": 2.704005293496948
+      },
+      {
+        "time": 1.98361766666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0118.png",
+        "head_x": 852.3123431738952,
+        "root_x": 849.535400390625,
+        "head_offset": 2.776942783270215
+      },
+      {
+        "time": 2.00028433333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0119.png",
+        "head_x": 852.1838430470618,
+        "root_x": 849.413818359375,
+        "head_offset": 2.7700246876868277
+      },
+      {
+        "time": 2.016951,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0120.png",
+        "head_x": 852.3714798350532,
+        "root_x": 849.292236328125,
+        "head_offset": 3.079243506928151
+      },
+      {
+        "time": 2.03361766666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0121.png",
+        "head_x": 851.7697452184741,
+        "root_x": 849.170715332031,
+        "head_offset": 2.599029886443077
+      },
+      {
+        "time": 2.05028433333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0122.png",
+        "head_x": 851.6480594341999,
+        "root_x": 849.049194335938,
+        "head_offset": 2.5988650982619674
+      },
+      {
+        "time": 2.066951,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0123.png",
+        "head_x": 851.2973505987798,
+        "root_x": 848.927612304688,
+        "head_offset": 2.3697382940918033
+      },
+      {
+        "time": 2.08361766666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0124.png",
+        "head_x": 850.9299556123838,
+        "root_x": 848.806030273438,
+        "head_offset": 2.12392533894581
+      },
+      {
+        "time": 2.10028433333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0125.png",
+        "head_x": 850.799373559383,
+        "root_x": 848.684509277344,
+        "head_offset": 2.1148642820389796
+      },
+      {
+        "time": 2.116951,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0126.png",
+        "head_x": 850.3291798891978,
+        "root_x": 848.56298828125,
+        "head_offset": 1.7661916079478033
+      },
+      {
+        "time": 2.13361766666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0127.png",
+        "head_x": 849.8504566500278,
+        "root_x": 848.44140625,
+        "head_offset": 1.4090504000278088
+      },
+      {
+        "time": 2.15028433333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0128.png",
+        "head_x": 849.7221583607529,
+        "root_x": 848.31982421875,
+        "head_offset": 1.4023341420029283
+      },
+      {
+        "time": 2.166951,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0129.png",
+        "head_x": 849.2720772225662,
+        "root_x": 848.198303222656,
+        "head_offset": 1.073773999910145
+      },
+      {
+        "time": 2.18361766666666,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0130.png",
+        "head_x": 849.160253618475,
+        "root_x": 848.076782226563,
+        "head_offset": 1.0834713919120986
+      },
+      {
+        "time": 2.20028433333333,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0131.png",
+        "head_x": 848.5956060472358,
+        "root_x": 847.955200195313,
+        "head_offset": 0.6404058519228784
+      },
+      {
+        "time": 2.216951,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0132.png",
+        "head_x": 848.352045947278,
+        "root_x": 847.833618164063,
+        "head_offset": 0.5184277832150883
+      },
+      {
+        "time": 2.23361766666666,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0133.png",
+        "head_x": 848.2425855881792,
+        "root_x": 847.712097167969,
+        "head_offset": 0.5304884202101903
+      },
+      {
+        "time": 2.25028433333333,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0134.png",
+        "head_x": 847.6701620235592,
+        "root_x": 847.590576171875,
+        "head_offset": 0.0795858516842145
+      },
+      {
+        "time": 2.266951,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0135.png",
+        "head_x": 847.187308833337,
+        "root_x": 847.468994140625,
+        "head_offset": -0.28168530728794394
+      },
+      {
+        "time": 2.28361766666666,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0136.png",
+        "head_x": 847.0618295658579,
+        "root_x": 847.347412109375,
+        "head_offset": -0.28558254351708
+      },
+      {
+        "time": 2.30028433333333,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0137.png",
+        "head_x": 846.5909369613253,
+        "root_x": 847.225891113281,
+        "head_offset": -0.6349541519557533
+      },
+      {
+        "time": 2.322597,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0138.png",
+        "head_x": 846.0603420514383,
+        "root_x": 847.063171386719,
+        "head_offset": -1.002829335280694
+      },
+      {
+        "time": 2.33926366666666,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0139.png",
+        "head_x": 845.9375500772205,
+        "root_x": 846.941589355469,
+        "head_offset": -1.004039278248456
+      },
+      {
+        "time": 2.35593033333333,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0140.png",
+        "head_x": 845.5761643207609,
+        "root_x": 846.820068359375,
+        "head_offset": -1.2439040386141187
+      },
+      {
+        "time": 2.372597,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0141.png",
+        "head_x": 845.4550233560176,
+        "root_x": 846.698486328125,
+        "head_offset": -1.2434629721074089
+      },
+      {
+        "time": 2.38926366666666,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0142.png",
+        "head_x": 845.2022604122783,
+        "root_x": 846.576965332031,
+        "head_offset": -1.3747049197527303
+      },
+      {
+        "time": 2.40593033333333,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0143.png",
+        "head_x": 844.5204467494762,
+        "root_x": 846.455383300781,
+        "head_offset": -1.9349365513048724
+      },
+      {
+        "time": 2.422597,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0144.png",
+        "head_x": 844.3853888222736,
+        "root_x": 846.333862304688,
+        "head_offset": -1.9484734824143288
+      },
+      {
+        "time": 2.43926366666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0145.png",
+        "head_x": 844.2754962195561,
+        "root_x": 846.212280273438,
+        "head_offset": -1.9367840538818655
+      },
+      {
+        "time": 2.45593033333333,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0146.png",
+        "head_x": 844.110845015294,
+        "root_x": 846.090759277344,
+        "head_offset": -1.9799142620499879
+      },
+      {
+        "time": 2.472597,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0147.png",
+        "head_x": 843.9884191518023,
+        "root_x": 845.969177246094,
+        "head_offset": -1.980758094291673
+      },
+      {
+        "time": 2.48926366666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0148.png",
+        "head_x": 843.8369401353342,
+        "root_x": 845.84765625,
+        "head_offset": -2.0107161146657972
+      },
+      {
+        "time": 2.50593033333333,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0149.png",
+        "head_x": 843.7021996664558,
+        "root_x": 845.72607421875,
+        "head_offset": -2.02387455229416
+      },
+      {
+        "time": 2.522597,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0150.png",
+        "head_x": 843.5288940484836,
+        "root_x": 845.604553222656,
+        "head_offset": -2.075659174172415
+      },
+      {
+        "time": 2.53926366666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0151.png",
+        "head_x": 843.4049120374186,
+        "root_x": 845.482971191406,
+        "head_offset": -2.0780591539873967
+      },
+      {
+        "time": 2.55593033333333,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0152.png",
+        "head_x": 843.2925079249655,
+        "root_x": 845.361450195313,
+        "head_offset": -2.0689422703474065
+      },
+      {
+        "time": 2.572597,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0153.png",
+        "head_x": 843.1619947378981,
+        "root_x": 845.239868164063,
+        "head_offset": -2.0778734261648424
+      },
+      {
+        "time": 2.58926366666666,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0154.png",
+        "head_x": 842.9739284322002,
+        "root_x": 845.118347167969,
+        "head_offset": -2.144418735768795
+      },
+      {
+        "time": 2.60593033333333,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0155.png",
+        "head_x": 842.8552923220227,
+        "root_x": 844.996765136719,
+        "head_offset": -2.1414728146962716
+      },
+      {
+        "time": 2.622597,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0156.png",
+        "head_x": 842.7215648732096,
+        "root_x": 844.875244140625,
+        "head_offset": -2.1536792674154412
+      },
+      {
+        "time": 2.63926366666666,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0157.png",
+        "head_x": 842.5946235446459,
+        "root_x": 844.753662109375,
+        "head_offset": -2.159038564729144
+      },
+      {
+        "time": 2.65593033333333,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0158.png",
+        "head_x": 842.4467786765541,
+        "root_x": 844.632141113281,
+        "head_offset": -2.185362436726905
+      },
+      {
+        "time": 2.672597,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0159.png",
+        "head_x": 842.3065977071133,
+        "root_x": 844.510559082031,
+        "head_offset": -2.2039613749177533
+      },
+      {
+        "time": 2.68926366666666,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0160.png",
+        "head_x": 842.191273137211,
+        "root_x": 844.389038085938,
+        "head_offset": -2.197764948726899
+      },
+      {
+        "time": 2.70593033333333,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0161.png",
+        "head_x": 842.0306527306097,
+        "root_x": 844.267456054688,
+        "head_offset": -2.2368033240782097
+      },
+      {
+        "time": 2.722597,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0162.png",
+        "head_x": 841.8723856807756,
+        "root_x": 844.145935058594,
+        "head_offset": -2.2735493778184264
+      },
+      {
+        "time": 2.73926366666666,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0163.png",
+        "head_x": 841.7481833113336,
+        "root_x": 844.024353027344,
+        "head_offset": -2.276169716010372
+      },
+      {
+        "time": 2.75593033333333,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0164.png",
+        "head_x": 841.6191339561494,
+        "root_x": 843.90283203125,
+        "head_offset": -2.283698075100574
+      },
+      {
+        "time": 2.772597,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0165.png",
+        "head_x": 841.5037867584208,
+        "root_x": 843.78125,
+        "head_offset": -2.2774632415791984
+      },
+      {
+        "time": 2.78926366666666,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0166.png",
+        "head_x": 841.3175036709927,
+        "root_x": 843.659729003906,
+        "head_offset": -2.342225332913358
+      },
+      {
+        "time": 2.80593033333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0167.png",
+        "head_x": 841.2117065703428,
+        "root_x": 843.538146972656,
+        "head_offset": -2.32644040231321
+      },
+      {
+        "time": 2.822597,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0168.png",
+        "head_x": 841.1079962259385,
+        "root_x": 843.416625976563,
+        "head_offset": -2.3086297506245046
+      },
+      {
+        "time": 2.83926366666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0169.png",
+        "head_x": 841.2572090377114,
+        "root_x": 843.295043945313,
+        "head_offset": -2.037834907601564
+      },
+      {
+        "time": 2.85593033333333,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0170.png",
+        "head_x": 841.2440403294349,
+        "root_x": 843.173522949219,
+        "head_offset": -1.9294826197840393
+      },
+      {
+        "time": 2.872597,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0171.png",
+        "head_x": 841.1315988927254,
+        "root_x": 843.051940917969,
+        "head_offset": -1.920342025243599
+      },
+      {
+        "time": 2.88926366666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0172.png",
+        "head_x": 841.1153784150803,
+        "root_x": 842.930419921875,
+        "head_offset": -1.8150415067947279
+      },
+      {
+        "time": 2.90593033333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0173.png",
+        "head_x": 840.9806986097753,
+        "root_x": 842.808837890625,
+        "head_offset": -1.8281392808496548
+      },
+      {
+        "time": 2.92259699999999,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0174.png",
+        "head_x": 841.0787411547676,
+        "root_x": 842.687316894531,
+        "head_offset": -1.6085757397634097
+      },
+      {
+        "time": 2.93926366666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0175.png",
+        "head_x": 841.1376765456569,
+        "root_x": 842.565734863281,
+        "head_offset": -1.4280583176241635
+      },
+      {
+        "time": 2.95593033333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0176.png",
+        "head_x": 841.0185311429616,
+        "root_x": 842.444213867188,
+        "head_offset": -1.4256827242263626
+      },
+      {
+        "time": 2.97259699999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0177.png",
+        "head_x": 841.0525173562745,
+        "root_x": 842.322631835938,
+        "head_offset": -1.270114479663448
+      },
+      {
+        "time": 2.98926366666666,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0178.png",
+        "head_x": 841.2129160535154,
+        "root_x": 842.201110839844,
+        "head_offset": -0.9881947863285632
+      },
+      {
+        "time": 3.00593033333333,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0179.png",
+        "head_x": 841.0917589735809,
+        "root_x": 842.079528808594,
+        "head_offset": -0.9877698350130686
+      },
+      {
+        "time": 3.02259699999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0180.png",
+        "head_x": 841.0469644386353,
+        "root_x": 841.9580078125,
+        "head_offset": -0.9110433738646861
+      },
+      {
+        "time": 3.03926366666666,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0181.png",
+        "head_x": 840.9218386531713,
+        "root_x": 841.83642578125,
+        "head_offset": -0.914587128078665
+      },
+      {
+        "time": 3.05593033333333,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0182.png",
+        "head_x": 841.1076377451927,
+        "root_x": 841.714904785156,
+        "head_offset": -0.6072670399632898
+      },
+      {
+        "time": 3.07259699999999,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0183.png",
+        "head_x": 841.1512881391768,
+        "root_x": 841.593322753906,
+        "head_offset": -0.44203461472920935
+      },
+      {
+        "time": 3.08926366666666,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0184.png",
+        "head_x": 841.0158224229604,
+        "root_x": 841.471801757813,
+        "head_offset": -0.4559793348526
+      },
+      {
+        "time": 3.10593033333333,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0185.png",
+        "head_x": 841.1065400510182,
+        "root_x": 841.350219726563,
+        "head_offset": -0.24367967554474035
+      },
+      {
+        "time": 3.12259699999999,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0186.png",
+        "head_x": 841.180888486786,
+        "root_x": 841.228698730469,
+        "head_offset": -0.047810243682988585
+      },
+      {
+        "time": 3.13926366666666,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0187.png",
+        "head_x": 841.0559116891532,
+        "root_x": 841.107116699219,
+        "head_offset": -0.05120501006581435
+      },
+      {
+        "time": 3.15593033333333,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0188.png",
+        "head_x": 841.0671209172795,
+        "root_x": 840.985595703125,
+        "head_offset": 0.08152521415445335
+      },
+      {
+        "time": 3.17259699999999,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0189.png",
+        "head_x": 840.9423448283909,
+        "root_x": 840.864013671875,
+        "head_offset": 0.07833115651590106
+      },
+      {
+        "time": 3.18926366666666,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0190.png",
+        "head_x": 840.9146290161434,
+        "root_x": 840.742492675781,
+        "head_offset": 0.17213634036238545
+      },
+      {
+        "time": 3.20593033333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0191.png",
+        "head_x": 841.1491890141592,
+        "root_x": 840.662109375,
+        "head_offset": 0.48707963915921937
+      },
+      {
+        "time": 3.22259699999999,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0192.png",
+        "head_x": 841.0269827423614,
+        "root_x": 840.540588378906,
+        "head_offset": 0.4863943634553607
+      },
+      {
+        "time": 3.23926366666666,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0193.png",
+        "head_x": 841.1881247202746,
+        "root_x": 840.419006347656,
+        "head_offset": 0.76911837261855
+      },
+      {
+        "time": 3.25593033333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0194.png",
+        "head_x": 841.0630005213916,
+        "root_x": 840.297485351563,
+        "head_offset": 0.7655151698286318
+      },
+      {
+        "time": 3.27259699999999,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0195.png",
+        "head_x": 841.0007715575819,
+        "root_x": 840.175903320313,
+        "head_offset": 0.8248682372689018
+      },
+      {
+        "time": 3.28926366666666,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0196.png",
+        "head_x": 841.0045756526348,
+        "root_x": 840.054382324219,
+        "head_offset": 0.9501933284158213
+      },
+      {
+        "time": 3.30593033333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0197.png",
+        "head_x": 840.88390754343,
+        "root_x": 839.932800292969,
+        "head_offset": 0.9511072504610638
+      },
+      {
+        "time": 3.32259699999999,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0198.png",
+        "head_x": 840.9645142592163,
+        "root_x": 839.811279296875,
+        "head_offset": 1.1532349623413438
+      },
+      {
+        "time": 3.33926366666666,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0199.png",
+        "head_x": 841.0448558257149,
+        "root_x": 839.689697265625,
+        "head_offset": 1.3551585600898761
+      },
+      {
+        "time": 3.35593033333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0200.png",
+        "head_x": 840.9118493518803,
+        "root_x": 839.568176269531,
+        "head_offset": 1.3436730823492553
+      },
+      {
+        "time": 3.37259699999999,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0201.png",
+        "head_x": 840.9702447051513,
+        "root_x": 839.446594238281,
+        "head_offset": 1.523650466870322
+      },
+      {
+        "time": 3.38926366666666,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0202.png",
+        "head_x": 840.8486300818154,
+        "root_x": 839.325073242188,
+        "head_offset": 1.5235568396274175
+      },
+      {
+        "time": 3.40593033333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0203.png",
+        "head_x": 840.963641256581,
+        "root_x": 839.203491210938,
+        "head_offset": 1.7601500456430585
+      },
+      {
+        "time": 3.42259699999999,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0204.png",
+        "head_x": 840.9063422693143,
+        "root_x": 839.081970214844,
+        "head_offset": 1.8243720544703592
+      },
+      {
+        "time": 3.43926366666666,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0205.png",
+        "head_x": 840.7755554412965,
+        "root_x": 838.960388183594,
+        "head_offset": 1.8151672577025693
+      },
+      {
+        "time": 3.45593033333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0206.png",
+        "head_x": 840.8935917058778,
+        "root_x": 838.8388671875,
+        "head_offset": 2.0547245183778386
+      },
+      {
+        "time": 3.47259699999999,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0207.png",
+        "head_x": 840.9541515204622,
+        "root_x": 838.71728515625,
+        "head_offset": 2.236866364212233
+      },
+      {
+        "time": 3.48926366666666,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0208.png",
+        "head_x": 840.8240149531441,
+        "root_x": 838.595764160156,
+        "head_offset": 2.228250792988092
+      },
+      {
+        "time": 3.50593033333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0209.png",
+        "head_x": 840.895926696881,
+        "root_x": 838.474182128906,
+        "head_offset": 2.421744567974997
+      },
+      {
+        "time": 3.52259699999999,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0210.png",
+        "head_x": 840.7649183810911,
+        "root_x": 838.352661132813,
+        "head_offset": 2.412257248278138
+      },
+      {
+        "time": 3.53926366666666,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0211.png",
+        "head_x": 840.8339561705742,
+        "root_x": 838.231079101563,
+        "head_offset": 2.6028770690112424
+      },
+      {
+        "time": 3.55593033333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0212.png",
+        "head_x": 840.8358739126786,
+        "root_x": 838.109558105469,
+        "head_offset": 2.7263158072096303
+      },
+      {
+        "time": 3.57259699999999,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0213.png",
+        "head_x": 840.7077034521915,
+        "root_x": 837.987976074219,
+        "head_offset": 2.7197273779725037
+      },
+      {
+        "time": 3.58926366666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0214.png",
+        "head_x": 840.6606936884351,
+        "root_x": 837.866455078125,
+        "head_offset": 2.794238610310117
+      },
+      {
+        "time": 3.60593033333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0215.png",
+        "head_x": 840.5378062094943,
+        "root_x": 837.744873046875,
+        "head_offset": 2.792933162619306
+      },
+      {
+        "time": 3.62259699999999,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0216.png",
+        "head_x": 840.7167248372795,
+        "root_x": 837.623352050781,
+        "head_offset": 3.093372786498435
+      },
+      {
+        "time": 3.63926366666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0217.png",
+        "head_x": 840.0852565751939,
+        "root_x": 837.501770019531,
+        "head_offset": 2.58348655566283
+      },
+      {
+        "time": 3.65593033333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0218.png",
+        "head_x": 839.9615466398075,
+        "root_x": 837.380249023438,
+        "head_offset": 2.581297616369511
+      },
+      {
+        "time": 3.67259699999999,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0219.png",
+        "head_x": 839.6425093601517,
+        "root_x": 837.258666992188,
+        "head_offset": 2.38384236796378
+      },
+      {
+        "time": 3.68926366666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0220.png",
+        "head_x": 839.2421339249697,
+        "root_x": 837.137145996094,
+        "head_offset": 2.104987928875744
+      },
+      {
+        "time": 3.70593033333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0221.png",
+        "head_x": 839.1305389456459,
+        "root_x": 837.015563964844,
+        "head_offset": 2.1149749808018896
+      },
+      {
+        "time": 3.72259699999999,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0222.png",
+        "head_x": 838.6685065300608,
+        "root_x": 836.89404296875,
+        "head_offset": 1.7744635613107675
+      },
+      {
+        "time": 3.73926366666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0223.png",
+        "head_x": 838.1867082006033,
+        "root_x": 836.7724609375,
+        "head_offset": 1.4142472631033343
+      },
+      {
+        "time": 3.75593033333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0224.png",
+        "head_x": 838.0688460681351,
+        "root_x": 836.650939941406,
+        "head_offset": 1.4179061267291218
+      },
+      {
+        "time": 3.77259699999999,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0225.png",
+        "head_x": 837.5851560044067,
+        "root_x": 836.529357910156,
+        "head_offset": 1.0557980942506902
+      },
+      {
+        "time": 3.78926366666666,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0226.png",
+        "head_x": 837.4669333288041,
+        "root_x": 836.407836914063,
+        "head_offset": 1.0590964147411341
+      },
+      {
+        "time": 3.80593033333333,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0227.png",
+        "head_x": 836.9448201598706,
+        "root_x": 836.286254882813,
+        "head_offset": 0.6585652770576189
+      },
+      {
+        "time": 3.82259699999999,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0228.png",
+        "head_x": 836.6609900447373,
+        "root_x": 836.164733886719,
+        "head_offset": 0.49625615801835465
+      },
+      {
+        "time": 3.83926366666666,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0229.png",
+        "head_x": 836.5445303943045,
+        "root_x": 836.043151855469,
+        "head_offset": 0.5013785388355245
+      },
+      {
+        "time": 3.85593033333332,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0230.png",
+        "head_x": 836.0267903246165,
+        "root_x": 835.921630859375,
+        "head_offset": 0.10515946524151332
+      },
+      {
+        "time": 3.87259699999999,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0231.png",
+        "head_x": 835.4964313216178,
+        "root_x": 835.800048828125,
+        "head_offset": -0.3036175065071802
+      },
+      {
+        "time": 3.88926366666666,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0232.png",
+        "head_x": 835.3837149191834,
+        "root_x": 835.678527832031,
+        "head_offset": -0.29481291284764666
+      },
+      {
+        "time": 3.90593033333332,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0233.png",
+        "head_x": 834.9383066104405,
+        "root_x": 835.556945800781,
+        "head_offset": -0.6186391903405593
+      },
+      {
+        "time": 3.92259699999999,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0234.png",
+        "head_x": 834.8125426927395,
+        "root_x": 835.435424804688,
+        "head_offset": -0.6228821119484564
+      },
+      {
+        "time": 3.93926366666666,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0235.png",
+        "head_x": 834.3120828591864,
+        "root_x": 835.313842773438,
+        "head_offset": -1.0017599142515792
+      },
+      {
+        "time": 3.95593033333332,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0236.png",
+        "head_x": 833.9510531612287,
+        "root_x": 835.192321777344,
+        "head_offset": -1.241268616115235
+      },
+      {
+        "time": 3.97259699999999,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0237.png",
+        "head_x": 833.8318216966377,
+        "root_x": 835.070739746094,
+        "head_offset": -1.238918049456288
+      },
+      {
+        "time": 3.98926366666666,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0238.png",
+        "head_x": 833.5553211065092,
+        "root_x": 834.94921875,
+        "head_offset": -1.3938976434908454
+      },
+      {
+        "time": 4.00593033333332,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0239.png",
+        "head_x": 832.8926284306826,
+        "root_x": 834.82763671875,
+        "head_offset": -1.9350082880673654
+      },
+      {
+        "time": 4.02259699999999,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0240.png",
+        "head_x": 832.7696837526418,
+        "root_x": 834.706115722656,
+        "head_offset": -1.9364319700142687
+      },
+      {
+        "time": 4.03926366666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0241.png",
+        "head_x": 832.6573706683707,
+        "root_x": 834.584594726563,
+        "head_offset": -1.9272240581922233
+      },
+      {
+        "time": 4.05593033333332,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0242.png",
+        "head_x": 832.5372031064985,
+        "root_x": 834.463012695313,
+        "head_offset": -1.9258095888144453
+      },
+      {
+        "time": 4.07259699999999,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0243.png",
+        "head_x": 832.3660184794117,
+        "root_x": 834.341491699219,
+        "head_offset": -1.975473219807327
+      },
+      {
+        "time": 4.08926366666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0244.png",
+        "head_x": 832.2322466529573,
+        "root_x": 834.219909667969,
+        "head_offset": -1.9876630150116625
+      },
+      {
+        "time": 4.10593033333332,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0245.png",
+        "head_x": 832.1119367975709,
+        "root_x": 834.098388671875,
+        "head_offset": -1.9864518743040662
+      },
+      {
+        "time": 4.12259699999999,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0246.png",
+        "head_x": 831.943700246813,
+        "root_x": 833.976806640625,
+        "head_offset": -2.033106393811977
+      },
+      {
+        "time": 4.13926366666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0247.png",
+        "head_x": 831.7775865110482,
+        "root_x": 833.855285644531,
+        "head_offset": -2.077699133482838
+      },
+      {
+        "time": 4.15593033333332,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0248.png",
+        "head_x": 831.6383437929201,
+        "root_x": 833.733703613281,
+        "head_offset": -2.0953598203609545
+      },
+      {
+        "time": 4.17259699999999,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0249.png",
+        "head_x": 831.5104709081761,
+        "root_x": 833.612182617188,
+        "head_offset": -2.101711709011852
+      },
+      {
+        "time": 4.18926366666666,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0250.png",
+        "head_x": 831.4073922203527,
+        "root_x": 833.490600585938,
+        "head_offset": -2.0832083655852784
+      },
+      {
+        "time": 4.20593033333332,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0251.png",
+        "head_x": 831.2255489357883,
+        "root_x": 833.369079589844,
+        "head_offset": -2.1435306540556667
+      },
+      {
+        "time": 4.22259699999999,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0252.png",
+        "head_x": 831.0819678555233,
+        "root_x": 833.247497558594,
+        "head_offset": -2.1655297030706606
+      },
+      {
+        "time": 4.23926366666666,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0253.png",
+        "head_x": 830.9672800662852,
+        "root_x": 833.1259765625,
+        "head_offset": -2.158696496214816
+      },
+      {
+        "time": 4.25593033333332,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0254.png",
+        "head_x": 830.8240987687248,
+        "root_x": 833.00439453125,
+        "head_offset": -2.1802957625252475
+      },
+      {
+        "time": 4.27259699999999,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0255.png",
+        "head_x": 830.6547471541911,
+        "root_x": 832.882873535156,
+        "head_offset": -2.228126380964909
+      },
+      {
+        "time": 4.28926366666666,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0256.png",
+        "head_x": 830.5356524520021,
+        "root_x": 832.761291503906,
+        "head_offset": -2.225639051903954
+      },
+      {
+        "time": 4.30593033333332,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0257.png",
+        "head_x": 830.3745673578892,
+        "root_x": 832.639770507813,
+        "head_offset": -2.2652031499237637
+      },
+      {
+        "time": 4.32259699999999,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0258.png",
+        "head_x": 830.2771687981715,
+        "root_x": 832.518188476563,
+        "head_offset": -2.241019678391467
+      },
+      {
+        "time": 4.33926366666666,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0259.png",
+        "head_x": 830.141351364653,
+        "root_x": 832.396667480469,
+        "head_offset": -2.2553161158159583
+      },
+      {
+        "time": 4.35593033333332,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0260.png",
+        "head_x": 830.0054698533406,
+        "root_x": 832.275085449219,
+        "head_offset": -2.2696155958783493
+      },
+      {
+        "time": 4.37259699999999,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0261.png",
+        "head_x": 829.8683383282298,
+        "root_x": 832.153564453125,
+        "head_offset": -2.285226124895189
+      },
+      {
+        "time": 4.38926366666666,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0262.png",
+        "head_x": 829.656410963571,
+        "root_x": 832.031982421875,
+        "head_offset": -2.375571458303966
+      },
+      {
+        "time": 4.40593033333332,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0263.png",
+        "head_x": 829.5449410147504,
+        "root_x": 831.910461425781,
+        "head_offset": -2.365520411030616
+      },
+      {
+        "time": 4.42259699999999,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0264.png",
+        "head_x": 829.4292673630869,
+        "root_x": 831.788879394531,
+        "head_offset": -2.3596120314441578
+      },
+      {
+        "time": 4.43926366666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0265.png",
+        "head_x": 829.6008453648446,
+        "root_x": 831.667358398438,
+        "head_offset": -2.06651303359331
+      },
+      {
+        "time": 4.45593033333332,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0266.png",
+        "head_x": 829.4931755772325,
+        "root_x": 831.545776367188,
+        "head_offset": -2.052600789955477
+      },
+      {
+        "time": 4.47259699999999,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0267.png",
+        "head_x": 829.478580018514,
+        "root_x": 831.424255371094,
+        "head_offset": -1.9456753525799968
+      },
+      {
+        "time": 4.48926366666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0268.png",
+        "head_x": 829.4500749911374,
+        "root_x": 831.302673339844,
+        "head_offset": -1.8525983487065787
+      },
+      {
+        "time": 4.50593033333332,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0269.png",
+        "head_x": 829.3562874578344,
+        "root_x": 831.18115234375,
+        "head_offset": -1.8248648859156447
+      },
+      {
+        "time": 4.52259699999999,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0270.png",
+        "head_x": 829.4238100335109,
+        "root_x": 831.0595703125,
+        "head_offset": -1.6357602789890962
+      },
+      {
+        "time": 4.53926366666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0271.png",
+        "head_x": 829.4846285851667,
+        "root_x": 830.938049316406,
+        "head_offset": -1.4534207312393619
+      },
+      {
+        "time": 4.55593033333332,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0272.png",
+        "head_x": 829.3735010681487,
+        "root_x": 830.816467285156,
+        "head_offset": -1.4429662170073243
+      },
+      {
+        "time": 4.57259699999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0273.png",
+        "head_x": 829.4117857837282,
+        "root_x": 830.694946289063,
+        "head_offset": -1.283160505334763
+      },
+      {
+        "time": 4.58926366666666,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0274.png",
+        "head_x": 829.2895000111158,
+        "root_x": 830.573364257813,
+        "head_offset": -1.283864246697135
+      },
+      {
+        "time": 4.60593033333332,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0275.png",
+        "head_x": 829.4681401317525,
+        "root_x": 830.451843261719,
+        "head_offset": -0.9837031299664432
+      },
+      {
+        "time": 4.62259699999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0276.png",
+        "head_x": 829.4056382718376,
+        "root_x": 830.330261230469,
+        "head_offset": -0.924622958631403
+      },
+      {
+        "time": 4.63926366666666,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0277.png",
+        "head_x": 829.2754442013375,
+        "root_x": 830.208740234375,
+        "head_offset": -0.9332960330375499
+      },
+      {
+        "time": 4.65593033333332,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0278.png",
+        "head_x": 829.4589737694401,
+        "root_x": 830.087158203125,
+        "head_offset": -0.6281844336848508
+      },
+      {
+        "time": 4.67259699999999,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0279.png",
+        "head_x": 829.3398189326556,
+        "root_x": 829.965637207031,
+        "head_offset": -0.6258182743754332
+      },
+      {
+        "time": 4.68926366666666,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0280.png",
+        "head_x": 829.3925726566224,
+        "root_x": 829.844055175781,
+        "head_offset": -0.4514825191586169
+      },
+      {
+        "time": 4.70593033333332,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0281.png",
+        "head_x": 829.4501817471848,
+        "root_x": 829.722534179688,
+        "head_offset": -0.27235243250311214
+      },
+      {
+        "time": 4.72259699999999,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0282.png",
+        "head_x": 829.3447282978461,
+        "root_x": 829.600952148438,
+        "head_offset": -0.25622385059182307
+      },
+      {
+        "time": 4.73926366666666,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0283.png",
+        "head_x": 829.4092333644328,
+        "root_x": 829.479431152344,
+        "head_offset": -0.0701977879111837
+      },
+      {
+        "time": 4.75593033333332,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0284.png",
+        "head_x": 829.4572671949361,
+        "root_x": 829.357849121094,
+        "head_offset": 0.09941807384211643
+      },
+      {
+        "time": 4.77259699999999,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0285.png",
+        "head_x": 829.3359594397381,
+        "root_x": 829.236328125,
+        "head_offset": 0.09963131473807607
+      },
+      {
+        "time": 4.78926366666666,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0286.png",
+        "head_x": 829.2908309998281,
+        "root_x": 829.11474609375,
+        "head_offset": 0.1760849060781311
+      },
+      {
+        "time": 4.80593033333332,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-baby-0287.png",
+        "head_x": 829.1663574195958,
+        "root_x": 828.993225097656,
+        "head_offset": 0.1731323219397609
+      }
+    ],
+    "slow_window_fraction": 0.3723404255319149,
+    "fast_window_fraction": 0.23049645390070922,
+    "loop_head_jumps_px": [
+      0.19449673298822745,
+      0.2345599980158113
+    ],
+    "stop_head_jumps_px": [
+      0.3059969431991476
+    ],
+    "idle_captures": 47
+  },
+  {
+    "species": "squirrel",
+    "stage": "adult",
+    "captures": 290,
+    "head_band": [
+      114,
+      147
+    ],
+    "root_speed": 9.618790042441683,
+    "head_offset_range_px": 2.493765525312938,
+    "head_100ms_travel_min_px": 0.17446753571482532,
+    "head_100ms_travel_max_px": 1.4482224014124085,
+    "head_100ms_speed_min": 1.7446753571482594,
+    "head_100ms_speed_max": 14.482224014124073,
+    "reversal_windows_over_quarter_pixel": 0,
+    "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+    "samples": [
+      {
+        "time": 0.0166666666666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0000.png",
+        "head_x": 863.6881105360931,
+        "root_x": 864.161437988281,
+        "head_offset": -0.47332745218795935
+      },
+      {
+        "time": 0.0333333333333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0001.png",
+        "head_x": 863.8777655330639,
+        "root_x": 864.322875976563,
+        "head_offset": -0.44511044349906115
+      },
+      {
+        "time": 0.05,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0002.png",
+        "head_x": 864.0667419769817,
+        "root_x": 864.484313964844,
+        "head_offset": -0.41757198786228855
+      },
+      {
+        "time": 0.0666666666666667,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0003.png",
+        "head_x": 864.2591347984376,
+        "root_x": 864.645751953125,
+        "head_offset": -0.3866171546874284
+      },
+      {
+        "time": 0.0833333333333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0004.png",
+        "head_x": 864.4567868690756,
+        "root_x": 864.80712890625,
+        "head_offset": -0.35034203717441414
+      },
+      {
+        "time": 0.1,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0005.png",
+        "head_x": 864.6053186038453,
+        "root_x": 864.968566894531,
+        "head_offset": -0.36324829068576037
+      },
+      {
+        "time": 0.116666666666667,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0006.png",
+        "head_x": 864.8175309654802,
+        "root_x": 865.130004882813,
+        "head_offset": -0.3124739173327953
+      },
+      {
+        "time": 0.133333333333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0007.png",
+        "head_x": 865.0220381852242,
+        "root_x": 865.291442871094,
+        "head_offset": -0.26940468586974475
+      },
+      {
+        "time": 0.15,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0008.png",
+        "head_x": 865.1994098348252,
+        "root_x": 865.452880859375,
+        "head_offset": -0.25347102454975357
+      },
+      {
+        "time": 0.166666666666667,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0009.png",
+        "head_x": 865.403481544763,
+        "root_x": 865.614318847656,
+        "head_offset": -0.2108373028929691
+      },
+      {
+        "time": 0.183333333333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0010.png",
+        "head_x": 865.5412617908751,
+        "root_x": 865.775756835938,
+        "head_offset": -0.23449504506288577
+      },
+      {
+        "time": 0.2,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0011.png",
+        "head_x": 865.763374677678,
+        "root_x": 865.937133789063,
+        "head_offset": -0.17375911138492484
+      },
+      {
+        "time": 0.216666666666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0012.png",
+        "head_x": 865.963655181693,
+        "root_x": 866.098571777344,
+        "head_offset": -0.13491659565102054
+      },
+      {
+        "time": 0.233333333333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0013.png",
+        "head_x": 866.1205957716097,
+        "root_x": 866.260009765625,
+        "head_offset": -0.13941399401528543
+      },
+      {
+        "time": 0.25,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0014.png",
+        "head_x": 866.3235443141841,
+        "root_x": 866.421447753906,
+        "head_offset": -0.09790343972190385
+      },
+      {
+        "time": 0.266666666666667,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0015.png",
+        "head_x": 866.5119844676068,
+        "root_x": 866.582885742188,
+        "head_offset": -0.07090127458116058
+      },
+      {
+        "time": 0.283333333333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0016.png",
+        "head_x": 866.6531444063635,
+        "root_x": 866.744323730469,
+        "head_offset": -0.09117932410549656
+      },
+      {
+        "time": 0.3,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0017.png",
+        "head_x": 866.8637984664867,
+        "root_x": 866.90576171875,
+        "head_offset": -0.041963252263258255
+      },
+      {
+        "time": 0.316666666666667,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0018.png",
+        "head_x": 867.0578742438876,
+        "root_x": 867.067199707031,
+        "head_offset": -0.009325463143454726
+      },
+      {
+        "time": 0.333333333333333,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0019.png",
+        "head_x": 867.2772607121437,
+        "root_x": 867.228637695313,
+        "head_offset": 0.0486230168307884
+      },
+      {
+        "time": 0.35,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0020.png",
+        "head_x": 867.4497401877715,
+        "root_x": 867.390014648438,
+        "head_offset": 0.059725539333499
+      },
+      {
+        "time": 0.366666666666667,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0021.png",
+        "head_x": 867.5979649440008,
+        "root_x": 867.551452636719,
+        "head_offset": 0.046512307281773246
+      },
+      {
+        "time": 0.383333333333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0022.png",
+        "head_x": 867.8086969754004,
+        "root_x": 867.712890625,
+        "head_offset": 0.09580635040038032
+      },
+      {
+        "time": 0.4,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0023.png",
+        "head_x": 867.9705241507086,
+        "root_x": 867.874328613281,
+        "head_offset": 0.0961955374275476
+      },
+      {
+        "time": 0.416666666666667,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0024.png",
+        "head_x": 868.1601214281316,
+        "root_x": 868.035766601563,
+        "head_offset": 0.12435482656860586
+      },
+      {
+        "time": 0.433333333333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0025.png",
+        "head_x": 868.487997118588,
+        "root_x": 868.197204589844,
+        "head_offset": 0.29079252874407757
+      },
+      {
+        "time": 0.45,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0026.png",
+        "head_x": 868.6312468460387,
+        "root_x": 868.358642578125,
+        "head_offset": 0.27260426791372083
+      },
+      {
+        "time": 0.466666666666667,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0027.png",
+        "head_x": 868.8199307325624,
+        "root_x": 868.52001953125,
+        "head_offset": 0.2999112013123977
+      },
+      {
+        "time": 0.483333333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0028.png",
+        "head_x": 869.0512243576595,
+        "root_x": 868.681457519531,
+        "head_offset": 0.3697668381284984
+      },
+      {
+        "time": 0.5,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0029.png",
+        "head_x": 869.2216497124277,
+        "root_x": 868.842895507813,
+        "head_offset": 0.37875420461477916
+      },
+      {
+        "time": 0.516666666666667,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0030.png",
+        "head_x": 869.4855428072077,
+        "root_x": 869.004333496094,
+        "head_offset": 0.4812093111137301
+      },
+      {
+        "time": 0.533333333333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0031.png",
+        "head_x": 869.7251994210487,
+        "root_x": 869.165771484375,
+        "head_offset": 0.5594279366737283
+      },
+      {
+        "time": 0.55,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0032.png",
+        "head_x": 869.907919848298,
+        "root_x": 869.327209472656,
+        "head_offset": 0.5807103756419565
+      },
+      {
+        "time": 0.566666666666667,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0033.png",
+        "head_x": 870.1801562742393,
+        "root_x": 869.488647460938,
+        "head_offset": 0.6915088133013114
+      },
+      {
+        "time": 0.583333333333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0034.png",
+        "head_x": 870.3435409061321,
+        "root_x": 869.650085449219,
+        "head_offset": 0.6934554569131706
+      },
+      {
+        "time": 0.6,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0035.png",
+        "head_x": 870.6277956877818,
+        "root_x": 869.8115234375,
+        "head_offset": 0.8162722502818269
+      },
+      {
+        "time": 0.616666666666667,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0036.png",
+        "head_x": 870.829033897015,
+        "root_x": 869.972900390625,
+        "head_offset": 0.8561335063900515
+      },
+      {
+        "time": 0.633333333333334,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0037.png",
+        "head_x": 870.9751286343576,
+        "root_x": 870.134338378906,
+        "head_offset": 0.8407902554515658
+      },
+      {
+        "time": 0.65,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0038.png",
+        "head_x": 871.2654960828245,
+        "root_x": 870.295776367188,
+        "head_offset": 0.9697197156365291
+      },
+      {
+        "time": 0.666666666666667,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0039.png",
+        "head_x": 871.537899029964,
+        "root_x": 870.457214355469,
+        "head_offset": 1.0806846744950462
+      },
+      {
+        "time": 0.683333333333334,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0040.png",
+        "head_x": 871.6832570826,
+        "root_x": 870.61865234375,
+        "head_offset": 1.0646047388499937
+      },
+      {
+        "time": 0.700000000000001,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0041.png",
+        "head_x": 871.9489581533066,
+        "root_x": 870.780090332031,
+        "head_offset": 1.1688678212756258
+      },
+      {
+        "time": 0.716666666666667,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0042.png",
+        "head_x": 872.1268487283912,
+        "root_x": 870.941528320313,
+        "head_offset": 1.1853204080782689
+      },
+      {
+        "time": 0.733333333333334,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0043.png",
+        "head_x": 872.4220096073682,
+        "root_x": 871.102905273438,
+        "head_offset": 1.3191043339302269
+      },
+      {
+        "time": 0.750000000000001,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0044.png",
+        "head_x": 872.6151338110574,
+        "root_x": 871.264343261719,
+        "head_offset": 1.3507905493383987
+      },
+      {
+        "time": 0.766666666666667,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0045.png",
+        "head_x": 872.7852908928219,
+        "root_x": 871.42578125,
+        "head_offset": 1.3595096428218767
+      },
+      {
+        "time": 0.783333333333334,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0046.png",
+        "head_x": 872.9988417459156,
+        "root_x": 871.587219238281,
+        "head_offset": 1.4116225076345472
+      },
+      {
+        "time": 0.800000000000001,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0047.png",
+        "head_x": 873.3243439801777,
+        "root_x": 871.748657226563,
+        "head_offset": 1.5756867536147183
+      },
+      {
+        "time": 0.816666666666668,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0048.png",
+        "head_x": 873.4705307634722,
+        "root_x": 871.910095214844,
+        "head_offset": 1.5604355486282202
+      },
+      {
+        "time": 0.833333333333334,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0049.png",
+        "head_x": 873.69809531836,
+        "root_x": 872.071533203125,
+        "head_offset": 1.6265621152349468
+      },
+      {
+        "time": 0.850000000000001,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0050.png",
+        "head_x": 873.856471867997,
+        "root_x": 872.232971191406,
+        "head_offset": 1.623500676590993
+      },
+      {
+        "time": 0.866666666666668,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0051.png",
+        "head_x": 873.9902201259845,
+        "root_x": 872.394409179688,
+        "head_offset": 1.595810946296524
+      },
+      {
+        "time": 0.883333333333334,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0052.png",
+        "head_x": 874.192478038259,
+        "root_x": 872.555786132813,
+        "head_offset": 1.636691905446014
+      },
+      {
+        "time": 0.900000000000001,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0053.png",
+        "head_x": 874.3491206398392,
+        "root_x": 872.717224121094,
+        "head_offset": 1.6318965187451795
+      },
+      {
+        "time": 0.916666666666668,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0054.png",
+        "head_x": 874.5449425744232,
+        "root_x": 872.878662109375,
+        "head_offset": 1.666280465048203
+      },
+      {
+        "time": 0.933333333333335,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0055.png",
+        "head_x": 874.7598190584539,
+        "root_x": 873.040100097656,
+        "head_offset": 1.7197189607978771
+      },
+      {
+        "time": 0.950000000000001,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0056.png",
+        "head_x": 874.9339813790964,
+        "root_x": 873.201538085938,
+        "head_offset": 1.7324432931584397
+      },
+      {
+        "time": 0.966666666666668,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0057.png",
+        "head_x": 875.1131154776187,
+        "root_x": 873.362976074219,
+        "head_offset": 1.7501394033997713
+      },
+      {
+        "time": 0.983333333333335,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0058.png",
+        "head_x": 875.2804337510179,
+        "root_x": 873.5244140625,
+        "head_offset": 1.7560196885178811
+      },
+      {
+        "time": 1.0,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0059.png",
+        "head_x": 875.4769041201068,
+        "root_x": 873.685791015625,
+        "head_offset": 1.7911131044818376
+      },
+      {
+        "time": 1.01666666666667,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0060.png",
+        "head_x": 875.6336961743946,
+        "root_x": 873.847229003906,
+        "head_offset": 1.7864671704885495
+      },
+      {
+        "time": 1.03333333333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0061.png",
+        "head_x": 875.7893836640966,
+        "root_x": 874.008666992188,
+        "head_offset": 1.7807166719086354
+      },
+      {
+        "time": 1.05,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0062.png",
+        "head_x": 876.0239150071853,
+        "root_x": 874.170104980469,
+        "head_offset": 1.85381002671636
+      },
+      {
+        "time": 1.06666666666667,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0063.png",
+        "head_x": 876.213149416646,
+        "root_x": 874.33154296875,
+        "head_offset": 1.881606447896047
+      },
+      {
+        "time": 1.08333333333333,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0064.png",
+        "head_x": 876.3889607113899,
+        "root_x": 874.492980957031,
+        "head_offset": 1.8959797543589048
+      },
+      {
+        "time": 1.1,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0065.png",
+        "head_x": 876.5627675707321,
+        "root_x": 874.654418945313,
+        "head_offset": 1.908348625419194
+      },
+      {
+        "time": 1.11666666666667,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0066.png",
+        "head_x": 876.6958268606703,
+        "root_x": 874.815856933594,
+        "head_offset": 1.8799699270763313
+      },
+      {
+        "time": 1.13333333333333,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0067.png",
+        "head_x": 876.9308477628649,
+        "root_x": 874.977294921875,
+        "head_offset": 1.9535528409899143
+      },
+      {
+        "time": 1.15,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0068.png",
+        "head_x": 877.1275794035837,
+        "root_x": 875.138671875,
+        "head_offset": 1.9889075285836952
+      },
+      {
+        "time": 1.16666666666667,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0069.png",
+        "head_x": 877.3048291527562,
+        "root_x": 875.300109863281,
+        "head_offset": 2.0047192894751333
+      },
+      {
+        "time": 1.18333333333333,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0070.png",
+        "head_x": 877.4436851057656,
+        "root_x": 875.461547851563,
+        "head_offset": 1.9821372542025983
+      },
+      {
+        "time": 1.2,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0071.png",
+        "head_x": 877.6191875432414,
+        "root_x": 875.622985839844,
+        "head_offset": 1.9962017033974462
+      },
+      {
+        "time": 1.21666666666667,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0072.png",
+        "head_x": 877.7576621553966,
+        "root_x": 875.784423828125,
+        "head_offset": 1.9732383272715879
+      },
+      {
+        "time": 1.23333333333333,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0073.png",
+        "head_x": 877.705094905902,
+        "root_x": 875.945861816406,
+        "head_offset": 1.7592330894959787
+      },
+      {
+        "time": 1.25,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0074.png",
+        "head_x": 877.8634471677318,
+        "root_x": 876.107299804688,
+        "head_offset": 1.7561473630438513
+      },
+      {
+        "time": 1.26666666666667,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0075.png",
+        "head_x": 877.9433032362788,
+        "root_x": 876.268676757813,
+        "head_offset": 1.6746264784658251
+      },
+      {
+        "time": 1.28333333333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0076.png",
+        "head_x": 878.0069800343293,
+        "root_x": 876.430114746094,
+        "head_offset": 1.5768652882353535
+      },
+      {
+        "time": 1.3,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0077.png",
+        "head_x": 878.1943325119287,
+        "root_x": 876.591552734375,
+        "head_offset": 1.6027797775536783
+      },
+      {
+        "time": 1.31666666666667,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0078.png",
+        "head_x": 878.1433653657098,
+        "root_x": 876.752990722656,
+        "head_offset": 1.3903746430537467
+      },
+      {
+        "time": 1.33333333333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0079.png",
+        "head_x": 878.1287844126509,
+        "root_x": 876.914428710938,
+        "head_offset": 1.2143557017129751
+      },
+      {
+        "time": 1.35,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0080.png",
+        "head_x": 878.3016519225066,
+        "root_x": 877.075866699219,
+        "head_offset": 1.2257852232876303
+      },
+      {
+        "time": 1.36666666666667,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0081.png",
+        "head_x": 878.3248259380723,
+        "root_x": 877.2373046875,
+        "head_offset": 1.0875212505723084
+      },
+      {
+        "time": 1.38333333333333,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0082.png",
+        "head_x": 878.4882890002875,
+        "root_x": 877.398742675781,
+        "head_offset": 1.0895463245065002
+      },
+      {
+        "time": 1.4,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0083.png",
+        "head_x": 878.400228877313,
+        "root_x": 877.560180664063,
+        "head_offset": 0.8400482132500429
+      },
+      {
+        "time": 1.41666666666667,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0084.png",
+        "head_x": 878.4947273501491,
+        "root_x": 877.721557617188,
+        "head_offset": 0.7731697329611507
+      },
+      {
+        "time": 1.43333333333333,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0085.png",
+        "head_x": 878.6347897429903,
+        "root_x": 877.882995605469,
+        "head_offset": 0.7517941375213013
+      },
+      {
+        "time": 1.45,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0086.png",
+        "head_x": 878.5691465678738,
+        "root_x": 878.04443359375,
+        "head_offset": 0.5247129741237586
+      },
+      {
+        "time": 1.46666666666667,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0087.png",
+        "head_x": 878.7175694486727,
+        "root_x": 878.205871582031,
+        "head_offset": 0.5116978666417253
+      },
+      {
+        "time": 1.48333333333333,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0088.png",
+        "head_x": 878.7099799387604,
+        "root_x": 878.367309570313,
+        "head_offset": 0.34267036844744325
+      },
+      {
+        "time": 1.5,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0089.png",
+        "head_x": 878.6936385408248,
+        "root_x": 878.528747558594,
+        "head_offset": 0.1648909822308724
+      },
+      {
+        "time": 1.51666666666667,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0090.png",
+        "head_x": 878.8606295136502,
+        "root_x": 878.690185546875,
+        "head_offset": 0.170443966775224
+      },
+      {
+        "time": 1.53333333333333,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0091.png",
+        "head_x": 878.8328490607961,
+        "root_x": 878.8515625,
+        "head_offset": -0.018713439203907
+      },
+      {
+        "time": 1.55,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0092.png",
+        "head_x": 878.8633464385573,
+        "root_x": 879.013000488281,
+        "head_offset": -0.14965404972372198
+      },
+      {
+        "time": 1.56666666666667,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0093.png",
+        "head_x": 879.0259122837074,
+        "root_x": 879.174438476563,
+        "head_offset": -0.14852619285557012
+      },
+      {
+        "time": 1.58333333333333,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0094.png",
+        "head_x": 879.0840169749504,
+        "root_x": 879.335876464844,
+        "head_offset": -0.2518594898936044
+      },
+      {
+        "time": 1.6,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0095.png",
+        "head_x": 879.2678117048346,
+        "root_x": 879.497314453125,
+        "head_offset": -0.22950274829042883
+      },
+      {
+        "time": 1.61666666666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0096.png",
+        "head_x": 879.0499755837218,
+        "root_x": 879.497314453125,
+        "head_offset": -0.447338869403211
+      },
+      {
+        "time": 1.63333333333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0097.png",
+        "head_x": 879.2142642710743,
+        "root_x": 879.658752441406,
+        "head_offset": -0.4444881703317378
+      },
+      {
+        "time": 1.65,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0098.png",
+        "head_x": 879.3835401062178,
+        "root_x": 879.820190429688,
+        "head_offset": -0.4366503234701895
+      },
+      {
+        "time": 1.66666666666667,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0099.png",
+        "head_x": 879.5323507519515,
+        "root_x": 879.981628417969,
+        "head_offset": -0.44927766601745134
+      },
+      {
+        "time": 1.68333333333333,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0100.png",
+        "head_x": 879.7185310156271,
+        "root_x": 880.14306640625,
+        "head_offset": -0.4245353906228502
+      },
+      {
+        "time": 1.7,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0101.png",
+        "head_x": 879.9497521041333,
+        "root_x": 880.304443359375,
+        "head_offset": -0.3546912552417325
+      },
+      {
+        "time": 1.71666666666667,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0102.png",
+        "head_x": 880.1411181752973,
+        "root_x": 880.465881347656,
+        "head_offset": -0.3247631723587574
+      },
+      {
+        "time": 1.73333333333333,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0103.png",
+        "head_x": 880.3312733935957,
+        "root_x": 880.627319335938,
+        "head_offset": -0.296045942342289
+      },
+      {
+        "time": 1.75,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0104.png",
+        "head_x": 880.513629033784,
+        "root_x": 880.788757324219,
+        "head_offset": -0.2751282904349637
+      },
+      {
+        "time": 1.76666666666667,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0105.png",
+        "head_x": 880.6781574880954,
+        "root_x": 880.9501953125,
+        "head_offset": -0.272037824404606
+      },
+      {
+        "time": 1.78333333333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0106.png",
+        "head_x": 880.8809808074705,
+        "root_x": 881.111633300781,
+        "head_offset": -0.23065249331057203
+      },
+      {
+        "time": 1.8,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0107.png",
+        "head_x": 881.0497590920297,
+        "root_x": 881.273071289063,
+        "head_offset": -0.22331219703323768
+      },
+      {
+        "time": 1.81666666666667,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0108.png",
+        "head_x": 881.2936400709514,
+        "root_x": 881.434448242188,
+        "head_offset": -0.14080817123658562
+      },
+      {
+        "time": 1.83333333333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0109.png",
+        "head_x": 881.4511690491347,
+        "root_x": 881.595886230469,
+        "head_offset": -0.14471718133427203
+      },
+      {
+        "time": 1.85,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0110.png",
+        "head_x": 881.5961573476347,
+        "root_x": 881.75732421875,
+        "head_offset": -0.16116687111525607
+      },
+      {
+        "time": 1.86666666666666,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0111.png",
+        "head_x": 881.7985376973564,
+        "root_x": 881.918762207031,
+        "head_offset": -0.12022450967458553
+      },
+      {
+        "time": 1.88333333333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0112.png",
+        "head_x": 882.0156828889576,
+        "root_x": 882.080200195313,
+        "head_offset": -0.06451730635535569
+      },
+      {
+        "time": 1.9,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0113.png",
+        "head_x": 882.1735105591484,
+        "root_x": 882.241638183594,
+        "head_offset": -0.06812762444553755
+      },
+      {
+        "time": 1.91666666666666,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0114.png",
+        "head_x": 882.3824920654916,
+        "root_x": 882.403076171875,
+        "head_offset": -0.020584106383353173
+      },
+      {
+        "time": 1.93333333333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0115.png",
+        "head_x": 882.5250053864636,
+        "root_x": 882.564514160156,
+        "head_offset": -0.03950877369243244
+      },
+      {
+        "time": 1.95,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0116.png",
+        "head_x": 882.724304926204,
+        "root_x": 882.725952148438,
+        "head_offset": -0.0016472222339416476
+      },
+      {
+        "time": 1.96666666666666,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0117.png",
+        "head_x": 882.9216691613007,
+        "root_x": 882.887329101563,
+        "head_offset": 0.03434005973770127
+      },
+      {
+        "time": 1.98333333333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0118.png",
+        "head_x": 883.1105270660705,
+        "root_x": 883.048767089844,
+        "head_offset": 0.06175997622653995
+      },
+      {
+        "time": 2.0,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0119.png",
+        "head_x": 883.3151863266461,
+        "root_x": 883.210205078125,
+        "head_offset": 0.10498124852108504
+      },
+      {
+        "time": 2.01666666666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0120.png",
+        "head_x": 883.4670868922059,
+        "root_x": 883.371643066406,
+        "head_offset": 0.09544382579986177
+      },
+      {
+        "time": 2.03333333333333,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0121.png",
+        "head_x": 883.648206427895,
+        "root_x": 883.533081054688,
+        "head_offset": 0.11512537320709271
+      },
+      {
+        "time": 2.05,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0122.png",
+        "head_x": 883.9884035345804,
+        "root_x": 883.694519042969,
+        "head_offset": 0.2938844916113794
+      },
+      {
+        "time": 2.06666666666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0123.png",
+        "head_x": 884.1503602718988,
+        "root_x": 883.85595703125,
+        "head_offset": 0.2944032406487622
+      },
+      {
+        "time": 2.08333333333333,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0124.png",
+        "head_x": 884.3533934140864,
+        "root_x": 884.017333984375,
+        "head_offset": 0.3360594297114403
+      },
+      {
+        "time": 2.1,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0125.png",
+        "head_x": 884.5421417159322,
+        "root_x": 884.178771972656,
+        "head_offset": 0.36336974327616645
+      },
+      {
+        "time": 2.11666666666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0126.png",
+        "head_x": 884.6901361947998,
+        "root_x": 884.340209960938,
+        "head_offset": 0.34992623386187915
+      },
+      {
+        "time": 2.13333333333333,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0127.png",
+        "head_x": 884.9871479072627,
+        "root_x": 884.501647949219,
+        "head_offset": 0.48549995804376067
+      },
+      {
+        "time": 2.15,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0128.png",
+        "head_x": 885.2590713840772,
+        "root_x": 884.6630859375,
+        "head_offset": 0.5959854465771741
+      },
+      {
+        "time": 2.16666666666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0129.png",
+        "head_x": 885.4076254367915,
+        "root_x": 884.824523925781,
+        "head_offset": 0.5831015110104545
+      },
+      {
+        "time": 2.18333333333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0130.png",
+        "head_x": 885.6473919218547,
+        "root_x": 884.985961914063,
+        "head_offset": 0.6614300077917505
+      },
+      {
+        "time": 2.2,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0131.png",
+        "head_x": 885.8064888047572,
+        "root_x": 885.147399902344,
+        "head_offset": 0.6590889024132593
+      },
+      {
+        "time": 2.21666666666666,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0132.png",
+        "head_x": 886.1257561802155,
+        "root_x": 885.308837890625,
+        "head_offset": 0.8169182895904896
+      },
+      {
+        "time": 2.23333333333333,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0133.png",
+        "head_x": 886.3276454086558,
+        "root_x": 885.47021484375,
+        "head_offset": 0.857430564905826
+      },
+      {
+        "time": 2.25,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0134.png",
+        "head_x": 886.485419457709,
+        "root_x": 885.631652832031,
+        "head_offset": 0.853766625677963
+      },
+      {
+        "time": 2.26666666666666,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0135.png",
+        "head_x": 886.7514929749643,
+        "root_x": 885.793090820313,
+        "head_offset": 0.9584021546513668
+      },
+      {
+        "time": 2.28333333333333,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0136.png",
+        "head_x": 887.0423452903825,
+        "root_x": 885.954528808594,
+        "head_offset": 1.0878164817885363
+      },
+      {
+        "time": 2.3,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0137.png",
+        "head_x": 887.2000373041532,
+        "root_x": 886.115966796875,
+        "head_offset": 1.0840705072781702
+      },
+      {
+        "time": 2.31666666666666,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0138.png",
+        "head_x": 887.4437338742089,
+        "root_x": 886.277404785156,
+        "head_offset": 1.1663290890528515
+      },
+      {
+        "time": 2.33333333333333,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0139.png",
+        "head_x": 887.6119856663681,
+        "root_x": 886.438842773438,
+        "head_offset": 1.1731428929301728
+      },
+      {
+        "time": 2.35,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0140.png",
+        "head_x": 887.9069430537061,
+        "root_x": 886.600219726563,
+        "head_offset": 1.3067233271431178
+      },
+      {
+        "time": 2.36666666666666,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0141.png",
+        "head_x": 888.1534204851525,
+        "root_x": 886.761657714844,
+        "head_offset": 1.39176277030856
+      },
+      {
+        "time": 2.38333333333333,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0142.png",
+        "head_x": 888.3192654855379,
+        "root_x": 886.923095703125,
+        "head_offset": 1.396169782412926
+      },
+      {
+        "time": 2.4,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0143.png",
+        "head_x": 888.4842084252548,
+        "root_x": 887.084533691406,
+        "head_offset": 1.3996747338487694
+      },
+      {
+        "time": 2.41666666666666,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0144.png",
+        "head_x": 888.7976252460473,
+        "root_x": 887.245971679688,
+        "head_offset": 1.5516535663593913
+      },
+      {
+        "time": 2.43333333333333,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0145.png",
+        "head_x": 888.9704286512383,
+        "root_x": 887.407409667969,
+        "head_offset": 1.5630189832693304
+      },
+      {
+        "time": 2.45,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0146.png",
+        "head_x": 889.2191221460898,
+        "root_x": 887.56884765625,
+        "head_offset": 1.6502744898398305
+      },
+      {
+        "time": 2.46666666666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0147.png",
+        "head_x": 889.3736630213348,
+        "root_x": 887.730285644531,
+        "head_offset": 1.6433773768037554
+      },
+      {
+        "time": 2.48333333333333,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0148.png",
+        "head_x": 889.4921217725749,
+        "root_x": 887.891723632813,
+        "head_offset": 1.6003981397619782
+      },
+      {
+        "time": 2.5,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0149.png",
+        "head_x": 889.6689877514596,
+        "root_x": 888.053100585938,
+        "head_offset": 1.615887165521599
+      },
+      {
+        "time": 2.51666666666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0150.png",
+        "head_x": 889.8305633847089,
+        "root_x": 888.214538574219,
+        "head_offset": 1.6160248104898756
+      },
+      {
+        "time": 2.53333333333333,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0151.png",
+        "head_x": 890.0464185490177,
+        "root_x": 888.3759765625,
+        "head_offset": 1.6704419865177442
+      },
+      {
+        "time": 2.55,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0152.png",
+        "head_x": 890.2739885139059,
+        "root_x": 888.537414550781,
+        "head_offset": 1.736573963124897
+      },
+      {
+        "time": 2.56666666666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0153.png",
+        "head_x": 890.4280598158551,
+        "root_x": 888.698852539063,
+        "head_offset": 1.729207276792181
+      },
+      {
+        "time": 2.58333333333333,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0154.png",
+        "head_x": 890.5916709189494,
+        "root_x": 888.860290527344,
+        "head_offset": 1.7313803916053985
+      },
+      {
+        "time": 2.6,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0155.png",
+        "head_x": 890.7561146617048,
+        "root_x": 889.021728515625,
+        "head_offset": 1.734386146079828
+      },
+      {
+        "time": 2.61666666666666,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0156.png",
+        "head_x": 890.970008326429,
+        "root_x": 889.18310546875,
+        "head_offset": 1.7869028576790242
+      },
+      {
+        "time": 2.63333333333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0157.png",
+        "head_x": 891.1614257148158,
+        "root_x": 889.344543457031,
+        "head_offset": 1.816882257784755
+      },
+      {
+        "time": 2.65,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0158.png",
+        "head_x": 891.3332481461482,
+        "root_x": 889.505981445313,
+        "head_offset": 1.8272667008352528
+      },
+      {
+        "time": 2.66666666666666,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0159.png",
+        "head_x": 891.5205922870662,
+        "root_x": 889.667419433594,
+        "head_offset": 1.8531728534721879
+      },
+      {
+        "time": 2.68333333333333,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0160.png",
+        "head_x": 891.6792036347806,
+        "root_x": 889.828857421875,
+        "head_offset": 1.850346212905606
+      },
+      {
+        "time": 2.7,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0161.png",
+        "head_x": 891.8342911485602,
+        "root_x": 889.990295410156,
+        "head_offset": 1.8439957384041463
+      },
+      {
+        "time": 2.71666666666666,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0162.png",
+        "head_x": 892.057026343957,
+        "root_x": 890.151733398438,
+        "head_offset": 1.9052929455190224
+      },
+      {
+        "time": 2.73333333333333,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0163.png",
+        "head_x": 892.239221516696,
+        "root_x": 890.313171386719,
+        "head_offset": 1.9260501299770567
+      },
+      {
+        "time": 2.75,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0164.png",
+        "head_x": 892.4755754499047,
+        "root_x": 890.474609375,
+        "head_offset": 2.0009660749046816
+      },
+      {
+        "time": 2.76666666666666,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0165.png",
+        "head_x": 892.6092699973119,
+        "root_x": 890.635986328125,
+        "head_offset": 1.9732836691869124
+      },
+      {
+        "time": 2.78333333333333,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0166.png",
+        "head_x": 892.7496332636904,
+        "root_x": 890.797424316406,
+        "head_offset": 1.9522089472843618
+      },
+      {
+        "time": 2.79999999999999,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0167.png",
+        "head_x": 892.8952602777263,
+        "root_x": 890.958862304688,
+        "head_offset": 1.9363979730383107
+      },
+      {
+        "time": 2.81666666666666,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0168.png",
+        "head_x": 893.1164465496686,
+        "root_x": 891.120300292969,
+        "head_offset": 1.9961462566996033
+      },
+      {
+        "time": 2.83333333333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0169.png",
+        "head_x": 893.3009339481926,
+        "root_x": 891.28173828125,
+        "head_offset": 2.019195666942551
+      },
+      {
+        "time": 2.84999999999999,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0170.png",
+        "head_x": 893.257094922666,
+        "root_x": 891.443176269531,
+        "head_offset": 1.8139186531350333
+      },
+      {
+        "time": 2.86666666666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0171.png",
+        "head_x": 893.4220174963851,
+        "root_x": 891.604614257813,
+        "head_offset": 1.817403238572183
+      },
+      {
+        "time": 2.88333333333333,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0172.png",
+        "head_x": 893.4839590748414,
+        "root_x": 891.765991210938,
+        "head_offset": 1.7179678639034819
+      },
+      {
+        "time": 2.89999999999999,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0173.png",
+        "head_x": 893.5302323686115,
+        "root_x": 891.927429199219,
+        "head_offset": 1.6028031693924731
+      },
+      {
+        "time": 2.91666666666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0174.png",
+        "head_x": 893.6693402239027,
+        "root_x": 892.0888671875,
+        "head_offset": 1.5804730364027364
+      },
+      {
+        "time": 2.93333333333333,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0175.png",
+        "head_x": 893.645314637763,
+        "root_x": 892.250305175781,
+        "head_offset": 1.3950094619819993
+      },
+      {
+        "time": 2.94999999999999,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0176.png",
+        "head_x": 893.6191378259509,
+        "root_x": 892.411743164063,
+        "head_offset": 1.2073946618879745
+      },
+      {
+        "time": 2.96666666666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0177.png",
+        "head_x": 893.7586611764657,
+        "root_x": 892.573181152344,
+        "head_offset": 1.1854800241217163
+      },
+      {
+        "time": 2.98333333333333,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0178.png",
+        "head_x": 893.7855327346736,
+        "root_x": 892.734619140625,
+        "head_offset": 1.0509135940485521
+      },
+      {
+        "time": 2.99999999999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0179.png",
+        "head_x": 893.9617639445428,
+        "root_x": 892.896057128906,
+        "head_offset": 1.0657068156367586
+      },
+      {
+        "time": 3.01666666666666,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0180.png",
+        "head_x": 893.855697776035,
+        "root_x": 893.057495117188,
+        "head_offset": 0.7982026588470035
+      },
+      {
+        "time": 3.03333333333333,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0181.png",
+        "head_x": 893.9582579898855,
+        "root_x": 893.218872070313,
+        "head_offset": 0.7393859195725554
+      },
+      {
+        "time": 3.04999999999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0182.png",
+        "head_x": 894.1503483513318,
+        "root_x": 893.380310058594,
+        "head_offset": 0.7700382927378087
+      },
+      {
+        "time": 3.06666666666666,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0183.png",
+        "head_x": 894.0654109610623,
+        "root_x": 893.541748046875,
+        "head_offset": 0.5236629141872982
+      },
+      {
+        "time": 3.08333333333333,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0184.png",
+        "head_x": 894.2539004172907,
+        "root_x": 893.703186035156,
+        "head_offset": 0.550714382134629
+      },
+      {
+        "time": 3.09999999999999,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0185.png",
+        "head_x": 894.2438978551957,
+        "root_x": 893.864624023438,
+        "head_offset": 0.37927383175770046
+      },
+      {
+        "time": 3.11666666666666,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0186.png",
+        "head_x": 894.2139278248783,
+        "root_x": 894.026062011719,
+        "head_offset": 0.18786581315930562
+      },
+      {
+        "time": 3.13333333333333,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0187.png",
+        "head_x": 894.3707379555759,
+        "root_x": 894.1875,
+        "head_offset": 0.18323795557591893
+      },
+      {
+        "time": 3.14999999999999,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0188.png",
+        "head_x": 894.3557943430687,
+        "root_x": 894.348876953125,
+        "head_offset": 0.006917389943737362
+      },
+      {
+        "time": 3.16666666666666,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0189.png",
+        "head_x": 894.3520865162817,
+        "root_x": 894.510314941406,
+        "head_offset": -0.1582284251243209
+      },
+      {
+        "time": 3.18333333333333,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0190.png",
+        "head_x": 894.5012257604532,
+        "root_x": 894.671752929688,
+        "head_offset": -0.17052716923478783
+      },
+      {
+        "time": 3.19999999999999,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0191.png",
+        "head_x": 894.5842247972837,
+        "root_x": 894.833190917969,
+        "head_offset": -0.24896612068528157
+      },
+      {
+        "time": 3.21666666666666,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0192.png",
+        "head_x": 894.7449457917078,
+        "root_x": 894.99462890625,
+        "head_offset": -0.24968311454222203
+      },
+      {
+        "time": 3.23333333333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0193.png",
+        "head_x": 894.5452054912907,
+        "root_x": 894.99462890625,
+        "head_offset": -0.44942341495925575
+      },
+      {
+        "time": 3.24999999999999,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0194.png",
+        "head_x": 894.6814970361606,
+        "root_x": 895.156066894531,
+        "head_offset": -0.474569858370387
+      },
+      {
+        "time": 3.26666666666666,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0195.png",
+        "head_x": 894.8730631666003,
+        "root_x": 895.317504882813,
+        "head_offset": -0.44444171621262285
+      },
+      {
+        "time": 3.28333333333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0196.png",
+        "head_x": 895.0618872430582,
+        "root_x": 895.478942871094,
+        "head_offset": -0.4170556280357687
+      },
+      {
+        "time": 3.29999999999999,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0197.png",
+        "head_x": 895.2517015969985,
+        "root_x": 895.640380859375,
+        "head_offset": -0.3886792623765132
+      },
+      {
+        "time": 3.31666666666666,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0198.png",
+        "head_x": 895.4532828792824,
+        "root_x": 895.8017578125,
+        "head_offset": -0.3484749332176307
+      },
+      {
+        "time": 3.33333333333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0199.png",
+        "head_x": 895.6019993154193,
+        "root_x": 895.963195800781,
+        "head_offset": -0.36119648536168825
+      },
+      {
+        "time": 3.34999999999999,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0200.png",
+        "head_x": 895.8111717929038,
+        "root_x": 896.124633789063,
+        "head_offset": -0.3134619961591625
+      },
+      {
+        "time": 3.36666666666666,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0201.png",
+        "head_x": 896.0181212286861,
+        "root_x": 896.286071777344,
+        "head_offset": -0.2679505486578364
+      },
+      {
+        "time": 3.38333333333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0202.png",
+        "head_x": 896.1958284906023,
+        "root_x": 896.447509765625,
+        "head_offset": -0.2516812750227473
+      },
+      {
+        "time": 3.39999999999999,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0203.png",
+        "head_x": 896.3971928358833,
+        "root_x": 896.608947753906,
+        "head_offset": -0.21175491802273427
+      },
+      {
+        "time": 3.41666666666666,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0204.png",
+        "head_x": 896.5373575533567,
+        "root_x": 896.770385742188,
+        "head_offset": -0.2330281888312129
+      },
+      {
+        "time": 3.43333333333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0205.png",
+        "head_x": 896.7596090813287,
+        "root_x": 896.931762695313,
+        "head_offset": -0.1721536139842783
+      },
+      {
+        "time": 3.44999999999999,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0206.png",
+        "head_x": 896.9563848418228,
+        "root_x": 897.093200683594,
+        "head_offset": -0.1368158417711811
+      },
+      {
+        "time": 3.46666666666666,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0207.png",
+        "head_x": 897.1170015634954,
+        "root_x": 897.254638671875,
+        "head_offset": -0.13763710837963572
+      },
+      {
+        "time": 3.48333333333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0208.png",
+        "head_x": 897.320650100309,
+        "root_x": 897.416076660156,
+        "head_offset": -0.09542655984705561
+      },
+      {
+        "time": 3.49999999999999,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0209.png",
+        "head_x": 897.505277592151,
+        "root_x": 897.577514648438,
+        "head_offset": -0.07223705628700827
+      },
+      {
+        "time": 3.51666666666666,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0210.png",
+        "head_x": 897.6501148898469,
+        "root_x": 897.738952636719,
+        "head_offset": -0.08883774687205914
+      },
+      {
+        "time": 3.53333333333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0211.png",
+        "head_x": 897.8586233414304,
+        "root_x": 897.900390625,
+        "head_offset": -0.041767283569583924
+      },
+      {
+        "time": 3.54999999999999,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0212.png",
+        "head_x": 898.0499485569513,
+        "root_x": 898.061828613281,
+        "head_offset": -0.01188005632968725
+      },
+      {
+        "time": 3.56666666666666,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0213.png",
+        "head_x": 898.2741661248178,
+        "root_x": 898.223266601563,
+        "head_offset": 0.050899523254884116
+      },
+      {
+        "time": 3.58333333333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0214.png",
+        "head_x": 898.446474320363,
+        "root_x": 898.384643554688,
+        "head_offset": 0.06183076567504031
+      },
+      {
+        "time": 3.59999999999999,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0215.png",
+        "head_x": 898.5911248606353,
+        "root_x": 898.546081542969,
+        "head_offset": 0.045043317666340954
+      },
+      {
+        "time": 3.61666666666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0216.png",
+        "head_x": 898.8052271275626,
+        "root_x": 898.70751953125,
+        "head_offset": 0.09770759631260262
+      },
+      {
+        "time": 3.63333333333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0217.png",
+        "head_x": 898.966810591479,
+        "root_x": 898.868957519531,
+        "head_offset": 0.09785307194795223
+      },
+      {
+        "time": 3.64999999999999,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0218.png",
+        "head_x": 899.1525242230448,
+        "root_x": 899.030395507813,
+        "head_offset": 0.12212871523183821
+      },
+      {
+        "time": 3.66666666666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0219.png",
+        "head_x": 899.4845946054106,
+        "root_x": 899.191833496094,
+        "head_offset": 0.29276110931664334
+      },
+      {
+        "time": 3.68333333333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0220.png",
+        "head_x": 899.6284075093868,
+        "root_x": 899.353271484375,
+        "head_offset": 0.2751360250117614
+      },
+      {
+        "time": 3.69999999999999,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0221.png",
+        "head_x": 899.8115485122146,
+        "root_x": 899.5146484375,
+        "head_offset": 0.29690007471458557
+      },
+      {
+        "time": 3.71666666666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0222.png",
+        "head_x": 900.0473557320122,
+        "root_x": 899.676086425781,
+        "head_offset": 0.37126930623117005
+      },
+      {
+        "time": 3.73333333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0223.png",
+        "head_x": 900.2183386720147,
+        "root_x": 899.837524414063,
+        "head_offset": 0.3808142579517835
+      },
+      {
+        "time": 3.74999999999999,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0224.png",
+        "head_x": 900.4791973460635,
+        "root_x": 899.998962402344,
+        "head_offset": 0.48023494371955167
+      },
+      {
+        "time": 3.76666666666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0225.png",
+        "head_x": 900.721149448186,
+        "root_x": 900.160400390625,
+        "head_offset": 0.5607490575609972
+      },
+      {
+        "time": 3.78333333333332,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0226.png",
+        "head_x": 900.903198728476,
+        "root_x": 900.321838378906,
+        "head_offset": 0.5813603495699908
+      },
+      {
+        "time": 3.79999999999999,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0227.png",
+        "head_x": 901.1731261877496,
+        "root_x": 900.483276367188,
+        "head_offset": 0.6898498205616761
+      },
+      {
+        "time": 3.81666666666666,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0228.png",
+        "head_x": 901.3402310296347,
+        "root_x": 900.644714355469,
+        "head_offset": 0.695516674165674
+      },
+      {
+        "time": 3.83333333333332,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0229.png",
+        "head_x": 901.6236235887038,
+        "root_x": 900.80615234375,
+        "head_offset": 0.817471244953822
+      },
+      {
+        "time": 3.84999999999999,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0230.png",
+        "head_x": 901.8221377044864,
+        "root_x": 900.967529296875,
+        "head_offset": 0.8546084076114084
+      },
+      {
+        "time": 3.86666666666666,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0231.png",
+        "head_x": 901.9693441045089,
+        "root_x": 901.128967285156,
+        "head_offset": 0.8403768193528549
+      },
+      {
+        "time": 3.88333333333332,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0232.png",
+        "head_x": 902.261836499558,
+        "root_x": 901.290405273438,
+        "head_offset": 0.9714312261199893
+      },
+      {
+        "time": 3.89999999999999,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0233.png",
+        "head_x": 902.5306977602884,
+        "root_x": 901.451843261719,
+        "head_offset": 1.0788544985693989
+      },
+      {
+        "time": 3.91666666666666,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0234.png",
+        "head_x": 902.6781108128811,
+        "root_x": 901.61328125,
+        "head_offset": 1.0648295628810729
+      },
+      {
+        "time": 3.93333333333332,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0235.png",
+        "head_x": 902.9449231422753,
+        "root_x": 901.774719238281,
+        "head_offset": 1.1702039039943202
+      },
+      {
+        "time": 3.94999999999999,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0236.png",
+        "head_x": 903.1212404978473,
+        "root_x": 901.936157226563,
+        "head_offset": 1.185083271284384
+      },
+      {
+        "time": 3.96666666666666,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0237.png",
+        "head_x": 903.4175665059213,
+        "root_x": 902.097534179688,
+        "head_offset": 1.3200323262333313
+      },
+      {
+        "time": 3.98333333333332,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0238.png",
+        "head_x": 903.6120051090934,
+        "root_x": 902.258972167969,
+        "head_offset": 1.353032941124411
+      },
+      {
+        "time": 3.99999999999999,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0239.png",
+        "head_x": 903.7791082834656,
+        "root_x": 902.42041015625,
+        "head_offset": 1.3586981272155754
+      },
+      {
+        "time": 4.01666666666666,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0240.png",
+        "head_x": 903.9923961486713,
+        "root_x": 902.581848144531,
+        "head_offset": 1.4105480041403098
+      },
+      {
+        "time": 4.03333333333332,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0241.png",
+        "head_x": 904.3207174599684,
+        "root_x": 902.743286132813,
+        "head_offset": 1.5774313271554092
+      },
+      {
+        "time": 4.04999999999999,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0242.png",
+        "head_x": 904.4650647403514,
+        "root_x": 902.904724121094,
+        "head_offset": 1.5603406192574312
+      },
+      {
+        "time": 4.06666666666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0243.png",
+        "head_x": 904.6905519890273,
+        "root_x": 903.066162109375,
+        "head_offset": 1.6243898796523126
+      },
+      {
+        "time": 4.08333333333332,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0244.png",
+        "head_x": 904.8528378176115,
+        "root_x": 903.227600097656,
+        "head_offset": 1.6252377199555212
+      },
+      {
+        "time": 4.09999999999999,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0245.png",
+        "head_x": 904.9840831802533,
+        "root_x": 903.389038085938,
+        "head_offset": 1.59504509431531
+      },
+      {
+        "time": 4.11666666666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0246.png",
+        "head_x": 905.1847746647875,
+        "root_x": 903.550415039063,
+        "head_offset": 1.634359625724528
+      },
+      {
+        "time": 4.13333333333332,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0247.png",
+        "head_x": 905.3464872243671,
+        "root_x": 903.711853027344,
+        "head_offset": 1.6346341970231606
+      },
+      {
+        "time": 4.14999999999999,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0248.png",
+        "head_x": 905.541598763198,
+        "root_x": 903.873291015625,
+        "head_offset": 1.6683077475729533
+      },
+      {
+        "time": 4.16666666666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0249.png",
+        "head_x": 905.7516096499819,
+        "root_x": 904.034729003906,
+        "head_offset": 1.7168806460758788
+      },
+      {
+        "time": 4.18333333333332,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0250.png",
+        "head_x": 905.9293263333702,
+        "root_x": 904.196166992188,
+        "head_offset": 1.7331593411822723
+      },
+      {
+        "time": 4.19999999999999,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0251.png",
+        "head_x": 906.1094210060648,
+        "root_x": 904.357604980469,
+        "head_offset": 1.751816025595872
+      },
+      {
+        "time": 4.21666666666666,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0252.png",
+        "head_x": 906.2721595053378,
+        "root_x": 904.51904296875,
+        "head_offset": 1.7531165365877541
+      },
+      {
+        "time": 4.23333333333332,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0253.png",
+        "head_x": 906.4733616919398,
+        "root_x": 904.680419921875,
+        "head_offset": 1.7929417700647718
+      },
+      {
+        "time": 4.24999999999999,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0254.png",
+        "head_x": 906.6302080541063,
+        "root_x": 904.841857910156,
+        "head_offset": 1.7883501439503107
+      },
+      {
+        "time": 4.26666666666666,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0255.png",
+        "head_x": 906.781023689955,
+        "root_x": 905.003295898438,
+        "head_offset": 1.7777277915170089
+      },
+      {
+        "time": 4.28333333333332,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0256.png",
+        "head_x": 907.0194770133467,
+        "root_x": 905.164733886719,
+        "head_offset": 1.8547431266276817
+      },
+      {
+        "time": 4.29999999999999,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0257.png",
+        "head_x": 907.2093399061474,
+        "root_x": 905.326171875,
+        "head_offset": 1.8831680311474202
+      },
+      {
+        "time": 4.31666666666666,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0258.png",
+        "head_x": 907.3811685752156,
+        "root_x": 905.487609863281,
+        "head_offset": 1.8935587119345882
+      },
+      {
+        "time": 4.33333333333332,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0259.png",
+        "head_x": 907.5596761275161,
+        "root_x": 905.649047851563,
+        "head_offset": 1.9106282759531723
+      },
+      {
+        "time": 4.34999999999999,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0260.png",
+        "head_x": 907.6927099535412,
+        "root_x": 905.810485839844,
+        "head_offset": 1.882224113697248
+      },
+      {
+        "time": 4.36666666666666,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0261.png",
+        "head_x": 907.922552606389,
+        "root_x": 905.971923828125,
+        "head_offset": 1.9506287782639902
+      },
+      {
+        "time": 4.38333333333332,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0262.png",
+        "head_x": 908.1226670062684,
+        "root_x": 906.13330078125,
+        "head_offset": 1.9893662250184434
+      },
+      {
+        "time": 4.39999999999999,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0263.png",
+        "head_x": 908.300642235578,
+        "root_x": 906.294738769531,
+        "head_offset": 2.005903466047016
+      },
+      {
+        "time": 4.41666666666666,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0264.png",
+        "head_x": 908.4353349939943,
+        "root_x": 906.456176757813,
+        "head_offset": 1.9791582361813198
+      },
+      {
+        "time": 4.43333333333332,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0265.png",
+        "head_x": 908.6162565717757,
+        "root_x": 906.617614746094,
+        "head_offset": 1.998641825681716
+      },
+      {
+        "time": 4.44999999999999,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0266.png",
+        "head_x": 908.7537890821352,
+        "root_x": 906.779052734375,
+        "head_offset": 1.9747363477601994
+      },
+      {
+        "time": 4.46666666666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0267.png",
+        "head_x": 908.6979155726115,
+        "root_x": 906.940490722656,
+        "head_offset": 1.7574248499554415
+      },
+      {
+        "time": 4.48333333333332,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0268.png",
+        "head_x": 908.8587237152067,
+        "root_x": 907.101928710938,
+        "head_offset": 1.7567950042687244
+      },
+      {
+        "time": 4.49999999999999,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0269.png",
+        "head_x": 908.9393959683882,
+        "root_x": 907.263305664063,
+        "head_offset": 1.676090304325271
+      },
+      {
+        "time": 4.51666666666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0270.png",
+        "head_x": 908.9982978116177,
+        "root_x": 907.424743652344,
+        "head_offset": 1.5735541592737263
+      },
+      {
+        "time": 4.53333333333332,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0271.png",
+        "head_x": 909.1900284540252,
+        "root_x": 907.586181640625,
+        "head_offset": 1.603846813400196
+      },
+      {
+        "time": 4.54999999999999,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0272.png",
+        "head_x": 909.1392932116781,
+        "root_x": 907.747619628906,
+        "head_offset": 1.391673582772114
+      },
+      {
+        "time": 4.56666666666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0273.png",
+        "head_x": 909.1194877946232,
+        "root_x": 907.909057617188,
+        "head_offset": 1.210430177435228
+      },
+      {
+        "time": 4.58333333333332,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0274.png",
+        "head_x": 909.2973303569958,
+        "root_x": 908.070495605469,
+        "head_offset": 1.2268347515267806
+      },
+      {
+        "time": 4.59999999999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0275.png",
+        "head_x": 909.321063445459,
+        "root_x": 908.23193359375,
+        "head_offset": 1.0891298517090036
+      },
+      {
+        "time": 4.61666666666666,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0276.png",
+        "head_x": 909.4807928248522,
+        "root_x": 908.393371582031,
+        "head_offset": 1.087421242821165
+      },
+      {
+        "time": 4.63333333333332,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0277.png",
+        "head_x": 909.3957067875115,
+        "root_x": 908.554809570313,
+        "head_offset": 0.840897217198517
+      },
+      {
+        "time": 4.64999999999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0278.png",
+        "head_x": 909.4908384995931,
+        "root_x": 908.716186523438,
+        "head_offset": 0.7746519761551554
+      },
+      {
+        "time": 4.66666666666666,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0279.png",
+        "head_x": 909.6287250765631,
+        "root_x": 908.877624511719,
+        "head_offset": 0.7511005648441369
+      },
+      {
+        "time": 4.68333333333332,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0280.png",
+        "head_x": 909.5647000016802,
+        "root_x": 909.0390625,
+        "head_offset": 0.525637501680194
+      },
+      {
+        "time": 4.69999999999999,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0281.png",
+        "head_x": 909.7140244644979,
+        "root_x": 909.200500488281,
+        "head_offset": 0.5135239762169022
+      },
+      {
+        "time": 4.71666666666666,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0282.png",
+        "head_x": 909.7046879388147,
+        "root_x": 909.361938476563,
+        "head_offset": 0.34274946225173153
+      },
+      {
+        "time": 4.73333333333332,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0283.png",
+        "head_x": 909.6873264474468,
+        "root_x": 909.523376464844,
+        "head_offset": 0.1639499826028441
+      },
+      {
+        "time": 4.74999999999999,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0284.png",
+        "head_x": 909.8566736890342,
+        "root_x": 909.684814453125,
+        "head_offset": 0.17185923590920993
+      },
+      {
+        "time": 4.76666666666666,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0285.png",
+        "head_x": 909.8261016326338,
+        "root_x": 909.84619140625,
+        "head_offset": -0.02008977361617781
+      },
+      {
+        "time": 4.78333333333332,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0286.png",
+        "head_x": 909.8543330705153,
+        "root_x": 910.007629394531,
+        "head_offset": -0.15329632401574145
+      },
+      {
+        "time": 4.79999999999999,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0287.png",
+        "head_x": 910.0220895445677,
+        "root_x": 910.169067382813,
+        "head_offset": -0.14697783824522048
+      },
+      {
+        "time": 4.81666666666665,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0288.png",
+        "head_x": 910.0773602995869,
+        "root_x": 910.330505371094,
+        "head_offset": -0.25314507150710597
+      },
+      {
+        "time": 4.83333333333332,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/squirrel-adult-0289.png",
+        "head_x": 910.2602062307652,
+        "root_x": 910.491943359375,
+        "head_offset": -0.23173712860977957
+      }
+    ],
+    "slow_window_fraction": 0.035211267605633804,
+    "fast_window_fraction": 0.0,
+    "loop_head_jumps_px": [
+      -0.21783612111278217,
+      -0.19974030041703372
+    ],
+    "stop_head_jumps_px": [
+      -0.2184280092891413
+    ],
+    "idle_captures": 46
+  }
+]

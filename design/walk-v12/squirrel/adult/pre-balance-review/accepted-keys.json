@@ -1,0 +1,79 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image manual visual review required before --approve; no foot-count claim from numeric metrics.",
+  "master_file": "../../../all-species-v3/masters/squirrel/adult.png",
+  "master_height": 743,
+  "master_ground": 917,
+  "sole_regions": [
+    [
+      360,
+      640
+    ],
+    [
+      640,
+      960
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 924,
+      "soles": [
+        [
+          439.72093023255815,
+          923
+        ],
+        [
+          798.7731343283582,
+          924
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03.png",
+      "ground": 911,
+      "soles": [
+        [
+          481.4622641509434,
+          890
+        ],
+        [
+          743.4305555555555,
+          911
+        ]
+      ],
+      "root_registration_x": 17.523510410267477
+    },
+    {
+      "file": "pose-06.png",
+      "ground": 917,
+      "soles": [
+        [
+          535.5461847389558,
+          917
+        ],
+        [
+          743.3221153846154,
+          912
+        ]
+      ],
+      "root_registration_x": -20.18711778132746
+    },
+    {
+      "file": "passing-09.png",
+      "ground": 898,
+      "soles": [
+        [
+          520.155737704918,
+          898
+        ],
+        [
+          741.9243243243243,
+          873
+        ]
+      ],
+      "root_registration_x": -42.615739109824744
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "jobs": [
+    {
+      "name": "passing-03-balanced",
+      "source": "https://3d.varco.ai/api/objects/b438cd693ac4063316c9e76e5507fc7e.png",
+      "prompt": "Precisely correct this exact adult fox walking cel on the same 1024x1024 cyan canvas. Preserve the complete character's big face, eyes, ears, round broad torso, arms, pink bow and fluffy white-tipped tail at their current coordinates and proportions. Two small changes to the short hind legs only: the PLANTED RIGHT hind paw moves LEFT 13px to sole center x=709, staying flat at ground y=920. The RAISED LEFT hind paw below the tail moves LEFT 24px and UP 14px, target sole center x=460,y=891. Keep both paws the exact same size and side-view shape; no enlarged pads facing the camera. Naturally reconnect their short ankles to the unchanged torso. Exactly two hind paws, no crossing, no extra limbs. This is a low gentle passing step. Preserve all original orange/cream/brown/pink RGB tones, gradients and outline thickness without increasing saturation. Whole original-style fox with only these precise foot-position adjustments.",
+      "input": "d67dd3dc-d992-4b93-a124-cc6cc34002f1",
+      "text": "150ae573-a6aa-4896-a1fa-df268cc10e0b",
+      "node": "2333dd5a-8795-4a23-8ec0-e3dfae2c0d63",
+      "downloads": [
+        {
+          "nodeId": "2333dd5a-8795-4a23-8ec0-e3dfae2c0d63",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/cde29099368434ddfc3ad98eded41365.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "2333dd5a-8795-4a23-8ec0-e3dfae2c0d63",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/47adc903f927dd7579ba0226c8eab6fd.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "passing-09-balanced",
+      "source": "https://3d.varco.ai/api/objects/7f923d8070ea4b318797c47018e8b7ce.png",
+      "prompt": "Precisely correct this exact adult fox walking cel on the same 1024x1024 cyan canvas. Move ONLY the planted LEFT hind paw, below the large tail, BACKWARD LEFT by 25px: sole center x=460,y=920. Keep its exact size, brown color, side-view toe shape and flat sole on the same ground; naturally join the short ankle to the unchanged tummy. Keep the small raised RIGHT hind paw unchanged in its current location. All other features stay unchanged: round broad torso, face, ears, glossy eyes, two front arms, pink bow and huge white-tipped tail. Exactly two hind paws, no crossing or new limb, no body stretch. Preserve the original orange/cream/brown/pink tones, gradients and outline thickness with no saturation shift. Return the complete character with only the left support paw moved slightly back.",
+      "input": "6ba57ab4-c355-49da-be12-bba4fa6e800b",
+      "text": "48f22360-68e6-4bd1-9755-933921b4854b",
+      "node": "2ca71122-7e93-466c-b43f-e08e836b8017",
+      "downloads": [
+        {
+          "nodeId": "2ca71122-7e93-466c-b43f-e08e836b8017",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/83973279bcd6a1843a47e58f45afa484.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "2ca71122-7e93-466c-b43f-e08e836b8017",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/6819150b03ae1bc64feb88cb0601096c.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "e3e69fa8-3828-4241-b6be-9df08a6cfe8e"
+  }
+}

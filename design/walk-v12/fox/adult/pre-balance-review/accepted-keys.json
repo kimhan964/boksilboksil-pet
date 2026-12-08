@@ -1,0 +1,79 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image manual visual review required before --approve; no foot-count claim from numeric metrics.",
+  "master_file": "../../../all-species-v3/masters/fox/adult.png",
+  "master_height": 781,
+  "master_ground": 917,
+  "sole_regions": [
+    [
+      250,
+      580
+    ],
+    [
+      625,
+      945
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 920,
+      "soles": [
+        [
+          434.70731707317077,
+          918
+        ],
+        [
+          727.4166666666666,
+          920
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03.png",
+      "ground": 923,
+      "soles": [
+        [
+          484.29850746268653,
+          905
+        ],
+        [
+          721.8892215568862,
+          923
+        ]
+      ],
+      "root_registration_x": -16.415759131558502
+    },
+    {
+      "file": "pose-06.png",
+      "ground": 920,
+      "soles": [
+        [
+          485.51162790697674,
+          920
+        ],
+        [
+          690.448160535117,
+          918
+        ]
+      ],
+      "root_registration_x": -6.917902351128134
+    },
+    {
+      "file": "passing-09.png",
+      "ground": 920,
+      "soles": [
+        [
+          485.42465753424653,
+          920
+        ],
+        [
+          710.3112582781457,
+          897
+        ]
+      ],
+      "root_registration_x": -28.774136219736874
+    }
+  ]
+}

@@ -1,0 +1,2614 @@
+[
+  {
+    "species": "raccoon",
+    "stage": "adult",
+    "captures": 287,
+    "head_band": [
+      108,
+      144
+    ],
+    "root_speed": 4.083793945046997,
+    "head_offset_range_px": 0.6276043386383208,
+    "head_100ms_travel_min_px": 0.1723758136691913,
+    "head_100ms_travel_max_px": 0.6161329356867782,
+    "head_100ms_speed_min": 1.6466382539207745,
+    "head_100ms_speed_max": 6.1613293568677765,
+    "reversal_windows_over_quarter_pixel": 0,
+    "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+    "samples": [
+      {
+        "time": 0.0166666666666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0000.png",
+        "head_x": 847.2271108389155,
+        "root_x": 863.931701660156,
+        "head_offset": -16.704590821240572
+      },
+      {
+        "time": 0.03705,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0001.png",
+        "head_x": 847.1350377345204,
+        "root_x": 863.84814453125,
+        "head_offset": -16.713106796729562
+      },
+      {
+        "time": 0.0537166666666667,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0002.png",
+        "head_x": 847.0564552430649,
+        "root_x": 863.779846191406,
+        "head_offset": -16.723390948341148
+      },
+      {
+        "time": 0.0703833333333333,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0003.png",
+        "head_x": 846.9777307034273,
+        "root_x": 863.711547851563,
+        "head_offset": -16.7338171481357
+      },
+      {
+        "time": 0.08705,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0004.png",
+        "head_x": 846.894720225944,
+        "root_x": 863.643249511719,
+        "head_offset": -16.74852928577502
+      },
+      {
+        "time": 0.103716666666667,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0005.png",
+        "head_x": 846.8276608092308,
+        "root_x": 863.574951171875,
+        "head_offset": -16.747290362644208
+      },
+      {
+        "time": 0.120383333333333,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0006.png",
+        "head_x": 846.6943360832215,
+        "root_x": 863.506652832031,
+        "head_offset": -16.812316748809508
+      },
+      {
+        "time": 0.137131,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0007.png",
+        "head_x": 846.5254150152098,
+        "root_x": 863.438049316406,
+        "head_offset": -16.91263430119625
+      },
+      {
+        "time": 0.153797666666667,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0008.png",
+        "head_x": 846.4600694111148,
+        "root_x": 863.369750976563,
+        "head_offset": -16.90968156544818
+      },
+      {
+        "time": 0.170464333333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0009.png",
+        "head_x": 846.3807453919558,
+        "root_x": 863.301452636719,
+        "head_offset": -16.920707244763207
+      },
+      {
+        "time": 0.187131,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0010.png",
+        "head_x": 846.3032672723323,
+        "root_x": 863.233154296875,
+        "head_offset": -16.929887024542722
+      },
+      {
+        "time": 0.203797666666667,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0011.png",
+        "head_x": 846.2340301875545,
+        "root_x": 863.164855957031,
+        "head_offset": -16.93082576947654
+      },
+      {
+        "time": 0.220464333333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0012.png",
+        "head_x": 846.1514231684723,
+        "root_x": 863.096557617188,
+        "head_offset": -16.945134448715635
+      },
+      {
+        "time": 0.237131,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0013.png",
+        "head_x": 846.0812952089184,
+        "root_x": 863.028259277344,
+        "head_offset": -16.946964068425586
+      },
+      {
+        "time": 0.253797666666667,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0014.png",
+        "head_x": 846.0066607959428,
+        "root_x": 862.9599609375,
+        "head_offset": -16.95330014155718
+      },
+      {
+        "time": 0.270464333333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0015.png",
+        "head_x": 845.9367755599224,
+        "root_x": 862.891662597656,
+        "head_offset": -16.95488703773367
+      },
+      {
+        "time": 0.287131,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0016.png",
+        "head_x": 845.8684590879282,
+        "root_x": 862.823364257813,
+        "head_offset": -16.954905169884796
+      },
+      {
+        "time": 0.303797666666667,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0017.png",
+        "head_x": 845.7118854559412,
+        "root_x": 862.755065917969,
+        "head_offset": -17.04318046202775
+      },
+      {
+        "time": 0.320464333333333,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0018.png",
+        "head_x": 845.5508133443617,
+        "root_x": 862.686767578125,
+        "head_offset": -17.1359542337633
+      },
+      {
+        "time": 0.337131,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0019.png",
+        "head_x": 845.4884956202568,
+        "root_x": 862.618469238281,
+        "head_offset": -17.129973618024223
+      },
+      {
+        "time": 0.353797666666667,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0020.png",
+        "head_x": 845.4203182691044,
+        "root_x": 862.550170898438,
+        "head_offset": -17.129852629333527
+      },
+      {
+        "time": 0.370464333333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0021.png",
+        "head_x": 845.3515537902648,
+        "root_x": 862.481872558594,
+        "head_offset": -17.130318768329175
+      },
+      {
+        "time": 0.387131,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0022.png",
+        "head_x": 845.2781020459615,
+        "root_x": 862.41357421875,
+        "head_offset": -17.135472172788468
+      },
+      {
+        "time": 0.404653,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0023.png",
+        "head_x": 845.2033835844477,
+        "root_x": 862.341735839844,
+        "head_offset": -17.138352255396285
+      },
+      {
+        "time": 0.421319666666667,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0024.png",
+        "head_x": 845.1300457166332,
+        "root_x": 862.2734375,
+        "head_offset": -17.143391783366837
+      },
+      {
+        "time": 0.437986333333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0025.png",
+        "head_x": 845.0510681996232,
+        "root_x": 862.205139160156,
+        "head_offset": -17.154070960532863
+      },
+      {
+        "time": 0.454653,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0026.png",
+        "head_x": 844.9741734596896,
+        "root_x": 862.136840820313,
+        "head_offset": -17.162667360623345
+      },
+      {
+        "time": 0.471319666666667,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0027.png",
+        "head_x": 844.9026458565747,
+        "root_x": 862.068542480469,
+        "head_offset": -17.16589662389424
+      },
+      {
+        "time": 0.487986333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0028.png",
+        "head_x": 844.8376358062849,
+        "root_x": 862.000244140625,
+        "head_offset": -17.16260833434012
+      },
+      {
+        "time": 0.504653,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0029.png",
+        "head_x": 844.7743361051644,
+        "root_x": 861.931945800781,
+        "head_offset": -17.157609695616657
+      },
+      {
+        "time": 0.521319666666667,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0030.png",
+        "head_x": 844.7020561578859,
+        "root_x": 861.863647460938,
+        "head_offset": -17.16159130305209
+      },
+      {
+        "time": 0.537986333333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0031.png",
+        "head_x": 844.6320663614299,
+        "root_x": 861.795349121094,
+        "head_offset": -17.16328275966407
+      },
+      {
+        "time": 0.554653,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0032.png",
+        "head_x": 844.5597073724521,
+        "root_x": 861.72705078125,
+        "head_offset": -17.167343408797933
+      },
+      {
+        "time": 0.571319666666667,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0033.png",
+        "head_x": 844.4943990343893,
+        "root_x": 861.658752441406,
+        "head_offset": -17.164353407016733
+      },
+      {
+        "time": 0.587986333333334,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0034.png",
+        "head_x": 844.3886889916931,
+        "root_x": 861.590454101563,
+        "head_offset": -17.201765109869825
+      },
+      {
+        "time": 0.604653,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0035.png",
+        "head_x": 844.3221645886131,
+        "root_x": 861.522155761719,
+        "head_offset": -17.1999911731059
+      },
+      {
+        "time": 0.621319666666667,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0036.png",
+        "head_x": 844.2301971511802,
+        "root_x": 861.453857421875,
+        "head_offset": -17.223660270694836
+      },
+      {
+        "time": 0.637986333333334,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0037.png",
+        "head_x": 844.1629315156538,
+        "root_x": 861.385559082031,
+        "head_offset": -17.22262756637724
+      },
+      {
+        "time": 0.654653,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0038.png",
+        "head_x": 844.0300810661024,
+        "root_x": 861.317260742188,
+        "head_offset": -17.287179676085543
+      },
+      {
+        "time": 0.671319666666667,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0039.png",
+        "head_x": 843.9452104124856,
+        "root_x": 861.248962402344,
+        "head_offset": -17.30375198985837
+      },
+      {
+        "time": 0.687986333333334,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0040.png",
+        "head_x": 843.8696129268694,
+        "root_x": 861.1806640625,
+        "head_offset": -17.311051135630578
+      },
+      {
+        "time": 0.704653000000001,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0041.png",
+        "head_x": 843.8055954421233,
+        "root_x": 861.112365722656,
+        "head_offset": -17.30677028053276
+      },
+      {
+        "time": 0.721319666666667,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0042.png",
+        "head_x": 843.7434464062839,
+        "root_x": 861.044067382813,
+        "head_offset": -17.300620976529103
+      },
+      {
+        "time": 0.737986333333334,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0043.png",
+        "head_x": 843.6843431472851,
+        "root_x": 860.975769042969,
+        "head_offset": -17.291425895683915
+      },
+      {
+        "time": 0.754653000000001,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0044.png",
+        "head_x": 843.6149418756365,
+        "root_x": 860.907470703125,
+        "head_offset": -17.292528827488468
+      },
+      {
+        "time": 0.771319666666667,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0045.png",
+        "head_x": 843.546701285148,
+        "root_x": 860.839172363281,
+        "head_offset": -17.292471078133076
+      },
+      {
+        "time": 0.787986333333334,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0046.png",
+        "head_x": 843.4753388696772,
+        "root_x": 860.770874023438,
+        "head_offset": -17.29553515376074
+      },
+      {
+        "time": 0.804653000000001,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0047.png",
+        "head_x": 843.406422238198,
+        "root_x": 860.702575683594,
+        "head_offset": -17.29615344539593
+      },
+      {
+        "time": 0.821319666666668,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0048.png",
+        "head_x": 843.3343049035225,
+        "root_x": 860.63427734375,
+        "head_offset": -17.29997244022752
+      },
+      {
+        "time": 0.837986333333334,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0049.png",
+        "head_x": 843.259851787088,
+        "root_x": 860.565979003906,
+        "head_offset": -17.306127216818027
+      },
+      {
+        "time": 0.854653000000001,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0050.png",
+        "head_x": 843.18613399462,
+        "root_x": 860.497680664063,
+        "head_offset": -17.31154666944292
+      },
+      {
+        "time": 0.871319666666668,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0051.png",
+        "head_x": 843.1214741696604,
+        "root_x": 860.429382324219,
+        "head_offset": -17.307908154558618
+      },
+      {
+        "time": 0.887986333333334,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0052.png",
+        "head_x": 843.0583139044752,
+        "root_x": 860.361083984375,
+        "head_offset": -17.3027700798998
+      },
+      {
+        "time": 0.904653000000001,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0053.png",
+        "head_x": 842.9920503596367,
+        "root_x": 860.292785644531,
+        "head_offset": -17.30073528489436
+      },
+      {
+        "time": 0.921319666666668,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0054.png",
+        "head_x": 842.9191547702408,
+        "root_x": 860.224487304688,
+        "head_offset": -17.30533253444719
+      },
+      {
+        "time": 0.937986333333335,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0055.png",
+        "head_x": 842.8468732387257,
+        "root_x": 860.156188964844,
+        "head_offset": -17.309315726118257
+      },
+      {
+        "time": 0.954653000000001,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0056.png",
+        "head_x": 842.7842974389815,
+        "root_x": 860.087890625,
+        "head_offset": -17.303593186018475
+      },
+      {
+        "time": 0.971319666666668,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0057.png",
+        "head_x": 842.7192244198396,
+        "root_x": 860.019592285156,
+        "head_offset": -17.30036786531639
+      },
+      {
+        "time": 0.987986333333335,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0058.png",
+        "head_x": 842.6567033595666,
+        "root_x": 859.951293945313,
+        "head_offset": -17.29459058574639
+      },
+      {
+        "time": 1.004653,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0059.png",
+        "head_x": 842.5818319439043,
+        "root_x": 859.882995605469,
+        "head_offset": -17.301163661564715
+      },
+      {
+        "time": 1.02131966666667,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0060.png",
+        "head_x": 842.5127323793246,
+        "root_x": 859.814697265625,
+        "head_offset": -17.301964886300425
+      },
+      {
+        "time": 1.03798633333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0061.png",
+        "head_x": 842.4395616175757,
+        "root_x": 859.746398925781,
+        "head_offset": -17.30683730820533
+      },
+      {
+        "time": 1.054653,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0062.png",
+        "head_x": 842.3640617776844,
+        "root_x": 859.678100585938,
+        "head_offset": -17.3140388082536
+      },
+      {
+        "time": 1.07131966666667,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0063.png",
+        "head_x": 842.289312324468,
+        "root_x": 859.609802246094,
+        "head_offset": -17.32048992162595
+      },
+      {
+        "time": 1.08798633333333,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0064.png",
+        "head_x": 842.2169628022357,
+        "root_x": 859.54150390625,
+        "head_offset": -17.324541104014315
+      },
+      {
+        "time": 1.104653,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0065.png",
+        "head_x": 842.1454075630252,
+        "root_x": 859.473205566406,
+        "head_offset": -17.32779800338085
+      },
+      {
+        "time": 1.12131966666667,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0066.png",
+        "head_x": 842.0809090527024,
+        "root_x": 859.404907226563,
+        "head_offset": -17.32399817386056
+      },
+      {
+        "time": 1.13798633333333,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0067.png",
+        "head_x": 842.0174973990352,
+        "root_x": 859.336608886719,
+        "head_offset": -17.319111487683813
+      },
+      {
+        "time": 1.154653,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0068.png",
+        "head_x": 841.9505636920514,
+        "root_x": 859.268310546875,
+        "head_offset": -17.317746854823554
+      },
+      {
+        "time": 1.17131966666667,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0069.png",
+        "head_x": 841.877718488243,
+        "root_x": 859.200012207031,
+        "head_offset": -17.322293718788046
+      },
+      {
+        "time": 1.18798633333333,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0070.png",
+        "head_x": 841.811694278391,
+        "root_x": 859.131713867188,
+        "head_offset": -17.32001958879698
+      },
+      {
+        "time": 1.204653,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0071.png",
+        "head_x": 841.7496432062048,
+        "root_x": 859.063415527344,
+        "head_offset": -17.31377232113914
+      },
+      {
+        "time": 1.22131966666667,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0072.png",
+        "head_x": 841.689300857033,
+        "root_x": 858.9951171875,
+        "head_offset": -17.305816330466996
+      },
+      {
+        "time": 1.23798633333333,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0073.png",
+        "head_x": 841.6273846846108,
+        "root_x": 858.926818847656,
+        "head_offset": -17.299434163045248
+      },
+      {
+        "time": 1.254653,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0074.png",
+        "head_x": 841.557633073848,
+        "root_x": 858.858520507813,
+        "head_offset": -17.30088743396493
+      },
+      {
+        "time": 1.27131966666667,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0075.png",
+        "head_x": 841.4867399979385,
+        "root_x": 858.790222167969,
+        "head_offset": -17.30348217003052
+      },
+      {
+        "time": 1.28798633333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0076.png",
+        "head_x": 841.526803275229,
+        "root_x": 858.721923828125,
+        "head_offset": -17.195120552896014
+      },
+      {
+        "time": 1.304653,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0077.png",
+        "head_x": 841.4606282598788,
+        "root_x": 858.653625488281,
+        "head_offset": -17.19299722840219
+      },
+      {
+        "time": 1.32131966666667,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0078.png",
+        "head_x": 841.4708082285927,
+        "root_x": 858.585327148438,
+        "head_offset": -17.114518919845295
+      },
+      {
+        "time": 1.33798633333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0079.png",
+        "head_x": 841.4079896285831,
+        "root_x": 858.517028808594,
+        "head_offset": -17.109039180010882
+      },
+      {
+        "time": 1.354653,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0080.png",
+        "head_x": 841.3391723583769,
+        "root_x": 858.44873046875,
+        "head_offset": -17.109558110373086
+      },
+      {
+        "time": 1.37131966666667,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0081.png",
+        "head_x": 841.2721057921185,
+        "root_x": 858.380432128906,
+        "head_offset": -17.108326336787513
+      },
+      {
+        "time": 1.38798633333333,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0082.png",
+        "head_x": 841.2716981292012,
+        "root_x": 858.312133789063,
+        "head_offset": -17.040435659861714
+      },
+      {
+        "time": 1.404653,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0083.png",
+        "head_x": 841.1968358292442,
+        "root_x": 858.243835449219,
+        "head_offset": -17.046999619974827
+      },
+      {
+        "time": 1.42131966666667,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0084.png",
+        "head_x": 841.1726738246726,
+        "root_x": 858.175537109375,
+        "head_offset": -17.002863284702357
+      },
+      {
+        "time": 1.438255,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0085.png",
+        "head_x": 841.0965212507815,
+        "root_x": 858.106140136719,
+        "head_offset": -17.00961888593747
+      },
+      {
+        "time": 1.45492166666667,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0086.png",
+        "head_x": 841.10244986976,
+        "root_x": 858.037841796875,
+        "head_offset": -16.935391927115006
+      },
+      {
+        "time": 1.47158833333333,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0087.png",
+        "head_x": 841.0369905942811,
+        "root_x": 857.969543457031,
+        "head_offset": -16.932552862749958
+      },
+      {
+        "time": 1.488255,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0088.png",
+        "head_x": 840.9779791866496,
+        "root_x": 857.901245117188,
+        "head_offset": -16.923265930538378
+      },
+      {
+        "time": 1.50492166666667,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0089.png",
+        "head_x": 840.905338336247,
+        "root_x": 857.832946777344,
+        "head_offset": -16.927608441096936
+      },
+      {
+        "time": 1.524745,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0090.png",
+        "head_x": 840.8948254344139,
+        "root_x": 857.751708984375,
+        "head_offset": -16.85688354996114
+      },
+      {
+        "time": 1.543253,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0091.png",
+        "head_x": 840.8132218358683,
+        "root_x": 857.675842285156,
+        "head_offset": -16.86262044928776
+      },
+      {
+        "time": 1.56130855555556,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0092.png",
+        "head_x": 840.8545899705896,
+        "root_x": 857.601867675781,
+        "head_offset": -16.747277705191436
+      },
+      {
+        "time": 1.57936411111111,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0093.png",
+        "head_x": 840.7951929601447,
+        "root_x": 857.527893066406,
+        "head_offset": -16.73270010626129
+      },
+      {
+        "time": 1.59605833333333,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0094.png",
+        "head_x": 840.7294055385194,
+        "root_x": 857.45947265625,
+        "head_offset": -16.73006711773064
+      },
+      {
+        "time": 1.61411388888889,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0095.png",
+        "head_x": 840.7255382461053,
+        "root_x": 857.443298339844,
+        "head_offset": -16.71776009373866
+      },
+      {
+        "time": 1.63083033333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0096.png",
+        "head_x": 840.6529448558688,
+        "root_x": 857.374816894531,
+        "head_offset": -16.72187203866224
+      },
+      {
+        "time": 1.64888588888889,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0097.png",
+        "head_x": 840.5643445142779,
+        "root_x": 857.30078125,
+        "head_offset": -16.736436735722123
+      },
+      {
+        "time": 1.66555255555555,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0098.png",
+        "head_x": 840.5014770481237,
+        "root_x": 857.232482910156,
+        "head_offset": -16.73100586203236
+      },
+      {
+        "time": 1.68221922222222,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0099.png",
+        "head_x": 840.4375642836719,
+        "root_x": 857.164184570313,
+        "head_offset": -16.726620286641037
+      },
+      {
+        "time": 1.69888588888889,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0100.png",
+        "head_x": 840.3695988494047,
+        "root_x": 857.095886230469,
+        "head_offset": -16.726287381064253
+      },
+      {
+        "time": 1.71555255555555,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0101.png",
+        "head_x": 840.3002163698516,
+        "root_x": 857.027587890625,
+        "head_offset": -16.72737152077343
+      },
+      {
+        "time": 1.73221922222222,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0102.png",
+        "head_x": 840.156768553368,
+        "root_x": 856.959289550781,
+        "head_offset": -16.802520997413012
+      },
+      {
+        "time": 1.74888588888889,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0103.png",
+        "head_x": 839.9820900872453,
+        "root_x": 856.890991210938,
+        "head_offset": -16.908901123692658
+      },
+      {
+        "time": 1.76555255555555,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0104.png",
+        "head_x": 839.910646233682,
+        "root_x": 856.822692871094,
+        "head_offset": -16.912046637412004
+      },
+      {
+        "time": 1.78221922222222,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0105.png",
+        "head_x": 839.8251383844549,
+        "root_x": 856.75439453125,
+        "head_offset": -16.92925614679507
+      },
+      {
+        "time": 1.79888588888889,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0106.png",
+        "head_x": 839.7561264467888,
+        "root_x": 856.686096191406,
+        "head_offset": -16.92996974461721
+      },
+      {
+        "time": 1.81555255555555,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0107.png",
+        "head_x": 839.6840849286757,
+        "root_x": 856.617797851563,
+        "head_offset": -16.933712922887253
+      },
+      {
+        "time": 1.83221922222222,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0108.png",
+        "head_x": 839.6142646626661,
+        "root_x": 856.549499511719,
+        "head_offset": -16.935234849052904
+      },
+      {
+        "time": 1.84888588888889,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0109.png",
+        "head_x": 839.5451866174614,
+        "root_x": 856.481201171875,
+        "head_offset": -16.936014554413646
+      },
+      {
+        "time": 1.86555255555555,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0110.png",
+        "head_x": 839.4654864626782,
+        "root_x": 856.412902832031,
+        "head_offset": -16.947416369352823
+      },
+      {
+        "time": 1.88221922222222,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0111.png",
+        "head_x": 839.3888906573968,
+        "root_x": 856.344604492188,
+        "head_offset": -16.95571383479114
+      },
+      {
+        "time": 1.89888588888889,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0112.png",
+        "head_x": 839.3185802402338,
+        "root_x": 856.276306152344,
+        "head_offset": -16.957725912110163
+      },
+      {
+        "time": 1.91555255555555,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0113.png",
+        "head_x": 839.173342226055,
+        "root_x": 856.2080078125,
+        "head_offset": -17.034665586445044
+      },
+      {
+        "time": 1.93221922222222,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0114.png",
+        "head_x": 839.1024286123884,
+        "root_x": 856.139709472656,
+        "head_offset": -17.03728086026763
+      },
+      {
+        "time": 1.94888588888889,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0115.png",
+        "head_x": 838.9290536817746,
+        "root_x": 856.071411132813,
+        "head_offset": -17.14235745103838
+      },
+      {
+        "time": 1.96555255555555,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0116.png",
+        "head_x": 838.8601764586228,
+        "root_x": 856.003112792969,
+        "head_offset": -17.142936334346132
+      },
+      {
+        "time": 1.98221922222222,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0117.png",
+        "head_x": 838.7933773430959,
+        "root_x": 855.934814453125,
+        "head_offset": -17.141437110029074
+      },
+      {
+        "time": 1.99888588888889,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0118.png",
+        "head_x": 838.7237547754708,
+        "root_x": 855.866516113281,
+        "head_offset": -17.14276133781027
+      },
+      {
+        "time": 2.01555255555555,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0119.png",
+        "head_x": 838.6448849191553,
+        "root_x": 855.798217773438,
+        "head_offset": -17.153332854282667
+      },
+      {
+        "time": 2.03221922222222,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0120.png",
+        "head_x": 838.5755720694091,
+        "root_x": 855.729919433594,
+        "head_offset": -17.1543473641849
+      },
+      {
+        "time": 2.04888588888889,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0121.png",
+        "head_x": 838.5069323208868,
+        "root_x": 855.66162109375,
+        "head_offset": -17.15468877286321
+      },
+      {
+        "time": 2.06555255555555,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0122.png",
+        "head_x": 838.4462567626535,
+        "root_x": 855.593322753906,
+        "head_offset": -17.147065991252475
+      },
+      {
+        "time": 2.08221922222222,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0123.png",
+        "head_x": 838.3788271925273,
+        "root_x": 855.525024414063,
+        "head_offset": -17.146197221535658
+      },
+      {
+        "time": 2.09888588888889,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0124.png",
+        "head_x": 838.3110066488798,
+        "root_x": 855.456726074219,
+        "head_offset": -17.145719425339166
+      },
+      {
+        "time": 2.11555255555555,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0125.png",
+        "head_x": 838.2429210575907,
+        "root_x": 855.388427734375,
+        "head_offset": -17.145506676784294
+      },
+      {
+        "time": 2.13221922222222,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0126.png",
+        "head_x": 838.1730037217849,
+        "root_x": 855.320129394531,
+        "head_offset": -17.147125672746142
+      },
+      {
+        "time": 2.14888588888889,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0127.png",
+        "head_x": 838.0937279058446,
+        "root_x": 855.251831054688,
+        "head_offset": -17.158103148843338
+      },
+      {
+        "time": 2.16555255555555,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0128.png",
+        "head_x": 838.0172303224892,
+        "root_x": 855.183532714844,
+        "head_offset": -17.166302392354737
+      },
+      {
+        "time": 2.18221922222222,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0129.png",
+        "head_x": 837.930079848263,
+        "root_x": 855.115234375,
+        "head_offset": -17.18515452673705
+      },
+      {
+        "time": 2.19888588888889,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0130.png",
+        "head_x": 837.8605673665783,
+        "root_x": 855.046936035156,
+        "head_offset": -17.186368668577757
+      },
+      {
+        "time": 2.21555255555555,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0131.png",
+        "head_x": 837.7545923982054,
+        "root_x": 854.978637695313,
+        "head_offset": -17.224045297107523
+      },
+      {
+        "time": 2.23221922222222,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0132.png",
+        "head_x": 837.6768744606325,
+        "root_x": 854.910339355469,
+        "head_offset": -17.233464894836516
+      },
+      {
+        "time": 2.24888588888889,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0133.png",
+        "head_x": 837.6125485916357,
+        "root_x": 854.842041015625,
+        "head_offset": -17.229492423989313
+      },
+      {
+        "time": 2.26555255555555,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0134.png",
+        "head_x": 837.4904930705422,
+        "root_x": 854.773742675781,
+        "head_offset": -17.28324960523878
+      },
+      {
+        "time": 2.28221922222222,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0135.png",
+        "head_x": 837.4139886498835,
+        "root_x": 854.705444335938,
+        "head_offset": -17.291455686054405
+      },
+      {
+        "time": 2.29888588888889,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0136.png",
+        "head_x": 837.3443121966006,
+        "root_x": 854.637145996094,
+        "head_offset": -17.292833799493337
+      },
+      {
+        "time": 2.31694144444444,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0137.png",
+        "head_x": 837.2620958071235,
+        "root_x": 854.563171386719,
+        "head_offset": -17.301075579595476
+      },
+      {
+        "time": 2.33360811111111,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0138.png",
+        "head_x": 837.1923546268205,
+        "root_x": 854.494873046875,
+        "head_offset": -17.302518420054525
+      },
+      {
+        "time": 2.35027477777777,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0139.png",
+        "head_x": 837.1211282953141,
+        "root_x": 854.426574707031,
+        "head_offset": -17.305446411716957
+      },
+      {
+        "time": 2.36694144444444,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0140.png",
+        "head_x": 837.0565898028128,
+        "root_x": 854.358276367188,
+        "head_offset": -17.30168656437513
+      },
+      {
+        "time": 2.38360811111111,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0141.png",
+        "head_x": 836.9873394553315,
+        "root_x": 854.289978027344,
+        "head_offset": -17.302638572012484
+      },
+      {
+        "time": 2.40027477777777,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0142.png",
+        "head_x": 836.9172993224324,
+        "root_x": 854.2216796875,
+        "head_offset": -17.304380365067573
+      },
+      {
+        "time": 2.43323433333333,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0143.png",
+        "head_x": 836.7861893497345,
+        "root_x": 854.086608886719,
+        "head_offset": -17.300419536984464
+      },
+      {
+        "time": 2.449901,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0144.png",
+        "head_x": 836.7225005889876,
+        "root_x": 854.018310546875,
+        "head_offset": -17.2958099578874
+      },
+      {
+        "time": 2.46656766666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0145.png",
+        "head_x": 836.6595021743842,
+        "root_x": 853.950012207031,
+        "head_offset": -17.290510032646807
+      },
+      {
+        "time": 2.48323433333333,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0146.png",
+        "head_x": 836.5881436241696,
+        "root_x": 853.881713867188,
+        "head_offset": -17.293570243018394
+      },
+      {
+        "time": 2.499901,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0147.png",
+        "head_x": 836.5178486945441,
+        "root_x": 853.813415527344,
+        "head_offset": -17.295566832799864
+      },
+      {
+        "time": 2.51656766666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0148.png",
+        "head_x": 836.4477705452955,
+        "root_x": 853.7451171875,
+        "head_offset": -17.297346642204502
+      },
+      {
+        "time": 2.53323433333333,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0149.png",
+        "head_x": 836.3733279525144,
+        "root_x": 853.676818847656,
+        "head_offset": -17.303490895141636
+      },
+      {
+        "time": 2.549901,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0150.png",
+        "head_x": 836.3030916873472,
+        "root_x": 853.608520507813,
+        "head_offset": -17.30542882046575
+      },
+      {
+        "time": 2.56656766666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0151.png",
+        "head_x": 836.2269116092797,
+        "root_x": 853.540222167969,
+        "head_offset": -17.313310558689295
+      },
+      {
+        "time": 2.58323433333333,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0152.png",
+        "head_x": 836.1582217963186,
+        "root_x": 853.471923828125,
+        "head_offset": -17.31370203180643
+      },
+      {
+        "time": 2.599901,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0153.png",
+        "head_x": 836.0905507838612,
+        "root_x": 853.403625488281,
+        "head_offset": -17.31307470441982
+      },
+      {
+        "time": 2.61656766666666,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0154.png",
+        "head_x": 836.0266564925932,
+        "root_x": 853.335327148438,
+        "head_offset": -17.308670655844708
+      },
+      {
+        "time": 2.63323433333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0155.png",
+        "head_x": 835.9545622732107,
+        "root_x": 853.267028808594,
+        "head_offset": -17.312466535383237
+      },
+      {
+        "time": 2.649901,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0156.png",
+        "head_x": 835.8854747076313,
+        "root_x": 853.19873046875,
+        "head_offset": -17.31325576111874
+      },
+      {
+        "time": 2.66656766666666,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0157.png",
+        "head_x": 835.8131687450459,
+        "root_x": 853.130432128906,
+        "head_offset": -17.31726338386011
+      },
+      {
+        "time": 2.68323433333333,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0158.png",
+        "head_x": 835.751407441043,
+        "root_x": 853.062133789063,
+        "head_offset": -17.310726348019898
+      },
+      {
+        "time": 2.699901,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0159.png",
+        "head_x": 835.6886462597477,
+        "root_x": 852.993835449219,
+        "head_offset": -17.30518918947132
+      },
+      {
+        "time": 2.71656766666666,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0160.png",
+        "head_x": 835.6230253337537,
+        "root_x": 852.925537109375,
+        "head_offset": -17.30251177562127
+      },
+      {
+        "time": 2.73323433333333,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0161.png",
+        "head_x": 835.5508522494382,
+        "root_x": 852.857238769531,
+        "head_offset": -17.306386520092815
+      },
+      {
+        "time": 2.749901,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0162.png",
+        "head_x": 835.4780187333058,
+        "root_x": 852.788940429688,
+        "head_offset": -17.310921696382138
+      },
+      {
+        "time": 2.76656766666666,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0163.png",
+        "head_x": 835.4037305716904,
+        "root_x": 852.720642089844,
+        "head_offset": -17.316911518153574
+      },
+      {
+        "time": 2.78323433333333,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0164.png",
+        "head_x": 835.3302295288618,
+        "root_x": 852.65234375,
+        "head_offset": -17.322114221138236
+      },
+      {
+        "time": 2.799901,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0165.png",
+        "head_x": 835.258266598321,
+        "root_x": 852.584045410156,
+        "head_offset": -17.325778811834994
+      },
+      {
+        "time": 2.81656766666666,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0166.png",
+        "head_x": 835.1857402371027,
+        "root_x": 852.515747070313,
+        "head_offset": -17.33000683321029
+      },
+      {
+        "time": 2.83323433333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0167.png",
+        "head_x": 835.1201209149709,
+        "root_x": 852.447387695313,
+        "head_offset": -17.32726678034203
+      },
+      {
+        "time": 2.849901,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0168.png",
+        "head_x": 835.0639954931568,
+        "root_x": 852.379089355469,
+        "head_offset": -17.31509386231221
+      },
+      {
+        "time": 2.86656766666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0169.png",
+        "head_x": 835.0006790850223,
+        "root_x": 852.310791015625,
+        "head_offset": -17.310111930602716
+      },
+      {
+        "time": 2.88323433333333,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0170.png",
+        "head_x": 834.9284513396304,
+        "root_x": 852.242492675781,
+        "head_offset": -17.31404133615058
+      },
+      {
+        "time": 2.899901,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0171.png",
+        "head_x": 834.9584603047315,
+        "root_x": 852.174194335938,
+        "head_offset": -17.215734031206466
+      },
+      {
+        "time": 2.91656766666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0172.png",
+        "head_x": 834.8851040125926,
+        "root_x": 852.105895996094,
+        "head_offset": -17.220791983501385
+      },
+      {
+        "time": 2.93323433333333,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0173.png",
+        "head_x": 834.9138174881701,
+        "root_x": 852.03759765625,
+        "head_offset": -17.12378016807986
+      },
+      {
+        "time": 2.94990099999999,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0174.png",
+        "head_x": 834.8508761914428,
+        "root_x": 851.969299316406,
+        "head_offset": -17.118423124963215
+      },
+      {
+        "time": 2.96656766666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0175.png",
+        "head_x": 834.7871310997014,
+        "root_x": 851.901000976563,
+        "head_offset": -17.1138698768616
+      },
+      {
+        "time": 2.98323433333333,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0176.png",
+        "head_x": 834.7183786540704,
+        "root_x": 851.832702636719,
+        "head_offset": -17.114323982648557
+      },
+      {
+        "time": 2.99990099999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0177.png",
+        "head_x": 834.6475691761932,
+        "root_x": 851.764404296875,
+        "head_offset": -17.1168351206818
+      },
+      {
+        "time": 3.01656766666666,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0178.png",
+        "head_x": 834.6386998538852,
+        "root_x": 851.696105957031,
+        "head_offset": -17.05740610314581
+      },
+      {
+        "time": 3.03323433333333,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0179.png",
+        "head_x": 834.6219339587608,
+        "root_x": 851.627807617188,
+        "head_offset": -17.005873658427163
+      },
+      {
+        "time": 3.04990099999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0180.png",
+        "head_x": 834.5607602968358,
+        "root_x": 851.559509277344,
+        "head_offset": -16.99874898050814
+      },
+      {
+        "time": 3.06656766666666,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0181.png",
+        "head_x": 834.5726565168231,
+        "root_x": 851.4912109375,
+        "head_offset": -16.918554420676855
+      },
+      {
+        "time": 3.08323433333333,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0182.png",
+        "head_x": 834.4980781516297,
+        "root_x": 851.422912597656,
+        "head_offset": -16.924834446026352
+      },
+      {
+        "time": 3.09990099999999,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0183.png",
+        "head_x": 834.430306889087,
+        "root_x": 851.354614257813,
+        "head_offset": -16.924307368725977
+      },
+      {
+        "time": 3.11656766666666,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0184.png",
+        "head_x": 834.3565699987852,
+        "root_x": 851.286315917969,
+        "head_offset": -16.9297459191838
+      },
+      {
+        "time": 3.13323433333333,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0185.png",
+        "head_x": 834.2916898374529,
+        "root_x": 851.218017578125,
+        "head_offset": -16.92632774067215
+      },
+      {
+        "time": 3.14990099999999,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0186.png",
+        "head_x": 834.3040811758563,
+        "root_x": 851.149719238281,
+        "head_offset": -16.84563806242477
+      },
+      {
+        "time": 3.16656766666666,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0187.png",
+        "head_x": 834.3592383780335,
+        "root_x": 851.081420898438,
+        "head_offset": -16.72218252040443
+      },
+      {
+        "time": 3.18323433333333,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0188.png",
+        "head_x": 834.2863215867958,
+        "root_x": 851.013122558594,
+        "head_offset": -16.726800971798184
+      },
+      {
+        "time": 3.19990099999999,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0189.png",
+        "head_x": 834.2278542047143,
+        "root_x": 850.94482421875,
+        "head_offset": -16.716970014035724
+      },
+      {
+        "time": 3.21656766666666,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0190.png",
+        "head_x": 834.184194185116,
+        "root_x": 850.886596679688,
+        "head_offset": -16.70240249457197
+      },
+      {
+        "time": 3.23323433333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0191.png",
+        "head_x": 834.1128922477526,
+        "root_x": 850.818298339844,
+        "head_offset": -16.70540609209138
+      },
+      {
+        "time": 3.24990099999999,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0192.png",
+        "head_x": 834.027873122468,
+        "root_x": 850.75,
+        "head_offset": -16.72212687753199
+      },
+      {
+        "time": 3.26656766666666,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0193.png",
+        "head_x": 833.9517674391813,
+        "root_x": 850.681701660156,
+        "head_offset": -16.72993422097477
+      },
+      {
+        "time": 3.28323433333333,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0194.png",
+        "head_x": 833.8736026249319,
+        "root_x": 850.613403320313,
+        "head_offset": -16.739800695381064
+      },
+      {
+        "time": 3.29990099999999,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0195.png",
+        "head_x": 833.8015675880995,
+        "root_x": 850.545104980469,
+        "head_offset": -16.74353739236949
+      },
+      {
+        "time": 3.31656766666666,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0196.png",
+        "head_x": 833.7352856438591,
+        "root_x": 850.476806640625,
+        "head_offset": -16.74152099676587
+      },
+      {
+        "time": 3.33323433333333,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0197.png",
+        "head_x": 833.5991397134368,
+        "root_x": 850.408508300781,
+        "head_offset": -16.809368587344238
+      },
+      {
+        "time": 3.34990099999999,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0198.png",
+        "head_x": 833.4281448174211,
+        "root_x": 850.340209960938,
+        "head_offset": -16.912065143516884
+      },
+      {
+        "time": 3.36656766666666,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0199.png",
+        "head_x": 833.3608799974406,
+        "root_x": 850.271911621094,
+        "head_offset": -16.911031623653344
+      },
+      {
+        "time": 3.38323433333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0200.png",
+        "head_x": 833.2848769400362,
+        "root_x": 850.20361328125,
+        "head_offset": -16.918736341213844
+      },
+      {
+        "time": 3.39990099999999,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0201.png",
+        "head_x": 833.217388894219,
+        "root_x": 850.135314941406,
+        "head_offset": -16.917926047187052
+      },
+      {
+        "time": 3.41656766666666,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0202.png",
+        "head_x": 833.1300378738688,
+        "root_x": 850.067016601563,
+        "head_offset": -16.936978727694168
+      },
+      {
+        "time": 3.43323433333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0203.png",
+        "head_x": 833.054192065873,
+        "root_x": 849.998718261719,
+        "head_offset": -16.944526195845924
+      },
+      {
+        "time": 3.44990099999999,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0204.png",
+        "head_x": 832.9898697108611,
+        "root_x": 849.930419921875,
+        "head_offset": -16.940550211013942
+      },
+      {
+        "time": 3.46656766666666,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0205.png",
+        "head_x": 832.9159489254045,
+        "root_x": 849.862121582031,
+        "head_offset": -16.946172656626572
+      },
+      {
+        "time": 3.48323433333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0206.png",
+        "head_x": 832.83418589349,
+        "root_x": 849.793823242188,
+        "head_offset": -16.959637348697925
+      },
+      {
+        "time": 3.49990099999999,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0207.png",
+        "head_x": 832.7632798551269,
+        "root_x": 849.725524902344,
+        "head_offset": -16.96224504721704
+      },
+      {
+        "time": 3.51656766666666,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0208.png",
+        "head_x": 832.6175114717428,
+        "root_x": 849.6572265625,
+        "head_offset": -17.039715090757227
+      },
+      {
+        "time": 3.53323433333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0209.png",
+        "head_x": 832.5596436582437,
+        "root_x": 849.588928222656,
+        "head_offset": -17.029284564412364
+      },
+      {
+        "time": 3.54990099999999,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0210.png",
+        "head_x": 832.3978611825629,
+        "root_x": 849.520629882813,
+        "head_offset": -17.12276870025005
+      },
+      {
+        "time": 3.56656766666666,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0211.png",
+        "head_x": 832.323017777062,
+        "root_x": 849.452331542969,
+        "head_offset": -17.129313765907
+      },
+      {
+        "time": 3.58323433333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0212.png",
+        "head_x": 832.2537753082338,
+        "root_x": 849.384033203125,
+        "head_offset": -17.1302578948912
+      },
+      {
+        "time": 3.59990099999999,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0213.png",
+        "head_x": 832.1846679857135,
+        "root_x": 849.315734863281,
+        "head_offset": -17.13106687756749
+      },
+      {
+        "time": 3.61656766666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0214.png",
+        "head_x": 832.1076949145363,
+        "root_x": 849.247436523438,
+        "head_offset": -17.13974160890166
+      },
+      {
+        "time": 3.63323433333333,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0215.png",
+        "head_x": 832.0275247809832,
+        "root_x": 849.179138183594,
+        "head_offset": -17.151613402610792
+      },
+      {
+        "time": 3.64990099999999,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0216.png",
+        "head_x": 831.9463326650762,
+        "root_x": 849.11083984375,
+        "head_offset": -17.16450717867383
+      },
+      {
+        "time": 3.66656766666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0217.png",
+        "head_x": 831.8802036797866,
+        "root_x": 849.042541503906,
+        "head_offset": -17.16233782411939
+      },
+      {
+        "time": 3.68323433333333,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0218.png",
+        "head_x": 831.8135607935981,
+        "root_x": 848.974243164063,
+        "head_offset": -17.160682370464883
+      },
+      {
+        "time": 3.69990099999999,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0219.png",
+        "head_x": 831.749243503874,
+        "root_x": 848.905944824219,
+        "head_offset": -17.15670132034495
+      },
+      {
+        "time": 3.71656766666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0220.png",
+        "head_x": 831.6814802892129,
+        "root_x": 848.837646484375,
+        "head_offset": -17.156166195162086
+      },
+      {
+        "time": 3.73323433333333,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0221.png",
+        "head_x": 831.607314939734,
+        "root_x": 848.769348144531,
+        "head_offset": -17.162033204797012
+      },
+      {
+        "time": 3.74990099999999,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0222.png",
+        "head_x": 831.5366190471148,
+        "root_x": 848.701049804688,
+        "head_offset": -17.1644307575732
+      },
+      {
+        "time": 3.76656766666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0223.png",
+        "head_x": 831.4748302287121,
+        "root_x": 848.632751464844,
+        "head_offset": -17.15792123613187
+      },
+      {
+        "time": 3.78323433333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0224.png",
+        "head_x": 831.4079758108571,
+        "root_x": 848.564453125,
+        "head_offset": -17.156477314142876
+      },
+      {
+        "time": 3.79990099999999,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0225.png",
+        "head_x": 831.3399755232022,
+        "root_x": 848.496154785156,
+        "head_offset": -17.156179261953866
+      },
+      {
+        "time": 3.81656766666666,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0226.png",
+        "head_x": 831.2226739832205,
+        "root_x": 848.427856445313,
+        "head_offset": -17.205182462092466
+      },
+      {
+        "time": 3.83323433333333,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0227.png",
+        "head_x": 831.1367517030535,
+        "root_x": 848.359558105469,
+        "head_offset": -17.222806402415472
+      },
+      {
+        "time": 3.84990099999999,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0228.png",
+        "head_x": 831.0654923129946,
+        "root_x": 848.291259765625,
+        "head_offset": -17.225767452630407
+      },
+      {
+        "time": 3.86656766666666,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0229.png",
+        "head_x": 830.9258393674503,
+        "root_x": 848.222961425781,
+        "head_offset": -17.29712205833073
+      },
+      {
+        "time": 3.88323433333332,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0230.png",
+        "head_x": 830.8456786352942,
+        "root_x": 848.154663085938,
+        "head_offset": -17.30898445064372
+      },
+      {
+        "time": 3.89990099999999,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0231.png",
+        "head_x": 830.7788167898739,
+        "root_x": 848.086364746094,
+        "head_offset": -17.307547956220105
+      },
+      {
+        "time": 3.91656766666666,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0232.png",
+        "head_x": 830.7200955930348,
+        "root_x": 848.01806640625,
+        "head_offset": -17.297970813215215
+      },
+      {
+        "time": 3.93323433333332,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0233.png",
+        "head_x": 830.658130547863,
+        "root_x": 847.949768066406,
+        "head_offset": -17.291637518542984
+      },
+      {
+        "time": 3.94990099999999,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0234.png",
+        "head_x": 830.5896099140018,
+        "root_x": 847.881469726563,
+        "head_offset": -17.291859812561142
+      },
+      {
+        "time": 3.96656766666666,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0235.png",
+        "head_x": 830.5199416772216,
+        "root_x": 847.813171386719,
+        "head_offset": -17.293229709497382
+      },
+      {
+        "time": 3.98323433333332,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0236.png",
+        "head_x": 830.4504339045095,
+        "root_x": 847.744873046875,
+        "head_offset": -17.29443914236549
+      },
+      {
+        "time": 3.99990099999999,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0237.png",
+        "head_x": 830.376971200858,
+        "root_x": 847.676574707031,
+        "head_offset": -17.29960350617307
+      },
+      {
+        "time": 4.01656766666666,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0238.png",
+        "head_x": 830.3101626750827,
+        "root_x": 847.608276367188,
+        "head_offset": -17.29811369210529
+      },
+      {
+        "time": 4.03323433333332,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0239.png",
+        "head_x": 830.2340914582261,
+        "root_x": 847.539916992188,
+        "head_offset": -17.305825533961865
+      },
+      {
+        "time": 4.04990099999999,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0240.png",
+        "head_x": 830.1640976918113,
+        "root_x": 847.471618652344,
+        "head_offset": -17.307520960532656
+      },
+      {
+        "time": 4.06656766666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0241.png",
+        "head_x": 830.0961104219666,
+        "root_x": 847.4033203125,
+        "head_offset": -17.307209890533386
+      },
+      {
+        "time": 4.08323433333332,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0242.png",
+        "head_x": 830.0343510246648,
+        "root_x": 847.335021972656,
+        "head_offset": -17.300670947991193
+      },
+      {
+        "time": 4.09990099999999,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0243.png",
+        "head_x": 829.9631121689472,
+        "root_x": 847.266723632813,
+        "head_offset": -17.303611463865764
+      },
+      {
+        "time": 4.11656766666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0244.png",
+        "head_x": 829.8936201084659,
+        "root_x": 847.198425292969,
+        "head_offset": -17.30480518450304
+      },
+      {
+        "time": 4.13323433333332,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0245.png",
+        "head_x": 829.8227791668683,
+        "root_x": 847.130126953125,
+        "head_offset": -17.30734778625674
+      },
+      {
+        "time": 4.14990099999999,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0246.png",
+        "head_x": 829.7608603769459,
+        "root_x": 847.061828613281,
+        "head_offset": -17.300968236335166
+      },
+      {
+        "time": 4.16656766666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0247.png",
+        "head_x": 829.6970621081566,
+        "root_x": 846.993530273438,
+        "head_offset": -17.29646816528134
+      },
+      {
+        "time": 4.18323433333332,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0248.png",
+        "head_x": 829.6307981248304,
+        "root_x": 846.925231933594,
+        "head_offset": -17.29443380876353
+      },
+      {
+        "time": 4.19990099999999,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0249.png",
+        "head_x": 829.5565001450877,
+        "root_x": 846.85693359375,
+        "head_offset": -17.30043344866226
+      },
+      {
+        "time": 4.21656766666666,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0250.png",
+        "head_x": 829.4858905635788,
+        "root_x": 846.788635253906,
+        "head_offset": -17.302744690327245
+      },
+      {
+        "time": 4.23323433333332,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0251.png",
+        "head_x": 829.4101165041606,
+        "root_x": 846.720336914063,
+        "head_offset": -17.3102204099024
+      },
+      {
+        "time": 4.24990099999999,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0252.png",
+        "head_x": 829.3401963936362,
+        "root_x": 846.652038574219,
+        "head_offset": -17.311842180582744
+      },
+      {
+        "time": 4.26656766666666,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0253.png",
+        "head_x": 829.2649317692928,
+        "root_x": 846.583740234375,
+        "head_offset": -17.318808465082157
+      },
+      {
+        "time": 4.28323433333332,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0254.png",
+        "head_x": 829.1874719042116,
+        "root_x": 846.515441894531,
+        "head_offset": -17.32796999031939
+      },
+      {
+        "time": 4.29990099999999,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0255.png",
+        "head_x": 829.1223276736921,
+        "root_x": 846.447143554688,
+        "head_offset": -17.324815880995857
+      },
+      {
+        "time": 4.31656766666666,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0256.png",
+        "head_x": 829.0573211865208,
+        "root_x": 846.378845214844,
+        "head_offset": -17.32152402832321
+      },
+      {
+        "time": 4.33323433333332,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0257.png",
+        "head_x": 828.9954176747431,
+        "root_x": 846.310546875,
+        "head_offset": -17.315129200256933
+      },
+      {
+        "time": 4.34990099999999,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0258.png",
+        "head_x": 828.9233265856524,
+        "root_x": 846.242248535156,
+        "head_offset": -17.318921949503647
+      },
+      {
+        "time": 4.36656766666666,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0259.png",
+        "head_x": 828.8525023444366,
+        "root_x": 846.173950195313,
+        "head_offset": -17.321447850876325
+      },
+      {
+        "time": 4.38323433333332,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0260.png",
+        "head_x": 828.787619233834,
+        "root_x": 846.105651855469,
+        "head_offset": -17.318032621634984
+      },
+      {
+        "time": 4.39990099999999,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0261.png",
+        "head_x": 828.7260880534881,
+        "root_x": 846.037353515625,
+        "head_offset": -17.31126546213693
+      },
+      {
+        "time": 4.41656766666666,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0262.png",
+        "head_x": 828.6657633831717,
+        "root_x": 845.969055175781,
+        "head_offset": -17.303291792609343
+      },
+      {
+        "time": 4.43323433333332,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0263.png",
+        "head_x": 828.5964881674279,
+        "root_x": 845.900756835938,
+        "head_offset": -17.304268668510076
+      },
+      {
+        "time": 4.44990099999999,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0264.png",
+        "head_x": 828.530205729829,
+        "root_x": 845.832458496094,
+        "head_offset": -17.302252766264928
+      },
+      {
+        "time": 4.46656766666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0265.png",
+        "head_x": 828.4607132422951,
+        "root_x": 845.76416015625,
+        "head_offset": -17.303446913954872
+      },
+      {
+        "time": 4.48323433333332,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0266.png",
+        "head_x": 828.3880597328846,
+        "root_x": 845.695861816406,
+        "head_offset": -17.307802083521437
+      },
+      {
+        "time": 4.49990099999999,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0267.png",
+        "head_x": 828.4395822564481,
+        "root_x": 845.627563476563,
+        "head_offset": -17.187981220114807
+      },
+      {
+        "time": 4.51656766666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0268.png",
+        "head_x": 828.36910310429,
+        "root_x": 845.559265136719,
+        "head_offset": -17.19016203242893
+      },
+      {
+        "time": 4.53323433333332,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0269.png",
+        "head_x": 828.378591349772,
+        "root_x": 845.490966796875,
+        "head_offset": -17.112375447102977
+      },
+      {
+        "time": 4.54990099999999,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0270.png",
+        "head_x": 828.3115072652536,
+        "root_x": 845.422668457031,
+        "head_offset": -17.111161191777455
+      },
+      {
+        "time": 4.56656766666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0271.png",
+        "head_x": 828.24770704273,
+        "root_x": 845.354370117188,
+        "head_offset": -17.10666307445797
+      },
+      {
+        "time": 4.58323433333332,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0272.png",
+        "head_x": 828.1781567496789,
+        "root_x": 845.286071777344,
+        "head_offset": -17.107915027665058
+      },
+      {
+        "time": 4.59990099999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0273.png",
+        "head_x": 828.1056377349232,
+        "root_x": 845.2177734375,
+        "head_offset": -17.11213570257678
+      },
+      {
+        "time": 4.61656766666666,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0274.png",
+        "head_x": 828.0973036640341,
+        "root_x": 845.149475097656,
+        "head_offset": -17.05217143362188
+      },
+      {
+        "time": 4.63323433333332,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0275.png",
+        "head_x": 828.0710608799588,
+        "root_x": 845.081176757813,
+        "head_offset": -17.010115877854105
+      },
+      {
+        "time": 4.64990099999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0276.png",
+        "head_x": 828.0029487894276,
+        "root_x": 845.012878417969,
+        "head_offset": -17.009929628541386
+      },
+      {
+        "time": 4.66656766666666,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0277.png",
+        "head_x": 828.0141819160958,
+        "root_x": 844.944580078125,
+        "head_offset": -16.930398162029178
+      },
+      {
+        "time": 4.68323433333332,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0278.png",
+        "head_x": 827.950949165769,
+        "root_x": 844.876281738281,
+        "head_offset": -16.925332572512048
+      },
+      {
+        "time": 4.69990099999999,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0279.png",
+        "head_x": 827.8820457097016,
+        "root_x": 844.807983398438,
+        "head_offset": -16.925937688736326
+      },
+      {
+        "time": 4.71656766666666,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0280.png",
+        "head_x": 827.8020973488879,
+        "root_x": 844.739685058594,
+        "head_offset": -16.937587709706122
+      },
+      {
+        "time": 4.73323433333332,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0281.png",
+        "head_x": 827.735635541719,
+        "root_x": 844.67138671875,
+        "head_offset": -16.935751177030966
+      },
+      {
+        "time": 4.74990099999999,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0282.png",
+        "head_x": 827.7441139707607,
+        "root_x": 844.603088378906,
+        "head_offset": -16.858974408145286
+      },
+      {
+        "time": 4.76656766666666,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0283.png",
+        "head_x": 827.7935488688121,
+        "root_x": 844.534790039063,
+        "head_offset": -16.741241170250873
+      },
+      {
+        "time": 4.78323433333332,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0284.png",
+        "head_x": 827.728895573975,
+        "root_x": 844.466491699219,
+        "head_offset": -16.737596125243954
+      },
+      {
+        "time": 4.79990099999999,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0285.png",
+        "head_x": 827.6655000213411,
+        "root_x": 844.398193359375,
+        "head_offset": -16.73269333803387
+      },
+      {
+        "time": 4.81656766666666,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/raccoon-adult-0286.png",
+        "head_x": 827.5931130752533,
+        "root_x": 844.329895019531,
+        "head_offset": -16.73678194427771
+      }
+    ],
+    "slow_window_fraction": 0.0,
+    "fast_window_fraction": 0.0,
+    "loop_head_jumps_px": [
+      -0.003867292414042822,
+      -0.04366001959829191
+    ],
+    "stop_head_jumps_px": [
+      0.011952086070095902
+    ],
+    "idle_captures": 47
+  }
+]

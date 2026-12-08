@@ -1,0 +1,93 @@
+{
+  "walk": {
+    "ground_minmax": [
+      233,
+      233
+    ],
+    "ground_std": 0.0,
+    "interior_translucent_max": 71,
+    "ghost_flags_over15": [
+      [
+        9,
+        16
+      ],
+      [
+        10,
+        46
+      ],
+      [
+        11,
+        25
+      ],
+      [
+        49,
+        30
+      ],
+      [
+        50,
+        71
+      ]
+    ],
+    "palette_rgb_mean_max": [
+      2.2059791749119166,
+      3.1782005308285126
+    ],
+    "clipped": [],
+    "max_adjacent_height_delta": 1
+  },
+  "jump": {
+    "ground_minmax": [
+      233,
+      233
+    ],
+    "ground_std": 0.0,
+    "interior_translucent_max": 349,
+    "ghost_flags_over15": [
+      [
+        1,
+        349
+      ],
+      [
+        2,
+        50
+      ],
+      [
+        5,
+        79
+      ],
+      [
+        6,
+        174
+      ],
+      [
+        8,
+        22
+      ],
+      [
+        9,
+        72
+      ],
+      [
+        10,
+        17
+      ],
+      [
+        12,
+        19
+      ]
+    ],
+    "palette_rgb_mean_max": [
+      2.4178975211388343,
+      4.476864619599915
+    ],
+    "clipped": [],
+    "max_adjacent_height_delta": 74
+  },
+  "raw_walk_ground_std": 2.9634814361190496,
+  "raw_walk_ground_range": [
+    233,
+    242
+  ],
+  "validation": "PASS dimensions, count, no clipping, exact final idle; FAIL visual quality",
+  "limitations": "Ghost metric is alpha-threshold + 5x5 erosion, not anatomical proof. Compact dark components include mouth/nose/ear marks, not certified eye count. Paw residual is a lower-band centroid proxy and unreliable at occlusion/support switches. No native playback."
+}

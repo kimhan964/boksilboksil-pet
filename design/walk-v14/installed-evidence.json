@@ -1,0 +1,75 @@
+{
+  "packages": [
+    {
+      "path": "C:\\Users\\rlagk\\Documents\\복슬복슬펫\\DesktopFriends.pck",
+      "bytes": 1399677200,
+      "sha256": "761d65eed05caae2371b1238e7f56e80e3fcb9ab3da43a83b17c17bd81523df3"
+    },
+    {
+      "path": "C:\\Users\\rlagk\\Documents\\복슬복슬펫\\전체동물-움직임점검-v12\\DesktopFriends.pck",
+      "bytes": 1399677264,
+      "sha256": "8a61f978fd463497fea4fc4edb83caa99c7f47a8925fe94707fbb3eb9bb9db2d"
+    }
+  ],
+  "normal_package_check": {
+    "failures": 0,
+    "new_walk_images": 1920,
+    "legacy_walk_images": 1024,
+    "poses": 384,
+    "outfit_images": 576
+  },
+  "installed_native_check": {
+    "renderer": "d3d12",
+    "banks": 2,
+    "captures": 964,
+    "failures": [],
+    "results": [
+      {
+        "species": "owl",
+        "stage": "baby",
+        "captures": 482,
+        "seen_frames": 60,
+        "expected_walk_frames": 60,
+        "playback_cycle_seconds": 2.3,
+        "missing": [],
+        "unexpected": [],
+        "blank": [],
+        "clipped": [],
+        "scales": [
+          [
+            0.32736000418663,
+            0.32736000418663
+          ]
+        ],
+        "pass": true
+      },
+      {
+        "species": "owl",
+        "stage": "adult",
+        "captures": 482,
+        "seen_frames": 60,
+        "expected_walk_frames": 60,
+        "playback_cycle_seconds": 2.3,
+        "missing": [],
+        "unexpected": [],
+        "blank": [],
+        "clipped": [],
+        "scales": [
+          [
+            0.351999998092651,
+            0.351999998092651
+          ]
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "route_tests": [
+    "WALK_V14_ROUTE_PASS 32 banks",
+    "RABBIT_RELEASE_ROUTE_PASS",
+    "HOP_CONTACT_TRAJECTORY PASS",
+    "WALK_PRESENTATION_STABLE 1024 checks"
+  ],
+  "final_ui_only_change": "Clarified all 16 species are available; repackaged after successful package and installed native validation. No asset/controller changes.",
+  "interactive_ui": "Installed preview launched; adult koala shown; baby button selected and stage label synchronized."
+}

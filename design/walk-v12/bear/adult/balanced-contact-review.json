@@ -1,0 +1,96 @@
+{
+  "rows": [
+    {
+      "file": "adult.png",
+      "soles": [
+        [
+          408.6686046511628,
+          931
+        ],
+        [
+          671.2704918032787,
+          929
+        ]
+      ],
+      "head_center_x": 535.7235905398179,
+      "fur_median": [
+        235,
+        170,
+        114
+      ]
+    },
+    {
+      "file": "contact-wide-balanced-0.png",
+      "soles": [
+        [
+          388.9360269360269,
+          929
+        ],
+        [
+          675.034398034398,
+          930
+        ]
+      ],
+      "head_center_x": 535.930675584765,
+      "fur_median": [
+        242,
+        169,
+        105
+      ]
+    },
+    {
+      "file": "contact-wide-balanced-1.png",
+      "soles": [
+        [
+          386.76351351351354,
+          930
+        ],
+        [
+          681.4364161849711,
+          931
+        ]
+      ],
+      "head_center_x": 535.9344965213971,
+      "fur_median": [
+        242,
+        169,
+        106
+      ]
+    },
+    {
+      "file": "contact-narrow-1.png",
+      "soles": [
+        [
+          415.06590257879657,
+          932
+        ],
+        [
+          654.3571428571429,
+          932
+        ]
+      ],
+      "head_center_x": 535.5514695032367,
+      "fur_median": [
+        237,
+        169,
+        109
+      ]
+    }
+  ],
+  "selected": [
+    "contact-wide-balanced-1.png",
+    "contact-narrow-1.png"
+  ],
+  "contact_travel_source_px": {
+    "near": 28.685416083443442,
+    "far": 26.6962463096678
+  },
+  "limits": "Contact drawings only; not approval of final gait. Passing poses and native runtime remain unmade/unverified.",
+  "next_passing_support_targets": {
+    "near_x": 401,
+    "far_x": 668,
+    "ground_y": 931,
+    "raised_sole_y": 908,
+    "body_rise_source_px": 5
+  }
+}

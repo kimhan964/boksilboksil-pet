@@ -1,0 +1,82 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "jobs": [
+    {
+      "name": "left",
+      "source": "https://3d.varco.ai/api/objects/dcca6af8ff47f909b0417aeae4f22c3e.png",
+      "prompt": "Precise palette-only correction. FIRST/source image is the exact animation cel to preserve. The second/reference is COLOR ONLY. Match source squirrel's tan fur to reference muted warm caramel: typical midtone RGB226,157,112, ivory253,243,222. Small reduction of excess orange/red; preserve warmth and soft shading. Do not make it gray or dull brown. Absolutely preserve every source contour, paw position, toe shape, body pose, head/ears, glossy eye highlights, arms, round tummy, tail/stripe, cyan background, camera and framing. Do not copy reference pose. No geometry changes. Output same entire source cel with ONLY color matched.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "f638c871-d960-46bd-9238-b9b661090699"
+      },
+      "reference": {
+        "kind": "nodeCreated",
+        "nodeId": "aa1e6708-8228-4a2e-a282-df62b213d243"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "267756b9-0f97-45f1-b581-690552fac7f1"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "2b5a26aa-4f67-471e-a6fa-1cff8f156819"
+      }
+    },
+    {
+      "name": "right",
+      "source": "https://3d.varco.ai/api/objects/9c1016df2bcf91a9e1dab76e4d4676f3.png",
+      "prompt": "Precise palette-only correction. FIRST/source image is the exact animation cel to preserve. The second/reference is COLOR ONLY. Match source squirrel's tan fur to reference muted warm caramel: typical midtone RGB226,157,112, ivory253,243,222. Small reduction of excess orange/red; preserve warmth and soft shading. Do not make it gray or dull brown. Absolutely preserve every source contour, paw position, toe shape, body pose, head/ears, glossy eye highlights, arms, round tummy, tail/stripe, cyan background, camera and framing. Do not copy reference pose. No geometry changes. Output same entire source cel with ONLY color matched.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "57bcb1d0-bf01-4769-a69a-78a660279296"
+      },
+      "reference": {
+        "kind": "nodeCreated",
+        "nodeId": "71742d31-93b4-4310-9186-30f8389c0a3a"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "51dc6d5d-7b95-473d-b479-b6f40b0dd4b4"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "3409c72b-6ce3-4a74-a541-9bd215860963"
+      }
+    }
+  ],
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"98bbb00e-0749-4992-b8af-85f10c4f6cca\"\n}"
+      }
+    ]
+  },
+  "status": "selected_outputs_installed_v12_preview",
+  "downloads": [
+    {
+      "file": "swing-left-tone-0.png",
+      "url": "https://3d.varco.ai/api/objects/b3320f29db2de213e000744218a56ab5.png"
+    },
+    {
+      "file": "swing-left-tone-1.png",
+      "url": "https://3d.varco.ai/api/objects/cca56efe5f03d9710b2c5ee16f6d0d62.png"
+    },
+    {
+      "file": "swing-right-tone-0.png",
+      "url": "https://3d.varco.ai/api/objects/9ceefb3cd823fea01a7dc29556dd35c3.png"
+    },
+    {
+      "file": "swing-right-tone-1.png",
+      "url": "https://3d.varco.ai/api/objects/917249053063ca9e16196cbf4d24b68b.png"
+    }
+  ],
+  "selection": {
+    "trial": [
+      "swing-left-tone-0.png",
+      "swing-right-tone-0.png"
+    ],
+    "reason": "Whole-image review: palette closer to contact master and near-equal passing rise; tone1 right changed body/ground height more. Not final naturalness approval."
+  },
+  "review": "CONTACT-REBUILD-REVIEW.md"
+}

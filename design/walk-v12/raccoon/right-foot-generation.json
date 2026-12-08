@@ -1,0 +1,24 @@
+{
+  "run": {
+    "kind": "runStarted",
+    "executionId": "8d36b514-e581-4e5f-a41b-8f415d08897e"
+  },
+  "jobs": [
+    {
+      "stage": "adult",
+      "name": "passing-09-screen-right",
+      "node": "62146288-23a4-477e-9287-354312fdd3ae",
+      "prompt": "Full-image edit of this exact adult raccoon. Walking passing pose. Lift the FOOT ON THE VIEWER'S RIGHT SIDE OF THE PICTURE, the small foot BELOW THE SMALL FAR ARM, at the RIGHT EDGE of the cream belly, originally near image x=740,y=900. Bend that short hind leg and draw its complete rounded paw with sole at y=850, visibly separated from the ground. Keep the other big paw ON THE VIEWER'S LEFT, UNDER THE TAIL, planted flat at y=908 and angled back left near x=425. The TAIL-SIDE PAW MUST NOT BE LIFTED. The paw under the small far arm MUST be lifted. Exactly TWO hind paws total. Keep the head, tummy and tail at their original coordinates with the original broad round shape; do not stretch, raise or narrow the torso. Complete front arm outlines, same gray-brown and cream palette, blue bandana. No extra feet, crossing, reaching hand or third leg. Original cyan background.",
+      "url": "/api/objects/78ef6152c68b0e4984974629c455e4ee.png",
+      "status": "success"
+    },
+    {
+      "stage": "baby",
+      "name": "passing-09-screen-right",
+      "node": "91b4828d-6cfb-43f1-8bec-cba180ce6170",
+      "prompt": "Full-image edit of this exact baby raccoon. Walking passing pose. Lift the FOOT ON THE VIEWER'S RIGHT SIDE OF THE PICTURE, the small foot BELOW THE SMALL FAR ARM, at the RIGHT EDGE of the cream belly, originally near image x=680,y=900. Bend that short hind leg and draw its complete rounded paw with sole at y=850, visibly separated from the ground. Keep the other big paw ON THE VIEWER'S LEFT, UNDER THE TAIL, planted flat at y=908 and angled back left near x=425. The TAIL-SIDE PAW MUST NOT BE LIFTED. The paw under the small far arm MUST be lifted. Exactly TWO hind paws total. Keep the head, tummy and tail at their original coordinates with the original broad round shape; do not stretch, raise or narrow the torso. Complete front arm outlines, same gray-brown and cream palette, blue bandana. No extra feet, crossing, reaching hand or third leg. Original cyan background.",
+      "url": "/api/objects/51f63c82adb89ea83f01f5de1b41d857.png",
+      "status": "success"
+    }
+  ]
+}

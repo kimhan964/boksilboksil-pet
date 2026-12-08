@@ -1,0 +1,27 @@
+{
+  "jobs": [
+    {
+      "name": "contact-right",
+      "x": 1023000,
+      "url": "https://3d.varco.ai/api/objects/f12bb039a0eb47633c4e4f3fdb316a8c.png",
+      "prompt": "Edit only the RIGHTMOST hind paw and its short lower leg, below the scarf knot. Move that entire rounded paw 55 pixels toward image RIGHT: its sole centre must be x784 rather than x729, at the same y909 flat floor. Current left paw centre x375 MUST stay unchanged. Keep the upper leg naturally connected to the tummy with a very short thick ankle. Exactly two hind feet, do not make a second foot or merge the front hand. Preserve every other shape, round face, plump tummy, eyes, tail, scarf and camera. Restore the exact muted caramel palette of the palette reference: fur RGB about 210,148,109, ivory belly 254,247,226, muted olive scarf128,150,73; avoid orange shift. Reference is only for colour, not pose. Whole 1024 image on pure cyan, no shadows, no floor.",
+      "node": "bc62314e-d536-4d78-b21e-b4dd9f0a6bab"
+    },
+    {
+      "name": "passing-support",
+      "x": 1025000,
+      "url": "https://3d.varco.ai/api/objects/0673c4dd171e59d8139ae3ce8a6a2ec3.png",
+      "prompt": "Edit only the planted RIGHT hind paw below the scarf knot of this baby otter walking cel. Shift the planted right paw 35 pixels toward image RIGHT so the sole centre is x745 at y910. Preserve the airborne LEFT paw at x425 sole y867 exactly. Right foot remains flat, toes and heel at y910; short thick rounded foot naturally joined to the existing broad tummy. Keep the complete upper body, head, face, front arms, tail, scarf, canvas framing and colours exactly unchanged. Huge round head, broad plump belly and tiny limbs must remain identical. The reference is palette only. No whole-body translation, no extra toes, no parts, no guides. One complete 1024 square image on identical pure cyan.",
+      "node": "64ebb8a0-0183-4c4b-8e2d-059d5a41c5ce"
+    }
+  ],
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"f4154cde-b002-4001-8f7c-850e1761575c\"\n}"
+      }
+    ]
+  },
+  "palette": "https://3d.varco.ai/api/objects/b48af0360ed3717fa13fe159361dbc88.png"
+}

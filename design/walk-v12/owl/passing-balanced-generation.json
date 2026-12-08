@@ -1,0 +1,31 @@
+{
+  "job": {
+    "name": "passing-09-balanced",
+    "url": "/api/objects/4bfecf919cd5b243e7e0c35f1179aa7b.png",
+    "prompt": "Edit ONLY the planted orange foot at the BOTTOM-LEFT of the owl, under the left side of the white feather belly. Shift this entire flat orange bird foot 14 pixels LEFT: its sole center moves from x457 to x443 on the 1024 canvas, at the same y954. Keep its exact width, height and toe lines. Naturally keep its very short ankle hidden by belly feathers. Do NOT change the raised bottom-right foot at x678/y933. Do not move the head, body, wings, scarf, checks or colors. Preserve both orange feet as separate feet: left flat on ground and right lifted. Full intact cute round owl, same camera/canvas/cyan background. This is a subtle shift of the planted orange foot only.",
+    "input": {
+      "kind": "nodeCreated",
+      "nodeId": "58301605-0522-4401-bf26-356cef982c58"
+    },
+    "txt": {
+      "kind": "nodeCreated",
+      "nodeId": "552f9403-c83d-4131-abba-8b43c8b3a380"
+    },
+    "act": {
+      "kind": "nodeCreated",
+      "nodeId": "9151d612-bd70-40e1-88b7-3d20220a10f0"
+    },
+    "downloads": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"9151d612-bd70-40e1-88b7-3d20220a10f0\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/3be9746ac69f00a801d12766a8550c76.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"9151d612-bd70-40e1-88b7-3d20220a10f0\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/34a82fc2fe2954575e8a568b42eb3b9c.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+        }
+      ]
+    }
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "f3d0b98f-be15-40a5-a618-69e7cca60ea5"
+  }
+}

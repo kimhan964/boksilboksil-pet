@@ -1,0 +1,945 @@
+{
+  "target_eye_distance": 40.81468103053346,
+  "target_eye_mid_x": 138.47906531033465,
+  "ground": 233,
+  "reference_height": 197,
+  "registration": {
+    "idlejump_2": [
+      {
+        "source_eye_points": [
+          [
+            281.0,
+            234.0
+          ],
+          [
+            370.0,
+            231.0
+          ]
+        ],
+        "scale": 0.4583316127999758,
+        "translation": [
+          -11,
+          27
+        ],
+        "bounds": [
+          41,
+          44,
+          191,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            265.0,
+            264.0
+          ],
+          [
+            350.0,
+            263.0
+          ]
+        ],
+        "scale": 0.4801394915094707,
+        "translation": [
+          -9,
+          18
+        ],
+        "bounds": [
+          37,
+          50,
+          192,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            283.0,
+            201.0
+          ],
+          [
+            371.0,
+            199.0
+          ]
+        ],
+        "scale": 0.4636834560300781,
+        "translation": [
+          -13,
+          53
+        ],
+        "bounds": [
+          38,
+          58,
+          192,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            265.0,
+            239.0
+          ],
+          [
+            353.0,
+            236.0
+          ]
+        ],
+        "scale": 0.46353391448523695,
+        "translation": [
+          -5,
+          29
+        ],
+        "bounds": [
+          41,
+          50,
+          189,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      }
+    ],
+    "eat_1": [
+      {
+        "source_eye_points": [
+          [
+            283.0,
+            253.0
+          ],
+          [
+            372.0,
+            251.0
+          ]
+        ],
+        "scale": 0.4584761741070873,
+        "translation": [
+          -12,
+          21
+        ],
+        "bounds": [
+          36,
+          37,
+          194,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            264.0,
+            248.0
+          ],
+          [
+            349.0,
+            243.0
+          ]
+        ],
+        "scale": 0.4793441190834492,
+        "translation": [
+          -8,
+          12
+        ],
+        "bounds": [
+          32,
+          28,
+          192,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            285.0,
+            244.0
+          ],
+          [
+            374.0,
+            241.0
+          ]
+        ],
+        "scale": 0.4583316127999758,
+        "translation": [
+          -13,
+          20
+        ],
+        "bounds": [
+          35,
+          35,
+          193,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            261.0,
+            242.0
+          ],
+          [
+            349.0,
+            237.0
+          ]
+        ],
+        "scale": 0.4630563520511841,
+        "translation": [
+          -3,
+          18
+        ],
+        "bounds": [
+          36,
+          33,
+          191,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      }
+    ],
+    "drink_1": [
+      {
+        "source_eye_points": [
+          [
+            280.0,
+            233.0
+          ],
+          [
+            369.0,
+            232.0
+          ]
+        ],
+        "scale": 0.45856297657685136,
+        "translation": [
+          -10,
+          17
+        ],
+        "bounds": [
+          37,
+          33,
+          193,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            259.0,
+            232.0
+          ],
+          [
+            348.0,
+            228.0
+          ]
+        ],
+        "scale": 0.45812945650712594,
+        "translation": [
+          -1,
+          17
+        ],
+        "bounds": [
+          37,
+          31,
+          190,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            287.0,
+            213.0
+          ],
+          [
+            379.0,
+            210.0
+          ]
+        ],
+        "scale": 0.4434021591715123,
+        "translation": [
+          -9,
+          28
+        ],
+        "bounds": [
+          37,
+          39,
+          189,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            264.0,
+            226.0
+          ],
+          [
+            352.0,
+            222.0
+          ]
+        ],
+        "scale": 0.4633247991843297,
+        "translation": [
+          -4,
+          18
+        ],
+        "bounds": [
+          36,
+          31,
+          192,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      }
+    ],
+    "sleep_1": [
+      {
+        "source_eye_points": [
+          [
+            290.0,
+            258.0
+          ],
+          [
+            384.0,
+            247.0
+          ]
+        ],
+        "scale": 0.43125596951845657,
+        "translation": [
+          -7,
+          45
+        ],
+        "bounds": [
+          38,
+          58,
+          191,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            299.0,
+            342.0
+          ],
+          [
+            388.0,
+            333.0
+          ]
+        ],
+        "scale": 0.4562649767632491,
+        "translation": [
+          -18,
+          41
+        ],
+        "bounds": [
+          13,
+          102,
+          189,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            313.0,
+            314.0
+          ],
+          [
+            403.0,
+            303.0
+          ]
+        ],
+        "scale": 0.4501467124398146,
+        "translation": [
+          -23,
+          41
+        ],
+        "bounds": [
+          9,
+          107,
+          184,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            280.0,
+            265.0
+          ],
+          [
+            374.0,
+            243.0
+          ]
+        ],
+        "scale": 0.42277417490188374,
+        "translation": [
+          0,
+          49
+        ],
+        "bounds": [
+          41,
+          63,
+          188,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      }
+    ],
+    "pet_1": [
+      {
+        "source_eye_points": [
+          [
+            278.0,
+            217.0
+          ],
+          [
+            371.0,
+            203.0
+          ]
+        ],
+        "scale": 0.43397777432313916,
+        "translation": [
+          -2,
+          29
+        ],
+        "bounds": [
+          45,
+          39,
+          186,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            264.0,
+            243.0
+          ],
+          [
+            354.0,
+            202.0
+          ]
+        ],
+        "scale": 0.41269079047329993,
+        "translation": [
+          11,
+          38
+        ],
+        "bounds": [
+          42,
+          48,
+          181,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            259.0,
+            246.0
+          ],
+          [
+            345.0,
+            202.0
+          ]
+        ],
+        "scale": 0.4225022652318424,
+        "translation": [
+          11,
+          35
+        ],
+        "bounds": [
+          42,
+          45,
+          184,
+          234
+        ],
+        "removed_pixels": 0,
+        "registered_eye_distance": 40.81468103053346
+      },
+      {
+        "source_eye_points": [
+          [
+            272.0,
+            222.0
+          ],
+          [
+            365.0,
+            207.0
+          ]
+        ],
+        "scale": 0.43326808002272116,
+        "translation": [
+          0,
+          29
+        ],
+        "bounds": [
+          48,
+          41,
+          187,
+          234
+        ],
+        "removed_pixels": 480,
+        "registered_eye_distance": 40.81468103053346
+      }
+    ]
+  },
+  "actions": {
+    "eat": {
+      "frames": [
+        {
+          "source": "key",
+          "key": 0,
+          "ghost": 0
+        },
+        {
+          "source": "visual_hold",
+          "source_cel": 0,
+          "reason": "faint doubled paw/body contour",
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 0,
+          "t": 0.6666666666666666,
+          "raw_ghost": 6,
+          "ghost": 6
+        },
+        {
+          "source": "key",
+          "key": 1,
+          "ghost": 1
+        },
+        {
+          "source": "rife",
+          "interval": 1,
+          "t": 0.3333333333333333,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 1,
+          "t": 0.6666666666666666,
+          "raw_ghost": 1,
+          "ghost": 1
+        },
+        {
+          "source": "key",
+          "key": 2,
+          "ghost": 2
+        },
+        {
+          "source": "rife",
+          "interval": 2,
+          "t": 0.3333333333333333,
+          "raw_ghost": 3,
+          "ghost": 3
+        },
+        {
+          "source": "rife",
+          "interval": 2,
+          "t": 0.6666666666666666,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 3,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 3,
+          "t": 0.3333333333333333,
+          "raw_ghost": 1,
+          "ghost": 1
+        },
+        {
+          "source": "rife",
+          "interval": 3,
+          "t": 0.6666666666666666,
+          "raw_ghost": 5,
+          "ghost": 5
+        },
+        {
+          "source": "key",
+          "key": 4,
+          "ghost": 1
+        },
+        {
+          "source": "rife",
+          "interval": 4,
+          "t": 0.3333333333333333,
+          "raw_ghost": 17,
+          "ghost": 17
+        },
+        {
+          "source": "rife",
+          "interval": 4,
+          "t": 0.6666666666666666,
+          "raw_ghost": 2,
+          "ghost": 2
+        },
+        {
+          "source": "key",
+          "key": 5,
+          "ghost": 0
+        }
+      ],
+      "max_consecutive_identical": 2,
+      "unique": 14,
+      "endpoint_idle": true
+    },
+    "drink": {
+      "frames": [
+        {
+          "source": "key",
+          "key": 0,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 0,
+          "t": 0.3333333333333333,
+          "raw_ghost": 8,
+          "ghost": 8
+        },
+        {
+          "source": "rife",
+          "interval": 0,
+          "t": 0.75,
+          "raw_ghost": 11,
+          "ghost": 11
+        },
+        {
+          "source": "key",
+          "key": 1,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 1,
+          "t": 0.3333333333333333,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 1,
+          "t": 0.6666666666666666,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 2,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 2,
+          "t": 0.3333333333333333,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 2,
+          "t": 0.6666666666666666,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 3,
+          "ghost": 0
+        },
+        {
+          "source": "visual_hold",
+          "source_cel": 9,
+          "reason": "faint doubled paw/body contour",
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 3,
+          "t": 0.75,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 4,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 4,
+          "t": 0.3333333333333333,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 4,
+          "t": 0.6666666666666666,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 5,
+          "ghost": 0
+        }
+      ],
+      "max_consecutive_identical": 2,
+      "unique": 14,
+      "endpoint_idle": true
+    },
+    "sleep": {
+      "frames": [
+        {
+          "source": "key",
+          "key": 0,
+          "ghost": 0
+        },
+        {
+          "source": "visual_hold",
+          "source_cel": 0,
+          "reason": "faint doubled paw/body contour",
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 0,
+          "t": 0.75,
+          "raw_ghost": 7,
+          "ghost": 7
+        },
+        {
+          "source": "key",
+          "key": 1,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 1,
+          "t": 0.16666666666666666,
+          "raw_ghost": 6,
+          "ghost": 6
+        },
+        {
+          "source": "rife",
+          "interval": 1,
+          "t": 0.8333333333333334,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 2,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 2,
+          "t": 0.3333333333333333,
+          "raw_ghost": 2,
+          "ghost": 2
+        },
+        {
+          "source": "rife",
+          "interval": 2,
+          "t": 0.6666666666666666,
+          "raw_ghost": 2,
+          "ghost": 2
+        },
+        {
+          "source": "key",
+          "key": 3,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 3,
+          "t": 0.25,
+          "raw_ghost": 1,
+          "ghost": 1
+        },
+        {
+          "source": "rife",
+          "interval": 3,
+          "t": 0.9166666666666666,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 4,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 4,
+          "t": 0.25,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 4,
+          "t": 0.6666666666666666,
+          "raw_ghost": 9,
+          "ghost": 9
+        },
+        {
+          "source": "key",
+          "key": 5,
+          "ghost": 0
+        }
+      ],
+      "max_consecutive_identical": 2,
+      "unique": 14,
+      "endpoint_idle": true
+    },
+    "pet": {
+      "frames": [
+        {
+          "source": "key",
+          "key": 0,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 0,
+          "t": 0.3333333333333333,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 0,
+          "t": 0.6666666666666666,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 1,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 1,
+          "t": 0.3333333333333333,
+          "raw_ghost": 18,
+          "ghost": 18
+        },
+        {
+          "source": "rife",
+          "interval": 1,
+          "t": 0.6666666666666666,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 2,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 2,
+          "t": 0.3333333333333333,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "visual_hold",
+          "source_cel": 9,
+          "reason": "faint doubled paw/body contour",
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 3,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 3,
+          "t": 0.25,
+          "raw_ghost": 1,
+          "ghost": 1
+        },
+        {
+          "source": "rife",
+          "interval": 3,
+          "t": 0.6666666666666666,
+          "raw_ghost": 1,
+          "ghost": 1
+        },
+        {
+          "source": "key",
+          "key": 4,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 4,
+          "t": 0.3333333333333333,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "rife",
+          "interval": 4,
+          "t": 0.6666666666666666,
+          "raw_ghost": 0,
+          "ghost": 0
+        },
+        {
+          "source": "key",
+          "key": 5,
+          "ghost": 0
+        }
+      ],
+      "max_consecutive_identical": 2,
+      "unique": 14,
+      "endpoint_idle": true
+    }
+  },
+  "status": "BUILT_PENDING_GPU_AND_VISUAL_REVIEW"
+}

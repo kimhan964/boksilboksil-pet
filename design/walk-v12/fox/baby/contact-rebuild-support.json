@@ -1,0 +1,107 @@
+{
+  "baby": {
+    "screen_scale": 0.47569500000000003,
+    "stride_screen_px": 7.580815958322232,
+    "supports": [
+      {
+        "foot": 1,
+        "horizontal_drift_screen_px": 0.44524632292952454,
+        "vertical_drift_screen_px": 0.0
+      },
+      {
+        "foot": 0,
+        "horizontal_drift_screen_px": 0.351788863738012,
+        "vertical_drift_screen_px": 0.0
+      }
+    ],
+    "swings": [
+      {
+        "foot": 0,
+        "runtime_start": 30,
+        "total_forward_screen_px": 7.629223252717345,
+        "first_half_travel_fraction": 0.8825082220671738,
+        "forward_progress_screen_px": [
+          0.0,
+          0.4921124158319756,
+          1.0885579367059819,
+          1.3633793693446847,
+          2.1747521715486045,
+          2.5649778897944984,
+          2.973461167260794,
+          3.443135795551669,
+          3.6157718896810565,
+          4.334163465176907,
+          4.631087897815618,
+          5.202529567296423,
+          5.348905763093022,
+          5.987946195731716,
+          6.077294628370424,
+          6.732852248509126,
+          6.670903243647828,
+          7.14469407334537,
+          6.81846161979481,
+          7.221722791563941,
+          7.074985557535975,
+          7.176820026406567,
+          7.360513589480057,
+          7.357125522118764,
+          7.228635847614612,
+          7.574142262396165,
+          7.549745306521352,
+          7.955584013543138,
+          7.717034471026565,
+          7.74578440518502,
+          7.629223252717345
+        ],
+        "minimum_four_cel_forward_screen_px": 0.03212595306119681,
+        "warnings": [
+          "Airborne-foot travel is strongly concentrated in one half. Inspect the full cels and actual game; this is a timing diagnostic, not an automatic aesthetic rejection."
+        ]
+      },
+      {
+        "foot": 1,
+        "runtime_start": 0,
+        "total_forward_screen_px": 7.34698719192707,
+        "first_half_travel_fraction": 0.059233294878955824,
+        "forward_progress_screen_px": [
+          0.0,
+          -0.6279694245041583,
+          -0.08255784900831031,
+          -0.2679044020839001,
+          -0.1194440802560024,
+          0.07279303819350957,
+          -0.33601690416777785,
+          -0.20246247152907415,
+          -0.30582553889036035,
+          0.009045679462616363,
+          -0.1874004236129565,
+          -0.08483824097426407,
+          0.5060108681350357,
+          0.04628912430315779,
+          0.08013980694185818,
+          0.4351862588113278,
+          0.8015331575133757,
+          1.2588403031338231,
+          1.4893480374966686,
+          2.3768069701353625,
+          2.196455810668823,
+          3.169754442555643,
+          3.4991212055514893,
+          3.7675159506901963,
+          4.227510070828899,
+          5.0791535950373685,
+          5.465898863990915,
+          5.8691246812449975,
+          6.294479899597988,
+          6.256598796522411,
+          7.34698719192707
+        ],
+        "minimum_four_cel_forward_screen_px": -0.25345905515946754,
+        "warnings": [
+          "Airborne-foot travel is strongly concentrated in one half. Inspect the full cels and actual game; this is a timing diagnostic, not an automatic aesthetic rejection."
+        ]
+      }
+    ],
+    "limits": "Silhouette positions; does not validate foot identity or aesthetic quality. Inspect the whole-image and every-sole boards and native runtime. Swing time diagnostics assume the four-pose biped support schedule used by these banks, not arbitrary gaits."
+  }
+}

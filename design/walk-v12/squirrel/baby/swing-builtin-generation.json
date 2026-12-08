@@ -1,0 +1,47 @@
+{
+  "provider": "builtin-imagegen",
+  "outputs": [
+    {
+      "file": "swing-left-builtin.png",
+      "prompt": "Use case: precise-object-edit. Edit this full baby squirrel animation cel. Change ONLY the lifted hind foot on the SCREEN LEFT, below the big arm and in front of the curled tail. Move this lifted paw visibly LEFT toward the tail by about35 pixels on the1024 canvas, from its current bottom center near505,852 to470,852. The rounded paw must sit further back under the outer edge of the body, not closer to the cream belly. Bend its short thick ankle naturally and keep its sole facing DOWN, preserve its width and toe outline. Leave the grounded SCREEN RIGHT hind paw exactly at716,876. Keep the head/body/tail/arms positions, huge glossy eyes and highlights, plump round proportions, outline and every color EXACTLY as the source. Do not warm or brighten the fur. No other changes. Output one intact full-body cel with same cyan background and same1024 framing.",
+      "generated_path": "C:/Users/rlagk/.codex/generated_images/01a0ce8c-8610-76d1-9980-15b2dcaa3342/exec-35936294-1e39-46d6-bff4-5e8eca812f40.png",
+      "review": "lift too high; superseded"
+    },
+    {
+      "file": "swing-right-builtin.png",
+      "prompt": "Use case: precise-object-edit. Edit this full baby squirrel animation cel. Change ONLY the lifted hind foot on the SCREEN RIGHT below the cream belly. Move its rounded paw and short lower leg visibly RIGHT/forward by20 pixels on a1024 canvas, from bottom center705,838 to725,838. Sole points down, not toward viewer. Keep the same compact width, toe shape, volume, and naturally bent short ankle. Leave grounded SCREEN LEFT foot exactly at471,864. The head, arms, round tummy, curled tail, framing, camera, big glossy eyes and their highlights, linework and ALL fur/cream/pink colors must match the source exactly. Do not warm or brighten fur, stretch the body or change the other foot. Single complete intact character, same cyan background.",
+      "generated_path": "C:/Users/rlagk/.codex/generated_images/01a0ce8c-8610-76d1-9980-15b2dcaa3342/exec-3855f629-c4a4-41fc-a26a-82b3f2942472.png",
+      "review": "trial geometry selected, color pending"
+    },
+    {
+      "file": "swing-left-low.png",
+      "prompt": "Use case: precise-object-edit. Keep this whole squirrel cel exactly unchanged except lower the raised SCREEN-LEFT hind paw near the tail by24 pixels on a1024canvas. Its horizontal position is now correct: keep sole center x470. Current sole bottom is y828; lower it to y852 by gently relaxing the short thick ankle, so the gap above the ground is24pixels instead of48. Keep paw width/rounded toes and sole facing down. Planted SCREEN-RIGHT paw stays at x716,y876. Preserve exact head/body positions, giant cute eyes, round plump tummy, arms, curled tail, colors, shading, outline, camera and framing. Do not lengthen or slim the body. Whole intact1024-square cel on same cyan background.",
+      "generated_path": "C:/Users/rlagk/.codex/generated_images/01a0ce8c-8610-76d1-9980-15b2dcaa3342/exec-63ece1da-d70e-4ea0-a3f6-628b66cb7a67.png",
+      "review": "trial geometry selected, color pending"
+    },
+    {
+      "file": "preland-left.png",
+      "prompt": "Use case: precise-object-edit. Create ONE additional full-body animation cel from this exact baby squirrel. It is just BEFORE the tail-side (SCREEN LEFT) hind paw lands while walking slowly right. The LEFT paw is airborne very close to the floor: move its sole center from about501,900 to496,889 on a1024canvas (11pixels above floor); keep the same short rounded paw, toes gently reaching forward, no sole facing camera. The RIGHT paw remains fully planted, sole center about702,900, carrying the weight. Raise the round torso/head only4pixels as a small weight-transfer response, never elongate or slim it; the big tail and tucked arms gently follow the body. Keep huge glossy eyes, round face, full tummy, all fur/cream/pink colors and soft shading exactly matched to input. No new detail, accessories, extra toes/legs, floor or text. One whole character on same cyan background, fixed1024square framing.",
+      "generated_path": "C:/Users/rlagk/.codex/generated_images/01a0ce8c-8610-76d1-9980-15b2dcaa3342/exec-8ea1931f-aa8c-4556-abbb-9384696aa6f2.png",
+      "review": "rejected support progression and body height"
+    },
+    {
+      "file": "preland-right.png",
+      "prompt": "Use case: precise-object-edit. Create ONE additional whole-body walking animation cel from this exact baby squirrel. The SCREEN RIGHT hind foot is just ABOUT TO LAND, not already planted. Keep SCREEN LEFT hind paw firmly supporting on the floor, sole centered about442,y900 on a1024canvas. SCREEN RIGHT paw sole center should be735,y891, only9pixels above the floor, toes gently reaching forward/right; retain its compact rounded volume, no exposed circular sole pad. This is the late-swing pose preceding the input wide contact. A very small4pixel rise of the round head and torso as weight settles over the supporting leg, without body elongation. Same huge round head, glossy eyes, cute cheeks, plump cream tummy, short thick legs, tucked arms, curled fluffy tail and its cream stripe, exact original caramel/cream/pink palette and shading. Same fixed camera and framing on1024square cyan canvas. Full intact character only, no floor, text, new accessories or extra limbs.",
+      "generated_path": "C:/Users/rlagk/.codex/generated_images/01a0ce8c-8610-76d1-9980-15b2dcaa3342/exec-885c32e5-c41a-4fc7-ba12-9c8765df7f49.png",
+      "review": "rejected support progression"
+    },
+    {
+      "file": "swing-left-palette.png",
+      "prompt": "Use case: precise-object-edit. FIRST image is the edit target. SECOND image is COLOR REFERENCE ONLY. Match the tan fur of the FIRST squirrel to the muted caramel tan of the SECOND squirrel; remove the extra orange/red saturation. Match ivory and pink softness as well. Do not copy the second pose. Preserve EXACTLY all contours and positions of the FIRST image: left lifted paw at475,850 and right planted paw716,876 in1024 coordinates, head, glossy eyes/highlights, face, broad round belly, short limbs, ears, curled tail and stripe, arms, framing and cyan background. Colors only, no resizing, repainting geometry, relighting or extra details. Output the complete intact first cel.",
+      "generated_path": "C:/Users/rlagk/.codex/generated_images/01a0ce8c-8610-76d1-9980-15b2dcaa3342/exec-ddade9cb-5a3b-47f5-b8c5-796a3b881ee4.png",
+      "review": "rejected desaturated color and geometry shift"
+    },
+    {
+      "file": "swing-right-palette.png",
+      "prompt": "Use case: precise-object-edit. First image = target walking baby squirrel. Second image = exact fur COLOR reference only. Match first image fur to the second's warm caramel tan (typical midtone RGB approximately226,157,112), preserving soft gradients and cream/pink. Do not gray it out, turn it dark brown, or make it more orange. Preserve first image geometry pixel-for-pixel: large eyes and highlights, round face, ears, plump tummy, arms, curled striped tail, short legs and two paw positions. Left grounded sole471,865, right lifted sole729,839 on1024canvas. Keep all contours, camera, image extent, framing and cyan background unchanged. Only small palette correction; no pose transfer from second. One complete intact cel.",
+      "generated_path": "C:/Users/rlagk/.codex/generated_images/01a0ce8c-8610-76d1-9980-15b2dcaa3342/exec-65e68220-2b58-4ea8-96a7-d84df9e1810b.png",
+      "review": "rejected head/body geometry shift"
+    }
+  ]
+}

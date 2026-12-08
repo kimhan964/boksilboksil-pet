@@ -1,0 +1,21 @@
+# candidate13 — Claude 검수 수정 완료
+- 결론: 조끼/먹기/망토/수면 수정 및 candidate13 재빌드 완료. 7개 검사·품질 게이트·읽기 전용 설치 preflight PASS.
+- 후보 SHA256: d1b032255139199cbbbabe6c2d78566e3ea3b9feab90af9ffd106c077fdedd9d
+- 기준 설치 SHA256: a53a8ca90f5bb27b6feee8843cc4595410e62bfb746491c9aeca70e68bd679aa
+- 후보: build/deployment13/DesktopFriends.candidate13.pck. 이전 결과는 before-feedback/ 및 deployment13-review3 등에 보존.
+- 설치 도구: ../install_prepared13.py. 기본 실행은 읽기 전용 preflight; --apply에만 백업/롤백/설치 테스트/LATEST-RUNTIME 기록. 이번에는 --apply 실행 안 함.
+- --apply 출력: C:/Users/rlagk/Documents/복슬복슬펫/output/v1-fennec-outfits13-20261118. 외부 output/설치 PCK/사용자 저장/커밋 수정 없음.
+- 조끼: 원화에서 팔에 가려진 왼쪽 가슴을 원화 세이지 천 색으로 보완하고 좌우 전면 패널·V넥·크림 피핑 복원. 원화의 단추 2개와 나무 무늬는 유지하되 팔/리본의 가림 외곽선이 옷 내부에 남지 않도록 제거.
+- 먹기: 목 이동만 적용하던 fox 배치를 몸통 상자로 변경. 가슴~배~엉덩이 위까지 연속되며 밑단이 발까지 내려가지 않도록 길이 제한.
+- 망토: fox 몸통 상자 폭을 94px로 설정하여 목 아래 양어깨를 더 덮음. 몸 알파/얼굴/분홍 리본 보호 유지.
+- 수면 비교: 너구리·곰도 기존 전체 경계 비례식을 사용하여 옷이 좁게 압축되고 일부 머리 쪽까지 걸림. 두 종의 배치는 그대로 유지.
+- fox 수면/누운 선택: 웅크린 그림의 몸통이 머리와 꼬리에 가려져 별도 의상 3종을 안정적으로 놓을 공간이 부족하므로, 누운 sleep/rest/sniff 판정 때만 의상을 숨김. 서 있는 진입/회복 포즈에는 기존처럼 표시.
+- 검수물: render_outfits.png (기존 6열×6행), render_wave.png, render_outfits_raccoon_sleep.png (너구리·곰/성체·새끼 × 3종, 미착용/착용 나란히). 실제 SubViewport 캡처 원본은 frames/ 및 other-candidate/에 보존.
+- GPU 결과: Godot 4.7.2 OpenGL / RTX 3070. 30개 비수면 조합 모두 표시, 수면 6개는 의상 숨김. 얼굴 위·몸 바깥 변경 픽셀 0 (차이 임계 12/255).
+- 조끼 전면 검사: 성체·새끼 idle/eat 4칸 모두 변경 픽셀의 최대 연결 성분 100%, 좌우 각각 30% 이상. 성체 idle 좌/우 191/174픽셀, eat 좌/우 206/185픽셀 (최종 validation.json 측정값 참조).
+- 다른 종: 전용 자원 변경 0. 너구리·곰 idle/walk/sleep와 수면 미착용 대조 총 48개 이미지가 기준 설치 PCK와 픽셀 완전 동일.
+- 테스트 PASS: 새 의상 168, home 264, 이전 행동 830, hold 330, release 경계 50, 걷기 100663, 요청 렌더. home/slapstick 착용 비활성화 유지; home_tea 요청은 idle 대체.
+- 이번 수정 파일: scripts/outfit_layer.gd; fox 조끼 12 PNG; build_outfits13.py/check_quality13.py/install_prepared13.py/render_other13.gd/check_other13.py/assemble13.py; 후보·렌더·검증·요약 산출물.
+- 최종 패치 범위는 기준 candidate12 대비 runtime 3개 + fox 의상 PNG 36개/manifest이며, 다른 PCK 항목 해시를 보존함.
+- 근거: build_outfits13.py:52(조끼 패널 복원), :62(단추/무늬 분리), scripts/outfit_layer.gd:113(fox 누운 옷 숨김), :128 및 :130(어깨 폭/몸통 상자), check_quality13.py:43(조끼 연결성), install_prepared13.py:26(수면 숨김 게이트).
+- 검사 안 함: 실제 설치/설치 후 테스트 실행, 실제 사용자 저장, 전 행동·걷기 60칸 각각의 시각 검수, 6색 전체 GPU 렌더, 다중 DPI/장시간 자율 동작.

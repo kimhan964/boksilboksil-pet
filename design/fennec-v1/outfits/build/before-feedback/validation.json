@@ -1,0 +1,374 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "a4053687859eae5de7111a3a8e32a1b84b24c39f1ac91e57b1364d28b73257f0",
+  "source_build_sha256": "076e3211208a10e05d7f825e0767c52501762ef918388b2dcd301f55589caacd",
+  "tests": [
+    {
+      "name": "outfits",
+      "passed": true
+    },
+    {
+      "name": "render",
+      "passed": true
+    },
+    {
+      "name": "home12",
+      "passed": true
+    },
+    {
+      "name": "previous",
+      "passed": true
+    },
+    {
+      "name": "hold",
+      "passed": true
+    },
+    {
+      "name": "boundaries",
+      "passed": true
+    },
+    {
+      "name": "walk",
+      "passed": true
+    }
+  ],
+  "structural_checks": "PASS",
+  "render_mask_checks": "PASS",
+  "measurements": [
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "idle",
+      "changed_pixels": 277,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "walk0",
+      "changed_pixels": 295,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "walk30",
+      "changed_pixels": 290,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "eat",
+      "changed_pixels": 278,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "sleep",
+      "changed_pixels": 265,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "home_tea",
+      "changed_pixels": 277,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "idle",
+      "changed_pixels": 238,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "walk0",
+      "changed_pixels": 230,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "walk30",
+      "changed_pixels": 232,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "eat",
+      "changed_pixels": 239,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "sleep",
+      "changed_pixels": 264,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "home_tea",
+      "changed_pixels": 238,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "idle",
+      "changed_pixels": 498,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "walk0",
+      "changed_pixels": 469,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "walk30",
+      "changed_pixels": 439,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "eat",
+      "changed_pixels": 468,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "sleep",
+      "changed_pixels": 292,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "home_tea",
+      "changed_pixels": 498,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "idle",
+      "changed_pixels": 116,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "walk0",
+      "changed_pixels": 125,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "walk30",
+      "changed_pixels": 125,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "eat",
+      "changed_pixels": 120,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "sleep",
+      "changed_pixels": 112,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "home_tea",
+      "changed_pixels": 116,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "idle",
+      "changed_pixels": 97,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "walk0",
+      "changed_pixels": 98,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "walk30",
+      "changed_pixels": 101,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "eat",
+      "changed_pixels": 104,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "sleep",
+      "changed_pixels": 112,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "home_tea",
+      "changed_pixels": 97,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "idle",
+      "changed_pixels": 215,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "walk0",
+      "changed_pixels": 200,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "walk30",
+      "changed_pixels": 189,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "eat",
+      "changed_pixels": 201,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "sleep",
+      "changed_pixels": 126,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "home_tea",
+      "changed_pixels": 215,
+      "outside_body": 0,
+      "face_pixels": 0
+    }
+  ],
+  "other_species": {
+    "status": "PASS",
+    "species": [
+      "raccoon",
+      "bear"
+    ],
+    "images": 24,
+    "pixel_exact": true,
+    "candidate_sha256": "a4053687859eae5de7111a3a8e32a1b84b24c39f1ac91e57b1364d28b73257f0"
+  },
+  "visual_review": "PASS",
+  "artifact_sha256": {
+    "render_outfits.png": "48da9fe313ad849c90414a0136acb47ac98f17a4221edd3af0647d5f4b53fc2c",
+    "render_wave.png": "89418b2fd86ec4d6135fae8a59b0ae19e5991a3db58655e784ba0fcc961ce9f8",
+    "render-records.json": "bbea994e096c39554392808ebb8ccf99a6c3ff21af03196546322e448513649d",
+    "review_outfits.png": "8994cba084bf333a04d8bc78e5b80952d34b8d2a8e543e7215ed1c01ef192f07",
+    "test-results.json": "89cd12467f40da36528dc84fef96f290a147fcea4fe83729f4289faa4e292abe",
+    "other-species.json": "8a6f661611831bf3ab50491834675ef7cd52615fb46a2b2c3df3b99f9124916d",
+    "outfits-test.log": "a66bd98cc627f49bcff7eeeef78421a5eb597591c637a563fc7780725776b1c5",
+    "render-test.log": "a108c99112ee90cd257777b6b80ebf36e3e61618b48bab391c603d83d7c47942",
+    "home12-test.log": "cc46c1172e20e83724a9e444de26b3435957f1ce019e07236df2bd6bb8f9825b",
+    "previous-test.log": "7b4717ff9fbfe98035e5d82d5255394ab540cf4f27b7aa9f8ec64f99f33dcea2",
+    "hold-test.log": "92c8d5b176636b1948187592ed36366fa2b55b70d4bd43c914eb474e3990dcdb",
+    "boundaries-test.log": "b0f77df9a32899c3db37e953a8a93b7dfee3d2f4910ad1d15e73369005407c20",
+    "walk-test.log": "b1d79d54649c43f4790c07ea112c59d0acc61ac4826e4481b5b6a4c856a47d9f",
+    "visual-review.json": "396d8f5e27226788fd4307d76c7e6c375f7be78c944f00178b40ce01793fbe79"
+  },
+  "source_sha256": {
+    "design/fennec-v1/outfits/build_outfits13.py": "0b8eaef1c1ddda12eff6a4832edcfbf5af8b83e59c6a549dd5acb64cab91518d",
+    "design/fennec-v1/outfits/prepare_patch13.py": "ae34e58faefa5c091a121de45643efda09815e52d44f50a781dd37c5f0840790",
+    "design/fennec-v1/outfits/run_validation13.py": "b11412f02b2da94a663f04bc0505f9fbd97df6dfd50ec02599af27320f353a7a",
+    "design/fennec-v1/outfits/render_outfits13.gd": "cb946bb14ae41fc29d43d756a8cb8bff8f84839138f91ccc14f32afa8cd09813",
+    "design/fennec-v1/outfits/render_other13.gd": "57ef92dcf6d6f9b452d7f6e2f47606db7ae20708937a43327e8ad998c0b00825",
+    "design/fennec-v1/outfits/check_other13.py": "464aecf3d1ba4d0181e085d33b593419f73a41cb5bdc2b8eccfaabfa7d0213e1",
+    "design/fennec-v1/outfits/assemble13.py": "be1bb7ecc396f2542a3bcbf549c196d8419c72665a0d71e355f2c496f2bc8f1f",
+    "design/fennec-v1/outfits/check_quality13.py": "ae00b88d4967406fb81113533be8103034806a609e49e26dffc5b9c44f9b606f",
+    "design/fennec-v1/outfits/install_prepared13.py": "23677673252765ba9ef264cefce9b78febcd5fbc89e86641ae6f7d901a939d72",
+    "design/fennec-v1/outfits/cape_1.png": "c9e654694da6c8794e1d6cc45df30127422dc6a5b07ad1efd05ea7933ca3f505",
+    "design/fennec-v1/outfits/vest_1.png": "b881da869ab9b50cf289e36bfc8ec0ba14b6ee92442cd62e1fde3493e8f4b756",
+    "design/fennec-v1/outfits/sweater_1.png": "9a0075ea5960ea03301a092d1c17c19d988b7a862b177266a3671bf2823f27c2",
+    "tests/fennec_outfits13_test.gd": "3ae55710ea8f1ff1e42583c764a5c109243616318ce04a6b715b6f8a3952290f",
+    "tests/fennec_actions12_test.gd": "0116f31b035b2f784049c68860cf7f39675574f54f532bceb894c19fb6f7d933",
+    "tests/fennec_actions12_previous_test.gd": "66258ff003c041c418bff617a09916da3dbff331cd7836fef83af222f87c561f",
+    "tests/fennec_actions11_hold_test.gd": "7789e2b7dc239d2df9088fda3b22738ffa2b2a218d404367c6ab4230fb00c4ea",
+    "tests/fennec_actions10_boundaries_test.gd": "70d41d9bb73bd9aa7f6c68735ab6aeb422f06cb66b0c0bd7b960ac94f54d1581",
+    "tests/walk_gait_v1_test.gd": "d454345918dc36cc5fa2128d3b914fee85311f9f7310a8a1cc52123ae92aa22d"
+  }
+}

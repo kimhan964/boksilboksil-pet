@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "a53a8ca90f5bb27b6feee8843cc4595410e62bfb746491c9aeca70e68bd679aa",
+  "source_build_sha256": "3dbd883fd16696a956925cde382ee6c890c4b01abe725a0e19033cd7c43b8826",
+  "tests": [
+    {
+      "name": "home12",
+      "passed": true
+    },
+    {
+      "name": "previous",
+      "passed": true
+    },
+    {
+      "name": "hold",
+      "passed": true
+    },
+    {
+      "name": "boundaries",
+      "passed": true
+    },
+    {
+      "name": "render",
+      "passed": true
+    },
+    {
+      "name": "audit",
+      "passed": true
+    },
+    {
+      "name": "walk",
+      "passed": true
+    }
+  ],
+  "gpu": {
+    "method": "gl_compatibility",
+    "note": "rest/music pose 6 rendered by direct cell selection: existing shared tracks omit it",
+    "renderer": "NVIDIA GeForce RTX 3070",
+    "viewport": [
+      320,
+      256
+    ]
+  },
+  "structural_checks": "PASS",
+  "audit_cases": 210,
+  "remaining_idle_fallback": 14,
+  "visual_review": "PASS",
+  "artifact_sha256": {
+    "review_home.png": "01221bbf82ee1ceee85908f5733ae4d3fbecdb7d61d0e1a839fc1ab1060562d9",
+    "render_home.png": "e8ca5763b40c97c941060b26d52d57eef67c5865761a46207fec96060f72a9ac",
+    "render-records.json": "d6bd49182f7e2abe29da259df0df2437fa2d9f537044f717d9f13739a8cdbae7",
+    "allactions-audit.json": "629dd53cee7ec2d14618565bf8034eb3ffccdd900baa618dcc51f22706cf7d57",
+    "idle-summary.json": "1c643fe948579e8f02b87b6ef02224fe25bfd2fd8428e12f11d32e6cfdd7cdc1",
+    "test-results.json": "c031e1f022624239014ae9d14875388f09751a9979902488512c7f8c16fc10ee",
+    "home12-test.log": "cc46c1172e20e83724a9e444de26b3435957f1ce019e07236df2bd6bb8f9825b",
+    "previous-test.log": "7b4717ff9fbfe98035e5d82d5255394ab540cf4f27b7aa9f8ec64f99f33dcea2",
+    "hold-test.log": "92c8d5b176636b1948187592ed36366fa2b55b70d4bd43c914eb474e3990dcdb",
+    "boundaries-test.log": "b0f77df9a32899c3db37e953a8a93b7dfee3d2f4910ad1d15e73369005407c20",
+    "render-test.log": "650248411366a70204ec282901a379bd2fabda507ad1d650e22db53998885e5f",
+    "audit-test.log": "8451736f176a267c99e674d8efa9ac06532db1f8326b5d73f39e0be5ec6184fd",
+    "walk-test.log": "fa398a68f8f9dd1c714f86dd5c2977a19d967dfd96d867d5b6bdfdc8b525ac03",
+    "visual-review.json": "6c0e2b32f8fcac8fd405fd3b4a5c262502b80d240ef3136c0a85ac83f62ff472"
+  },
+  "source_sha256": {
+    "design/fennec-v1/actions/build_home12.py": "d76aaf46c055a8c802c014437bdc42dff44be2a3a1df6b5faa6086fb089acf9e",
+    "design/fennec-v1/actions/prepare_patch12.py": "4bf912195ba85a90194b8f3b095f6d5ab80e2cbfd5a5ede8aefc2206c89aacbd",
+    "design/fennec-v1/actions/run_validation12.py": "76070077bde56f7d273b04967f998b4a96aa13a9d02916fac5443bc652d1b9ab",
+    "design/fennec-v1/actions/render_home12.gd": "3013164978744b1492c3a899dfa917a7d4b066c341182bf93ae3da270a48734a",
+    "design/fennec-v1/actions/audit_actions12.gd": "7592f9f6557cf51455d9a7e17294830011b32c67a99777058aec712af25dfb7b",
+    "design/fennec-v1/actions/check_quality12.py": "d5de9c55c8a540fd6d9e2d392324873477e310ed8e533e62fcbc94db44517466",
+    "design/fennec-v1/actions/install_prepared12.py": "9f913caed3dd604a6100332628302c17988acc403923a46383b7cfc0ce47c572",
+    "design/fennec-v1/actions/build4/landmarks.json": "c0476b01ca9286b6ca8a22c66cc7521481edf79a02f1da16491f37d136e7e8b3",
+    "design/fennec-v1/actions/build4/extraction.json": "42e715e5020d82942d08bb22b9dbce34c44457641b268db0d52b21f9563b0a21",
+    "design/fennec-v1/actions/build4/cases.json": "ef0b15bc03bff2134a818063314afe87b5932c9f5b4b9f8781b6c18b03e630f4",
+    "design/fennec-v1/actions/home_rest_1.png": "39ae72f816dfaf1acaa4aaa7fb7b099caaf58cb7d61b11fccfbd24cb7e5fbe79",
+    "design/fennec-v1/actions/home_tea_1.png": "24f42a5ea6643ab52737a1ca2b93dd12ea76b55bb68e713d6d7bff1974b2b74f",
+    "design/fennec-v1/actions/home_read_1.png": "68b7f5d45e6c23c27d450bc2ec6e5a7538f451c6c86649e92a1b941e18d24996",
+    "design/fennec-v1/actions/home_nap_1.png": "b6a1395b73aa3d4ee5bbd747dc6062209749bf750efdeb5f5208862b3bcc6566",
+    "design/fennec-v1/actions/home_groom_1.png": "f00c4cd513c025e8c78124858c5073db2f49f3a49b3b7c6f16dc848027fabc82",
+    "design/fennec-v1/actions/home_music_1.png": "b9243551bdacf2f7bb38d7754ad6dba4c30e746579df339f0241bb2138c99a40",
+    "design/fennec-v1/actions/home_play_1.png": "9726728c02e71a21b54f87856ba32e413d8cf09b9ee97f9ff3f7e30a20623a38",
+    "tests/fennec_actions12_test.gd": "0116f31b035b2f784049c68860cf7f39675574f54f532bceb894c19fb6f7d933",
+    "tests/fennec_actions12_previous_test.gd": "66258ff003c041c418bff617a09916da3dbff331cd7836fef83af222f87c561f",
+    "tests/fennec_actions11_hold_test.gd": "7789e2b7dc239d2df9088fda3b22738ffa2b2a218d404367c6ab4230fb00c4ea",
+    "tests/fennec_actions10_boundaries_test.gd": "70d41d9bb73bd9aa7f6c68735ab6aeb422f06cb66b0c0bd7b960ac94f54d1581",
+    "tests/walk_gait_v1_test.gd": "d454345918dc36cc5fa2128d3b914fee85311f9f7310a8a1cc52123ae92aa22d"
+  }
+}

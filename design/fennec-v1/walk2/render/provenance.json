@@ -1,0 +1,26 @@
+{
+  "pack": "C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\fennec-v1\\walk2\\build\\deployment2\\DesktopFriends.candidate2.pck",
+  "pack_kind": "candidate",
+  "sha256": "af0e646ceb398f186267427d6c7d5ce2e894af3639c83340adfe7ef82389cc04",
+  "command": [
+    "C:/Users/rlagk/Downloads/Godot_v4.7.2-stable_win64.exe/Godot_v4.7.2-stable_win64_console.exe",
+    "--path",
+    "C:\\Users\\rlagk\\Documents\\바탕화면 친구",
+    "--main-pack",
+    "C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\fennec-v1\\walk2\\build\\deployment2\\DesktopFriends.candidate2.pck",
+    "--rendering-method",
+    "gl_compatibility",
+    "--rendering-driver",
+    "opengl3",
+    "--resolution",
+    "320x224",
+    "--script",
+    "C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\fennec-v1\\walk2\\render\\render_walk.gd",
+    "--",
+    "--animal-pack-dir=C:\\Users\\rlagk\\Documents\\복슬복슬펫\\0.33.0-small-preview\\animal-packs",
+    "--render-output=C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\fennec-v1\\walk2\\render"
+  ],
+  "appdata": "C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\fennec-v1\\walk2\\render\\isolated-user-data",
+  "headless": false,
+  "pack_unchanged": true
+}

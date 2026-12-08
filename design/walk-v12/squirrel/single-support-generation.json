@@ -1,0 +1,31 @@
+{
+  "input": {
+    "kind": "nodeCreated",
+    "nodeId": "5b931cd0-d9af-4bc9-b9e3-1cde87c2f7ec"
+  },
+  "t": {
+    "kind": "nodeCreated",
+    "nodeId": "e90c4147-14bd-49f3-8539-98309fee7d84"
+  },
+  "action": {
+    "kind": "nodeCreated",
+    "nodeId": "2b2aaaf1-f0c6-4f14-8a95-e2a709511c19"
+  },
+  "prompt": "Edit the supplied full-body cute squirrel animation cel. Make ONLY the planted screen-LEFT foot move backward toward the tail, 32 pixels horizontally LEFT. Current sole center x520 y898: desired x488 y898 on this 1024 square. Preserve the flat sole at the SAME y898 ground level and its exact size, toe shape and leg thickness. Connect its short ankle naturally to the existing thigh, and remove the foot from its previous location. The raised screen-RIGHT foot, both arms, round belly, head, cheeks, eyes, tail, acorn bag and strap stay exactly as in the input. Do not move the whole animal, do not add a foot, do not put both feet on the ground. Keep the same chubby proportions, outline, lighting, warm fur palette and solid cyan background. This is the mid-stance pose halfway between two contact cels, with the planted left foot under the weight instead of far ahead. Return one complete intact character image, not separate parts.",
+  "run": {
+    "kind": "runStarted",
+    "executionId": "1652154b-aeff-420d-a867-49129bb3fd98"
+  },
+  "outputs": [
+    {
+      "file": "adult/passing-09-single-support-0.png",
+      "url": "https://3d.varco.ai/api/objects/d0561b53ce9b8264da324eabdb8b67a0.png",
+      "decision": "intermediate; shifted insufficiently, used as final correction source"
+    },
+    {
+      "file": "adult/passing-09-single-support-1.png",
+      "url": "https://3d.varco.ai/api/objects/e5e370932d335d94c15f97fdb155736e.png",
+      "decision": "not selected"
+    }
+  ]
+}

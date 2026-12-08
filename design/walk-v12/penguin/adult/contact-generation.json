@@ -1,0 +1,26 @@
+{
+  "workflow": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "source": "https://3d.varco.ai/api/objects/4d34c75c76a779ddbad780c0a75ae4b1.jpg",
+  "jobs": [
+    {
+      "name": "contact-wide",
+      "x": 1031500,
+      "prompt": "Walking contact A: both short orange feet fully planted flat at y896. LEFT foot centre x350, reaching slightly backward to image LEFT; RIGHT foot centre x735, reaching slightly forward to image RIGHT. Keep both rounded soles clear of one another. This is a restrained broad step, not a split or kick. Make one complete 1024x1024 animation cel of the EXACT referenced adult penguin, cute plump pear-shaped body, huge round head, both glossy eyes visible, white face and tummy, warm charcoal feathers, golden flat oval webbed feet, lavender scarf with round knot and ONE hanging end at image RIGHT. Preserve exact camera, head size, body width, beak, eye positions, colours, linework, framing and full-body extent (roughly x165..850,y155..900). Modify only short lower-body walking stance, with tiny natural flipper counterbalance. No human knees or long legs, no tiny thin body, no changed scarf, no extra feet, no crossing, no jump. Head and body stay at the same height in these contact cels. Uniform pure cyan background, no floor/shadows/guides/text.",
+      "node": "814e949c-db66-4e39-b6f2-a8a35e0672de"
+    },
+    {
+      "name": "contact-narrow",
+      "x": 1033500,
+      "prompt": "Walking contact B, opposite stance: both short orange feet fully planted flat at y896. LEFT foot centre x440, reaching slightly forward toward image RIGHT under the tummy; RIGHT foot centre x650, reaching backward toward image LEFT. Two visible oval feet separated by a clear gap, never crossing or merging. Both remain visible beneath the broad belly. Make one complete 1024x1024 animation cel of the EXACT referenced adult penguin, cute plump pear-shaped body, huge round head, both glossy eyes visible, white face and tummy, warm charcoal feathers, golden flat oval webbed feet, lavender scarf with round knot and ONE hanging end at image RIGHT. Preserve exact camera, head size, body width, beak, eye positions, colours, linework, framing and full-body extent (roughly x165..850,y155..900). Modify only short lower-body walking stance, with tiny natural flipper counterbalance. No human knees or long legs, no tiny thin body, no changed scarf, no extra feet, no crossing, no jump. Head and body stay at the same height in these contact cels. Uniform pure cyan background, no floor/shadows/guides/text.",
+      "node": "644b136d-c5c7-4785-86ea-2f2a84af3479"
+    }
+  ],
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"99b3b4d8-52e4-4fb0-a79a-86420d14e954\"\n}"
+      }
+    ]
+  }
+}

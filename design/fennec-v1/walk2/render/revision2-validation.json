@@ -1,0 +1,40 @@
+{
+  "max_stance_slip_px": {
+    "fox": 2.800231933593807,
+    "fox_baby": 2.1826858520508097,
+    "raccoon": 1.018501281737997
+  },
+  "emotion_gpu_lowest_pixel": {
+    "adult-angry.png": 189,
+    "adult-happy.png": 189,
+    "adult-sleepy.png": 189,
+    "adult-surprised.png": 189,
+    "baby-angry.png": 189,
+    "baby-happy.png": 189,
+    "baby-sleepy.png": 189,
+    "baby-surprised.png": 189
+  },
+  "tests": [
+    {
+      "test": "fennec",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "test": "walk",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "test": "emotion",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "test": "revision2",
+      "exit": 0,
+      "passed": true
+    }
+  ],
+  "pck_sha256": "af0e646ceb398f186267427d6c7d5ce2e894af3639c83340adfe7ef82389cc04"
+}

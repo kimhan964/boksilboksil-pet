@@ -1,0 +1,5938 @@
+{
+  "units": "native screen pixels, before 2x review magnification",
+  "method": "Fox: grounded sole silhouette centroid in unwarped RIFE cels; actual sprite transform and independent GPU bottom-row centroid.",
+  "raster_check": "GPU alpha sole centroid within +/-5px x and +/-3px y of projected paw landmark; low-resolution confirmation, not optical-flow tracking",
+  "limitations": [
+    "GPU centroid is rasterized to native pixels; support identities and actual grounded handoffs are recorded per cel.",
+    "Ranges reset at the recorded grounded support handoffs and full-cycle boundaries, never per frame."
+  ],
+  "pck_provenance": {
+    "pack": "C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\fennec-v1\\walk3\\build2\\deployment4\\DesktopFriends.candidate4.pck",
+    "pack_kind": "candidate",
+    "sha256": "ab9e8c19005fd5c5684c1c386f10e7f648363d9b9d5ad3b11722280e9a7cdc5c",
+    "command": [
+      "C:/Users/rlagk/Downloads/Godot_v4.7.2-stable_win64.exe/Godot_v4.7.2-stable_win64_console.exe",
+      "--path",
+      "C:\\Users\\rlagk\\Documents\\바탕화면 친구",
+      "--main-pack",
+      "C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\fennec-v1\\walk3\\build2\\deployment4\\DesktopFriends.candidate4.pck",
+      "--rendering-method",
+      "gl_compatibility",
+      "--rendering-driver",
+      "opengl3",
+      "--resolution",
+      "320x224",
+      "--script",
+      "C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\fennec-v1\\walk3\\render2\\render_walk.gd",
+      "--",
+      "--animal-pack-dir=C:\\Users\\rlagk\\Documents\\복슬복슬펫\\0.33.0-small-preview\\animal-packs",
+      "--render-output=C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\fennec-v1\\walk3\\render2"
+    ],
+    "appdata": "C:\\Users\\rlagk\\Documents\\바탕화면 친구\\design\\fennec-v1\\walk3\\render2\\isolated-user-data",
+    "headless": false,
+    "pack_unchanged": true
+  },
+  "tracks": {
+    "fox": {
+      "frames": [
+        {
+          "frame": 0,
+          "time": 0.0,
+          "cel": 0,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.0,
+          "support": "segment_0.0",
+          "support_screen_x": 98.0118865966797,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 93.3234481811523,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 95.9
+            },
+            "right": {
+              "projected_x": 98.7240600585938,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 97.8
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "time": 0.0333333333333333,
+          "cel": 0,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.0,
+          "support": "segment_0.0",
+          "support_screen_x": 98.0118865966797,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 93.3234481811523,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 95.9
+            },
+            "right": {
+              "projected_x": 98.7240600585938,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 97.8
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "time": 0.0666666666666667,
+          "cel": 1,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.5554275512695,
+          "support": "segment_0.0",
+          "support_screen_x": 98.0118865966797,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 93.4634399414063,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 95.9
+            },
+            "right": {
+              "projected_x": 99.0717697143555,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 98.125
+            }
+          }
+        },
+        {
+          "frame": 3,
+          "time": 0.1,
+          "cel": 3,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.9063949584961,
+          "support": "segment_0.0",
+          "support_screen_x": 98.0118865966797,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 93.6066970825195,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 96.41666666666667
+            },
+            "right": {
+              "projected_x": 99.2150192260742,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 97.8
+            }
+          }
+        },
+        {
+          "frame": 4,
+          "time": 0.133333333333333,
+          "cel": 7,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 92.2821731567383,
+          "support": "segment_0.0",
+          "support_screen_x": 98.0118865966797,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 94.3593292236328,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 96.41666666666667
+            },
+            "right": {
+              "projected_x": 99.9676513671875,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 98.4
+            }
+          }
+        },
+        {
+          "frame": 5,
+          "time": 0.166666666666667,
+          "cel": 10,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.9556045532227,
+          "support": "segment_0.0",
+          "support_screen_x": 98.0118865966797,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 94.9941787719727,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 96.92857142857143
+            },
+            "right": {
+              "projected_x": 100.810218811035,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 99.07142857142857
+            }
+          }
+        },
+        {
+          "frame": 6,
+          "time": 0.2,
+          "cel": 14,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 95.3734588623047,
+          "support": "segment_0.0",
+          "support_screen_x": 98.0118865966797,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 95.581169128418,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 97.11764705882354
+            },
+            "right": {
+              "projected_x": 101.604927062988,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 99.58333333333333
+            }
+          }
+        },
+        {
+          "frame": 7,
+          "time": 0.233333333333333,
+          "cel": 18,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 94.6930084228516,
+          "support": "segment_0.0",
+          "support_screen_x": 98.0118865966797,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 95.3161468505859,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 96.6
+            },
+            "right": {
+              "projected_x": 101.132186889648,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 99.07142857142857
+            }
+          }
+        },
+        {
+          "frame": 8,
+          "time": 0.266666666666667,
+          "cel": 21,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.5261688232422,
+          "support": "segment_0.0",
+          "support_screen_x": 98.0118942260742,
+          "support_slip_step_px": 7.6293945028282906e-06,
+          "support_displacement_since_stance_start_px": 7.6293945028282906e-06,
+          "feet": {
+            "left": {
+              "projected_x": 94.7724609375,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 96.92857142857143
+            },
+            "right": {
+              "projected_x": 100.79621887207,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 98.92307692307692
+            }
+          }
+        },
+        {
+          "frame": 9,
+          "time": 0.3,
+          "cel": 25,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 91.8745880126953,
+          "support": "segment_0.0",
+          "support_screen_x": 98.0118865966797,
+          "support_slip_step_px": -7.6293945028282906e-06,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 94.1594543457031,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 96.41666666666667
+            },
+            "right": {
+              "projected_x": 99.5600662231445,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 98.4
+            }
+          }
+        },
+        {
+          "frame": 10,
+          "time": 0.333333333333333,
+          "cel": 29,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 92.0100021362305,
+          "support": "segment_1.0",
+          "support_screen_x": 76.6390380859375,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 94.9180145263672,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 97.41666666666667
+            },
+            "right": {
+              "projected_x": 100.526344299316,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 99.4
+            }
+          }
+        },
+        {
+          "frame": 11,
+          "time": 0.366666666666667,
+          "cel": 32,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.0600662231445,
+          "support": "segment_2.0",
+          "support_screen_x": 100.021896362305,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 95.9680786132813,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 98.75
+            },
+            "right": {
+              "projected_x": 101.160980224609,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 99.9090909090909
+            }
+          }
+        },
+        {
+          "frame": 12,
+          "time": 0.4,
+          "cel": 36,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 94.8449783325195,
+          "support": "segment_2.0",
+          "support_screen_x": 100.02188873291,
+          "support_slip_step_px": -7.629395000208206e-06,
+          "support_displacement_since_stance_start_px": -7.629395000208206e-06,
+          "feet": {
+            "left": {
+              "projected_x": 97.1298522949219,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 99.0
+            },
+            "right": {
+              "projected_x": 102.115020751953,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 100.76470588235294
+            }
+          }
+        },
+        {
+          "frame": 13,
+          "time": 0.433333333333333,
+          "cel": 40,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 94.8449783325195,
+          "support": "segment_3.0",
+          "support_screen_x": 87.3965835571289,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 87.9903564453125,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 87.61111111111111
+            },
+            "right": {
+              "projected_x": 100.037872314453,
+              "projected_y": 185.01481628418,
+              "gpu_alpha_sole_x": 97.1
+            }
+          }
+        },
+        {
+          "frame": 14,
+          "time": 0.466666666666667,
+          "cel": 43,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 95.0188522338867,
+          "support": "segment_3.0",
+          "support_screen_x": 87.3965835571289,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 87.7487945556641,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 87.29411764705883
+            },
+            "right": {
+              "projected_x": 100.004028320313,
+              "projected_y": 184.183959960938,
+              "gpu_alpha_sole_x": 96.57142857142857
+            }
+          }
+        },
+        {
+          "frame": 15,
+          "time": 0.5,
+          "cel": 47,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 95.0188522338867,
+          "support": "segment_3.0",
+          "support_screen_x": 87.3965835571289,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 87.7487945556641,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 87.29411764705883
+            },
+            "right": {
+              "projected_x": 100.004028320313,
+              "projected_y": 184.183959960938,
+              "gpu_alpha_sole_x": 96.57142857142857
+            }
+          }
+        },
+        {
+          "frame": 16,
+          "time": 0.533333333333333,
+          "cel": 51,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 94.8449783325195,
+          "support": "segment_3.0",
+          "support_screen_x": 87.3965835571289,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 87.9903564453125,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 87.61111111111111
+            },
+            "right": {
+              "projected_x": 100.037872314453,
+              "projected_y": 185.01481628418,
+              "gpu_alpha_sole_x": 97.1
+            }
+          }
+        },
+        {
+          "frame": 17,
+          "time": 0.566666666666667,
+          "cel": 54,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 101.64769744873,
+          "support": "segment_3.0",
+          "support_screen_x": 87.3965911865234,
+          "support_slip_step_px": 7.629394488617436e-06,
+          "support_displacement_since_stance_start_px": 7.629394488617436e-06,
+          "feet": {
+            "left": {
+              "projected_x": 103.932571411133,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 105.73333333333333
+            },
+            "right": {
+              "projected_x": 108.917739868164,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 107.76470588235294
+            }
+          }
+        },
+        {
+          "frame": 18,
+          "time": 0.6,
+          "cel": 58,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 102.478561401367,
+          "support": "segment_3.0",
+          "support_screen_x": 87.3965911865234,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 7.629394488617436e-06,
+          "feet": {
+            "left": {
+              "projected_x": 105.386581420898,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 107.75
+            },
+            "right": {
+              "projected_x": 110.579467773438,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 109.72727272727273
+            }
+          }
+        },
+        {
+          "frame": 19,
+          "time": 0.633333333333333,
+          "cel": 0,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 103.099899291992,
+          "support": "segment_0.0",
+          "support_screen_x": 111.111785888672,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 106.423347473145,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 108.9
+            },
+            "right": {
+              "projected_x": 111.823959350586,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 111.125
+            }
+          }
+        },
+        {
+          "frame": 20,
+          "time": 0.666666666666667,
+          "cel": 5,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 104.974487304688,
+          "support": "segment_0.0",
+          "support_screen_x": 111.111785888672,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 107.259353637695,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 109.41666666666667
+            },
+            "right": {
+              "projected_x": 112.659965515137,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 111.4
+            }
+          }
+        },
+        {
+          "frame": 21,
+          "time": 0.7,
+          "cel": 9,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 106.626068115234,
+          "support": "segment_0.0",
+          "support_screen_x": 111.111793518066,
+          "support_slip_step_px": 7.629393991237521e-06,
+          "support_displacement_since_stance_start_px": 7.629393991237521e-06,
+          "feet": {
+            "left": {
+              "projected_x": 107.872360229492,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 109.92857142857143
+            },
+            "right": {
+              "projected_x": 113.896118164063,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 112.07142857142857
+            }
+          }
+        },
+        {
+          "frame": 22,
+          "time": 0.733333333333333,
+          "cel": 13,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 108.208335876465,
+          "support": "segment_0.0",
+          "support_screen_x": 111.111785888672,
+          "support_slip_step_px": -7.629393991237521e-06,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 108.623764038086,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 110.4375
+            },
+            "right": {
+              "projected_x": 114.439804077148,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 112.07142857142857
+            }
+          }
+        },
+        {
+          "frame": 23,
+          "time": 0.766666666666667,
+          "cel": 16,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 108.473358154297,
+          "support": "segment_0.0",
+          "support_screen_x": 111.111785888672,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 108.68106842041,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 110.11764705882354
+            },
+            "right": {
+              "projected_x": 114.70482635498,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 112.58333333333333
+            }
+          }
+        },
+        {
+          "frame": 24,
+          "time": 0.8,
+          "cel": 20,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 107.055503845215,
+          "support": "segment_0.0",
+          "support_screen_x": 111.111785888672,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 108.094078063965,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 110.07692307692308
+            },
+            "right": {
+              "projected_x": 113.910118103027,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 112.07142857142857
+            }
+          }
+        },
+        {
+          "frame": 25,
+          "time": 0.833333333333333,
+          "cel": 24,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 105.38207244873,
+          "support": "segment_0.0",
+          "support_screen_x": 111.111785888672,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 107.459228515625,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 109.41666666666667
+            },
+            "right": {
+              "projected_x": 113.06755065918,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 111.4
+            }
+          }
+        },
+        {
+          "frame": 26,
+          "time": 0.866666666666667,
+          "cel": 27,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 104.486755371094,
+          "support": "segment_1.0",
+          "support_screen_x": 89.7389373779297,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 107.187057495117,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 109.72727272727273
+            },
+            "right": {
+              "projected_x": 112.795379638672,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 111.4
+            }
+          }
+        },
+        {
+          "frame": 27,
+          "time": 0.9,
+          "cel": 31,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 105.803367614746,
+          "support": "segment_2.0",
+          "support_screen_x": 113.121788024902,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 108.919097900391,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 111.54545454545455
+            },
+            "right": {
+              "projected_x": 114.111991882324,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 112.84615384615384
+            }
+          }
+        },
+        {
+          "frame": 28,
+          "time": 0.933333333333333,
+          "cel": 35,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 107.944877624512,
+          "support": "segment_2.0",
+          "support_screen_x": 113.121788024902,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 110.229751586914,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 112.0
+            },
+            "right": {
+              "projected_x": 115.214920043945,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 114.05555555555556
+            }
+          }
+        },
+        {
+          "frame": 29,
+          "time": 0.966666666666667,
+          "cel": 38,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 107.944877624512,
+          "support": "segment_3.0",
+          "support_screen_x": 100.496482849121,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 101.090255737305,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 100.82352941176471
+            },
+            "right": {
+              "projected_x": 113.137771606445,
+              "projected_y": 185.01481628418,
+              "gpu_alpha_sole_x": 110.1
+            }
+          }
+        },
+        {
+          "frame": 30,
+          "time": 1.0,
+          "cel": 42,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 108.385215759277,
+          "support": "segment_3.0",
+          "support_screen_x": 100.496475219727,
+          "support_slip_step_px": -7.629393991237521e-06,
+          "support_displacement_since_stance_start_px": -7.629393991237521e-06,
+          "feet": {
+            "left": {
+              "projected_x": 101.115158081055,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 100.82352941176471
+            },
+            "right": {
+              "projected_x": 113.370391845703,
+              "projected_y": 184.183959960938,
+              "gpu_alpha_sole_x": 109.625
+            }
+          }
+        },
+        {
+          "frame": 31,
+          "time": 1.03333333333333,
+          "cel": 46,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 108.118751525879,
+          "support": "segment_3.0",
+          "support_screen_x": 100.496482849121,
+          "support_slip_step_px": 7.629393991237521e-06,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 100.848693847656,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 100.5
+            },
+            "right": {
+              "projected_x": 113.103927612305,
+              "projected_y": 183.768524169922,
+              "gpu_alpha_sole_x": 110.1
+            }
+          }
+        },
+        {
+          "frame": 32,
+          "time": 1.06666666666667,
+          "cel": 49,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 107.944877624512,
+          "support": "segment_3.0",
+          "support_screen_x": 100.496482849121,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 101.090255737305,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 100.82352941176471
+            },
+            "right": {
+              "projected_x": 113.137771606445,
+              "projected_y": 185.01481628418,
+              "gpu_alpha_sole_x": 110.1
+            }
+          }
+        },
+        {
+          "frame": 33,
+          "time": 1.1,
+          "cel": 53,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 114.747596740723,
+          "support": "segment_3.0",
+          "support_screen_x": 100.496490478516,
+          "support_slip_step_px": 7.629395000208206e-06,
+          "support_displacement_since_stance_start_px": 7.629395000208206e-06,
+          "feet": {
+            "left": {
+              "projected_x": 117.032470703125,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 118.73333333333333
+            },
+            "right": {
+              "projected_x": 122.017639160156,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 120.76470588235294
+            }
+          }
+        },
+        {
+          "frame": 34,
+          "time": 1.13333333333333,
+          "cel": 57,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 115.163024902344,
+          "support": "segment_3.0",
+          "support_screen_x": 100.496490478516,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 7.629395000208206e-06,
+          "feet": {
+            "left": {
+              "projected_x": 117.863327026367,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 120.0
+            },
+            "right": {
+              "projected_x": 123.056213378906,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 122.26315789473684
+            }
+          }
+        },
+        {
+          "frame": 35,
+          "time": 1.16666666666667,
+          "cel": 0,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 116.199798583984,
+          "support": "segment_0.0",
+          "support_screen_x": 124.211685180664,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 119.523246765137,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 122.41666666666667
+            },
+            "right": {
+              "projected_x": 124.923858642578,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 124.125
+            }
+          }
+        },
+        {
+          "frame": 36,
+          "time": 1.2,
+          "cel": 4,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 117.586654663086,
+          "support": "segment_0.0",
+          "support_screen_x": 124.211692810059,
+          "support_slip_step_px": 7.629395000208206e-06,
+          "support_displacement_since_stance_start_px": 7.629395000208206e-06,
+          "feet": {
+            "left": {
+              "projected_x": 120.079238891602,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 122.41666666666667
+            },
+            "right": {
+              "projected_x": 125.687561035156,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 124.4
+            }
+          }
+        },
+        {
+          "frame": 37,
+          "time": 1.23333333333333,
+          "cel": 8,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 119.725967407227,
+          "support": "segment_0.0",
+          "support_screen_x": 124.211692810059,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 7.629395000208206e-06,
+          "feet": {
+            "left": {
+              "projected_x": 120.972259521484,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 122.92857142857143
+            },
+            "right": {
+              "projected_x": 126.996017456055,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 125.07142857142857
+            }
+          }
+        },
+        {
+          "frame": 38,
+          "time": 1.26666666666667,
+          "cel": 11,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 120.425598144531,
+          "support": "segment_0.0",
+          "support_screen_x": 124.211685180664,
+          "support_slip_step_px": -7.629395000208206e-06,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 121.256454467773,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 123.07692307692308
+            },
+            "right": {
+              "projected_x": 127.072494506836,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 125.07142857142857
+            }
+          }
+        },
+        {
+          "frame": 39,
+          "time": 1.3,
+          "cel": 15,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 121.988693237305,
+          "support": "segment_0.0",
+          "support_screen_x": 124.211685180664,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 121.988693237305,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 123.11764705882354
+            },
+            "right": {
+              "projected_x": 128.012451171875,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 125.76923076923077
+            }
+          }
+        },
+        {
+          "frame": 40,
+          "time": 1.33333333333333,
+          "cel": 19,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 120.425598144531,
+          "support": "segment_0.0",
+          "support_screen_x": 124.211685180664,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 121.256454467773,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 123.07692307692308
+            },
+            "right": {
+              "projected_x": 127.072494506836,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 125.07142857142857
+            }
+          }
+        },
+        {
+          "frame": 41,
+          "time": 1.36666666666667,
+          "cel": 22,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 119.725967407227,
+          "support": "segment_0.0",
+          "support_screen_x": 124.211692810059,
+          "support_slip_step_px": 7.629395000208206e-06,
+          "support_displacement_since_stance_start_px": 7.629395000208206e-06,
+          "feet": {
+            "left": {
+              "projected_x": 120.972259521484,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 122.92857142857143
+            },
+            "right": {
+              "projected_x": 126.996017456055,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 125.07142857142857
+            }
+          }
+        },
+        {
+          "frame": 42,
+          "time": 1.4,
+          "cel": 26,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 117.586654663086,
+          "support": "segment_0.0",
+          "support_screen_x": 124.211692810059,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 7.629395000208206e-06,
+          "feet": {
+            "left": {
+              "projected_x": 120.079238891602,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 122.41666666666667
+            },
+            "right": {
+              "projected_x": 125.687561035156,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 124.4
+            }
+          }
+        },
+        {
+          "frame": 43,
+          "time": 1.43333333333333,
+          "cel": 30,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 118.209800720215,
+          "support": "segment_2.0",
+          "support_screen_x": 126.221694946289,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 121.533248901367,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 124.41666666666667
+            },
+            "right": {
+              "projected_x": 126.933853149414,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 126.125
+            }
+          }
+        },
+        {
+          "frame": 44,
+          "time": 1.46666666666667,
+          "cel": 33,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 119.902763366699,
+          "support": "segment_2.0",
+          "support_screen_x": 126.221694946289,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 122.603065490723,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 125.0
+            },
+            "right": {
+              "projected_x": 127.795959472656,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 126.33333333333333
+            }
+          }
+        },
+        {
+          "frame": 45,
+          "time": 1.5,
+          "cel": 37,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 121.044776916504,
+          "support": "segment_2.0",
+          "support_screen_x": 126.221687316895,
+          "support_slip_step_px": -7.6293940054483755e-06,
+          "support_displacement_since_stance_start_px": -7.6293940054483755e-06,
+          "feet": {
+            "left": {
+              "projected_x": 123.329650878906,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 125.0
+            },
+            "right": {
+              "projected_x": 128.314819335938,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 127.05555555555556
+            }
+          }
+        },
+        {
+          "frame": 46,
+          "time": 1.53333333333333,
+          "cel": 41,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 121.044776916504,
+          "support": "segment_3.0",
+          "support_screen_x": 113.596382141113,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 114.190155029297,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 113.82352941176471
+            },
+            "right": {
+              "projected_x": 126.237670898438,
+              "projected_y": 185.01481628418,
+              "gpu_alpha_sole_x": 123.1
+            }
+          }
+        },
+        {
+          "frame": 47,
+          "time": 1.56666666666667,
+          "cel": 44,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 121.218650817871,
+          "support": "segment_3.0",
+          "support_screen_x": 113.596382141113,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 113.948593139648,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 113.5
+            },
+            "right": {
+              "projected_x": 126.203826904297,
+              "projected_y": 183.768524169922,
+              "gpu_alpha_sole_x": 123.1
+            }
+          }
+        },
+        {
+          "frame": 48,
+          "time": 1.6,
+          "cel": 48,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 121.48511505127,
+          "support": "segment_3.0",
+          "support_screen_x": 113.596374511719,
+          "support_slip_step_px": -7.629393991237521e-06,
+          "support_displacement_since_stance_start_px": -7.629393991237521e-06,
+          "feet": {
+            "left": {
+              "projected_x": 114.215057373047,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 113.82352941176471
+            },
+            "right": {
+              "projected_x": 126.470291137695,
+              "projected_y": 184.183959960938,
+              "gpu_alpha_sole_x": 122.625
+            }
+          }
+        },
+        {
+          "frame": 49,
+          "time": 1.63333333333333,
+          "cel": 52,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 121.044776916504,
+          "support": "segment_3.0",
+          "support_screen_x": 113.596382141113,
+          "support_slip_step_px": 7.629393991237521e-06,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 114.190155029297,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 113.82352941176471
+            },
+            "right": {
+              "projected_x": 126.237670898438,
+              "projected_y": 185.01481628418,
+              "gpu_alpha_sole_x": 123.1
+            }
+          }
+        },
+        {
+          "frame": 50,
+          "time": 1.66666666666667,
+          "cel": 55,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 127.847496032715,
+          "support": "segment_3.0",
+          "support_screen_x": 113.596389770508,
+          "support_slip_step_px": 7.629395000208206e-06,
+          "support_displacement_since_stance_start_px": 7.629395000208206e-06,
+          "feet": {
+            "left": {
+              "projected_x": 130.132369995117,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 132.0
+            },
+            "right": {
+              "projected_x": 135.117538452148,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 133.76470588235293
+            }
+          }
+        },
+        {
+          "frame": 51,
+          "time": 1.7,
+          "cel": 58,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 128.678359985352,
+          "support": "segment_3.0",
+          "support_screen_x": 113.596389770508,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 7.629395000208206e-06,
+          "feet": {
+            "left": {
+              "projected_x": 131.586380004883,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 134.3
+            },
+            "right": {
+              "projected_x": 136.779266357422,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.75
+            }
+          }
+        },
+        {
+          "frame": 52,
+          "time": 1.73333333333333,
+          "cel": 59,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 128.884262084961,
+          "support": "segment_3.0",
+          "support_screen_x": 113.596374511719,
+          "support_slip_step_px": -1.5258788991445726e-05,
+          "support_displacement_since_stance_start_px": -7.629393991237521e-06,
+          "feet": {
+            "left": {
+              "projected_x": 132.0,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 134.9
+            },
+            "right": {
+              "projected_x": 137.192886352539,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 136.21428571428572
+            }
+          }
+        },
+        {
+          "frame": 53,
+          "time": 1.76666666666667,
+          "cel": 59,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 128.884262084961,
+          "support": "segment_3.0",
+          "support_screen_x": 113.596374511719,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": -7.629393991237521e-06,
+          "feet": {
+            "left": {
+              "projected_x": 132.0,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 134.9
+            },
+            "right": {
+              "projected_x": 137.192886352539,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 136.21428571428572
+            }
+          }
+        },
+        {
+          "frame": 54,
+          "time": 1.8,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 55,
+          "time": 1.83333333333333,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 56,
+          "time": 1.86666666666667,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 57,
+          "time": 1.9,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 58,
+          "time": 1.93333333333333,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 59,
+          "time": 1.96666666666667,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 60,
+          "time": 2.0,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 61,
+          "time": 2.03333333333333,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 62,
+          "time": 2.06666666666667,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 63,
+          "time": 2.1,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 64,
+          "time": 2.13333333333333,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 65,
+          "time": 2.16666666666667,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 66,
+          "time": 2.2,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 67,
+          "time": 2.23333333333333,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        },
+        {
+          "frame": 68,
+          "time": 2.26666666666667,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 129.299697875977,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 121.406494140625,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 120.5
+            },
+            "right": {
+              "projected_x": 136.777465820313,
+              "projected_y": 190.415435791016,
+              "gpu_alpha_sole_x": 135.3
+            }
+          }
+        }
+      ],
+      "stop_frame": 54,
+      "completed_cycles": 3,
+      "max_abs_support_step_px": 1.5258788991445726e-05,
+      "stance_ranges": [
+        {
+          "cycle": 0,
+          "support": "segment_0.0",
+          "range_px": 7.6293945028282906e-06
+        },
+        {
+          "cycle": 0,
+          "support": "segment_1.0",
+          "range_px": 0.0
+        },
+        {
+          "cycle": 0,
+          "support": "segment_2.0",
+          "range_px": 7.629395000208206e-06
+        },
+        {
+          "cycle": 0,
+          "support": "segment_3.0",
+          "range_px": 7.629394488617436e-06
+        },
+        {
+          "cycle": 1,
+          "support": "segment_0.0",
+          "range_px": 7.629393991237521e-06
+        },
+        {
+          "cycle": 1,
+          "support": "segment_1.0",
+          "range_px": 0.0
+        },
+        {
+          "cycle": 1,
+          "support": "segment_2.0",
+          "range_px": 0.0
+        },
+        {
+          "cycle": 1,
+          "support": "segment_3.0",
+          "range_px": 1.5258788991445726e-05
+        },
+        {
+          "cycle": 2,
+          "support": "segment_0.0",
+          "range_px": 7.629395000208206e-06
+        },
+        {
+          "cycle": 2,
+          "support": "segment_2.0",
+          "range_px": 7.6293940054483755e-06
+        },
+        {
+          "cycle": 2,
+          "support": "segment_3.0",
+          "range_px": 1.5258788991445726e-05
+        }
+      ],
+      "gpu_support_measurements": [
+        {
+          "frame": 0,
+          "cel": 0,
+          "support_screen_x": 98.0118865966797,
+          "gpu_sole_x": 97.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 1,
+          "cel": 0,
+          "support_screen_x": 98.0118865966797,
+          "gpu_sole_x": 97.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 2,
+          "cel": 1,
+          "support_screen_x": 98.0118865966797,
+          "gpu_sole_x": 97.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 3,
+          "cel": 3,
+          "support_screen_x": 98.0118865966797,
+          "gpu_sole_x": 97.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 4,
+          "cel": 7,
+          "support_screen_x": 98.0118865966797,
+          "gpu_sole_x": 97.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 5,
+          "cel": 10,
+          "support_screen_x": 98.0118865966797,
+          "gpu_sole_x": 98.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 6,
+          "cel": 14,
+          "support_screen_x": 98.0118865966797,
+          "gpu_sole_x": 98.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 7,
+          "cel": 18,
+          "support_screen_x": 98.0118865966797,
+          "gpu_sole_x": 98.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 8,
+          "cel": 21,
+          "support_screen_x": 98.0118942260742,
+          "gpu_sole_x": 97.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 9,
+          "cel": 25,
+          "support_screen_x": 98.0118865966797,
+          "gpu_sole_x": 97.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 10,
+          "cel": 29,
+          "support_screen_x": 76.6390380859375,
+          "gpu_sole_x": 76.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 11,
+          "cel": 32,
+          "support_screen_x": 100.021896362305,
+          "gpu_sole_x": 99.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 12,
+          "cel": 36,
+          "support_screen_x": 100.02188873291,
+          "gpu_sole_x": 100.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 13,
+          "cel": 40,
+          "support_screen_x": 87.3965835571289,
+          "gpu_sole_x": 87.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 14,
+          "cel": 43,
+          "support_screen_x": 87.3965835571289,
+          "gpu_sole_x": 87.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 15,
+          "cel": 47,
+          "support_screen_x": 87.3965835571289,
+          "gpu_sole_x": 87.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 16,
+          "cel": 51,
+          "support_screen_x": 87.3965835571289,
+          "gpu_sole_x": 87.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 17,
+          "cel": 54,
+          "support_screen_x": 87.3965911865234,
+          "gpu_sole_x": 87.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 18,
+          "cel": 58,
+          "support_screen_x": 87.3965911865234,
+          "gpu_sole_x": 87.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 19,
+          "cel": 0,
+          "support_screen_x": 111.111785888672,
+          "gpu_sole_x": 110.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 20,
+          "cel": 5,
+          "support_screen_x": 111.111785888672,
+          "gpu_sole_x": 110.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 21,
+          "cel": 9,
+          "support_screen_x": 111.111793518066,
+          "gpu_sole_x": 111.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 22,
+          "cel": 13,
+          "support_screen_x": 111.111785888672,
+          "gpu_sole_x": 111.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 23,
+          "cel": 16,
+          "support_screen_x": 111.111785888672,
+          "gpu_sole_x": 111.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 24,
+          "cel": 20,
+          "support_screen_x": 111.111785888672,
+          "gpu_sole_x": 111.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 25,
+          "cel": 24,
+          "support_screen_x": 111.111785888672,
+          "gpu_sole_x": 110.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 26,
+          "cel": 27,
+          "support_screen_x": 89.7389373779297,
+          "gpu_sole_x": 89.5,
+          "gpu_sole_y": 188
+        },
+        {
+          "frame": 27,
+          "cel": 31,
+          "support_screen_x": 113.121788024902,
+          "gpu_sole_x": 112.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 28,
+          "cel": 35,
+          "support_screen_x": 113.121788024902,
+          "gpu_sole_x": 113.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 29,
+          "cel": 38,
+          "support_screen_x": 100.496482849121,
+          "gpu_sole_x": 100.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 30,
+          "cel": 42,
+          "support_screen_x": 100.496475219727,
+          "gpu_sole_x": 100.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 31,
+          "cel": 46,
+          "support_screen_x": 100.496482849121,
+          "gpu_sole_x": 100.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 32,
+          "cel": 49,
+          "support_screen_x": 100.496482849121,
+          "gpu_sole_x": 100.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 33,
+          "cel": 53,
+          "support_screen_x": 100.496490478516,
+          "gpu_sole_x": 100.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 34,
+          "cel": 57,
+          "support_screen_x": 100.496490478516,
+          "gpu_sole_x": 100.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 35,
+          "cel": 0,
+          "support_screen_x": 124.211685180664,
+          "gpu_sole_x": 123.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 36,
+          "cel": 4,
+          "support_screen_x": 124.211692810059,
+          "gpu_sole_x": 123.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 37,
+          "cel": 8,
+          "support_screen_x": 124.211692810059,
+          "gpu_sole_x": 124.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 38,
+          "cel": 11,
+          "support_screen_x": 124.211685180664,
+          "gpu_sole_x": 124.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 39,
+          "cel": 15,
+          "support_screen_x": 124.211685180664,
+          "gpu_sole_x": 124.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 40,
+          "cel": 19,
+          "support_screen_x": 124.211685180664,
+          "gpu_sole_x": 124.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 41,
+          "cel": 22,
+          "support_screen_x": 124.211692810059,
+          "gpu_sole_x": 124.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 42,
+          "cel": 26,
+          "support_screen_x": 124.211692810059,
+          "gpu_sole_x": 123.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 43,
+          "cel": 30,
+          "support_screen_x": 126.221694946289,
+          "gpu_sole_x": 125.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 44,
+          "cel": 33,
+          "support_screen_x": 126.221694946289,
+          "gpu_sole_x": 125.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 45,
+          "cel": 37,
+          "support_screen_x": 126.221687316895,
+          "gpu_sole_x": 126.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 46,
+          "cel": 41,
+          "support_screen_x": 113.596382141113,
+          "gpu_sole_x": 113.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 47,
+          "cel": 44,
+          "support_screen_x": 113.596382141113,
+          "gpu_sole_x": 113.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 48,
+          "cel": 48,
+          "support_screen_x": 113.596374511719,
+          "gpu_sole_x": 113.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 49,
+          "cel": 52,
+          "support_screen_x": 113.596382141113,
+          "gpu_sole_x": 113.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 50,
+          "cel": 55,
+          "support_screen_x": 113.596389770508,
+          "gpu_sole_x": 113.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 51,
+          "cel": 58,
+          "support_screen_x": 113.596389770508,
+          "gpu_sole_x": 113.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 52,
+          "cel": 59,
+          "support_screen_x": 113.596374511719,
+          "gpu_sole_x": 113.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 53,
+          "cel": 59,
+          "support_screen_x": 113.596374511719,
+          "gpu_sole_x": 113.0,
+          "gpu_sole_y": 189
+        }
+      ],
+      "gpu_support_max_stance_range_px": 1.0
+    },
+    "fox_baby": {
+      "frames": [
+        {
+          "frame": 0,
+          "time": 0.0,
+          "cel": 0,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.0,
+          "support": "segment_0.0",
+          "support_screen_x": 95.2077331542969,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 92.1602401733398,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 94.5
+            },
+            "right": {
+              "projected_x": 95.6706390380859,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 94.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "time": 0.0333333333333333,
+          "cel": 0,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.0,
+          "support": "segment_0.0",
+          "support_screen_x": 95.2077331542969,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 92.1602401733398,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 94.5
+            },
+            "right": {
+              "projected_x": 95.6706390380859,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 94.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "time": 0.0666666666666667,
+          "cel": 1,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.3610305786133,
+          "support": "segment_0.0",
+          "support_screen_x": 95.2077255249023,
+          "support_slip_step_px": -7.629394602304274e-06,
+          "support_displacement_since_stance_start_px": -7.629394602304274e-06,
+          "feet": {
+            "left": {
+              "projected_x": 92.2512359619141,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 94.5
+            },
+            "right": {
+              "projected_x": 95.8966522216797,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 94.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 3,
+          "time": 0.1,
+          "cel": 3,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.5891571044922,
+          "support": "segment_0.0",
+          "support_screen_x": 95.2077255249023,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": -7.629394602304274e-06,
+          "feet": {
+            "left": {
+              "projected_x": 92.344352722168,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 94.5
+            },
+            "right": {
+              "projected_x": 95.9897613525391,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 94.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 4,
+          "time": 0.133333333333333,
+          "cel": 7,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 91.4834136962891,
+          "support": "segment_0.0",
+          "support_screen_x": 95.2077255249023,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": -7.629394602304274e-06,
+          "feet": {
+            "left": {
+              "projected_x": 92.8335571289063,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 94.73333333333333
+            },
+            "right": {
+              "projected_x": 96.4789733886719,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 95.0
+            }
+          }
+        },
+        {
+          "frame": 5,
+          "time": 0.166666666666667,
+          "cel": 10,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 92.5711364746094,
+          "support": "segment_0.0",
+          "support_screen_x": 95.2077178955078,
+          "support_slip_step_px": -7.6293945028282906e-06,
+          "support_displacement_since_stance_start_px": -1.5258789105132564e-05,
+          "feet": {
+            "left": {
+              "projected_x": 93.246208190918,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 94.5
+            },
+            "right": {
+              "projected_x": 97.0266342163086,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 95.0
+            }
+          }
+        },
+        {
+          "frame": 6,
+          "time": 0.2,
+          "cel": 14,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.4927520751953,
+          "support": "segment_0.0",
+          "support_screen_x": 95.2077331542969,
+          "support_slip_step_px": 1.5258789105132564e-05,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 93.6277618408203,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 94.63636363636364
+            },
+            "right": {
+              "projected_x": 97.5432052612305,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 95.33333333333333
+            }
+          }
+        },
+        {
+          "frame": 7,
+          "time": 0.233333333333333,
+          "cel": 18,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.0504531860352,
+          "support": "segment_0.0",
+          "support_screen_x": 95.2077255249023,
+          "support_slip_step_px": -7.629394602304274e-06,
+          "support_displacement_since_stance_start_px": -7.629394602304274e-06,
+          "feet": {
+            "left": {
+              "projected_x": 93.4554901123047,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 94.5
+            },
+            "right": {
+              "projected_x": 97.2359161376953,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 94.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 8,
+          "time": 0.266666666666667,
+          "cel": 21,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 92.2920074462891,
+          "support": "segment_0.0",
+          "support_screen_x": 95.2077331542969,
+          "support_slip_step_px": 7.629394602304274e-06,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 93.1020965576172,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 94.73333333333333
+            },
+            "right": {
+              "projected_x": 97.0175323486328,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 95.26666666666667
+            }
+          }
+        },
+        {
+          "frame": 9,
+          "time": 0.3,
+          "cel": 25,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 91.2184829711914,
+          "support": "segment_0.0",
+          "support_screen_x": 95.2077331542969,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 92.7036437988281,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 95.0
+            },
+            "right": {
+              "projected_x": 96.2140426635742,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 95.0
+            }
+          }
+        },
+        {
+          "frame": 10,
+          "time": 0.333333333333333,
+          "cel": 29,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 91.3065032958984,
+          "support": "segment_1.0",
+          "support_screen_x": 81.3153686523438,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 93.1967163085938,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 95.5
+            },
+            "right": {
+              "projected_x": 96.8421249389648,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 95.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 11,
+          "time": 0.366666666666667,
+          "cel": 32,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 91.9890441894531,
+          "support": "segment_2.0",
+          "support_screen_x": 96.5142288208008,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 93.8792572021484,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 96.23076923076923
+            },
+            "right": {
+              "projected_x": 97.254638671875,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 96.5
+            }
+          }
+        },
+        {
+          "frame": 12,
+          "time": 0.4,
+          "cel": 36,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.1492385864258,
+          "support": "segment_2.0",
+          "support_screen_x": 96.5142288208008,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 94.6343994140625,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 96.5
+            },
+            "right": {
+              "projected_x": 97.8747711181641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 96.5
+            }
+          }
+        },
+        {
+          "frame": 13,
+          "time": 0.433333333333333,
+          "cel": 40,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.1492385864258,
+          "support": "segment_3.0",
+          "support_screen_x": 88.3077774047852,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 88.693733215332,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 88.0
+            },
+            "right": {
+              "projected_x": 96.5246124267578,
+              "projected_y": 186.759643554688,
+              "gpu_alpha_sole_x": 92.0
+            }
+          }
+        },
+        {
+          "frame": 14,
+          "time": 0.466666666666667,
+          "cel": 43,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.2622528076172,
+          "support": "segment_3.0",
+          "support_screen_x": 88.3077774047852,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 88.5367126464844,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 87.5
+            },
+            "right": {
+              "projected_x": 96.5026092529297,
+              "projected_y": 186.219573974609,
+              "gpu_alpha_sole_x": 93.77777777777777
+            }
+          }
+        },
+        {
+          "frame": 15,
+          "time": 0.5,
+          "cel": 47,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.2622528076172,
+          "support": "segment_3.0",
+          "support_screen_x": 88.3077774047852,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 88.5367126464844,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 87.5
+            },
+            "right": {
+              "projected_x": 96.5026092529297,
+              "projected_y": 186.219573974609,
+              "gpu_alpha_sole_x": 93.77777777777777
+            }
+          }
+        },
+        {
+          "frame": 16,
+          "time": 0.533333333333333,
+          "cel": 51,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.1492385864258,
+          "support": "segment_3.0",
+          "support_screen_x": 88.3077774047852,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 88.693733215332,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 88.0
+            },
+            "right": {
+              "projected_x": 96.5246124267578,
+              "projected_y": 186.759643554688,
+              "gpu_alpha_sole_x": 92.0
+            }
+          }
+        },
+        {
+          "frame": 17,
+          "time": 0.566666666666667,
+          "cel": 54,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 97.5709991455078,
+          "support": "segment_3.0",
+          "support_screen_x": 88.3077774047852,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 99.0561676025391,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 100.76923076923077
+            },
+            "right": {
+              "projected_x": 102.296524047852,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 101.07142857142857
+            }
+          }
+        },
+        {
+          "frame": 18,
+          "time": 0.6,
+          "cel": 58,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 98.1110610961914,
+          "support": "segment_3.0",
+          "support_screen_x": 88.3077774047852,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 100.001266479492,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.23076923076923
+            },
+            "right": {
+              "projected_x": 103.376647949219,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 102.8
+            }
+          }
+        },
+        {
+          "frame": 19,
+          "time": 0.633333333333333,
+          "cel": 0,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 98.5149307250977,
+          "support": "segment_0.0",
+          "support_screen_x": 103.72265625,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 100.675170898438,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 103.0
+            },
+            "right": {
+              "projected_x": 104.185562133789,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 103.44444444444444
+            }
+          }
+        },
+        {
+          "frame": 20,
+          "time": 0.666666666666667,
+          "cel": 5,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 99.7334136962891,
+          "support": "segment_0.0",
+          "support_screen_x": 103.72265625,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 101.21858215332,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 103.0
+            },
+            "right": {
+              "projected_x": 104.728973388672,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 103.44444444444444
+            }
+          }
+        },
+        {
+          "frame": 21,
+          "time": 0.7,
+          "cel": 9,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 100.806938171387,
+          "support": "segment_0.0",
+          "support_screen_x": 103.72265625,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 101.617027282715,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 103.23529411764706
+            },
+            "right": {
+              "projected_x": 105.532470703125,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 104.0
+            }
+          }
+        },
+        {
+          "frame": 22,
+          "time": 0.733333333333333,
+          "cel": 13,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 101.835411071777,
+          "support": "segment_0.0",
+          "support_screen_x": 103.72265625,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 102.105438232422,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 103.63636363636364
+            },
+            "right": {
+              "projected_x": 105.885864257813,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 104.0
+            }
+          }
+        },
+        {
+          "frame": 23,
+          "time": 0.766666666666667,
+          "cel": 16,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 102.007682800293,
+          "support": "segment_0.0",
+          "support_screen_x": 103.72265625,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 102.142692565918,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 103.5
+            },
+            "right": {
+              "projected_x": 106.058135986328,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 103.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 24,
+          "time": 0.8,
+          "cel": 20,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 101.086074829102,
+          "support": "segment_0.0",
+          "support_screen_x": 103.72265625,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 101.76114654541,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 103.23529411764706
+            },
+            "right": {
+              "projected_x": 105.541572570801,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 104.0
+            }
+          }
+        },
+        {
+          "frame": 25,
+          "time": 0.833333333333333,
+          "cel": 24,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 99.9983444213867,
+          "support": "segment_0.0",
+          "support_screen_x": 103.72265625,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 101.348495483398,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 103.0
+            },
+            "right": {
+              "projected_x": 104.99390411377,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 103.5
+            }
+          }
+        },
+        {
+          "frame": 26,
+          "time": 0.866666666666667,
+          "cel": 27,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 99.4163818359375,
+          "support": "segment_1.0",
+          "support_screen_x": 89.8302917480469,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 101.171577453613,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 103.5
+            },
+            "right": {
+              "projected_x": 104.816986083984,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 103.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 27,
+          "time": 0.9,
+          "cel": 31,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 100.272186279297,
+          "support": "segment_2.0",
+          "support_screen_x": 105.029159545898,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 102.297409057617,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 104.23076923076923
+            },
+            "right": {
+              "projected_x": 105.672790527344,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 105.0
+            }
+          }
+        },
+        {
+          "frame": 28,
+          "time": 0.933333333333333,
+          "cel": 35,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 101.664169311523,
+          "support": "segment_2.0",
+          "support_screen_x": 105.029159545898,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 103.149337768555,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 105.0
+            },
+            "right": {
+              "projected_x": 106.389694213867,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 105.26666666666667
+            }
+          }
+        },
+        {
+          "frame": 29,
+          "time": 0.966666666666667,
+          "cel": 38,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 101.664169311523,
+          "support": "segment_3.0",
+          "support_screen_x": 96.8227081298828,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 97.2086639404297,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 96.23529411764706
+            },
+            "right": {
+              "projected_x": 105.03955078125,
+              "projected_y": 186.759643554688,
+              "gpu_alpha_sole_x": 100.0
+            }
+          }
+        },
+        {
+          "frame": 30,
+          "time": 1.0,
+          "cel": 42,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 101.950386047363,
+          "support": "segment_3.0",
+          "support_screen_x": 96.8227081298828,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 97.224853515625,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 96.5
+            },
+            "right": {
+              "projected_x": 105.19075012207,
+              "projected_y": 186.219573974609,
+              "gpu_alpha_sole_x": 100.0
+            }
+          }
+        },
+        {
+          "frame": 31,
+          "time": 1.03333333333333,
+          "cel": 46,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 101.777183532715,
+          "support": "segment_3.0",
+          "support_screen_x": 96.8227081298828,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 97.0516510009766,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 96.5
+            },
+            "right": {
+              "projected_x": 105.017547607422,
+              "projected_y": 185.949554443359,
+              "gpu_alpha_sole_x": 100.0
+            }
+          }
+        },
+        {
+          "frame": 32,
+          "time": 1.06666666666667,
+          "cel": 49,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 101.664169311523,
+          "support": "segment_3.0",
+          "support_screen_x": 96.8227081298828,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 97.2086639404297,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 96.23529411764706
+            },
+            "right": {
+              "projected_x": 105.03955078125,
+              "projected_y": 186.759643554688,
+              "gpu_alpha_sole_x": 100.0
+            }
+          }
+        },
+        {
+          "frame": 33,
+          "time": 1.1,
+          "cel": 53,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 106.085929870605,
+          "support": "segment_3.0",
+          "support_screen_x": 96.8227081298828,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 107.571090698242,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 109.5
+            },
+            "right": {
+              "projected_x": 110.811462402344,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 109.5
+            }
+          }
+        },
+        {
+          "frame": 34,
+          "time": 1.13333333333333,
+          "cel": 57,
+          "cycle": 1,
+          "action": "walk",
+          "feet_x": 106.35595703125,
+          "support": "segment_3.0",
+          "support_screen_x": 96.8227081298828,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 108.111152648926,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 110.23076923076923
+            },
+            "right": {
+              "projected_x": 111.486526489258,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 110.5
+            }
+          }
+        },
+        {
+          "frame": 35,
+          "time": 1.16666666666667,
+          "cel": 0,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 107.029861450195,
+          "support": "segment_0.0",
+          "support_screen_x": 112.237594604492,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 109.190101623535,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 111.5
+            },
+            "right": {
+              "projected_x": 112.700500488281,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 111.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 36,
+          "time": 1.2,
+          "cel": 4,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 107.93132019043,
+          "support": "segment_0.0",
+          "support_screen_x": 112.237594604492,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 109.551498413086,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 111.88888888888889
+            },
+            "right": {
+              "projected_x": 113.196914672852,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 111.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 37,
+          "time": 1.23333333333333,
+          "cel": 8,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 109.321868896484,
+          "support": "segment_0.0",
+          "support_screen_x": 112.237594604492,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 110.131958007813,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 111.73333333333333
+            },
+            "right": {
+              "projected_x": 114.047393798828,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 112.26666666666667
+            }
+          }
+        },
+        {
+          "frame": 38,
+          "time": 1.26666666666667,
+          "cel": 11,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 109.776634216309,
+          "support": "segment_0.0",
+          "support_screen_x": 112.237586975098,
+          "support_slip_step_px": -7.6293940054483755e-06,
+          "support_displacement_since_stance_start_px": -7.6293940054483755e-06,
+          "feet": {
+            "left": {
+              "projected_x": 110.316696166992,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 111.5
+            },
+            "right": {
+              "projected_x": 114.097122192383,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 112.0
+            }
+          }
+        },
+        {
+          "frame": 39,
+          "time": 1.3,
+          "cel": 15,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 110.792640686035,
+          "support": "segment_0.0",
+          "support_screen_x": 112.237586975098,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": -7.6293940054483755e-06,
+          "feet": {
+            "left": {
+              "projected_x": 110.792633056641,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 111.63636363636364
+            },
+            "right": {
+              "projected_x": 114.708084106445,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 112.33333333333333
+            }
+          }
+        },
+        {
+          "frame": 40,
+          "time": 1.33333333333333,
+          "cel": 19,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 109.776634216309,
+          "support": "segment_0.0",
+          "support_screen_x": 112.237586975098,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": -7.6293940054483755e-06,
+          "feet": {
+            "left": {
+              "projected_x": 110.316696166992,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 111.5
+            },
+            "right": {
+              "projected_x": 114.097122192383,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 112.0
+            }
+          }
+        },
+        {
+          "frame": 41,
+          "time": 1.36666666666667,
+          "cel": 22,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 109.321868896484,
+          "support": "segment_0.0",
+          "support_screen_x": 112.237594604492,
+          "support_slip_step_px": 7.6293940054483755e-06,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 110.131958007813,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 111.73333333333333
+            },
+            "right": {
+              "projected_x": 114.047393798828,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 112.26666666666667
+            }
+          }
+        },
+        {
+          "frame": 42,
+          "time": 1.4,
+          "cel": 26,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 107.93132019043,
+          "support": "segment_0.0",
+          "support_screen_x": 112.237594604492,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 109.551498413086,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 111.88888888888889
+            },
+            "right": {
+              "projected_x": 113.196914672852,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 111.88888888888889
+            }
+          }
+        },
+        {
+          "frame": 43,
+          "time": 1.43333333333333,
+          "cel": 30,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 108.336364746094,
+          "support": "segment_2.0",
+          "support_screen_x": 113.544097900391,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 110.496604919434,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 112.57142857142857
+            },
+            "right": {
+              "projected_x": 114.00700378418,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 113.0
+            }
+          }
+        },
+        {
+          "frame": 44,
+          "time": 1.46666666666667,
+          "cel": 33,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 109.436782836914,
+          "support": "segment_2.0",
+          "support_screen_x": 113.544082641602,
+          "support_slip_step_px": -1.5258788991445726e-05,
+          "support_displacement_since_stance_start_px": -1.5258788991445726e-05,
+          "feet": {
+            "left": {
+              "projected_x": 111.19197845459,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 113.23076923076923
+            },
+            "right": {
+              "projected_x": 114.567352294922,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 113.5
+            }
+          }
+        },
+        {
+          "frame": 45,
+          "time": 1.5,
+          "cel": 37,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 110.179100036621,
+          "support": "segment_2.0",
+          "support_screen_x": 113.544090270996,
+          "support_slip_step_px": 7.629393991237521e-06,
+          "support_displacement_since_stance_start_px": -7.629395000208206e-06,
+          "feet": {
+            "left": {
+              "projected_x": 111.664260864258,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 113.5
+            },
+            "right": {
+              "projected_x": 114.904632568359,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 113.5
+            }
+          }
+        },
+        {
+          "frame": 46,
+          "time": 1.53333333333333,
+          "cel": 41,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 110.179100036621,
+          "support": "segment_3.0",
+          "support_screen_x": 105.33763885498,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 105.723594665527,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 105.0
+            },
+            "right": {
+              "projected_x": 113.554473876953,
+              "projected_y": 186.759643554688,
+              "gpu_alpha_sole_x": 109.0
+            }
+          }
+        },
+        {
+          "frame": 47,
+          "time": 1.56666666666667,
+          "cel": 44,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 110.292114257813,
+          "support": "segment_3.0",
+          "support_screen_x": 105.33763885498,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 105.56657409668,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 104.73333333333333
+            },
+            "right": {
+              "projected_x": 113.532470703125,
+              "projected_y": 185.949554443359,
+              "gpu_alpha_sole_x": 110.77777777777777
+            }
+          }
+        },
+        {
+          "frame": 48,
+          "time": 1.6,
+          "cel": 48,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 110.465316772461,
+          "support": "segment_3.0",
+          "support_screen_x": 105.33763885498,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 105.739776611328,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 104.73333333333333
+            },
+            "right": {
+              "projected_x": 113.705673217773,
+              "projected_y": 186.219573974609,
+              "gpu_alpha_sole_x": 111.27272727272727
+            }
+          }
+        },
+        {
+          "frame": 49,
+          "time": 1.63333333333333,
+          "cel": 52,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 110.179100036621,
+          "support": "segment_3.0",
+          "support_screen_x": 105.33763885498,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 105.723594665527,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 105.0
+            },
+            "right": {
+              "projected_x": 113.554473876953,
+              "projected_y": 186.759643554688,
+              "gpu_alpha_sole_x": 109.0
+            }
+          }
+        },
+        {
+          "frame": 50,
+          "time": 1.66666666666667,
+          "cel": 55,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 114.600860595703,
+          "support": "segment_3.0",
+          "support_screen_x": 105.33763885498,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 116.086029052734,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 118.0
+            },
+            "right": {
+              "projected_x": 119.326385498047,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 118.26666666666667
+            }
+          }
+        },
+        {
+          "frame": 51,
+          "time": 1.7,
+          "cel": 58,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 115.140922546387,
+          "support": "segment_3.0",
+          "support_screen_x": 105.33763885498,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 117.031127929688,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 119.23076923076923
+            },
+            "right": {
+              "projected_x": 120.406509399414,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 119.8
+            }
+          }
+        },
+        {
+          "frame": 52,
+          "time": 1.73333333333333,
+          "cel": 59,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 115.274765014648,
+          "support": "segment_3.0",
+          "support_screen_x": 105.33763885498,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 117.299987792969,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 119.23076923076923
+            },
+            "right": {
+              "projected_x": 120.675369262695,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 120.0
+            }
+          }
+        },
+        {
+          "frame": 53,
+          "time": 1.76666666666667,
+          "cel": 59,
+          "cycle": 2,
+          "action": "walk",
+          "feet_x": 115.274765014648,
+          "support": "segment_3.0",
+          "support_screen_x": 105.33763885498,
+          "support_slip_step_px": 0.0,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 117.299987792969,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 119.23076923076923
+            },
+            "right": {
+              "projected_x": 120.675369262695,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 120.0
+            }
+          }
+        },
+        {
+          "frame": 54,
+          "time": 1.8,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 55,
+          "time": 1.83333333333333,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 56,
+          "time": 1.86666666666667,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 57,
+          "time": 1.9,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 58,
+          "time": 1.93333333333333,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 59,
+          "time": 1.96666666666667,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 60,
+          "time": 2.0,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 61,
+          "time": 2.03333333333333,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 62,
+          "time": 2.06666666666667,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 63,
+          "time": 2.1,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 64,
+          "time": 2.13333333333333,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 65,
+          "time": 2.16666666666667,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 66,
+          "time": 2.2,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 67,
+          "time": 2.23333333333333,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        },
+        {
+          "frame": 68,
+          "time": 2.26666666666667,
+          "cel": 0,
+          "cycle": 3,
+          "action": "idle",
+          "feet_x": 115.544792175293,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 110.414207458496,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 110.11111111111111
+            },
+            "right": {
+              "projected_x": 120.405334472656,
+              "projected_y": 190.270034790039,
+              "gpu_alpha_sole_x": 118.5
+            }
+          }
+        }
+      ],
+      "stop_frame": 54,
+      "completed_cycles": 3,
+      "max_abs_support_step_px": 1.5258789105132564e-05,
+      "stance_ranges": [
+        {
+          "cycle": 0,
+          "support": "segment_0.0",
+          "range_px": 1.5258789105132564e-05
+        },
+        {
+          "cycle": 0,
+          "support": "segment_1.0",
+          "range_px": 0.0
+        },
+        {
+          "cycle": 0,
+          "support": "segment_2.0",
+          "range_px": 0.0
+        },
+        {
+          "cycle": 0,
+          "support": "segment_3.0",
+          "range_px": 0.0
+        },
+        {
+          "cycle": 1,
+          "support": "segment_0.0",
+          "range_px": 0.0
+        },
+        {
+          "cycle": 1,
+          "support": "segment_1.0",
+          "range_px": 0.0
+        },
+        {
+          "cycle": 1,
+          "support": "segment_2.0",
+          "range_px": 0.0
+        },
+        {
+          "cycle": 1,
+          "support": "segment_3.0",
+          "range_px": 0.0
+        },
+        {
+          "cycle": 2,
+          "support": "segment_0.0",
+          "range_px": 7.6293940054483755e-06
+        },
+        {
+          "cycle": 2,
+          "support": "segment_2.0",
+          "range_px": 1.5258788991445726e-05
+        },
+        {
+          "cycle": 2,
+          "support": "segment_3.0",
+          "range_px": 0.0
+        }
+      ],
+      "gpu_support_measurements": [
+        {
+          "frame": 0,
+          "cel": 0,
+          "support_screen_x": 95.2077331542969,
+          "gpu_sole_x": 94.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 1,
+          "cel": 0,
+          "support_screen_x": 95.2077331542969,
+          "gpu_sole_x": 94.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 2,
+          "cel": 1,
+          "support_screen_x": 95.2077255249023,
+          "gpu_sole_x": 94.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 3,
+          "cel": 3,
+          "support_screen_x": 95.2077255249023,
+          "gpu_sole_x": 94.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 4,
+          "cel": 7,
+          "support_screen_x": 95.2077255249023,
+          "gpu_sole_x": 95.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 5,
+          "cel": 10,
+          "support_screen_x": 95.2077178955078,
+          "gpu_sole_x": 94.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 6,
+          "cel": 14,
+          "support_screen_x": 95.2077331542969,
+          "gpu_sole_x": 95.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 7,
+          "cel": 18,
+          "support_screen_x": 95.2077255249023,
+          "gpu_sole_x": 94.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 8,
+          "cel": 21,
+          "support_screen_x": 95.2077331542969,
+          "gpu_sole_x": 95.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 9,
+          "cel": 25,
+          "support_screen_x": 95.2077331542969,
+          "gpu_sole_x": 95.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 10,
+          "cel": 29,
+          "support_screen_x": 81.3153686523438,
+          "gpu_sole_x": 80.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 11,
+          "cel": 32,
+          "support_screen_x": 96.5142288208008,
+          "gpu_sole_x": 96.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 12,
+          "cel": 36,
+          "support_screen_x": 96.5142288208008,
+          "gpu_sole_x": 96.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 13,
+          "cel": 40,
+          "support_screen_x": 88.3077774047852,
+          "gpu_sole_x": 88.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 14,
+          "cel": 43,
+          "support_screen_x": 88.3077774047852,
+          "gpu_sole_x": 87.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 15,
+          "cel": 47,
+          "support_screen_x": 88.3077774047852,
+          "gpu_sole_x": 87.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 16,
+          "cel": 51,
+          "support_screen_x": 88.3077774047852,
+          "gpu_sole_x": 88.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 17,
+          "cel": 54,
+          "support_screen_x": 88.3077774047852,
+          "gpu_sole_x": 87.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 18,
+          "cel": 58,
+          "support_screen_x": 88.3077774047852,
+          "gpu_sole_x": 87.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 19,
+          "cel": 0,
+          "support_screen_x": 103.72265625,
+          "gpu_sole_x": 103.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 20,
+          "cel": 5,
+          "support_screen_x": 103.72265625,
+          "gpu_sole_x": 103.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 21,
+          "cel": 9,
+          "support_screen_x": 103.72265625,
+          "gpu_sole_x": 103.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 22,
+          "cel": 13,
+          "support_screen_x": 103.72265625,
+          "gpu_sole_x": 104.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 23,
+          "cel": 16,
+          "support_screen_x": 103.72265625,
+          "gpu_sole_x": 103.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 24,
+          "cel": 20,
+          "support_screen_x": 103.72265625,
+          "gpu_sole_x": 103.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 25,
+          "cel": 24,
+          "support_screen_x": 103.72265625,
+          "gpu_sole_x": 103.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 26,
+          "cel": 27,
+          "support_screen_x": 89.8302917480469,
+          "gpu_sole_x": 89.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 27,
+          "cel": 31,
+          "support_screen_x": 105.029159545898,
+          "gpu_sole_x": 105.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 28,
+          "cel": 35,
+          "support_screen_x": 105.029159545898,
+          "gpu_sole_x": 105.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 29,
+          "cel": 38,
+          "support_screen_x": 96.8227081298828,
+          "gpu_sole_x": 96.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 30,
+          "cel": 42,
+          "support_screen_x": 96.8227081298828,
+          "gpu_sole_x": 96.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 31,
+          "cel": 46,
+          "support_screen_x": 96.8227081298828,
+          "gpu_sole_x": 96.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 32,
+          "cel": 49,
+          "support_screen_x": 96.8227081298828,
+          "gpu_sole_x": 96.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 33,
+          "cel": 53,
+          "support_screen_x": 96.8227081298828,
+          "gpu_sole_x": 96.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 34,
+          "cel": 57,
+          "support_screen_x": 96.8227081298828,
+          "gpu_sole_x": 96.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 35,
+          "cel": 0,
+          "support_screen_x": 112.237594604492,
+          "gpu_sole_x": 111.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 36,
+          "cel": 4,
+          "support_screen_x": 112.237594604492,
+          "gpu_sole_x": 111.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 37,
+          "cel": 8,
+          "support_screen_x": 112.237594604492,
+          "gpu_sole_x": 112.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 38,
+          "cel": 11,
+          "support_screen_x": 112.237586975098,
+          "gpu_sole_x": 111.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 39,
+          "cel": 15,
+          "support_screen_x": 112.237586975098,
+          "gpu_sole_x": 112.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 40,
+          "cel": 19,
+          "support_screen_x": 112.237586975098,
+          "gpu_sole_x": 111.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 41,
+          "cel": 22,
+          "support_screen_x": 112.237594604492,
+          "gpu_sole_x": 112.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 42,
+          "cel": 26,
+          "support_screen_x": 112.237594604492,
+          "gpu_sole_x": 111.5,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 43,
+          "cel": 30,
+          "support_screen_x": 113.544097900391,
+          "gpu_sole_x": 113.0,
+          "gpu_sole_y": 190
+        },
+        {
+          "frame": 44,
+          "cel": 33,
+          "support_screen_x": 113.544082641602,
+          "gpu_sole_x": 113.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 45,
+          "cel": 37,
+          "support_screen_x": 113.544090270996,
+          "gpu_sole_x": 113.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 46,
+          "cel": 41,
+          "support_screen_x": 105.33763885498,
+          "gpu_sole_x": 105.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 47,
+          "cel": 44,
+          "support_screen_x": 105.33763885498,
+          "gpu_sole_x": 105.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 48,
+          "cel": 48,
+          "support_screen_x": 105.33763885498,
+          "gpu_sole_x": 105.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 49,
+          "cel": 52,
+          "support_screen_x": 105.33763885498,
+          "gpu_sole_x": 105.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 50,
+          "cel": 55,
+          "support_screen_x": 105.33763885498,
+          "gpu_sole_x": 104.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 51,
+          "cel": 58,
+          "support_screen_x": 105.33763885498,
+          "gpu_sole_x": 105.0,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 52,
+          "cel": 59,
+          "support_screen_x": 105.33763885498,
+          "gpu_sole_x": 104.5,
+          "gpu_sole_y": 189
+        },
+        {
+          "frame": 53,
+          "cel": 59,
+          "support_screen_x": 105.33763885498,
+          "gpu_sole_x": 104.5,
+          "gpu_sole_y": 189
+        }
+      ],
+      "gpu_support_max_stance_range_px": 1.0
+    },
+    "raccoon": {
+      "frames": [
+        {
+          "frame": 0,
+          "time": 0.0,
+          "cel": 0,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.0,
+          "support": "right",
+          "support_screen_x": 101.485893249512,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 77.4305267333984,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 76.76190476190476
+            },
+            "right": {
+              "projected_x": 101.485893249512,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 101.45
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "time": 0.0333333333333333,
+          "cel": 0,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.0022430419922,
+          "support": "right",
+          "support_screen_x": 101.488136291504,
+          "support_slip_step_px": 0.002243041992002759,
+          "support_displacement_since_stance_start_px": 0.002243041992002759,
+          "feet": {
+            "left": {
+              "projected_x": 77.4327697753906,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 76.76190476190476
+            },
+            "right": {
+              "projected_x": 101.488136291504,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 101.45
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "time": 0.0666666666666667,
+          "cel": 0,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.0170745849609,
+          "support": "right",
+          "support_screen_x": 101.502967834473,
+          "support_slip_step_px": 0.014831542968991585,
+          "support_displacement_since_stance_start_px": 0.017074584960994343,
+          "feet": {
+            "left": {
+              "projected_x": 77.4476013183594,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 76.76190476190476
+            },
+            "right": {
+              "projected_x": 101.502967834473,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 3,
+          "time": 0.1,
+          "cel": 0,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.0547561645508,
+          "support": "right",
+          "support_screen_x": 101.540649414063,
+          "support_slip_step_px": 0.03768157959000007,
+          "support_displacement_since_stance_start_px": 0.05475616455099441,
+          "feet": {
+            "left": {
+              "projected_x": 77.4852828979492,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 76.76190476190476
+            },
+            "right": {
+              "projected_x": 101.540649414063,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 4,
+          "time": 0.133333333333333,
+          "cel": 0,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.1229629516602,
+          "support": "right",
+          "support_screen_x": 101.608856201172,
+          "support_slip_step_px": 0.06820678710900552,
+          "support_displacement_since_stance_start_px": 0.12296295165999993,
+          "feet": {
+            "left": {
+              "projected_x": 77.5534896850586,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 77.26315789473684
+            },
+            "right": {
+              "projected_x": 101.608856201172,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 5,
+          "time": 0.166666666666667,
+          "cel": 1,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.2268142700195,
+          "support": "right",
+          "support_screen_x": 101.495994567871,
+          "support_slip_step_px": -0.11286163330100862,
+          "support_displacement_since_stance_start_px": 0.010101318358991307,
+          "feet": {
+            "left": {
+              "projected_x": 77.8740539550781,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 77.5
+            },
+            "right": {
+              "projected_x": 101.495994567871,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 101.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 6,
+          "time": 0.2,
+          "cel": 1,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.3688812255859,
+          "support": "right",
+          "support_screen_x": 101.638061523438,
+          "support_slip_step_px": 0.1420669555670031,
+          "support_displacement_since_stance_start_px": 0.1521682739259944,
+          "feet": {
+            "left": {
+              "projected_x": 78.0161209106445,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 77.76190476190476
+            },
+            "right": {
+              "projected_x": 101.638061523438,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 7,
+          "time": 0.233333333333333,
+          "cel": 2,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.5491638183594,
+          "support": "right",
+          "support_screen_x": 101.818344116211,
+          "support_slip_step_px": 0.18028259277299696,
+          "support_displacement_since_stance_start_px": 0.3324508666989914,
+          "feet": {
+            "left": {
+              "projected_x": 78.196403503418,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 78.0
+            },
+            "right": {
+              "projected_x": 101.818344116211,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 8,
+          "time": 0.266666666666667,
+          "cel": 3,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 90.7650909423828,
+          "support": "right",
+          "support_screen_x": 102.034271240234,
+          "support_slip_step_px": 0.21592712402301117,
+          "support_displacement_since_stance_start_px": 0.5483779907220026,
+          "feet": {
+            "left": {
+              "projected_x": 78.6290435791016,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 78.78947368421052
+            },
+            "right": {
+              "projected_x": 102.034271240234,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 9,
+          "time": 0.3,
+          "cel": 4,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 91.0115432739258,
+          "support": "right",
+          "support_screen_x": 102.064002990723,
+          "support_slip_step_px": 0.029731750488991793,
+          "support_displacement_since_stance_start_px": 0.5781097412109943,
+          "feet": {
+            "left": {
+              "projected_x": 79.3089294433594,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 79.38888888888889
+            },
+            "right": {
+              "projected_x": 102.064002990723,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 10,
+          "time": 0.333333333333333,
+          "cel": 6,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 91.2808380126953,
+          "support": "right",
+          "support_screen_x": 102.116584777832,
+          "support_slip_step_px": 0.05258178710900552,
+          "support_displacement_since_stance_start_px": 0.6306915283199999,
+          "feet": {
+            "left": {
+              "projected_x": 80.8785095214844,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 80.5
+            },
+            "right": {
+              "projected_x": 102.116584777832,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 11,
+          "time": 0.366666666666667,
+          "cel": 7,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 91.5627288818359,
+          "support": "right",
+          "support_screen_x": 102.398475646973,
+          "support_slip_step_px": 0.2818908691409945,
+          "support_displacement_since_stance_start_px": 0.9125823974609943,
+          "feet": {
+            "left": {
+              "projected_x": 82.0272674560547,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 81.5
+            },
+            "right": {
+              "projected_x": 102.398475646973,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 12,
+          "time": 0.4,
+          "cel": 8,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 91.8468627929688,
+          "support": "right",
+          "support_screen_x": 102.465896606445,
+          "support_slip_step_px": 0.06742095947200255,
+          "support_displacement_since_stance_start_px": 0.9800033569329969,
+          "feet": {
+            "left": {
+              "projected_x": 82.5281143188477,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 82.0
+            },
+            "right": {
+              "projected_x": 102.465896606445,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 13,
+          "time": 0.433333333333333,
+          "cel": 10,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 92.1309967041016,
+          "support": "right",
+          "support_screen_x": 102.316596984863,
+          "support_slip_step_px": -0.14929962158200283,
+          "support_displacement_since_stance_start_px": 0.8307037353509941,
+          "feet": {
+            "left": {
+              "projected_x": 84.1125335693359,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 84.0
+            },
+            "right": {
+              "projected_x": 102.316596984863,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 14,
+          "time": 0.466666666666667,
+          "cel": 11,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 92.4151306152344,
+          "support": "right",
+          "support_screen_x": 102.384017944336,
+          "support_slip_step_px": 0.06742095947299731,
+          "support_displacement_since_stance_start_px": 0.8981246948239914,
+          "feet": {
+            "left": {
+              "projected_x": 85.0468139648438,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 84.8
+            },
+            "right": {
+              "projected_x": 102.384017944336,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 15,
+          "time": 0.5,
+          "cel": 12,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 92.6992645263672,
+          "support": "right",
+          "support_screen_x": 102.451438903809,
+          "support_slip_step_px": 0.06742095947301152,
+          "support_displacement_since_stance_start_px": 0.9655456542970029,
+          "feet": {
+            "left": {
+              "projected_x": 85.9810943603516,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 85.3076923076923
+            },
+            "right": {
+              "projected_x": 102.451438903809,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 16,
+          "time": 0.533333333333333,
+          "cel": 14,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 92.9833984375,
+          "support": "right",
+          "support_screen_x": 102.302139282227,
+          "support_slip_step_px": -0.14929962158200283,
+          "support_displacement_since_stance_start_px": 0.8162460327150001,
+          "feet": {
+            "left": {
+              "projected_x": 86.6986541748047,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 86.3076923076923
+            },
+            "right": {
+              "projected_x": 102.302139282227,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 17,
+          "time": 0.566666666666667,
+          "cel": 15,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.2675323486328,
+          "support": "right",
+          "support_screen_x": 102.369560241699,
+          "support_slip_step_px": 0.06742095947200255,
+          "support_displacement_since_stance_start_px": 0.8836669921870026,
+          "feet": {
+            "left": {
+              "projected_x": 87.6329345703125,
+              "projected_y": 188.26628112793,
+              "gpu_alpha_sole_x": 86.81818181818181
+            },
+            "right": {
+              "projected_x": 102.369560241699,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 18,
+          "time": 0.6,
+          "cel": 17,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.5516662597656,
+          "support": "right",
+          "support_screen_x": 102.220260620117,
+          "support_slip_step_px": -0.14929962158200283,
+          "support_displacement_since_stance_start_px": 0.7343673706049998,
+          "feet": {
+            "left": {
+              "projected_x": 87.7003555297852,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 87.3076923076923
+            },
+            "right": {
+              "projected_x": 102.220260620117,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 19,
+          "time": 0.633333333333333,
+          "cel": 18,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 93.8358001708984,
+          "support": "right",
+          "support_screen_x": 102.50439453125,
+          "support_slip_step_px": 0.28413391113299724,
+          "support_displacement_since_stance_start_px": 1.018501281737997,
+          "feet": {
+            "left": {
+              "projected_x": 88.2012023925781,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 87.5
+            },
+            "right": {
+              "projected_x": 102.50439453125,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.76190476190476
+            }
+          }
+        },
+        {
+          "frame": 20,
+          "time": 0.666666666666667,
+          "cel": 19,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 94.1199340820313,
+          "support": "right",
+          "support_screen_x": 102.355102539063,
+          "support_slip_step_px": -0.14929199218700262,
+          "support_displacement_since_stance_start_px": 0.8692092895509944,
+          "feet": {
+            "left": {
+              "projected_x": 88.2686233520508,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 87.8
+            },
+            "right": {
+              "projected_x": 102.355102539063,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 21,
+          "time": 0.7,
+          "cel": 21,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 94.4040679931641,
+          "support": "right",
+          "support_screen_x": 102.422515869141,
+          "support_slip_step_px": 0.0674133300779971,
+          "support_displacement_since_stance_start_px": 0.9366226196289915,
+          "feet": {
+            "left": {
+              "projected_x": 88.5527572631836,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 88.29411764705883
+            },
+            "right": {
+              "projected_x": 102.422515869141,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.0
+            }
+          }
+        },
+        {
+          "frame": 22,
+          "time": 0.733333333333333,
+          "cel": 22,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 94.6882019042969,
+          "support": "right",
+          "support_screen_x": 102.273223876953,
+          "support_slip_step_px": -0.14929199218799738,
+          "support_displacement_since_stance_start_px": 0.7873306274409941,
+          "feet": {
+            "left": {
+              "projected_x": 88.4034576416016,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 88.0
+            },
+            "right": {
+              "projected_x": 102.273223876953,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.0
+            }
+          }
+        },
+        {
+          "frame": 23,
+          "time": 0.766666666666667,
+          "cel": 23,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 94.9723281860352,
+          "support": "right",
+          "support_screen_x": 102.340637207031,
+          "support_slip_step_px": 0.0674133300779971,
+          "support_displacement_since_stance_start_px": 0.8547439575189912,
+          "feet": {
+            "left": {
+              "projected_x": 88.6875915527344,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 88.5
+            },
+            "right": {
+              "projected_x": 102.340637207031,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 102.0
+            }
+          }
+        },
+        {
+          "frame": 24,
+          "time": 0.8,
+          "cel": 25,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 95.256462097168,
+          "support": "right",
+          "support_screen_x": 102.191337585449,
+          "support_slip_step_px": -0.14929962158198862,
+          "support_displacement_since_stance_start_px": 0.7054443359370026,
+          "feet": {
+            "left": {
+              "projected_x": 88.7550048828125,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 88.5
+            },
+            "right": {
+              "projected_x": 102.191337585449,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.0
+            }
+          }
+        },
+        {
+          "frame": 25,
+          "time": 0.833333333333333,
+          "cel": 26,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 95.5405960083008,
+          "support": "right",
+          "support_screen_x": 102.042037963867,
+          "support_slip_step_px": -0.14929962158200283,
+          "support_displacement_since_stance_start_px": 0.5561447143549998,
+          "feet": {
+            "left": {
+              "projected_x": 89.0391387939453,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 88.5
+            },
+            "right": {
+              "projected_x": 102.042037963867,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.0
+            }
+          }
+        },
+        {
+          "frame": 26,
+          "time": 0.866666666666667,
+          "cel": 27,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 95.8247299194336,
+          "support": "right",
+          "support_screen_x": 102.109466552734,
+          "support_slip_step_px": 0.06742858886700276,
+          "support_displacement_since_stance_start_px": 0.6235733032220026,
+          "feet": {
+            "left": {
+              "projected_x": 89.106559753418,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 89.0
+            },
+            "right": {
+              "projected_x": 102.109466552734,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.0
+            }
+          }
+        },
+        {
+          "frame": 27,
+          "time": 0.9,
+          "cel": 29,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 96.1088638305664,
+          "support": "right",
+          "support_screen_x": 102.393600463867,
+          "support_slip_step_px": 0.28413391113299724,
+          "support_displacement_since_stance_start_px": 0.9077072143549998,
+          "feet": {
+            "left": {
+              "projected_x": 89.3906936645508,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 89.0
+            },
+            "right": {
+              "projected_x": 102.393600463867,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.21052631578948
+            }
+          }
+        },
+        {
+          "frame": 28,
+          "time": 0.933333333333333,
+          "cel": 30,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 96.3929977416992,
+          "support": "left",
+          "support_screen_x": 89.4581146240234,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": 0.0,
+          "feet": {
+            "left": {
+              "projected_x": 89.4581146240234,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 89.23809523809524
+            },
+            "right": {
+              "projected_x": 102.244300842285,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 102.21052631578948
+            }
+          }
+        },
+        {
+          "frame": 29,
+          "time": 0.966666666666667,
+          "cel": 32,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 96.677131652832,
+          "support": "left",
+          "support_screen_x": 89.7422485351563,
+          "support_slip_step_px": 0.284133911132912,
+          "support_displacement_since_stance_start_px": 0.284133911132912,
+          "feet": {
+            "left": {
+              "projected_x": 89.7422485351563,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 103.178573608398,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 103.0
+            }
+          }
+        },
+        {
+          "frame": 30,
+          "time": 1.0,
+          "cel": 33,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 96.9612655639648,
+          "support": "left",
+          "support_screen_x": 89.5929565429688,
+          "support_slip_step_px": -0.1492919921875,
+          "support_displacement_since_stance_start_px": 0.13484191894541198,
+          "feet": {
+            "left": {
+              "projected_x": 89.5929565429688,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 103.896141052246,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 103.70588235294117
+            }
+          }
+        },
+        {
+          "frame": 31,
+          "time": 1.03333333333333,
+          "cel": 34,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 97.2453994750977,
+          "support": "left",
+          "support_screen_x": 89.4436492919922,
+          "support_slip_step_px": -0.14930725097660513,
+          "support_displacement_since_stance_start_px": -0.014465332031193157,
+          "feet": {
+            "left": {
+              "projected_x": 89.4436492919922,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 89.23809523809524
+            },
+            "right": {
+              "projected_x": 104.613708496094,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 104.5
+            }
+          }
+        },
+        {
+          "frame": 32,
+          "time": 1.06666666666667,
+          "cel": 36,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 97.5295333862305,
+          "support": "left",
+          "support_screen_x": 89.2943572998047,
+          "support_slip_step_px": -0.1492919921875,
+          "support_displacement_since_stance_start_px": -0.16375732421869316,
+          "feet": {
+            "left": {
+              "projected_x": 89.2943572998047,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 89.0
+            },
+            "right": {
+              "projected_x": 105.981414794922,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 105.5
+            }
+          }
+        },
+        {
+          "frame": 33,
+          "time": 1.1,
+          "cel": 37,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 97.8136596679688,
+          "support": "left",
+          "support_screen_x": 89.578483581543,
+          "support_slip_step_px": 0.28412628173829546,
+          "support_displacement_since_stance_start_px": 0.1203689575196023,
+          "feet": {
+            "left": {
+              "projected_x": 89.578483581543,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 89.55
+            },
+            "right": {
+              "projected_x": 106.698974609375,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 106.44444444444444
+            }
+          }
+        },
+        {
+          "frame": 34,
+          "time": 1.13333333333333,
+          "cel": 38,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 98.0977935791016,
+          "support": "left",
+          "support_screen_x": 89.6459045410156,
+          "support_slip_step_px": 0.0674209594725994,
+          "support_displacement_since_stance_start_px": 0.1877899169922017,
+          "feet": {
+            "left": {
+              "projected_x": 89.6459045410156,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 90.0
+            },
+            "right": {
+              "projected_x": 106.983108520508,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 106.78947368421052
+            }
+          }
+        },
+        {
+          "frame": 35,
+          "time": 1.16666666666667,
+          "cel": 40,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 98.3819274902344,
+          "support": "left",
+          "support_screen_x": 89.4966125488281,
+          "support_slip_step_px": -0.1492919921875,
+          "support_displacement_since_stance_start_px": 0.03849792480470171,
+          "feet": {
+            "left": {
+              "projected_x": 89.4966125488281,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 89.0
+            },
+            "right": {
+              "projected_x": 108.350814819336,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 108.29411764705883
+            }
+          }
+        },
+        {
+          "frame": 36,
+          "time": 1.2,
+          "cel": 41,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 98.6660614013672,
+          "support": "left",
+          "support_screen_x": 89.7807464599609,
+          "support_slip_step_px": 0.2841339111327983,
+          "support_displacement_since_stance_start_px": 0.3226318359375,
+          "feet": {
+            "left": {
+              "projected_x": 89.7807464599609,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 109.068382263184,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 108.5625
+            }
+          }
+        },
+        {
+          "frame": 37,
+          "time": 1.23333333333333,
+          "cel": 42,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 98.9501953125,
+          "support": "left",
+          "support_screen_x": 89.6314468383789,
+          "support_slip_step_px": -0.14929962158198862,
+          "support_displacement_since_stance_start_px": 0.17333221435551138,
+          "feet": {
+            "left": {
+              "projected_x": 89.6314468383789,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 109.785942077637,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 109.29411764705883
+            }
+          }
+        },
+        {
+          "frame": 38,
+          "time": 1.26666666666667,
+          "cel": 44,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 99.2343292236328,
+          "support": "left",
+          "support_screen_x": 89.4821472167969,
+          "support_slip_step_px": -0.14929962158200283,
+          "support_displacement_since_stance_start_px": 0.024032592773508554,
+          "feet": {
+            "left": {
+              "projected_x": 89.4821472167969,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.23809523809524
+            },
+            "right": {
+              "projected_x": 110.720222473145,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 110.3076923076923
+            }
+          }
+        },
+        {
+          "frame": 39,
+          "time": 1.3,
+          "cel": 45,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 99.5184631347656,
+          "support": "left",
+          "support_screen_x": 89.7662811279297,
+          "support_slip_step_px": 0.2841339111327983,
+          "support_displacement_since_stance_start_px": 0.30816650390630684,
+          "feet": {
+            "left": {
+              "projected_x": 89.7662811279297,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 111.654502868652,
+              "projected_y": 188.26628112793,
+              "gpu_alpha_sole_x": 110.84615384615384
+            }
+          }
+        },
+        {
+          "frame": 40,
+          "time": 1.33333333333333,
+          "cel": 47,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 99.8025970458984,
+          "support": "left",
+          "support_screen_x": 89.6169891357422,
+          "support_slip_step_px": -0.1492919921875,
+          "support_displacement_since_stance_start_px": 0.15887451171880684,
+          "feet": {
+            "left": {
+              "projected_x": 89.6169891357422,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.55
+            },
+            "right": {
+              "projected_x": 111.72191619873,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 111.125
+            }
+          }
+        },
+        {
+          "frame": 41,
+          "time": 1.36666666666667,
+          "cel": 48,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 100.086730957031,
+          "support": "left",
+          "support_screen_x": 89.4676895141602,
+          "support_slip_step_px": -0.14929962158200283,
+          "support_displacement_since_stance_start_px": 0.009574890136804015,
+          "feet": {
+            "left": {
+              "projected_x": 89.4676895141602,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.23809523809524
+            },
+            "right": {
+              "projected_x": 112.222770690918,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 111.8
+            }
+          }
+        },
+        {
+          "frame": 42,
+          "time": 1.4,
+          "cel": 49,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 100.370864868164,
+          "support": "left",
+          "support_screen_x": 89.751823425293,
+          "support_slip_step_px": 0.2841339111327983,
+          "support_displacement_since_stance_start_px": 0.2937088012696023,
+          "feet": {
+            "left": {
+              "projected_x": 89.751823425293,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 112.506904602051,
+              "projected_y": 188.69970703125,
+              "gpu_alpha_sole_x": 112.29411764705883
+            }
+          }
+        },
+        {
+          "frame": 43,
+          "time": 1.43333333333333,
+          "cel": 51,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 100.654998779297,
+          "support": "left",
+          "support_screen_x": 89.3858184814453,
+          "support_slip_step_px": -0.3660049438476989,
+          "support_displacement_since_stance_start_px": -0.07229614257809658,
+          "feet": {
+            "left": {
+              "projected_x": 89.3858184814453,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.23809523809524
+            },
+            "right": {
+              "projected_x": 112.574317932129,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 112.78947368421052
+            }
+          }
+        },
+        {
+          "frame": 44,
+          "time": 1.46666666666667,
+          "cel": 52,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 100.93913269043,
+          "support": "left",
+          "support_screen_x": 89.4532318115234,
+          "support_slip_step_px": 0.06741333007809658,
+          "support_displacement_since_stance_start_px": -0.0048828125,
+          "feet": {
+            "left": {
+              "projected_x": 89.4532318115234,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.23809523809524
+            },
+            "right": {
+              "projected_x": 113.075172424316,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 113.0
+            }
+          }
+        },
+        {
+          "frame": 45,
+          "time": 1.5,
+          "cel": 53,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 101.22102355957,
+          "support": "left",
+          "support_screen_x": 89.5184097290039,
+          "support_slip_step_px": 0.06517791748051138,
+          "support_displacement_since_stance_start_px": 0.06029510498051138,
+          "feet": {
+            "left": {
+              "projected_x": 89.5184097290039,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 113.140342712402,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 113.0
+            }
+          }
+        },
+        {
+          "frame": 46,
+          "time": 1.53333333333333,
+          "cel": 55,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 101.49031829834,
+          "support": "left",
+          "support_screen_x": 89.5709838867188,
+          "support_slip_step_px": 0.05257415771490059,
+          "support_displacement_since_stance_start_px": 0.11286926269541198,
+          "feet": {
+            "left": {
+              "projected_x": 89.5709838867188,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.192924499512,
+              "projected_y": 189.133148193359,
+              "gpu_alpha_sole_x": 113.33333333333333
+            }
+          }
+        },
+        {
+          "frame": 47,
+          "time": 1.56666666666667,
+          "cel": 56,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 101.736770629883,
+          "support": "left",
+          "support_screen_x": 89.6007232666016,
+          "support_slip_step_px": 0.02973937988279829,
+          "support_displacement_since_stance_start_px": 0.14260864257821027,
+          "feet": {
+            "left": {
+              "projected_x": 89.6007232666016,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 113.656089782715,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 113.61111111111111
+            }
+          }
+        },
+        {
+          "frame": 48,
+          "time": 1.6,
+          "cel": 57,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 101.952697753906,
+          "support": "left",
+          "support_screen_x": 89.816650390625,
+          "support_slip_step_px": 0.21592712402339487,
+          "support_displacement_since_stance_start_px": 0.35853576660160513,
+          "feet": {
+            "left": {
+              "projected_x": 89.816650390625,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 113.655303955078,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 113.78947368421052
+            }
+          }
+        },
+        {
+          "frame": 49,
+          "time": 1.63333333333333,
+          "cel": 58,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 102.13298034668,
+          "support": "left",
+          "support_screen_x": 89.7802200317383,
+          "support_slip_step_px": -0.03643035888670454,
+          "support_displacement_since_stance_start_px": 0.3221054077149006,
+          "feet": {
+            "left": {
+              "projected_x": 89.7802200317383,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.835586547852,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.0
+            }
+          }
+        },
+        {
+          "frame": 50,
+          "time": 1.66666666666667,
+          "cel": 58,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 102.275047302246,
+          "support": "left",
+          "support_screen_x": 89.9222869873047,
+          "support_slip_step_px": 0.14206695556640625,
+          "support_displacement_since_stance_start_px": 0.46417236328130684,
+          "feet": {
+            "left": {
+              "projected_x": 89.9222869873047,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 113.977653503418,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.0
+            }
+          }
+        },
+        {
+          "frame": 51,
+          "time": 1.7,
+          "cel": 59,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 102.378898620605,
+          "support": "left",
+          "support_screen_x": 90.0261383056641,
+          "support_slip_step_px": 0.10385131835940342,
+          "support_displacement_since_stance_start_px": 0.5680236816407103,
+          "feet": {
+            "left": {
+              "projected_x": 90.0261383056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 114.081504821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.0
+            }
+          }
+        },
+        {
+          "frame": 52,
+          "time": 1.73333333333333,
+          "cel": 59,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 102.447105407715,
+          "support": "left",
+          "support_screen_x": 90.0943450927734,
+          "support_slip_step_px": 0.06820678710928973,
+          "support_displacement_since_stance_start_px": 0.63623046875,
+          "feet": {
+            "left": {
+              "projected_x": 90.0943450927734,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 114.149711608887,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.0
+            }
+          }
+        },
+        {
+          "frame": 53,
+          "time": 1.76666666666667,
+          "cel": 59,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 102.484786987305,
+          "support": "left",
+          "support_screen_x": 90.1320266723633,
+          "support_slip_step_px": 0.03768157958990059,
+          "support_displacement_since_stance_start_px": 0.6739120483399006,
+          "feet": {
+            "left": {
+              "projected_x": 90.1320266723633,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 114.187393188477,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.0
+            }
+          }
+        },
+        {
+          "frame": 54,
+          "time": 1.8,
+          "cel": 59,
+          "cycle": 0,
+          "action": "walk",
+          "feet_x": 102.499618530273,
+          "support": "left",
+          "support_screen_x": 90.146858215332,
+          "support_slip_step_px": 0.014831542968707367,
+          "support_displacement_since_stance_start_px": 0.688743591308608,
+          "feet": {
+            "left": {
+              "projected_x": 90.146858215332,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.76190476190476
+            },
+            "right": {
+              "projected_x": 114.202224731445,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.0
+            }
+          }
+        },
+        {
+          "frame": 55,
+          "time": 1.83333333333333,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 56,
+          "time": 1.86666666666667,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 57,
+          "time": 1.9,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 58,
+          "time": 1.93333333333333,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 59,
+          "time": 1.96666666666667,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 60,
+          "time": 2.0,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 61,
+          "time": 2.03333333333333,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 62,
+          "time": 2.06666666666667,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 63,
+          "time": 2.1,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 64,
+          "time": 2.13333333333333,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 65,
+          "time": 2.16666666666667,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 66,
+          "time": 2.2,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 67,
+          "time": 2.23333333333333,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 68,
+          "time": 2.26666666666667,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        },
+        {
+          "frame": 69,
+          "time": 2.3,
+          "cel": 0,
+          "cycle": 1,
+          "action": "idle",
+          "feet_x": 102.501861572266,
+          "support": "both",
+          "support_screen_x": null,
+          "support_slip_step_px": null,
+          "support_displacement_since_stance_start_px": null,
+          "feet": {
+            "left": {
+              "projected_x": 89.9323883056641,
+              "projected_y": 190.0,
+              "gpu_alpha_sole_x": 89.5
+            },
+            "right": {
+              "projected_x": 113.987754821777,
+              "projected_y": 189.566558837891,
+              "gpu_alpha_sole_x": 114.23809523809524
+            }
+          }
+        }
+      ],
+      "stop_frame": 55,
+      "completed_cycles": 1,
+      "max_abs_support_step_px": 0.3660049438476989,
+      "stance_ranges": [
+        {
+          "cycle": 0,
+          "support": "right",
+          "range_px": 1.018501281737997
+        },
+        {
+          "cycle": 0,
+          "support": "left",
+          "range_px": 0.8525009155273011
+        }
+      ]
+    }
+  }
+}

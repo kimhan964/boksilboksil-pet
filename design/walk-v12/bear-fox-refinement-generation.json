@@ -1,0 +1,27 @@
+{
+  "provider": "builtin image generation",
+  "jobs": [
+    {
+      "name": "bearLowGeometry",
+      "prompt": "Edit the exact complete bear cel. Keep the entire head, face, glossy eyes, body, tummy, arms, bag, strap, colors, lighting, outlines and framing unchanged. Correct only the two short hind legs naturally: move the planted paw at BOTTOM LEFT 11pixels LEFT without changing its ground height. Move the raised paw at BOTTOM RIGHT 28pixels RIGHT without changing its height or angle. These distances are on the1024square source. Its current bottommost heel center is about x640,y908; target x668,y908. The planted sole bottom center goes from x412,y930 to x401,y930. Preserve paw volumes and toe lines. Both feet must keep their natural short thick leg connection to the same round body. No resizing, reshaping the torso or raising the head. Output the entire intact illustration, cyan background, no text.",
+      "refs": [
+        "C:/Users/rlagk/Documents/바탕화면 친구/design/walk-v12/bear/adult/low-passing-right-0.png"
+      ]
+    },
+    {
+      "name": "foxLeftPaletteExact",
+      "prompt": "Precise color correction ONLY. Image1 is the edit target walking cel; Image2 is the exact color reference. Match the orange fur in Image1 to Image2. Current Image1 is too pale/yellow: representative fur midtone RGB253,176,98 should be near RGB253,166,82. Slightly deepen the orange, preserving the exact shading pattern and all original contours. Do not change geometry, head/body proportions, eye highlights, foot positions, tail, ribbon, pose, camera or framing at all. Match reference brown paws and cream markings. Do not copy the reference standing pose. Return the same whole animation cel, same cyan background, no added text or objects.",
+      "refs": [
+        "C:/Users/rlagk/Documents/바탕화면 친구/design/walk-v12/fox/baby/swing-left-builtin-palette.png",
+        "C:/Users/rlagk/Documents/바탕화면 친구/design/all-species-v3/masters/fox/baby.png"
+      ]
+    }
+  ],
+  "firstFoxPrompt": "COLOR MATCH ONLY. Image1 is the exact walking cel to edit. Image2 is the reference palette only. Match the fox's orange fur, brown paw socks, cream face/belly/tail tip and pink ribbon to Image2's softer warm apricot palette. Image1 is too vivid yellow-orange. Keep ALL geometry, eye gloss, face shape, paw positions, pose, tail, body proportions, outlines, light direction, camera and framing of Image1 exactly. Do not copy Image2's standing pose. Specifically the lifted LEFT hind paw stays near x442,y882 and planted RIGHT hind paw near x683,y914 on the1024canvas. Preserve the whole cute plump character, same cyan background, no text or added elements. Return one complete full-body cel.",
+  "outputs": [
+    "fox/baby/swing-left-builtin-palette.png",
+    "fox/baby/swing-left-palette-exact.png",
+    "bear/adult/low-passing-right-adjusted.png"
+  ],
+  "status": "completed; pending review"
+}

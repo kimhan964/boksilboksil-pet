@@ -1,0 +1,26 @@
+# candidate13 — 사막여우 의상 및 state/wave
+- 결론: 의상 3종×6색×성체/새끼 36 PNG와 manifest, fox 의상 라우팅 및 state/wave 연결 완료. 품질 게이트와 읽기 전용 설치 preflight PASS.
+- 설치 PCK·사용자 저장·커밋·외부 output 수정 없음.
+- 기준 설치 SHA256: a53a8ca90f5bb27b6feee8843cc4595410e62bfb746491c9aeca70e68bd679aa
+- 후보 SHA256: a4053687859eae5de7111a3a8e32a1b84b24c39f1ac91e57b1364d28b73257f0
+- 후보: build/deployment13/DesktopFriends.candidate13.pck
+- 설치 도구: ../install_prepared13.py. 기본 실행은 preflight만; 사용자의 --apply 실행에만 백업/복사/설치 테스트/LATEST-RUNTIME 기록. 실패 시 조건부 롤백, rollback.ps1도 생성.
+- --apply 출력 폴더: C:/Users/rlagk/Documents/복슬복슬펫/output/v1-fennec-outfits13-20261118 (이번 작업에서는 생성하지 않음).
+- 원화: cape_1.png, vest_1.png, sweater_1.png. 흰 배경 및 몸/분홍 리본 제거, 세이지 영역과 연결 무늬·금장·단추·옷 외곽선 추출.
+- 기준 그림: 설치 PCK에서 직접 추출한 build/installed-idle.png. 새 짧은 다리 크림색 사막여우이며 기존 주황 여우를 쓰지 않음.
+- 눈 간격 스케일·눈 중점 X·발 root 정합. 실제 동작에 맞춘 목 위치 보정은 fox에만 적용; 작은 단일 픽셀 잡음을 제외한 분홍 리본 행 덩어리를 사용.
+- assets/outfits-varco-v1/fox/{adult,baby}-{cape,vest,sweater}-{0..5}.png: 256² RGBA 옷만, 성체/새끼 동일 픽셀·기존 성장 배율. manifest target_box는 현재 설치 idle의 실제 알파 경계.
+- 6색은 기존 너구리 팔레트 및 HSV 색상/채도/명도 비율 변환 방식 적용. 세 원화가 모두 세이지이므로 원화의 녹색 기준을 측정하여 변환하며 크림 무늬·금장·단추는 유지.
+- outfit_layer의 fox 차단 제거 및 PNG 직접 디코딩으로 기존 image-storage의 주황 여우 WebP 매핑 우회.
+- fox phase=wave만 기존 16칸 wave 시트 연결; 다른 종 phase=wave 및 잡기/들기/착지 우선순위 유지.
+- 의상 착용 시 home/slapstick 비활성화 유지. render_outfits의 home_tea 요청은 의도적으로 idle로 대체됨.
+- 검수물: render_outfits.png (2연령×3의상×idle/walk0/walk30/eat/sleep/home_tea = 36칸), render_wave.png (2연령×6프레임); 원본 320×256 SubViewport 캡처는 frames/에 보존.
+- 실제 GPU: Godot 4.7.2 OpenGL Compatibility / NVIDIA RTX 3070. 몸 전신 고정 영역을 2배 확대해 검수표 구성.
+- 비교 검사: 각 의상 렌더와 동일 포즈의 의상 레이어 숨김 렌더 비교. 36칸 모두 의상 표시 (최소 변경 97픽셀), 얼굴 경계 위 변경 0, 투명 몸 바깥 변경 0 (차이 판정 임계 12/255).
+- 다른 종 전용 자원 변화 0. 너구리/곰 × 성체/새끼 × 3의상 × idle/walk = 24 GPU 이미지가 기준 설치 PCK와 픽셀 완전 동일.
+- 테스트 PASS: 새 의상 168, home 264, 이전 행동 830, hold 330, release 경계 50, 걷기 100663 검사 및 요청 렌더. 검사별 로그와 validation.json 참조.
+- PCK 감사: shared scripts/outfit_layer.gd, generated_species_art.gd, outfit_mask.gdshader 3개 + fox 의상 PNG 36개/manifest 1개만 패치. 그 외 PCK 항목 해시 보존.
+- 바뀐 파일: 위 40개 리소스; tests/fennec_outfits13_test.gd; design/fennec-v1/outfits/{build_outfits13,prepare_patch13,run_validation13,install_prepared13,check_quality13,check_other13,assemble13}.py; {render_outfits13,render_other13}.gd; build/ 검수·검증 산출물.
+- 근거: scripts/outfit_layer.gd:23(PNG 직접 로드), :66(목 기준), :119(fox 정합), scripts/outfit_mask.gdshader:19(리본 보호), scripts/generated_species_art.gd:69(fox wave).
+- 검사 안 함: 실제 설치 적용/설치 후 테스트 실행, 사용자 저장, Windows 실제 창/다중 DPI/장시간 자율 동작, 모든 행동·60개 걷기 칸 각각의 의상 맞음새, 6색 각각의 GPU 렌더. 선택 포즈와 색상 0의 GPU 렌더 및 36파일 구조·6색 구별 검사는 완료.
+- 로그의 root certificate store 오류는 공통 환경 경고이며 최종 실행에서 SCRIPT ERROR/Parse Error 없음.

@@ -1,0 +1,120 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/fox/baby.png",
+  "master_height": 782,
+  "master_ground": 917,
+  "sole_regions": [
+    [
+      250,
+      580
+    ],
+    [
+      625,
+      945
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 912,
+      "soles": [
+        [
+          419.783185840708,
+          912
+        ],
+        [
+          695.8413173652694,
+          912
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "swing-left-match-1.png",
+      "ground": 910,
+      "soles": [
+        [
+          496.848167539267,
+          916
+        ],
+        [
+          677.9530516431925,
+          910
+        ]
+      ],
+      "root_registration_x": 1.7206766586065214
+    },
+    {
+      "file": "contact-from-wide-0.png",
+      "ground": 912,
+      "soles": [
+        [
+          459.05572755417955,
+          912
+        ],
+        [
+          670.4435028248588,
+          912
+        ]
+      ],
+      "root_registration_x": -6.937363586530495
+    },
+    {
+      "file": "swing-right-forward-1.png",
+      "ground": 900,
+      "soles": [
+        [
+          450.58762886597935,
+          900
+        ],
+        [
+          705.5,
+          861
+        ]
+      ],
+      "root_registration_x": -14.636853961800853
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      17.35109472914087,
+      8.19567417822384,
+      13.949733327074853,
+      25.173854019442672
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [
+      "A passing pose has no clearly lifted swing foot"
+    ],
+    "contact_travel_source_px": {
+      "near": 39.123587346517525,
+      "far": 25.546768907364708
+    },
+    "contact_travel_ratio": 1.5314495343181675,
+    "quarter_progress_ratio": 3.0716025883911273,
+    "passing_clearance_source_px": [
+      -6,
+      39
+    ],
+    "ground_to_top_source_px": [
+      776,
+      774,
+      776,
+      792
+    ],
+    "passing_silhouette_rise_source_px": [
+      -2.0,
+      16.0
+    ],
+    "warnings": [
+      "Quarter-step progress differs by more than 3x. Inspect hesitation followed by a rushed step even when the minimum-progress gate passes; this ratio is diagnostic, not universal naturalness approval.",
+      "Opposite passing silhouettes rise by different amounts (>10 source pixels). Inspect head/body weight transfer; ear motion also affects this proxy."
+    ]
+  }
+}

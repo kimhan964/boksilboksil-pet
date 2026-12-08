@@ -1,0 +1,4040 @@
+{
+  ".godot/global_script_class_cache.cfg": [
+    0,
+    8,
+    "393edccab1b3701df5cb9b4f4cfc3775",
+    0
+  ],
+  "addons/native_layer_order/NativeLayerOrder.cs": [
+    32,
+    3554,
+    "c413096badcc2a6574859a201534b45a",
+    0
+  ],
+  "addons/native_layer_order/NativeLayerOrder.exe": [
+    3616,
+    5120,
+    "f27c7c235dfbf758d5cff1747cdcbb3e",
+    0
+  ],
+  "assets/animal-packs.json": [
+    8736,
+    5279,
+    "412d3c339cf2e92cd2b487ff59c1cde5",
+    0
+  ],
+  "assets/animation-regions.json": [
+    14016,
+    6501815,
+    "82d3fd23536dc6bd0ad3cdf3e73f8ddf",
+    0
+  ],
+  "assets/decor-cozy-v2/acorn-wobble-v2.png": [
+    151452032,
+    1659403,
+    "c5828b4efe5fdb3a21bc19b04104be14",
+    0
+  ],
+  "assets/decor-cozy-v2/carrot-plush.webp": [
+    6515840,
+    1168910,
+    "c0ffaa2d8baf805a793cc2221df58ecb",
+    0
+  ],
+  "assets/decor-cozy-v2/toy-basket.webp": [
+    7684768,
+    1524454,
+    "e1d58804b78aec874f5a3c06f8f6dba7",
+    0
+  ],
+  "assets/decor/acorn-wobble-v1.webp": [
+    9209248,
+    37186,
+    "1a7cc1e6c32da0ea8ecf81bec9524286",
+    0
+  ],
+  "assets/decor/character-style-v2.webp": [
+    9246464,
+    1465434,
+    "c5872f10021482330c9bfecdcf114294",
+    0
+  ],
+  "assets/decor/cozy-props-v1.webp": [
+    10711904,
+    1551176,
+    "2f49ff76f82a6a7f4d716d2ba974f066",
+    0
+  ],
+  "assets/decor/drinking-pond-v1.webp": [
+    12263104,
+    988986,
+    "d922e1a3a6ddcfa3655afc277ed93704",
+    0
+  ],
+  "assets/decor/new-friends-homes.webp": [
+    13252096,
+    1507204,
+    "f23a16659c63577cab287b1bce1fea4a",
+    0
+  ],
+  "assets/decor/species-comfort.webp": [
+    14759328,
+    1350812,
+    "acc02f89daa0a6e22d26b54fe1d03172",
+    0
+  ],
+  "assets/decor/species-toys.webp": [
+    16110144,
+    1354826,
+    "b9c4c01fa2ec5b96ae37ead9d58f0f82",
+    0
+  ],
+  "assets/dizzy-v1/rabbit/adult.webp": [
+    17464992,
+    107442,
+    "486ec6382b912c6f2360ed4c1ea5275a",
+    0
+  ],
+  "assets/dizzy-v1/rabbit/baby.webp": [
+    17572448,
+    107020,
+    "23df30ee36d25670549610bbf70bf079",
+    0
+  ],
+  "assets/emotions-v1/rabbit/adult.webp": [
+    17679488,
+    112490,
+    "88f1c876c76727875a6dac84e72baa0e",
+    0
+  ],
+  "assets/emotions-v1/rabbit/baby.webp": [
+    17792000,
+    113168,
+    "7d30c2fb753ec954f01d6a6b92ed8922",
+    0
+  ],
+  "assets/fennec-v1/adult-idle.png": [
+    180771584,
+    47814,
+    "808811d696527aa21e251698558bae22",
+    0
+  ],
+  "assets/fennec-v1/adult-jump-settle.png": [
+    181027872,
+    54620,
+    "77276814270fc4bf7b7bf0fa46a1baaa",
+    0
+  ],
+  "assets/fennec-v1/adult-jump.png": [
+    180819424,
+    208419,
+    "43b58a1bd6ffe27202cd1881dacf621e",
+    0
+  ],
+  "assets/fennec-v1/adult.png": [
+    180121856,
+    649705,
+    "57db13996014bed3ad3268428b26e9ac",
+    0
+  ],
+  "assets/fennec-v1/bodymotion.json": [
+    177299520,
+    314783,
+    "b0720d1cf03bc1686576f36157dfaff9",
+    0
+  ],
+  "assets/fennec-v1/hop.json": [
+    181082496,
+    36326,
+    "a590d55a87440293e885277665495094",
+    0
+  ],
+  "assets/fennec-v1/prototype.json": [
+    162870304,
+    5740,
+    "815d42531f31861fd8c55e1df4894a84",
+    0
+  ],
+  "assets/fennec-v1/toddle.json": [
+    164528672,
+    2404,
+    "0bb3f6a00ccaa64f6bdb13b200cd5175",
+    0
+  ],
+  "assets/food/character-menu-v2.webp": [
+    17905184,
+    1601660,
+    "c85865e18bfcb41bf35bfd471c57c16c",
+    0
+  ],
+  "assets/food/forest-menu-atlas.webp": [
+    19506848,
+    1754448,
+    "fcfc13b1c350f8a63baff59c4bb0f007",
+    0
+  ],
+  "assets/food/meal-tracking.json": [
+    21261312,
+    95471,
+    "d5dd58d7f4332a853f8cd46a66ccdb5e",
+    0
+  ],
+  "assets/food/natural-defaults-v1.webp": [
+    21356800,
+    1046032,
+    "85248652dc19031c5f8a6e4d67846cc3",
+    0
+  ],
+  "assets/furniture-v1/lamp.webp": [
+    22402848,
+    1217788,
+    "19116eec36febf1116b85cbb6b34030d",
+    0
+  ],
+  "assets/furniture-v1/shelf.webp": [
+    23620640,
+    1041178,
+    "adbb76043b959337f78e0765773a96ac",
+    0
+  ],
+  "assets/furniture-v1/sofa.webp": [
+    24661824,
+    1310538,
+    "08e40e8a7c7ce046745f080eaf5bc8b2",
+    0
+  ],
+  "assets/furniture-v1/table.webp": [
+    25972384,
+    1061118,
+    "2458e81f620a3180d28efb60439bfe93",
+    0
+  ],
+  "assets/furniture-v1/water-cup.webp": [
+    27033504,
+    555856,
+    "6bd4ab2169a23c2653e33ee4a78f9f09",
+    0
+  ],
+  "assets/furniture-v2/daybed.webp": [
+    27589376,
+    1371650,
+    "0f349a0659824629721e9cd3c2fb0195",
+    0
+  ],
+  "assets/furniture-v2/play_rug.webp": [
+    28961056,
+    1530790,
+    "7f586efb228b9e790747e6af3e6f8b6a",
+    0
+  ],
+  "assets/furniture-v2/reading_chair.webp": [
+    30491872,
+    1386348,
+    "382b3ffa1e91aa3c430f41fc405f9a7c",
+    0
+  ],
+  "assets/furniture-v2/record_player.webp": [
+    31878240,
+    1335242,
+    "73a7968bb5d293cea9a179ed2647a3bd",
+    0
+  ],
+  "assets/furniture-v2/vanity.webp": [
+    33213504,
+    891740,
+    "0e5b7e7ead8aac096a1069ebb4417e3b",
+    0
+  ],
+  "assets/furniture-v2/window_seat.webp": [
+    34105248,
+    1462600,
+    "a8754eb3a0653b88df613757786ce782",
+    0
+  ],
+  "assets/furniture-v3/turntable.webp": [
+    35567872,
+    904490,
+    "1c5f68888ce0a4807f6e8372fe093e13",
+    0
+  ],
+  "assets/furniture-v3/tv.webp": [
+    36472384,
+    1096970,
+    "ee82ccc102cf9c586fbd67cd36ee1d3b",
+    0
+  ],
+  "assets/furniture-v4/aquarium.webp": [
+    37569376,
+    1065212,
+    "2eb14bc81e45d5dba6ea0b363785e942",
+    0
+  ],
+  "assets/furniture-v4/dresser.webp": [
+    38634592,
+    823890,
+    "27860cbfd0a0d448c71c19b8c7902caa",
+    0
+  ],
+  "assets/furniture-v4/fireplace.webp": [
+    39458496,
+    946726,
+    "b0f7c583f3bff28966a1f9c975733bf4",
+    0
+  ],
+  "assets/furniture-v4/plant_stand.webp": [
+    40405248,
+    809256,
+    "dd194ea17cbd5cb446cc7dee1793d1d6",
+    0
+  ],
+  "assets/furniture-v4/wall_clock.webp": [
+    41214528,
+    782100,
+    "83db57e9ff4f71b2406ea0fc16b9e776",
+    0
+  ],
+  "assets/furniture-v4/wall_shelf.webp": [
+    41996640,
+    678678,
+    "70f1cc03ef05a427806e16dc2b447740",
+    0
+  ],
+  "assets/furniture-v5/alarm-bear.webp": [
+    42675328,
+    918316,
+    "3e5f56aebb3fb085a1c42b2b70074199",
+    0
+  ],
+  "assets/furniture-v5/alarm-cat.webp": [
+    43593664,
+    865520,
+    "0b39eb72885e5a97ab9cd6caf2c00da6",
+    0
+  ],
+  "assets/furniture-v5/alarm-rabbit.webp": [
+    44459200,
+    907284,
+    "0d7aec3c6d22e35443f67157049d4c2c",
+    0
+  ],
+  "assets/furniture-v6/toy_ball.webp": [
+    45366496,
+    698828,
+    "447e10f144c0875bebd0ab84a3d359f2",
+    0
+  ],
+  "assets/furniture-v6/toy_mouse.webp": [
+    46065344,
+    954904,
+    "fd86d70b59411e82fe4df044cf322f67",
+    0
+  ],
+  "assets/hold-camera-v2.json": [
+    47020256,
+    153914,
+    "4056ddafd9157315ca0a9822e449e5d7",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/adult/carry_entry.webp": [
+    47174176,
+    488418,
+    "a66f726ece5726d9f17d1c73446d45b4",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/adult/idle_entry.webp": [
+    47662624,
+    455404,
+    "ffab9d7f8aebfb692f926b9a2ad7928c",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/adult/pickup.webp": [
+    48118048,
+    492960,
+    "4dd22f3b16870404b9133c499144ccad",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/adult/recover.webp": [
+    48611008,
+    455830,
+    "fd462248df5fd7e85e431afabb11c8ed",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/adult/release0.webp": [
+    49066848,
+    538488,
+    "d1e5d617919b1590e12dce284c5c195c",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/adult/release1.webp": [
+    49605344,
+    534788,
+    "3f43efa346d2028bfa60630dd213a512",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/adult/release2.webp": [
+    50140160,
+    540448,
+    "79deb542237accbebff926f6d69bbbcc",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/adult/release3.webp": [
+    50680608,
+    532618,
+    "08a8b4d41d068bf6bacfc927fce48604",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/baby/carry_entry.webp": [
+    51213248,
+    492532,
+    "794e48495529abbc32db46d9039cb0a1",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/baby/idle_entry.webp": [
+    51705792,
+    466766,
+    "4cac197ea5427102ba5b27fe7766e3db",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/baby/pickup.webp": [
+    52172576,
+    477600,
+    "8d5054c214b4efe01724344bd4542412",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/baby/recover.webp": [
+    52650176,
+    453776,
+    "3660e80f54486c0f885fe64c929e9798",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/baby/release0.webp": [
+    53103968,
+    551340,
+    "7ff6e7afbc6430c00a97c1672e26f311",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/baby/release1.webp": [
+    53655328,
+    547452,
+    "52ba8e8ad2643a5012818385c8b19f3d",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/baby/release2.webp": [
+    54202784,
+    549686,
+    "df45a5dde95bf197780f088d9492713a",
+    0
+  ],
+  "assets/hold-transitions-v1/rabbit/baby/release3.webp": [
+    54752480,
+    548842,
+    "719c24f695032a61fe3f0dad6b7ce146",
+    0
+  ],
+  "assets/home-v2/rabbit/adult.webp": [
+    55301344,
+    1365240,
+    "8b92fb6cb94eafc359b592d52840df51",
+    0
+  ],
+  "assets/home-v2/rabbit/baby.webp": [
+    56666592,
+    1407702,
+    "0617570f6435703e885d6070c314d15d",
+    0
+  ],
+  "assets/home-v2/rabbit/manifest.json": [
+    58074304,
+    29752,
+    "611ac5dd9d6a3556b23ac4b04f30de2f",
+    0
+  ],
+  "assets/icon/pet-icon.ico": [
+    58104064,
+    81530,
+    "11b09c02bb52c9ccd15a6984797a613f",
+    0
+  ],
+  "assets/icon/pet-icon.webp": [
+    58185600,
+    35544,
+    "9dd9b1e74588932fc7b4adc14643ffdd",
+    0
+  ],
+  "assets/icon/puppy-source.webp": [
+    58221152,
+    491392,
+    "7600863a495543a60959c591aeb75071",
+    0
+  ],
+  "assets/image-storage.json": [
+    58712544,
+    543248,
+    "77156bd8cc21efba9b963bf37c9367de",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/carry.json": [
+    59255808,
+    1078,
+    "cc582682b897744e08c8879b40a05748",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/carry.webp": [
+    59256896,
+    522508,
+    "93bccb64bab24bf59d5a38442172da37",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/drink.json": [
+    59779424,
+    1078,
+    "f87f3cba4ae5dc45fb4470531c700b90",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/drink.webp": [
+    59780512,
+    542738,
+    "669600df888def5794e05842ee0f257f",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/eat.json": [
+    60323264,
+    1076,
+    "0c47720e489c0f611b99cc52940dbf8f",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/eat.webp": [
+    60324352,
+    538062,
+    "96881f599decbc48c8a4c20f4f661928",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/groom.json": [
+    60862432,
+    1078,
+    "20830b988100a951ca93bcd309eb6272",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/groom.webp": [
+    60863520,
+    541176,
+    "c81c230d1163bb6a729b0ea98f4eefc3",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/idle.json": [
+    61404704,
+    1064,
+    "96129fdaee68353032b88b18c4b57559",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/idle.webp": [
+    61405792,
+    552710,
+    "765073127e091fa53ad557d3c4b0f3ea",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/jump.json": [
+    61958528,
+    1077,
+    "f04d7365a4d23c3fa527dd3e6bd61f4e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/jump.webp": [
+    61959616,
+    485072,
+    "2a19cd75b52a19eded37c0581667cb9c",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/look.json": [
+    62444704,
+    1077,
+    "8e2e837a8dc7e5ee2a180a8b5649b4f3",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/look.webp": [
+    62445792,
+    525082,
+    "1e1659919bcaa38c3e9b7db4a54a1501",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/pet.json": [
+    62970880,
+    1076,
+    "6a3e4fc17fbd222203f6cf2ea08c8fb6",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/pet.webp": [
+    62971968,
+    547284,
+    "2b2ba939abe9f633351322c1d21a9329",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/rest.json": [
+    63519264,
+    1077,
+    "d16532113de278f184d76fbbc53532fd",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/rest.webp": [
+    63520352,
+    466896,
+    "cce2202838775ef70dcdeabe8f1f9703",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/rub.json": [
+    63987264,
+    1076,
+    "371eecf3b961a3cf18704217f8c3e6bd",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/rub.webp": [
+    63988352,
+    543884,
+    "96dc9b01fad6ca16057b1aa67a000327",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/sleep.json": [
+    64532256,
+    1065,
+    "3717d3df37e189ba0168893677554d92",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/sleep.webp": [
+    64533344,
+    481286,
+    "cedc772250f8c389135d9e9794ddb74d",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/sniff.json": [
+    65014656,
+    1078,
+    "6c232d543667ff985f5e49aea46d392b",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/sniff.webp": [
+    65015744,
+    525670,
+    "24c9bfdf1796bc2346958d1662e562e8",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/stretch.json": [
+    65541440,
+    1080,
+    "c139ab08b8c62aa9440ce13dda60541b",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/stretch.webp": [
+    65542528,
+    527234,
+    "e7590e38071862230d191ad2a4b5ff37",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/toy.json": [
+    66069792,
+    1076,
+    "fe477c9b6308186ec1046e3f5bcbee67",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/toy.webp": [
+    66070880,
+    552952,
+    "745765cf8e347fa28de790c372c20e3f",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/walk.json": [
+    66623840,
+    1064,
+    "cfc258158fd187789550dc5a7c5a1f4d",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/walk.webp": [
+    66624928,
+    553050,
+    "e8166816594cf998531b6ae0343620c7",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/wave.json": [
+    67177984,
+    1077,
+    "665bc787e6a0776114fba23c11bacc3a",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/cape/wave.webp": [
+    67179072,
+    541012,
+    "d83eee152b1d1ccf0daf943ddbd4af86",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/carry.json": [
+    67720096,
+    1081,
+    "a729bdef9c379aedd42e32dd47c5c97b",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/carry.webp": [
+    67721184,
+    585898,
+    "bbbf6d8a85c484ecaeac5ebdfc566c56",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/drink.json": [
+    68307104,
+    1081,
+    "cf2cfcac4cd6be3419f9ed3341abe2bc",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/drink.webp": [
+    68308192,
+    596816,
+    "c0fdb6cd5b7d77731bdb607edbd8fc0d",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/eat.json": [
+    68905024,
+    1079,
+    "86a9e66b650c8ee616a40b093e072ef1",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/eat.webp": [
+    68906112,
+    599922,
+    "9f3dcd7315cf979ec0c4ef20f73d0747",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/groom.json": [
+    69506048,
+    1081,
+    "cf7555df4ea4ca62e13b2c984f727ac3",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/groom.webp": [
+    69507136,
+    602278,
+    "390c82ab16db8df1dcb04ee9e62ca048",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/idle.json": [
+    70109440,
+    1116,
+    "8c0091544c33f397f6634fded31b314e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/idle.webp": [
+    70110560,
+    618042,
+    "5b4aa33b5b6d7bd537d765b2c696f8d9",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/jump.json": [
+    70728608,
+    1080,
+    "5a52296076e295496fb4c8da27f4eaf4",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/jump.webp": [
+    70729696,
+    519720,
+    "0170f3dadcfb5e4b00dd8b9b3f32d991",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/look.json": [
+    71249440,
+    1080,
+    "3056a0ebb0dabc526382fd9cf00a6a8e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/look.webp": [
+    71250528,
+    604626,
+    "310979d551aa1efe424cae500f03a748",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/pet.json": [
+    71855168,
+    1079,
+    "a782d4a6549840ba5590355e12caadfc",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/pet.webp": [
+    71856256,
+    600364,
+    "a176aca26e2d400ad623b9b5ce3610c0",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/rest.json": [
+    72456640,
+    1080,
+    "c85a7fac4f4fe7276627e032ccf8fd51",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/rest.webp": [
+    72457728,
+    512956,
+    "f972b17fb2351a1a0a16b6b68e5eefbd",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/rub.json": [
+    72970688,
+    1079,
+    "0e443eb51f28de2f3fd5175a6427588d",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/rub.webp": [
+    72971776,
+    619192,
+    "5953a6c048f392dd7c489dbd992b4db3",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/sleep.json": [
+    73590976,
+    1081,
+    "a2538fedb1f9006496434be473b388cc",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/sleep.webp": [
+    73592064,
+    518068,
+    "2346a15c78206f66605d090a95a938e8",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/sniff.json": [
+    74110144,
+    1081,
+    "03309567b1b03c1c4211eeda033dc0b0",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/sniff.webp": [
+    74111232,
+    582132,
+    "cae6f81d660beab4d814c66dbb1e9cfa",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/stretch.json": [
+    74693376,
+    1083,
+    "bccd1d7e660d55ec0aeca5f9dee63afd",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/stretch.webp": [
+    74694464,
+    604538,
+    "bc6ef1f80d167d7b735d7ceaa57d60eb",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/toy.json": [
+    75299008,
+    1079,
+    "4668a22d407c3de485791117f071f78d",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/toy.webp": [
+    75300096,
+    600882,
+    "558451e2b459b273eacc01afc1bf54a3",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/walk.json": [
+    75900992,
+    1080,
+    "82987022e548ed04021a22786fdc7478",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/walk.webp": [
+    75902080,
+    618830,
+    "826f4856e1bb164f3863b8ddf2c1afb4",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/wave.json": [
+    76520928,
+    1080,
+    "750da80919267961a6cfd783d4c4f3e5",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/sweater/wave.webp": [
+    76522016,
+    605360,
+    "85185e83a90c39daa0c1a238200a625e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/carry.json": [
+    77127392,
+    1078,
+    "2738ee2c6cbd1cfd26d86ed6fb298672",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/carry.webp": [
+    77128480,
+    548830,
+    "a8e19452f8fb0e029c1460b8f4d06536",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/drink.json": [
+    77677312,
+    1078,
+    "8cf6547ca5ebdd0c15da4906f5d58ce5",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/drink.webp": [
+    77678400,
+    567990,
+    "c7678eb548e2be15b0c80a02e44245b3",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/eat.json": [
+    78246400,
+    1076,
+    "6e46a8480a5238dc4534ab4fa3279f7f",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/eat.webp": [
+    78247488,
+    557004,
+    "f84c9a67572fa9ea2463708c1e2ed64a",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/groom.json": [
+    78804512,
+    1078,
+    "de007bc251497bade9b2cf74a4784666",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/groom.webp": [
+    78805600,
+    563684,
+    "6f5afd40fd357d790c8f332205b1abfe",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/idle.json": [
+    79369312,
+    1077,
+    "ab4fb25df080b3c32ec99a008d7d81a7",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/idle.webp": [
+    79370400,
+    563820,
+    "fdd8cb39447846b875fa85bc4a0c200c",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/jump.json": [
+    79934240,
+    1077,
+    "ae35c03dea47b34a36fab1321dc6c84d",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/jump.webp": [
+    79935328,
+    488650,
+    "a8247d9701209b6cd7348e25d3cd81bf",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/look.json": [
+    80424000,
+    1077,
+    "64d1e4824447a4a31edf5ddd690b03bd",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/look.webp": [
+    80425088,
+    546592,
+    "1051ab2e4c1ed4dada1b1b602682d2a9",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/pet.json": [
+    80971680,
+    1076,
+    "86b077db78d4fbfdac047fb0455dc0e5",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/pet.webp": [
+    80972768,
+    569132,
+    "c47a2ac66dd6e54abf3afcad8c833507",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/rest.json": [
+    81541920,
+    1077,
+    "e9b48c153f16efda8cee7806f9620b8f",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/rest.webp": [
+    81543008,
+    477486,
+    "290afdb3f5a5044a2028ac186f00a859",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/rub.json": [
+    82020512,
+    1076,
+    "a4bea2fcb8deb80df861949c2276c215",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/rub.webp": [
+    82021600,
+    556800,
+    "79cc8bad0725ce12e9eda530a9f25c50",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/sleep.json": [
+    82578400,
+    1079,
+    "a8347252467e5de56238e237ac4ed1cd",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/sleep.webp": [
+    82579488,
+    490672,
+    "7745c7cadb04be011bd860a73c67530f",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/sniff.json": [
+    83070176,
+    1078,
+    "f6ef98bd5469b48a0ebf5ac939db2ff5",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/sniff.webp": [
+    83071264,
+    534072,
+    "e892e068b306c7a137aec5dbb901eb6f",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/stretch.json": [
+    83605344,
+    1080,
+    "dc9638cba890b38ab2ce83f016a567a8",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/stretch.webp": [
+    83606432,
+    561516,
+    "67461a0a26f9835be2fd3455fc07beab",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/toy.json": [
+    84167968,
+    1076,
+    "8ba480e29d599b5ef90d6cc9d29e7e7f",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/toy.webp": [
+    84169056,
+    577546,
+    "2c7e9d06fc47f302281d50c9f0f2eb5b",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/walk.json": [
+    84746624,
+    1077,
+    "822203d45391504248f8851b7f17ac2e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/walk.webp": [
+    84747712,
+    568364,
+    "1454abb5e25d1bcd4c906ece2cb74fa7",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/wave.json": [
+    85316096,
+    1077,
+    "c836b8f02b249bdfba69ca32ee00e69c",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/adult/vest/wave.webp": [
+    85317184,
+    550138,
+    "9b93132dac828b2c30a1cc613d8cf71d",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/carry.json": [
+    85867328,
+    1077,
+    "5a64a3bc2a0b44b793130779c7a5c776",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/carry.webp": [
+    85868416,
+    501342,
+    "7c8d1369f1b4fd9d5525421f3d6a7492",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/drink.json": [
+    86369760,
+    1077,
+    "7c3a69b17aa66b37528c28306604648e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/drink.webp": [
+    86370848,
+    556326,
+    "489cef7f79f986831c7c117c3d816da0",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/eat.json": [
+    86927200,
+    1075,
+    "27c5bbb14c57e4218b5db85e84b03ac5",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/eat.webp": [
+    86928288,
+    542346,
+    "3c4019f58e0340746ece6c055d65b1b0",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/groom.json": [
+    87470656,
+    1077,
+    "1b987396220da2fef3a317d1e7d4a768",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/groom.webp": [
+    87471744,
+    552158,
+    "39e942969d85f176ea0086396920dc09",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/idle.json": [
+    88023904,
+    1063,
+    "e2f462322f3f39472917f4767a876f7e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/idle.webp": [
+    88024992,
+    530280,
+    "d816382be7a9d1a37ca367367aac6f94",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/jump.json": [
+    88555296,
+    1076,
+    "8e0e9189cdc08eb4e67414c980efc1ac",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/jump.webp": [
+    88556384,
+    469450,
+    "b7794cb6993069855188eeaa7b5fba46",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/look.json": [
+    89025856,
+    1076,
+    "dd0e450460f7c8224dbd191dddbaa50f",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/look.webp": [
+    89026944,
+    554280,
+    "4eb64225e4356172a1c72ef1e492d840",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/pet.json": [
+    89581248,
+    1075,
+    "98e34c14485141ee4fc23e3bd8d80908",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/pet.webp": [
+    89582336,
+    536356,
+    "31ca8f16820b98cac16e56c18a370bdf",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/rest.json": [
+    90118720,
+    1076,
+    "b9bfe7b00e7c3515b3e8aed016bdeb64",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/rest.webp": [
+    90119808,
+    483888,
+    "0eeaf40c79bca49079c5e01d53880a14",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/rub.json": [
+    90603712,
+    1075,
+    "e068fdaed1de08994d228dd1e1db3980",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/rub.webp": [
+    90604800,
+    531466,
+    "5d2b827052182d4cbca518fc70955523",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/sleep.json": [
+    91136288,
+    1066,
+    "2c8935fdb317307b7c9b79ee2221b326",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/sleep.webp": [
+    91137376,
+    485214,
+    "6b7fbf72cc9d84fef77f31142e430165",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/sniff.json": [
+    91622592,
+    1077,
+    "e4a50b807d3973bceca15421458e17aa",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/sniff.webp": [
+    91623680,
+    529430,
+    "5b5b9d1cb50227f3303649eb835082b3",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/stretch.json": [
+    92153120,
+    1079,
+    "7bc43c1e61c50147e1224e2a14b2e4e4",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/stretch.webp": [
+    92154208,
+    556466,
+    "ac1c7b430134ea37d660829b9547fccd",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/toy.json": [
+    92710688,
+    1075,
+    "473ecefd9e54c4fe1b142deae7d0e25b",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/toy.webp": [
+    92711776,
+    535312,
+    "79218e8d0bcf98afd2a25f4d4cbf4fe5",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/walk.json": [
+    93247104,
+    1063,
+    "113aa3282094a44f4b8959214e21022e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/walk.webp": [
+    93248192,
+    568894,
+    "c2b81d6a06b04f5da0156ff5783d0f07",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/wave.json": [
+    93817088,
+    1076,
+    "9ceec7de3455f1451f6cb296b45e3b9d",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/cape/wave.webp": [
+    93818176,
+    543126,
+    "e0bc89396b1ef8a5cec2ae721b2ce18e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/carry.json": [
+    94361312,
+    1080,
+    "651109e7e05ec0aa764876b5ba5b0120",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/carry.webp": [
+    94362400,
+    542452,
+    "366e5a87b2c84ee2cc2b99e5bae91be8",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/drink.json": [
+    94904864,
+    1080,
+    "ec922d9e671ac82014b61f19f7798656",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/drink.webp": [
+    94905952,
+    600296,
+    "3dec93ebe7febaa0b0613ae7135b2322",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/eat.json": [
+    95506272,
+    1078,
+    "f21ce0b9beb513d0d78695db289a2296",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/eat.webp": [
+    95507360,
+    584582,
+    "ba936e19226df2ca4a361078791325e9",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/groom.json": [
+    96091968,
+    1080,
+    "012dee27c9e5d7a37ed26092a5265286",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/groom.webp": [
+    96093056,
+    618722,
+    "86a74409ec2ff4fc9748cde04ba9277b",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/idle.json": [
+    96711808,
+    1079,
+    "cc9849133145b0a9ba27b79777dc603c",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/idle.webp": [
+    96712896,
+    579138,
+    "60375e416271a69e3cadb812527e41aa",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/jump.json": [
+    97292064,
+    1079,
+    "4aa9eca568a144649ec2a0e65102ac14",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/jump.webp": [
+    97293152,
+    506150,
+    "a0eceb44b0ff7df82c591ca562608f32",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/look.json": [
+    97799328,
+    1079,
+    "1e4a40761c93ebc5bc10ac8d3183b724",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/look.webp": [
+    97800416,
+    608658,
+    "39140a65a4d2f4dd358b1ea8cda858dc",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/pet.json": [
+    98409088,
+    1078,
+    "685320e50fd5d5a9255432d9dff55914",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/pet.webp": [
+    98410176,
+    590554,
+    "aca638a5d17cdf008afcd1256d8921cf",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/rest.json": [
+    99000736,
+    1079,
+    "0c4f6432236f6ac435102a60b0ec04cb",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/rest.webp": [
+    99001824,
+    516750,
+    "373fcb5f886dafeead687e1792586e9e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/rub.json": [
+    99518592,
+    1078,
+    "bddfc6248fb4308a80718931f3493d67",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/rub.webp": [
+    99519680,
+    588640,
+    "84e9cbc1d3468c976d26b7e5625a5c77",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/sleep.json": [
+    100108320,
+    1081,
+    "f456912443221d493e9a22fad02e8e3f",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/sleep.webp": [
+    100109408,
+    515834,
+    "bcabeb2d3889f3720d9a8bf101239863",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/sniff.json": [
+    100625248,
+    1080,
+    "970a4e65c8c862776c7d41de1af4d4af",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/sniff.webp": [
+    100626336,
+    568444,
+    "3239cfee07411a1e4a8fdc82a5f77ee6",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/stretch.json": [
+    101194784,
+    1082,
+    "d9c985c86263ebbc18fbd3f87f631106",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/stretch.webp": [
+    101195872,
+    602778,
+    "a11bc127d621b002f879fff7b3168246",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/toy.json": [
+    101798656,
+    1078,
+    "e957afc836352d9fb6aabe9db70e236c",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/toy.webp": [
+    101799744,
+    593904,
+    "aab690ac003d43694ce29b4611a09b42",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/walk.json": [
+    102393664,
+    1079,
+    "111771be786da39d8b37d808fd95d426",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/walk.webp": [
+    102394752,
+    617124,
+    "71400b9b33e10dbe87e88a3f6cfc543d",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/wave.json": [
+    103011904,
+    1079,
+    "b534770d5143d01be4457c3065d3c788",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/sweater/wave.webp": [
+    103012992,
+    591994,
+    "d6873a58077430a6b4934baa7fbf6f38",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/carry.json": [
+    103604992,
+    1077,
+    "5fe04d6b982c51e1d62e16ef607d12f5",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/carry.webp": [
+    103606080,
+    513560,
+    "36a6b19cf75d46f460102df6545c5a5e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/drink.json": [
+    104119648,
+    1077,
+    "177b4df24d3b1078b4097318b6f36f12",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/drink.webp": [
+    104120736,
+    576330,
+    "b0c526414486e2ceeef908edaa91369b",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/eat.json": [
+    104697088,
+    1075,
+    "bdfa7f52ef948d320e926371280cfade",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/eat.webp": [
+    104698176,
+    559662,
+    "bd8a11314c07d1d9872257523730c855",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/groom.json": [
+    105257856,
+    1077,
+    "a63f286abec39feb04da0c653bfa2f47",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/groom.webp": [
+    105258944,
+    570714,
+    "53d7957c28ae21ac253293e30d1d1005",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/idle.json": [
+    105829664,
+    1076,
+    "c516df17c8b7ed9502e38e64b6328c35",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/idle.webp": [
+    105830752,
+    553688,
+    "fcfc8d0bc80134384546f8857e57e028",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/jump.json": [
+    106384448,
+    1076,
+    "c32bee75cece1d00e626e644aae56f17",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/jump.webp": [
+    106385536,
+    483474,
+    "4cd969f9e97330ce5e423c69f8da913e",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/look.json": [
+    106869024,
+    1076,
+    "1a5f645108c2238a6c75591e1fcab3e4",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/look.webp": [
+    106870112,
+    577056,
+    "e570e8ee571f5ecc2296f76521455f8b",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/pet.json": [
+    107447168,
+    1075,
+    "33dad1ea36d0a75d8fc506175731bf49",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/pet.webp": [
+    107448256,
+    562082,
+    "cc286169a6a58b6f8f75cb506a16d661",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/rest.json": [
+    108010368,
+    1076,
+    "870edce6274690a238f57132996ab857",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/rest.webp": [
+    108011456,
+    493398,
+    "ecefe412a6e796f7060dc90abc4bcebc",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/rub.json": [
+    108504864,
+    1075,
+    "f9214152afc877f1a449230e28ef765c",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/rub.webp": [
+    108505952,
+    563116,
+    "1d5fe31e44b92df79340d2f71cc10aa5",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/sleep.json": [
+    109069088,
+    1078,
+    "3769a9232a3b9b5ffb2d0a81c572a1fa",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/sleep.webp": [
+    109070176,
+    491826,
+    "27c8060c7622deae34f6c30e2ec6255d",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/sniff.json": [
+    109562016,
+    1077,
+    "aa8eb441168bb74efda5ba4eed3bb304",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/sniff.webp": [
+    109563104,
+    543258,
+    "426cfff330314994726b1ac5f32ee9ec",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/stretch.json": [
+    110106368,
+    1079,
+    "30455e50c4856a545f16e6932680aef4",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/stretch.webp": [
+    110107456,
+    573254,
+    "8202ed8aff415179d5283c7f7cd92e63",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/toy.json": [
+    110680736,
+    1075,
+    "f5c32e58926f80b367a6da97ac75ce65",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/toy.webp": [
+    110681824,
+    563458,
+    "e4b0d3e2f27779a95b080c79974e37ee",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/walk.json": [
+    111245312,
+    1076,
+    "8b3228ebc79cd15dee92e2dc74c013c5",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/walk.webp": [
+    111246400,
+    591144,
+    "696d18404f81be3d39938d324cd8af65",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/wave.json": [
+    111837568,
+    1076,
+    "33bcdc7612348daad1b0699c6291e450",
+    0
+  ],
+  "assets/outfits-dressed-v2/rabbit/baby/vest/wave.webp": [
+    111838656,
+    556534,
+    "28e891a887f15be37fda82331d80b17d",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-cape-0.webp": [
+    112395200,
+    6762,
+    "b8cccbc199ba76407980aab2f2cec155",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-cape-1.webp": [
+    112401984,
+    6682,
+    "8bff9ef8907dc3435fd16f85b7012ac7",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-cape-2.webp": [
+    112408672,
+    6902,
+    "bccc10cf99349e6a07d98bc59639dd37",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-cape-3.webp": [
+    112415584,
+    6752,
+    "4e564d63fa72a1ce7f33d7666f192bb5",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-cape-4.webp": [
+    112422336,
+    6824,
+    "aae709c8fa7fdeaa589240c4e59b3ebe",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-cape-5.webp": [
+    112429184,
+    6706,
+    "3bade5ce788ed28be590592aa770b611",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-cape.webp": [
+    112435904,
+    7010,
+    "3dffabadf02c325dab3d2c5256e3faca",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-sweater-0.webp": [
+    112442944,
+    9582,
+    "4bc52a6b7abd45d1a5d6d9d677573ce2",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-sweater-1.webp": [
+    112452544,
+    9678,
+    "2af01567d85723d1e23663089816da71",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-sweater-2.webp": [
+    112462240,
+    9846,
+    "5b50f81c668a8b44d284338141b751ee",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-sweater-3.webp": [
+    112472096,
+    9730,
+    "47e4e6de6d047133aa3f8e4f6986c796",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-sweater-4.webp": [
+    112481856,
+    9726,
+    "836d9ea254425a4e5f1317884eafa608",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-sweater-5.webp": [
+    112491584,
+    9754,
+    "4a02fd05ec391973a8152d1113e7ea13",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-sweater.webp": [
+    112501344,
+    9976,
+    "8958ee2f3c6d38e80e7010abc1d062f9",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-vest-0.webp": [
+    112511328,
+    9094,
+    "29e03bb7b82343f5fcc70108cc4fdc95",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-vest-1.webp": [
+    112520448,
+    9294,
+    "1980b260dc5461750caf4724c1055445",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-vest-2.webp": [
+    112529760,
+    9380,
+    "b4c1a76d265ecffbc5f839b12c5b8d99",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-vest-3.webp": [
+    112539168,
+    9152,
+    "a53e2eca6f1e207a19fb7b5d1250704d",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-vest-4.webp": [
+    112548320,
+    9316,
+    "a5e5299a6e958dad9f5441a1a29497fd",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-vest-5.webp": [
+    112557664,
+    9158,
+    "a9592f6252186beaf8376fba3eab3956",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/adult-vest.webp": [
+    112566848,
+    10026,
+    "ba2972263c8b4ae27459c2db05e602cd",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-cape-0.webp": [
+    112576896,
+    7724,
+    "e98cc17a42cd6df185b6ddc9ead73a1f",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-cape-1.webp": [
+    112584640,
+    7750,
+    "06336749cbbdc00ad9c240015f4f78f5",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-cape-2.webp": [
+    112592416,
+    7894,
+    "de4555e3b3285fbd172e1addea4d6943",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-cape-3.webp": [
+    112600320,
+    7724,
+    "c957c3b4cb1538c7b9722305153cb3b3",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-cape-4.webp": [
+    112608064,
+    7766,
+    "82ec2b53f7c2fac72bd70aae2d4e885e",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-cape-5.webp": [
+    112615840,
+    7732,
+    "1057ca2984bd294879dfc907fdfac37c",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-cape.webp": [
+    112623584,
+    8162,
+    "d421366d9511521effcaff88ef55b5ca",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-sweater-0.webp": [
+    112631776,
+    10580,
+    "b713a476c978f0202e382abcae6081d7",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-sweater-1.webp": [
+    112642368,
+    10698,
+    "3c828d567f51ff24550e466e8df16067",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-sweater-2.webp": [
+    112653088,
+    10884,
+    "73b89aa95fa511b49d183cf540c491e7",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-sweater-3.webp": [
+    112664000,
+    10770,
+    "248769a990d489cd5c400e9d79ce28e5",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-sweater-4.webp": [
+    112674784,
+    10736,
+    "38283df82f60230087d05ed5ef1bc03e",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-sweater-5.webp": [
+    112685536,
+    10640,
+    "4d1e9c5ef9ed1003fb3905ab47e69ed8",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-sweater.webp": [
+    112696192,
+    11048,
+    "1fedfdad1e102fb7288bb26c8bd2648c",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-vest-0.webp": [
+    112707264,
+    10296,
+    "756a48ab3ce22cbf2be1a4ca2d012a72",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-vest-1.webp": [
+    112717568,
+    10410,
+    "df3d7617fe859489413b7f4994807f2e",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-vest-2.webp": [
+    112728000,
+    10572,
+    "88940d951fa44311fb3f98713ea27b3d",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-vest-3.webp": [
+    112738592,
+    10392,
+    "8d50aeac23ed8bd4725a4786cee917f1",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-vest-4.webp": [
+    112748992,
+    10454,
+    "05b07d59b5b9243934b4233d12c14ec4",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-vest-5.webp": [
+    112759456,
+    10364,
+    "fe6214e34baf4bcbf5e918d167f33259",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/baby-vest.webp": [
+    112769824,
+    11024,
+    "31c2e59c4d092dc0c6b6f16896beb6b6",
+    0
+  ],
+  "assets/outfits-varco-v1/rabbit/manifest.json": [
+    112780864,
+    2076,
+    "8ee348be6cd3bf70154e0004632ed4be",
+    0
+  ],
+  "assets/rabbit-frame-pilot-v9/adult-drink.webp": [
+    112782944,
+    1468630,
+    "1d35ff5ca67e5a35a9bc72a6dbabbcbc",
+    0
+  ],
+  "assets/rabbit-frame-pilot-v9/adult-eat.webp": [
+    114251584,
+    1827418,
+    "5fbd5656e4ccca66861f42735b878882",
+    0
+  ],
+  "assets/rabbit-frame-pilot-v9/adult-idle.webp": [
+    116079008,
+    1741200,
+    "59302dce7b20df0077a125d2211fba32",
+    0
+  ],
+  "assets/rabbit-frame-pilot-v9/adult-walk.webp": [
+    117820224,
+    1898132,
+    "c720f560f10e33a7d3eed977e7a444e6",
+    0
+  ],
+  "assets/rabbit-frame-pilot-v9/baby-idle.webp": [
+    119718368,
+    30676,
+    "14ca7bc198482c63a8c30d2bcc778425",
+    0
+  ],
+  "assets/rabbit-frame-pilot-v9/baby-walk.webp": [
+    119749056,
+    1790286,
+    "e1e3edbbcb3877167c5a73215baba1b1",
+    0
+  ],
+  "assets/rabbit-frame-pilot-v9/manifest.json": [
+    121539360,
+    9503,
+    "150a49d04a643bb3068e1106f9ad0412",
+    0
+  ],
+  "assets/slapstick-varco-v1/rabbit/adult-sneeze.webp": [
+    121548864,
+    1418450,
+    "8a4741a6e15b32b452619f89e293644f",
+    0
+  ],
+  "assets/slapstick-varco-v1/rabbit/adult-stumble.webp": [
+    122967328,
+    1419126,
+    "2911b87e9a031b6aac9257b874bf37f5",
+    0
+  ],
+  "assets/slapstick-varco-v1/rabbit/adult.json": [
+    124386464,
+    442,
+    "d4ce6e5bed8e7d4d219168908b2420a9",
+    0
+  ],
+  "assets/slapstick-varco-v1/rabbit/baby-sneeze.webp": [
+    124386912,
+    1389192,
+    "416d3285e6b6b55422a97e2ebf05c6fd",
+    0
+  ],
+  "assets/slapstick-varco-v1/rabbit/baby-stumble.webp": [
+    125776128,
+    1350306,
+    "7081c3a51509784aa8db7f435446564e",
+    0
+  ],
+  "assets/slapstick-varco-v1/rabbit/baby.json": [
+    127126464,
+    445,
+    "378ef667cde8f7a250e8a083295f5243",
+    0
+  ],
+  "assets/species-v3/bear/adult-jump-settle-installed.png": [
+    154199488,
+    184283,
+    "a70ead377a924368cf94fa1b38b8c568",
+    0
+  ],
+  "assets/species-v3/bear/adult-jump-settle.png": [
+    154015840,
+    183629,
+    "ea07f4dfe0c25d742890411cc6e017a4",
+    0
+  ],
+  "assets/species-v3/bear/baby-jump-settle-installed.png": [
+    154489856,
+    106805,
+    "885c79d60f9e9e98f3f2a65342efba17",
+    0
+  ],
+  "assets/species-v3/bear/baby-jump-settle.png": [
+    154383776,
+    106077,
+    "b54a592d699f41b7f4874336be0ad492",
+    0
+  ],
+  "assets/species-v3/bear/jump-settle.json": [
+    154596672,
+    10381,
+    "da48efcc3efa70c836324d8efef3c305",
+    0
+  ],
+  "assets/species-v3/cat/adult-jump-settle-installed.png": [
+    154717120,
+    110181,
+    "70dab7b3be650ed2d8ab4ca7bd7493da",
+    0
+  ],
+  "assets/species-v3/cat/adult-jump-settle.png": [
+    154607072,
+    110018,
+    "d2dd90165ca29bb7c48fc887b1936cd1",
+    0
+  ],
+  "assets/species-v3/cat/baby-jump-settle-installed.png": [
+    154936512,
+    109366,
+    "8d62f2bf4b8167785660c2cb63f61e4a",
+    0
+  ],
+  "assets/species-v3/cat/baby-jump-settle.png": [
+    154827328,
+    109172,
+    "43527f81297729bbe663d1d98bec9f18",
+    0
+  ],
+  "assets/species-v3/cat/jump-settle.json": [
+    155045888,
+    10798,
+    "ade2d0e1aeed5eaa19f5de25563a2cef",
+    0
+  ],
+  "assets/species-v3/fox/adult-jump-settle-installed.png": [
+    155144768,
+    88299,
+    "5f04ff0135ec5ca8086eeea5e2ccb9f1",
+    0
+  ],
+  "assets/species-v3/fox/adult-jump-settle.png": [
+    155056704,
+    88043,
+    "62ed1c5dadbca69c46857ae2fb2240d5",
+    0
+  ],
+  "assets/species-v3/fox/baby-jump-settle-installed.png": [
+    155311136,
+    78265,
+    "17f86cc039220f5aeb82887016755c33",
+    0
+  ],
+  "assets/species-v3/fox/baby-jump-settle.png": [
+    155233088,
+    78046,
+    "b5ca465afee9c30eff1f193ff2dbe27d",
+    0
+  ],
+  "assets/species-v3/fox/jump-settle.json": [
+    181131072,
+    785,
+    "f5b51a2e3dfa60c05038d8916559fc6e",
+    0
+  ],
+  "assets/species-v3/hamster/adult-jump-settle-installed.png": [
+    155516192,
+    116454,
+    "2540144a72731dba8b973a3e1db7fdff",
+    0
+  ],
+  "assets/species-v3/hamster/adult-jump-settle.png": [
+    155400320,
+    115868,
+    "1dc225637c3ab117b4b74c8e3f6cf98c",
+    0
+  ],
+  "assets/species-v3/hamster/baby-jump-settle-installed.png": [
+    155750944,
+    118790,
+    "003bec57ff4fe5b015f64c68ed905edb",
+    0
+  ],
+  "assets/species-v3/hamster/baby-jump-settle.png": [
+    155632672,
+    118247,
+    "bd4039dec09c16f97583653a2eecc00b",
+    0
+  ],
+  "assets/species-v3/hamster/jump-settle.json": [
+    155869760,
+    10902,
+    "438f3e9465ad9c3a1231b75973e8a854",
+    0
+  ],
+  "assets/species-v3/hedgehog/adult-jump-settle-installed.png": [
+    156000288,
+    119706,
+    "42480dbf5012e843038a81caae31d9f5",
+    0
+  ],
+  "assets/species-v3/hedgehog/adult-jump-settle.png": [
+    155880672,
+    119606,
+    "e9e4f9eff63beecfa2baccc46d0b1972",
+    0
+  ],
+  "assets/species-v3/hedgehog/baby-jump-settle-installed.png": [
+    156215968,
+    96170,
+    "25975c94ed2a237506aab433b61dc638",
+    0
+  ],
+  "assets/species-v3/hedgehog/baby-jump-settle.png": [
+    156120000,
+    95947,
+    "8f47ea54946132843989debd7553a795",
+    0
+  ],
+  "assets/species-v3/hedgehog/jump-settle.json": [
+    156312160,
+    10801,
+    "2c61f5f8ac0f638d5c52ad119435e756",
+    0
+  ],
+  "assets/species-v3/koala/adult-jump-settle-installed.png": [
+    156441984,
+    119458,
+    "04660ae58d1d8e86d2ab8b5535ed9347",
+    0
+  ],
+  "assets/species-v3/koala/adult-jump-settle.png": [
+    156322976,
+    118987,
+    "c5d501ef52dfad56d62db7b060241fb9",
+    0
+  ],
+  "assets/species-v3/koala/baby-jump-settle-installed.png": [
+    156682976,
+    122090,
+    "d4d602df48f4e8097a25d9b0baef24b0",
+    0
+  ],
+  "assets/species-v3/koala/baby-jump-settle.png": [
+    156561472,
+    121482,
+    "68c48428e9650499385ef11a8f02d8a7",
+    0
+  ],
+  "assets/species-v3/koala/jump-settle.json": [
+    156805088,
+    10800,
+    "92ba9b52d6ffe955f3e2d332da1db4e8",
+    0
+  ],
+  "assets/species-v3/lamb/adult-jump-settle-installed.png": [
+    156913440,
+    97863,
+    "4ee771f7d7fb2c61ae789c14b12d2017",
+    0
+  ],
+  "assets/species-v3/lamb/adult-jump-settle.png": [
+    156815904,
+    97515,
+    "79d7b8caf04f1580ebc6488b3181d918",
+    0
+  ],
+  "assets/species-v3/lamb/baby-jump-settle-installed.png": [
+    157104480,
+    93477,
+    "e272cc4f6628a17aeb4c8b4b738f70ec",
+    0
+  ],
+  "assets/species-v3/lamb/baby-jump-settle.png": [
+    157011328,
+    93143,
+    "5617cc5b00d60a2d0c7fb5b27a2f85f1",
+    0
+  ],
+  "assets/species-v3/lamb/jump-settle.json": [
+    157197984,
+    10579,
+    "c0e683667e0ab3699f91d5a8f1dcce19",
+    0
+  ],
+  "assets/species-v3/otter/adult-jump-settle-installed.png": [
+    157386080,
+    178099,
+    "d788ef31a730a5e90ead68dce343f250",
+    0
+  ],
+  "assets/species-v3/otter/adult-jump-settle.png": [
+    157208576,
+    177493,
+    "97ff4687a41093fa60d03fd3ae060328",
+    0
+  ],
+  "assets/species-v3/otter/baby-jump-settle-installed.png": [
+    157672448,
+    108780,
+    "fa209b4841872ad7764d5ce29ccabe43",
+    0
+  ],
+  "assets/species-v3/otter/baby-jump-settle.png": [
+    157564192,
+    108255,
+    "5b97498aaf1fc22526c9436bcf26046b",
+    0
+  ],
+  "assets/species-v3/otter/jump-settle.json": [
+    157781248,
+    10580,
+    "924a190f924e92be0767b5df7af59184",
+    0
+  ],
+  "assets/species-v3/owl/adult-jump-settle-installed.png": [
+    157908800,
+    117697,
+    "83e00682050a691e47afa0a4fdff5388",
+    0
+  ],
+  "assets/species-v3/owl/adult-jump-settle.png": [
+    157791840,
+    116936,
+    "869f9f3cda420d711c328715b5e72c17",
+    0
+  ],
+  "assets/species-v3/owl/baby-jump-settle-installed.png": [
+    158147360,
+    121376,
+    "3aaf45ba30a7725ab38ac1257c09c588",
+    0
+  ],
+  "assets/species-v3/owl/baby-jump-settle.png": [
+    158026528,
+    120827,
+    "fdf6ca1fb77e35ffc07190481adc71a5",
+    0
+  ],
+  "assets/species-v3/owl/jump-settle.json": [
+    158268736,
+    10935,
+    "c699a8a190f3ff2fdcc1b3a29f07d782",
+    0
+  ],
+  "assets/species-v3/panda/adult-jump-settle-installed.png": [
+    158474368,
+    195248,
+    "1fd0dfc7c55e405499997cd383e7ab76",
+    0
+  ],
+  "assets/species-v3/panda/adult-jump-settle.png": [
+    158279680,
+    194673,
+    "8e4f467dad53292944153b2a604c9acc",
+    0
+  ],
+  "assets/species-v3/panda/baby-jump-settle-installed.png": [
+    158873952,
+    204543,
+    "55a19faf08bdc180d9746eb4684592b4",
+    0
+  ],
+  "assets/species-v3/panda/baby-jump-settle.png": [
+    158669632,
+    204311,
+    "bb9a6ecc1719a7d1cf303eae0e55b7e7",
+    0
+  ],
+  "assets/species-v3/panda/jump-settle.json": [
+    159078496,
+    10244,
+    "cc28c175f9b5de981394c46265ab156e",
+    0
+  ],
+  "assets/species-v3/penguin/adult-jump-settle-installed.png": [
+    159194432,
+    106376,
+    "19686744c8212297b51af43c45c2497a",
+    0
+  ],
+  "assets/species-v3/penguin/adult-jump-settle.png": [
+    159088768,
+    105660,
+    "5d711af0b71a81cba7eef0322523a208",
+    0
+  ],
+  "assets/species-v3/penguin/baby-jump-settle-installed.png": [
+    159410144,
+    110040,
+    "bfbb08c3dcb62d99cee4b5ca58454134",
+    0
+  ],
+  "assets/species-v3/penguin/baby-jump-settle.png": [
+    159300832,
+    109288,
+    "de6b71efc282cb5f8fc460080de3893d",
+    0
+  ],
+  "assets/species-v3/penguin/jump-settle.json": [
+    159520192,
+    11050,
+    "124db91f8d8304abd0e14a4640e588be",
+    0
+  ],
+  "assets/species-v3/puppy/adult-jump-settle-installed.png": [
+    159630848,
+    96544,
+    "a9308fcd985918aa0e30462d1acef6f7",
+    0
+  ],
+  "assets/species-v3/puppy/adult-jump-settle.png": [
+    159531264,
+    99577,
+    "3f099e9b0ee99c73524b98443c938d2a",
+    0
+  ],
+  "assets/species-v3/puppy/baby-jump-settle-installed.png": [
+    159810816,
+    85789,
+    "17d17d2901c848ad6deb1f332bbdbe0c",
+    0
+  ],
+  "assets/species-v3/puppy/baby-jump-settle.png": [
+    159727392,
+    83424,
+    "bac7d2abf1bd914e028599a4e16a1e8e",
+    0
+  ],
+  "assets/species-v3/puppy/jump-settle.json": [
+    159896608,
+    10786,
+    "44ddf608ea4a53dc3e6ed661667a056a",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-carry.webp": [
+    127126912,
+    480694,
+    "57d2971b17fa93d640b8a7b80e6ac022",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-drink.webp": [
+    127607616,
+    491670,
+    "8e88cea044d8e9a157e859b6f7ae5666",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-eat.webp": [
+    128099296,
+    488146,
+    "94c3e9db10385b82fc96e7179f045ec5",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-groom.webp": [
+    128587456,
+    487538,
+    "928f0c76240abb1141a4bc62b930a594",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-idle.webp": [
+    129075008,
+    505052,
+    "150ca1bb2fb5b03bf9381257a7222290",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-jump-settle-installed.png": [
+    160003008,
+    96010,
+    "6d1bdfeb7971773be1e953cf31be0fa8",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-jump-settle.png": [
+    159907424,
+    95554,
+    "84e61ac0f918d9605da50f0850bf8bdb",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-jump.webp": [
+    129580064,
+    429750,
+    "9c578c8218aae27a76cd70a97bef491c",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-look.webp": [
+    130009824,
+    487868,
+    "54f7d2b4de478f512bdd6258e14572ba",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-pet.webp": [
+    130497696,
+    487220,
+    "2e392a83144f311a24ee3b80c63fbc0f",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-rest.webp": [
+    130984928,
+    420098,
+    "a0263358a3fde21caea551c7baa4845a",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-rub.webp": [
+    131405056,
+    481622,
+    "e5a174e09e36fd00372dd283a05e6366",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-sleep.webp": [
+    131886688,
+    428082,
+    "0091dc50dd106ab536ca3bdbc548b8e0",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-sniff.webp": [
+    132314784,
+    476172,
+    "c4292540f17173192688300fc4c598b3",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-stretch.webp": [
+    132790976,
+    477092,
+    "a6bea525a1080a6d01f7c95f76125302",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-toy.webp": [
+    133268096,
+    497590,
+    "d0c9489387905d44a1dbf6f3f8120ffd",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-walk.webp": [
+    133765696,
+    532490,
+    "1f8e5dc4438151c0bbab2eaf93830aab",
+    0
+  ],
+  "assets/species-v3/rabbit/adult-wave.webp": [
+    134298208,
+    483656,
+    "6db38dac0e5b339674d526f9f7a7abcc",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-carry.webp": [
+    134781888,
+    451302,
+    "3588ec240b3ca4e3361acd17f9dbbb05",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-drink.webp": [
+    135233216,
+    495852,
+    "06845fa53b56f0dcc8aa7797bfd89abc",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-eat.webp": [
+    135729088,
+    484270,
+    "a5e1ddabbda1bf196c6f12e4a6a801b5",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-groom.webp": [
+    136213376,
+    491196,
+    "2c9d21313c2b3734c9e346e2eafdc34a",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-idle.webp": [
+    136704576,
+    482576,
+    "76249020a63c9b1e27931acf2a01a398",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-jump-settle-installed.png": [
+    160184640,
+    86698,
+    "eae90c6e8228847af530d993c04316bf",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-jump-settle.png": [
+    160099040,
+    85597,
+    "dea6038898f3e6bee51970784955900b",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-jump.webp": [
+    137187168,
+    419004,
+    "abc2f695bdce3734cae1e1b06c8dd623",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-look.webp": [
+    137606176,
+    496328,
+    "fcbaf8a07acbad0f8d416f477f2d6ff6",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-pet.webp": [
+    138102528,
+    483404,
+    "f8f039cb0f6de82db5c42bccb6f603e4",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-rest.webp": [
+    138585952,
+    424386,
+    "a93d321fadf8bbaeffc73b4da1ee6928",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-rub.webp": [
+    139010368,
+    487000,
+    "c145546e19e2767337a7a3885ef58fcb",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-sleep.webp": [
+    139497376,
+    433420,
+    "afe0d94aa24337d8f5ea61ad5fe6f128",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-sniff.webp": [
+    139930816,
+    483738,
+    "86a69273366280c829f2e87f31d81e39",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-stretch.webp": [
+    140414560,
+    491142,
+    "bee3622a1317bd09c5b0e5e690faa5a7",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-toy.webp": [
+    140905728,
+    490158,
+    "093aca2f69f7b8f018a31ea6f3d73a9f",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-walk.webp": [
+    141395904,
+    543074,
+    "78e778928d957eb9aa23f66cc449cffe",
+    0
+  ],
+  "assets/species-v3/rabbit/baby-wave.webp": [
+    141939008,
+    494220,
+    "1e0bbe017475a4a6577525edd2761110",
+    0
+  ],
+  "assets/species-v3/rabbit/jump-settle.json": [
+    160271360,
+    10799,
+    "3fdccfbfbc891c3e1f1150b746aeff3d",
+    0
+  ],
+  "assets/species-v3/rabbit/manifest.json": [
+    142433248,
+    274118,
+    "c791b7ae7b2ccfb1751101614785d4f2",
+    0
+  ],
+  "assets/species-v3/raccoon/adult-jump-settle-installed.png": [
+    160447328,
+    165543,
+    "6c415d8e35d63032620bd9a4de4ba246",
+    0
+  ],
+  "assets/species-v3/raccoon/adult-jump-settle.png": [
+    160282176,
+    165128,
+    "3f8ae6de16e1b0ef1605a6edf3769692",
+    0
+  ],
+  "assets/species-v3/raccoon/baby-jump-settle-installed.png": [
+    160765920,
+    153580,
+    "f42b7a66def93fccbe356e531b03e251",
+    0
+  ],
+  "assets/species-v3/raccoon/baby-jump-settle.png": [
+    160612896,
+    153015,
+    "4ced4162286fc314fb3b03b526ea1f1e",
+    0
+  ],
+  "assets/species-v3/raccoon/jump-settle.json": [
+    160919520,
+    10286,
+    "61b132edcadebfd40d91211001f6cc32",
+    0
+  ],
+  "assets/species-v3/red_panda/adult-jump-settle-installed.png": [
+    161026048,
+    96442,
+    "689421f0b70ad3301544a16ca87c8d20",
+    0
+  ],
+  "assets/species-v3/red_panda/adult-jump-settle.png": [
+    160929824,
+    96201,
+    "e037513d547040ae52ec367522a67812",
+    0
+  ],
+  "assets/species-v3/red_panda/baby-jump-settle-installed.png": [
+    161215648,
+    93244,
+    "8ec5917ec2deff36001e49f752154a05",
+    0
+  ],
+  "assets/species-v3/red_panda/baby-jump-settle.png": [
+    161122496,
+    93145,
+    "a3875c23516f87a30d38fb9f09bde14a",
+    0
+  ],
+  "assets/species-v3/red_panda/jump-settle.json": [
+    161308896,
+    10914,
+    "0606cebc9e84af01947cea840f312238",
+    0
+  ],
+  "assets/species-v3/squirrel/adult-jump-settle-installed.png": [
+    161489728,
+    170212,
+    "c6f7367314d24cf5685d398fc5eb703d",
+    0
+  ],
+  "assets/species-v3/squirrel/adult-jump-settle.png": [
+    161319840,
+    169873,
+    "a49f8c9409285697db4b945b1fadea48",
+    0
+  ],
+  "assets/species-v3/squirrel/baby-jump-settle-installed.png": [
+    161743040,
+    83220,
+    "c83935ea1e9821516e82fbc041909f9d",
+    0
+  ],
+  "assets/species-v3/squirrel/baby-jump-settle.png": [
+    161659968,
+    83067,
+    "d59632e5c3c61f716155df231f3cc47b",
+    0
+  ],
+  "assets/species-v3/squirrel/jump-settle.json": [
+    161826272,
+    10427,
+    "b52ccb6fe4e32f368d23f056d07b6959",
+    0
+  ],
+  "assets/struggle-v1/rabbit/adult.webp": [
+    142707392,
+    1619520,
+    "d0923cb094fc0fdf0af1ac1cb7c8fe8a",
+    0
+  ],
+  "assets/struggle-v1/rabbit/baby.webp": [
+    144326912,
+    1786834,
+    "78bceb0526f5f24af2f83b28241980a4",
+    0
+  ],
+  "assets/struggle-v1/rabbit/manifest.json": [
+    146113760,
+    678,
+    "3ff6e34a65d47684c4ef014c0e420710",
+    0
+  ],
+  "assets/ui-cozy-v1/home.webp": [
+    146114464,
+    1036904,
+    "04dcc32ff5ab4a37afb8ab89eb81a380",
+    0
+  ],
+  "assets/ui-cozy-v1/journal.webp": [
+    147151392,
+    1159678,
+    "3a5c5178f5d85d1813f1af5ca5ac8325",
+    0
+  ],
+  "assets/ui-cozy-v1/prompts.json": [
+    148311072,
+    2529,
+    "e0a005f57fbea26c35cbf38f64b87838",
+    0
+  ],
+  "assets/ui-cozy-v1/table.webp": [
+    148313632,
+    908850,
+    "b0a3dfa519eb57f9d68b943b91c739ac",
+    0
+  ],
+  "assets/ui-cozy-v1/together.webp": [
+    149222496,
+    1054412,
+    "59c8f1bb309029588ce983e452545753",
+    0
+  ],
+  "assets/walk-v14/bear/manifest.json": [
+    153612736,
+    2010,
+    "809fb039002f2fe7c0b4d03b0ccecd16",
+    0
+  ],
+  "assets/walk-v14/cat/manifest.json": [
+    153609536,
+    3188,
+    "22bf0dca39555b5d3f01d800c401d453",
+    0
+  ],
+  "assets/walk-v14/fox/manifest.json": [
+    181118848,
+    12199,
+    "18c52e26128b86622e66647b280d1404",
+    0
+  ],
+  "assets/walk-v14/hedgehog/manifest.json": [
+    153603872,
+    2452,
+    "da04d2850d46d42fbbca43102b0a3f3a",
+    0
+  ],
+  "assets/walk-v14/owl/manifest.json": [
+    153614752,
+    2003,
+    "198ebf3bbcb9d38ffb839f19accf501d",
+    0
+  ],
+  "assets/walk-v14/panda/manifest.json": [
+    153618816,
+    1991,
+    "284bff8ef1bfc663a108a3180b674662",
+    0
+  ],
+  "assets/walk-v14/penguin/manifest.json": [
+    153616768,
+    2024,
+    "da56b569f6ee362054fc3c9505a17d2a",
+    0
+  ],
+  "project.godot": [
+    150276928,
+    811,
+    "dc2da43c8da7b7ace8d3ab5c4738b451",
+    0
+  ],
+  "scenes/main.tscn": [
+    150277760,
+    165,
+    "3056129717c058fe548011bed5e11f28",
+    0
+  ],
+  "scenes/rabbit_pilot.tscn": [
+    150277952,
+    182,
+    "57bac5c5ca66d8f0129559c8a6a61698",
+    0
+  ],
+  "scenes/species_walk_preview.tscn": [
+    150278144,
+    185,
+    "2b8259fc5dfc156cf8c27c2b39548ea6",
+    0
+  ],
+  "scripts/animal_blend.gdshader": [
+    150278336,
+    3698,
+    "416ca671f914ce65b53ba05407ca53ab",
+    0
+  ],
+  "scripts/animal_blend.gdshader.uid": [
+    150282048,
+    20,
+    "b6256ca53532c1547372d2753cf4cdb3",
+    0
+  ],
+  "scripts/animal_catalog.gd": [
+    162920992,
+    2983,
+    "2bac12c58f59ac423c715a447a992bc1",
+    0
+  ],
+  "scripts/animal_catalog.gd.uid": [
+    150283328,
+    20,
+    "1f1284b80de621372a0c87e4a714407b",
+    0
+  ],
+  "scripts/animal_frame_cache.gd": [
+    150283360,
+    178,
+    "e4cea7c4d728b1464ae6d26a329ba19c",
+    0
+  ],
+  "scripts/animal_frame_cache.gd.uid": [
+    150283552,
+    19,
+    "35fca90ef8537abb139adf1463b1abea",
+    0
+  ],
+  "scripts/animal_pack_manager.gd": [
+    150283584,
+    7588,
+    "2c2fc28e5a53ba410cb2b55d1ac00073",
+    0
+  ],
+  "scripts/animal_tone.gd": [
+    162917312,
+    3677,
+    "8b85ae0be422b3e931ddc52d9e81029c",
+    0
+  ],
+  "scripts/animation_outline.gd": [
+    150294880,
+    2060,
+    "d50a327763f401fd54d2bab11234f7be",
+    0
+  ],
+  "scripts/animation_outline.gd.uid": [
+    150296960,
+    20,
+    "feb22ca5cd22324a62b3880a4b74bcd8",
+    0
+  ],
+  "scripts/animation_regions.gd": [
+    150296992,
+    1853,
+    "e417abd5a35c6c556f1fc5d03fd31a87",
+    0
+  ],
+  "scripts/animation_regions.gd.uid": [
+    150298848,
+    20,
+    "469bddfc818094c939ac08042c1b069e",
+    0
+  ],
+  "scripts/asset_images.gd": [
+    150298880,
+    1486,
+    "1de2a30f9d17690df2e5e640f0d829b6",
+    0
+  ],
+  "scripts/baby_art.gd": [
+    150300384,
+    1283,
+    "ba69a042ee4b3b4827a94562818409cb",
+    0
+  ],
+  "scripts/baby_art.gd.uid": [
+    150301696,
+    19,
+    "b088877971a572915b9d884efcdb502c",
+    0
+  ],
+  "scripts/baby_meal.gd": [
+    150301728,
+    2193,
+    "f425037e039e2eff4205ca33a7aacf6a",
+    0
+  ],
+  "scripts/baby_meal.gd.uid": [
+    150303936,
+    19,
+    "1a770952b2e96e8414852494e261ba42",
+    0
+  ],
+  "scripts/baby_walk.gd": [
+    150303968,
+    388,
+    "3b5ae1a51089036fd3b90e47e5e1d9ab",
+    0
+  ],
+  "scripts/baby_walk.gd.uid": [
+    150304384,
+    20,
+    "db4cc3e33b2d8e830aeda3deefd45fb1",
+    0
+  ],
+  "scripts/base_art.gd": [
+    150304416,
+    586,
+    "e3f035699ab18f458bb1f26a6e021f48",
+    0
+  ],
+  "scripts/base_art.gd.uid": [
+    150305024,
+    20,
+    "12afbe24c27522efe94999d55429ece6",
+    0
+  ],
+  "scripts/carry_art.gd": [
+    150305056,
+    552,
+    "3d0f597536a320ef9f3a4763c9113c7c",
+    0
+  ],
+  "scripts/carry_art.gd.uid": [
+    150305632,
+    19,
+    "aa4a0b393be96d39e158d9028e2e1bba",
+    0
+  ],
+  "scripts/character_presentation.gd": [
+    150305664,
+    2092,
+    "f492bbba4ca4b9812335065c907734d3",
+    0
+  ],
+  "scripts/character_size.gd": [
+    153671200,
+    3301,
+    "fca1f9f99a6881fa6e6870bc5d475e49",
+    0
+  ],
+  "scripts/commerce_access.gd": [
+    150311072,
+    6241,
+    "3501e97cb6f11092e9b37afd0c1dd188",
+    0
+  ],
+  "scripts/commerce_access.gd.uid": [
+    150317344,
+    20,
+    "f71f22e9a946196a1faa3873c58ae0b0",
+    0
+  ],
+  "scripts/companion_profiles.gd": [
+    150317376,
+    2378,
+    "c9975416e0deec35238df93bf794ff46",
+    0
+  ],
+  "scripts/companion_profiles.gd.uid": [
+    150319776,
+    20,
+    "1a73c0cb7c012b6fccdcf5318c850649",
+    0
+  ],
+  "scripts/consumption_art.gd": [
+    150319808,
+    1100,
+    "def074cef7c290be57520dcb3af5f600",
+    0
+  ],
+  "scripts/consumption_art.gd.uid": [
+    150320928,
+    20,
+    "e466793fff5209bdb8ff3904ec2fb5c6",
+    0
+  ],
+  "scripts/context_reactions.gd": [
+    150320960,
+    4971,
+    "48bbedb91827a90f4adf7378844bfdf7",
+    0
+  ],
+  "scripts/cozy_palette.gdshaderinc": [
+    150325952,
+    293,
+    "d1e58e400f288ac73d920e905116950e",
+    0
+  ],
+  "scripts/cozy_ui.gd": [
+    150326272,
+    2459,
+    "19e7142fbba73757556a82b6cb322ba0",
+    0
+  ],
+  "scripts/decor_art.gd": [
+    151449216,
+    2790,
+    "b1c359ab48b2be70da2247b73bc34211",
+    0
+  ],
+  "scripts/decor_art.gd.uid": [
+    150331488,
+    20,
+    "c0a6f161deff1fe2d8193fb1c4cdbf3d",
+    0
+  ],
+  "scripts/desktop_clutter.gd": [
+    150331520,
+    749,
+    "7faedaa6d43cabe7af5e177c674dfdc8",
+    0
+  ],
+  "scripts/desktop_pet.gd": [
+    153770976,
+    21883,
+    "73d5942c3a0596288711633fb86e1852",
+    0
+  ],
+  "scripts/desktop_pet.gd.uid": [
+    150354016,
+    20,
+    "05a2d5faef2112e58f50bae680730292",
+    0
+  ],
+  "scripts/desktop_pet_motion.gd": [
+    153880288,
+    31667,
+    "396433365b6b46a489be9c5b02936db4",
+    0
+  ],
+  "scripts/desktop_pet_motion.gd.uid": [
+    150385600,
+    20,
+    "ca27740b134dbe63a37807c130bbf4e4",
+    0
+  ],
+  "scripts/desktop_pet_view.gd": [
+    162929696,
+    45296,
+    "dbd55b42f673199a366c5f4c21104990",
+    0
+  ],
+  "scripts/desktop_pet_view.gd.uid": [
+    150430624,
+    20,
+    "3dd0a10e54cdc977f60cf40648a5a129",
+    0
+  ],
+  "scripts/desktop_prop.gd": [
+    150430656,
+    16647,
+    "4b3ae16b8b02c3e7a075f4b3108a9606",
+    0
+  ],
+  "scripts/desktop_prop.gd.uid": [
+    150447328,
+    20,
+    "66d4b15943f984a7a77919d7f74fdd0c",
+    0
+  ],
+  "scripts/dining_motion_review.gd": [
+    150447360,
+    3977,
+    "2e9dfc90a528b01c4c5a0b887a27cf03",
+    0
+  ],
+  "scripts/dining_species_art.gd": [
+    150451360,
+    2717,
+    "f67402def51e580df294addf692c35cc",
+    0
+  ],
+  "scripts/dizzy_art.gd": [
+    162889888,
+    1006,
+    "96c93b2a289b9e1257cbac66333c52b7",
+    0
+  ],
+  "scripts/dizzy_effects.gd": [
+    150455040,
+    4463,
+    "c905d47ab914ff0540cac51a9e074d36",
+    0
+  ],
+  "scripts/eating_timing.gd": [
+    150459520,
+    2485,
+    "2ab2fb1a2e8f40fe4c6f8308bf082055",
+    0
+  ],
+  "scripts/emotion_art.gd": [
+    162888672,
+    1187,
+    "d6786e2aa0a0752ad2e730f53943cce3",
+    0
+  ],
+  "scripts/expression_behavior.gd": [
+    162906080,
+    5109,
+    "036feb49d3611be1fac64827e6901060",
+    0
+  ],
+  "scripts/fennec_prototype.gd": [
+    166988032,
+    1074,
+    "8b1abdc9aca403d792f371194eca803d",
+    0
+  ],
+  "scripts/food_catalog.gd": [
+    150468192,
+    2870,
+    "318f6de2e9923dbad926132e4cbf0a6d",
+    0
+  ],
+  "scripts/food_catalog.gd.uid": [
+    150471072,
+    20,
+    "6f29d73ca4b644aeec0a5b963f5af5e1",
+    0
+  ],
+  "scripts/friend_menu.gd": [
+    153215328,
+    13116,
+    "77099a2d083d3649910cfe3c078133fb",
+    0
+  ],
+  "scripts/friend_menu.gd.uid": [
+    150482080,
+    20,
+    "cb8e6d1d5235b1d64070bcc4fdb4db00",
+    0
+  ],
+  "scripts/furniture_arrivals.gd": [
+    150482112,
+    2977,
+    "4ad849ced4383b38b882256b95d4ffee",
+    0
+  ],
+  "scripts/furniture_catalog.gd": [
+    150485120,
+    5696,
+    "2bb94014738c7562a7150e52ac245a96",
+    0
+  ],
+  "scripts/furniture_palette.gdshader": [
+    150490816,
+    1469,
+    "b86ef4fab6169dda3b00e0e2287292d8",
+    0
+  ],
+  "scripts/furniture_room.gd": [
+    153805536,
+    24264,
+    "54b934e27f4ee31f5868553c442362db",
+    0
+  ],
+  "scripts/furniture_window.gd": [
+    150513632,
+    13883,
+    "2048e8320f57be8e65c947f7882fafd5",
+    0
+  ],
+  "scripts/gait_profile.gd": [
+    177626560,
+    1089,
+    "0c1ceb706f43738d3423fabd38c17d34",
+    0
+  ],
+  "scripts/gait_profile.gd.uid": [
+    150528448,
+    20,
+    "19b19cfbdaffe7280746ffe21562f722",
+    0
+  ],
+  "scripts/generated_species_art.gd": [
+    162877184,
+    11471,
+    "8f7dff2ab5956d99771e0c57eebab755",
+    0
+  ],
+  "scripts/generated_species_art.gd.uid": [
+    150538720,
+    20,
+    "cc2228d2c024a58e9611df6e3054ef40",
+    0
+  ],
+  "scripts/habit_art.gd": [
+    150538752,
+    620,
+    "e7b46f3af082bc2173ee1378bd905de6",
+    0
+  ],
+  "scripts/habit_art.gd.uid": [
+    150539392,
+    20,
+    "efb6ba0b2c2d97405a4b522fdab03601",
+    0
+  ],
+  "scripts/held_food.gd": [
+    150539424,
+    1206,
+    "4d19ace81f3704d116a74f201af51a47",
+    0
+  ],
+  "scripts/held_food.gd.uid": [
+    150540640,
+    20,
+    "0fc24affb6167befc2aa39613b3d2512",
+    0
+  ],
+  "scripts/hold_camera.gd": [
+    150540672,
+    1412,
+    "80c456b26cba35e676f0f3eedb6bf86b",
+    0
+  ],
+  "scripts/hold_motion_review.gd": [
+    150542112,
+    3242,
+    "99c7bd320a1701db244c08037e62f1d3",
+    0
+  ],
+  "scripts/hold_transition_art.gd": [
+    162897120,
+    5259,
+    "1d14129e3e7daf040f1c345c542865d4",
+    0
+  ],
+  "scripts/home_animation.gd": [
+    162890912,
+    3659,
+    "b94d7365b7285fcc51ae8433500bbafd",
+    0
+  ],
+  "scripts/jump_gait.gd": [
+    154011136,
+    4703,
+    "291498d331ff7f431635c40a1ea3298d",
+    0
+  ],
+  "scripts/keyed_art.gd": [
+    150553664,
+    1930,
+    "8e0cf3c68d32844a6ef254170e263730",
+    0
+  ],
+  "scripts/keyed_art.gd.uid": [
+    150555616,
+    20,
+    "b3606645eed9ff8d00c0571e4c554bf1",
+    0
+  ],
+  "scripts/living_space.gd": [
+    150555648,
+    543,
+    "80e1841b301d0aa3d3d613203cf1a23f",
+    0
+  ],
+  "scripts/main.gd": [
+    153228448,
+    47550,
+    "e13f7a0f2f09fac7ea7711939485b7c1",
+    0
+  ],
+  "scripts/main.gd.uid": [
+    150603648,
+    20,
+    "bd115e17777aaf34151ca6d1f4c2e99c",
+    0
+  ],
+  "scripts/mouse_toy_motion.gd": [
+    153792864,
+    4888,
+    "f0f84aa7718fdc15296c102b601eacac",
+    0
+  ],
+  "scripts/native_layer_order.gd": [
+    150603680,
+    1384,
+    "55e3f0f3a1aea05081e8be574a7b6259",
+    0
+  ],
+  "scripts/native_mouse.gd": [
+    150605088,
+    1240,
+    "28eec0d6177708733ad60d398ff68501",
+    0
+  ],
+  "scripts/new_friend_art.gd": [
+    150606336,
+    703,
+    "8619fcb01d2d9c4573972763afcb7b64",
+    0
+  ],
+  "scripts/new_friend_art.gd.uid": [
+    150607040,
+    19,
+    "8eba690286432a4df924981ae0ea03d1",
+    0
+  ],
+  "scripts/outfit_catalog.gd": [
+    150607072,
+    1573,
+    "fda03760917fd1ebb7ed0ba14a4a2a8c",
+    0
+  ],
+  "scripts/outfit_catalog.gd.uid": [
+    150608672,
+    20,
+    "564919f6a596c9f4095aad14f7450fc3",
+    0
+  ],
+  "scripts/outfit_layer.gd": [
+    162911200,
+    6085,
+    "46c343bad2af292f9944cf625d5770e0",
+    0
+  ],
+  "scripts/outfit_layer.gd.uid": [
+    150614720,
+    20,
+    "2020fb7df0ed53b16281abf9dc40c413",
+    0
+  ],
+  "scripts/outfit_mask.gdshader": [
+    150614752,
+    779,
+    "939917b8cbe028983bc3fe480e3f2b08",
+    0
+  ],
+  "scripts/personality_behaviors.gd": [
+    150615552,
+    3745,
+    "f3611b283ba9fd213683aa97762a92b2",
+    0
+  ],
+  "scripts/personality_behaviors.gd.uid": [
+    150619328,
+    19,
+    "fa896a58ab69c885128c83e3a0fac3ef",
+    0
+  ],
+  "scripts/pet_state.gd": [
+    151062912,
+    14727,
+    "d7dbd432664cadee71e344a8ed45b205",
+    0
+  ],
+  "scripts/pet_state.gd.uid": [
+    150634080,
+    19,
+    "eb061f57b1a9bbf2884b3564433c13c1",
+    0
+  ],
+  "scripts/pet_visual_style.gd": [
+    150634112,
+    279,
+    "10cc196e03514c3887f15f36f3925ad8",
+    0
+  ],
+  "scripts/play_catalog.gd": [
+    153162144,
+    1667,
+    "4347a562ccdaa117c2a22a3f3bc02783",
+    0
+  ],
+  "scripts/pointer_gesture.gd": [
+    150634400,
+    914,
+    "55b20bc40d89caa6df49aa1dc48be3dd",
+    0
+  ],
+  "scripts/prop_interactions.gd": [
+    150635328,
+    3192,
+    "4b15e00210a0b3a80c0290d2a905b633",
+    0
+  ],
+  "scripts/prop_interactions.gd.uid": [
+    150638528,
+    19,
+    "7fad19f4a43d2d7e16f76ac9070631f0",
+    0
+  ],
+  "scripts/rabbit_art.gd": [
+    150638560,
+    3918,
+    "85785dd0e189c1c053bed69a47dacc35",
+    0
+  ],
+  "scripts/rabbit_art.gd.uid": [
+    150642496,
+    19,
+    "f750effa1f886642474dfad8390434bf",
+    0
+  ],
+  "scripts/rabbit_hop_motion.gd": [
+    153680128,
+    2979,
+    "7b53ea6839d0296b600e3f327db4e26e",
+    0
+  ],
+  "scripts/rabbit_pilot_art.gd": [
+    150645536,
+    3728,
+    "2df3308c75b09f81203c81e28478cd7a",
+    0
+  ],
+  "scripts/rabbit_pilot_main.gd": [
+    150649280,
+    11018,
+    "003126c25aac40f105b87e67aae682c1",
+    0
+  ],
+  "scripts/raccoon_palette.gd": [
+    150660320,
+    2241,
+    "74e35e8e5de135df3b593f76545cc456",
+    0
+  ],
+  "scripts/raccoon_palette.gd.uid": [
+    150662592,
+    20,
+    "4ee85c48f21942162fc10afce32fb991",
+    0
+  ],
+  "scripts/reaction_art.gd": [
+    150662624,
+    662,
+    "3fcb00266a768f240f4128b6828cee28",
+    0
+  ],
+  "scripts/reaction_art.gd.uid": [
+    150663296,
+    19,
+    "9610054a2a84dcc3670174ad9a91deda",
+    0
+  ],
+  "scripts/reaction_repairs.gd": [
+    150663328,
+    1469,
+    "a7f22fb0bb42255f16c775c73242c997",
+    0
+  ],
+  "scripts/reaction_repairs.gd.uid": [
+    150664800,
+    20,
+    "116dfc77481e1c73f26b45b67565e246",
+    0
+  ],
+  "scripts/shared_special.gd": [
+    150664832,
+    1457,
+    "558c8b8374f7d19333b36a9613fbb9f5",
+    0
+  ],
+  "scripts/shared_special.gd.uid": [
+    150666304,
+    20,
+    "f78bb46ea5528c885bd8404d44216fc9",
+    0
+  ],
+  "scripts/slapstick.gd": [
+    162902400,
+    3663,
+    "569e8d304aae68b16369ce71687b31ee",
+    0
+  ],
+  "scripts/sleep_art.gd": [
+    150669856,
+    474,
+    "d43cb59502a4213e1192e98519dcfe5b",
+    0
+  ],
+  "scripts/sleep_art.gd.uid": [
+    150670336,
+    20,
+    "beda9260ecb41a60551e41aa26ee2909",
+    0
+  ],
+  "scripts/smooth_species_art.gd": [
+    177627680,
+    3874,
+    "7d6b18c087ca296875a7da56ad68fb44",
+    0
+  ],
+  "scripts/smooth_species_motion.gd": [
+    164535104,
+    5600,
+    "252aca5dda12d9533e8120ca2a9026d9",
+    0
+  ],
+  "scripts/species_walk_preview.gd": [
+    150675680,
+    18863,
+    "faf14b4d0dec9d80d84d3bf6a1df157d",
+    0
+  ],
+  "scripts/struggle_art.gd": [
+    162894592,
+    2503,
+    "35f00f4b859802966f61a887e6205f23",
+    0
+  ],
+  "scripts/texture_metrics.gd": [
+    150696800,
+    2321,
+    "c62ab3858cba9e330935c306501ff75d",
+    0
+  ],
+  "scripts/texture_metrics.gd.uid": [
+    150699136,
+    20,
+    "12d7f533403ce7a4d2b5a8b3e22e45d4",
+    0
+  ],
+  "scripts/toy_play.gd": [
+    153797760,
+    7749,
+    "474bfbb07de0e4d2e0c84779feb3afa1",
+    0
+  ],
+  "scripts/typing_activity.gd": [
+    150706144,
+    1289,
+    "f015c33c15587831a97e4dd330507e9f",
+    0
+  ],
+  "scripts/typing_companion.gd": [
+    150707456,
+    12693,
+    "fb31c0575d37cb182cb54d5040403e0e",
+    0
+  ],
+  "scripts/typing_input.gd": [
+    150720160,
+    1760,
+    "08d4e82c660b5ec4bc14f0c4a35680d8",
+    0
+  ],
+  "scripts/ui_icons.gd": [
+    150721920,
+    653,
+    "baf04d6e3f596d930e2089e61ee07b30",
+    0
+  ],
+  "scripts/v1_action_album.gd": [
+    153335808,
+    8124,
+    "1ff09d3424e57152e28b7989ceabd2dc",
+    0
+  ],
+  "scripts/v1_action_album_data.gd": [
+    153284064,
+    4974,
+    "98a3cadcb5c406d4deda4762db4f8c72",
+    0
+  ],
+  "scripts/walk_art.gd": [
+    150722592,
+    1157,
+    "cf7594a0600c890d30b14f3a53a9d2af",
+    0
+  ],
+  "tests/acorn_clip_test.gd": [
+    150723776,
+    776,
+    "56a7eda5c0d6bf5bb810d842963c0f22",
+    0
+  ],
+  "tests/acorn_native_review.gd": [
+    150724576,
+    912,
+    "c47ededeb4aca4f6c089837346cae008",
+    0
+  ],
+  "tests/action_size_review.gd": [
+    150725504,
+    5313,
+    "c7ec71a11a09348dd24ae017ae30574f",
+    0
+  ],
+  "tests/all_species_gameplay_test.gd": [
+    150730848,
+    4654,
+    "4760d22d7f57702d2b32edff2fed1f81",
+    0
+  ],
+  "tests/animal_pack_download_test.gd": [
+    150735520,
+    4520,
+    "41fd3f486d1ebe82b117f1f4badbc83d",
+    0
+  ],
+  "tests/animal_tone_test.gd": [
+    150740064,
+    2787,
+    "0d0e35f77eaabbe8b25dcfa01d785279",
+    0
+  ],
+  "tests/commerce_access_test.gd": [
+    150742880,
+    682,
+    "15700f7c0dff368468b0d8c3c7aa48d4",
+    0
+  ],
+  "tests/commerce_package_test.gd": [
+    150743584,
+    584,
+    "8303f5869b5e1a3159c14b70263cb08b",
+    0
+  ],
+  "tests/context_reactions_native_review.gd": [
+    150744192,
+    1211,
+    "abd8ea083b565d84f56905b2dcf213f8",
+    0
+  ],
+  "tests/context_reactions_test.gd": [
+    150745408,
+    3321,
+    "d4877fc86103dabb7d8bc0ff46183bf2",
+    0
+  ],
+  "tests/cozy_furniture_test.gd": [
+    150748736,
+    2672,
+    "669bd49339b87228ebe0402902fd25cd",
+    0
+  ],
+  "tests/decor_native_review.gd": [
+    150751424,
+    863,
+    "30a2d6671d3d073da18727c8f4d8e63f",
+    0
+  ],
+  "tests/desktop_click_target.gd": [
+    150752288,
+    890,
+    "e481f0052d46cc1f732279d07844c67a",
+    0
+  ],
+  "tests/desktop_overlay_review.gd": [
+    150753184,
+    2534,
+    "9e62cb521a0342700b84d5ab82d09abb",
+    0
+  ],
+  "tests/drop_interaction_test.gd": [
+    150755744,
+    3187,
+    "262bb5204360876b7a0a43a9893b2db9",
+    0
+  ],
+  "tests/emotion_hold_native_review.gd": [
+    150758944,
+    2823,
+    "b3c303399a200458ec4f20823d73a32e",
+    0
+  ],
+  "tests/emotion_toy_test.gd": [
+    150761792,
+    2309,
+    "32b4ab01e9540529630c8a51325a5dd5",
+    0
+  ],
+  "tests/export_home_references.gd": [
+    150764128,
+    610,
+    "bc2bceb75208fa576653a0c9b9217ddd",
+    0
+  ],
+  "tests/expression_behavior_test.gd": [
+    150764768,
+    2004,
+    "eae4372f543f2ed5a8f082b33cb16f34",
+    0
+  ],
+  "tests/fennec_routing_test.gd": [
+    181131872,
+    9774,
+    "109dd21c3b49c7ca48921cda1aea03aa",
+    0
+  ],
+  "tests/food_asset_probe.gd": [
+    150766784,
+    349,
+    "cc17eb427c4f1f9026d44d06c22eb707",
+    0
+  ],
+  "tests/furniture_controls_review.gd": [
+    150767136,
+    396,
+    "843fe6252867cc78ecc83cce9f18b908",
+    0
+  ],
+  "tests/furniture_drop_test.gd": [
+    150767552,
+    4732,
+    "64aa11d52b13e6c431f3a090f49cf9df",
+    0
+  ],
+  "tests/furniture_front_test.gd": [
+    150772288,
+    3368,
+    "3dc22048cbdb4049c0aa3398eb97cf0d",
+    0
+  ],
+  "tests/furniture_percent_native_test.gd": [
+    150775680,
+    392,
+    "22a29e7cd2a27d90ae620822e2c1c8b8",
+    0
+  ],
+  "tests/furniture_placement_test.gd": [
+    150776096,
+    3008,
+    "ace1db7c05ff409dc7edf2a386cff9d7",
+    0
+  ],
+  "tests/furniture_styles_test.gd": [
+    150779104,
+    5990,
+    "eb5c33cc9130ff5b21425dccfd0a81f4",
+    0
+  ],
+  "tests/general_walk_profile.gd": [
+    150785120,
+    1521,
+    "38828ff46861db2d16b0814a68396a49",
+    0
+  ],
+  "tests/hold_struggle_test.gd": [
+    150786656,
+    3455,
+    "2fd13a57ae81844d0a85c896e19acfaf",
+    0
+  ],
+  "tests/hold_transition_test.gd": [
+    150790112,
+    2490,
+    "b2e28ce19f276a09ccd42fe4db4bc2f9",
+    0
+  ],
+  "tests/home_animation_test.gd": [
+    150792608,
+    1699,
+    "51dd4a433d28b78b7dcc3388f57b0551",
+    0
+  ],
+  "tests/home_furniture_native_matrix.gd": [
+    150794336,
+    2316,
+    "ef4f72c4c3eff7c0c21b2bb28b57b956",
+    0
+  ],
+  "tests/home_life_native_review.gd": [
+    150796672,
+    2853,
+    "395a8c1aefc9d678285932484949296e",
+    0
+  ],
+  "tests/home_progression_test.gd": [
+    150799552,
+    5085,
+    "3d16f1c64e04274daa41990ec0826400",
+    0
+  ],
+  "tests/home_v2_native_review.gd": [
+    150804640,
+    2119,
+    "822519bc0d2dcef124f4c6caa8eed29d",
+    0
+  ],
+  "tests/interior_eating_test.gd": [
+    150806784,
+    2640,
+    "59d8b6a2a0c5191303f75dc6f7372dd3",
+    0
+  ],
+  "tests/interior_native_review.gd": [
+    150809440,
+    2604,
+    "1dfcb6018032c2b4c302a287ac9a9657",
+    0
+  ],
+  "tests/latest_walk_package_test.gd": [
+    150812064,
+    948,
+    "29dbaf7d0fc4a40248a5cec4ffa26e34",
+    0
+  ],
+  "tests/living_space_native_review.gd": [
+    150813024,
+    1063,
+    "955ae4a7267c8ebd24cf0a51056be928",
+    0
+  ],
+  "tests/living_space_test.gd": [
+    150814112,
+    3379,
+    "74ce25b8f40c97245908eca64ce33931",
+    0
+  ],
+  "tests/menu_organization_test.gd": [
+    153163840,
+    4866,
+    "0235f0f7f96f6a94d656c87ac1db54c1",
+    0
+  ],
+  "tests/optimized_assets_test.gd": [
+    150817504,
+    2803,
+    "9b2947ca36a33a3435f2dc3172e3ebb1",
+    0
+  ],
+  "tests/otter_expression_test.gd": [
+    150820320,
+    1829,
+    "b34bbbbb9f04ce4b66fa088bc03f0075",
+    0
+  ],
+  "tests/otter_native_review.gd": [
+    150822176,
+    1201,
+    "1f9029331b736a633ef8b44176cb5a49",
+    0
+  ],
+  "tests/outfit_current_review.gd": [
+    150823392,
+    2405,
+    "2f61da7e0c4a4cc2f52c78502811ef24",
+    0
+  ],
+  "tests/outfit_current_test.gd": [
+    150825824,
+    1974,
+    "62dde37202638235c3ab79d920b7bb6d",
+    0
+  ],
+  "tests/outfit_native_review.gd": [
+    150827808,
+    1441,
+    "d409c749be86b839e0066089af3f707a",
+    0
+  ],
+  "tests/pack_fixture.gd": [
+    150829280,
+    623,
+    "ee36bf8045f599274132679b0f35143e",
+    0
+  ],
+  "tests/pack_ui_review.gd": [
+    150829920,
+    624,
+    "cb7972eadb36cd356c9450e404820438",
+    0
+  ],
+  "tests/package_config_test.gd": [
+    150830560,
+    708,
+    "0dad810043151e0ce8dd5f78b66d2674",
+    0
+  ],
+  "tests/pointer_carry_native_review.gd": [
+    150831296,
+    3018,
+    "b4cc9923629954f5a92b8541c2022063",
+    0
+  ],
+  "tests/pointer_carry_stability_test.gd": [
+    150834336,
+    2973,
+    "26c7e524e399f4354d8b17ab5a52bceb",
+    0
+  ],
+  "tests/pointer_interactive_probe.gd": [
+    150837312,
+    939,
+    "c3f2647795dd7c4b78d599451c6e64fe",
+    0
+  ],
+  "tests/quiet_style_review.gd": [
+    150838272,
+    3354,
+    "3d3dec60ef1e82ad887cbbfd3935a4c9",
+    0
+  ],
+  "tests/rabbit_actions_test.gd": [
+    150841632,
+    1561,
+    "4af29d0226aac3340027c47248c66896",
+    0
+  ],
+  "tests/rabbit_desktop_travel_test.gd": [
+    150843200,
+    1582,
+    "afce3957027dd8c42354d5930388967b",
+    0
+  ],
+  "tests/rabbit_hop_test.gd": [
+    150844800,
+    2092,
+    "fc0e7c6949e5d993189d72ad91b28c79",
+    0
+  ],
+  "tests/rabbit_release_route_test.gd": [
+    150846912,
+    2611,
+    "9fccec1efbc0bddb72998a1081a65de2",
+    0
+  ],
+  "tests/rabbit_world_native_review.gd": [
+    150849536,
+    2544,
+    "c723a487eeea5bb45bf5f56b55dd8c46",
+    0
+  ],
+  "tests/sky_arrivals_test.gd": [
+    150852096,
+    4117,
+    "b315d8c6a5ecb4715a3d6e5735da9d67",
+    0
+  ],
+  "tests/slapstick_render.gd": [
+    150856224,
+    1996,
+    "d0d12b85a763c4fc8d9aab58a4605507",
+    0
+  ],
+  "tests/slapstick_test.gd": [
+    150858240,
+    1632,
+    "de95fa0e53fc40d38dd6250785f32ced",
+    0
+  ],
+  "tests/tool_delivery_native_review.gd": [
+    150859872,
+    2690,
+    "ce8b2e1e13bb1e836f003a05a9c47b8b",
+    0
+  ],
+  "tests/tool_delivery_test.gd": [
+    150862592,
+    3772,
+    "fa83ff27f23e334a750b5679468cd68e",
+    0
+  ],
+  "tests/toy_ball_bounds_test.gd": [
+    150866368,
+    947,
+    "019ee6a8df2be84c6d6cb69a3502eafe",
+    0
+  ],
+  "tests/toy_play_render.gd": [
+    150867328,
+    1968,
+    "88ab6d89a03ffb4c6161ca16d62e019c",
+    0
+  ],
+  "tests/toy_play_test.gd": [
+    150869312,
+    3835,
+    "29c9a1aa72b6fe73ac6be1890ad8d97f",
+    0
+  ],
+  "tests/travel_native_review.gd": [
+    150873152,
+    2821,
+    "d118bfe9407727fc310999604e51184d",
+    0
+  ],
+  "tests/travel_rate_test.gd": [
+    150876000,
+    2049,
+    "ebb8ac779507fc590b46ebad19cf35bc",
+    0
+  ],
+  "tests/typing_activity_test.gd": [
+    150878080,
+    3870,
+    "8cab6c8865da738ddb62808fb1432a4b",
+    0
+  ],
+  "tests/typing_all_art_test.gd": [
+    150881952,
+    2466,
+    "e1c9f5de2ba5a1ee506798b23e15d06e",
+    0
+  ],
+  "tests/typing_mode_test.gd": [
+    150884448,
+    1916,
+    "728efbcef35131802318b98e5aabe9c8",
+    0
+  ],
+  "tests/typing_rabbit_art_test.gd": [
+    150886368,
+    1653,
+    "f9b65b178cb6a26c4f805c0fa13d455b",
+    0
+  ],
+  "tests/typing_settings_review.gd": [
+    150888032,
+    1279,
+    "864379f56ca1c247bc39212fdd46199c",
+    0
+  ],
+  "tests/typing_visual_review.gd": [
+    150889312,
+    1924,
+    "f92aee616a9033a20d1ff42fc69009a9",
+    0
+  ],
+  "tests/ui_unlock_native_review.gd": [
+    150891264,
+    1221,
+    "6f4e8ef50aa128d64d80b0c44b524043",
+    0
+  ],
+  "tests/unlock_fall_test.gd": [
+    150892512,
+    800,
+    "95e5b964807cc33c6c5a804f7964eea9",
+    0
+  ],
+  "tests/unlock_progression_test.gd": [
+    150893312,
+    3621,
+    "84a1151bf780ae82e198d3b705047dc8",
+    0
+  ],
+  "tests/verify_visual_package.gd": [
+    150896960,
+    3563,
+    "9fc385d5c0446df8e313ab8f4b79e512",
+    0
+  ],
+  "tests/walk_cadence_test.gd": [
+    150900544,
+    4104,
+    "0c33b9a7d8c30c8c4eeeda931862d1cc",
+    0
+  ],
+  "tests/walk_gait_v1_test.gd": [
+    171435552,
+    11908,
+    "c78079a75b548e3299a3739c59236e16",
+    0
+  ],
+  "tests/walk_presentation_stability_test.gd": [
+    150904672,
+    873,
+    "b76332ff14a0b77afc86605b9694386f",
+    0
+  ],
+  "tests/walk_v14_route_test.gd": [
+    150905568,
+    1382,
+    "0a10097866868574e529b99b9a24555c",
+    0
+  ],
+  "tests/walk_v4_test.gd": [
+    150906976,
+    2239,
+    "627a22c03774cb853f6db8c6f656addf",
+    0
+  ],
+  "tools/check_package.gd": [
+    150909216,
+    4655,
+    "c8b23ae7d112c163eca74ec60cfc6efe",
+    0
+  ]
+}

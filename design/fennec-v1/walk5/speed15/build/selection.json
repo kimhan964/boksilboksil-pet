@@ -1,0 +1,20 @@
+{
+  "adult": {
+    "speed_px_s": 9.066785257389185,
+    "cycle_s": 1.46666666666667,
+    "stride_px": 13.2979517108375,
+    "projected_slip_px": 2.3146776424179123,
+    "max_cel_step_px": 1.4406114353407293,
+    "method": "same cadence; refit travel against unchanged grounded paw landmarks",
+    "cap_to_mean": 6.5
+  },
+  "baby": {
+    "speed_px_s": 8.329653170888736,
+    "cycle_s": 1.46666666666667,
+    "stride_px": 12.216824650636841,
+    "projected_slip_px": 2.1188395039567993,
+    "max_cel_step_px": 1.3234893371523242,
+    "method": "same cadence; refit travel against unchanged grounded paw landmarks",
+    "cap_to_mean": 6.5
+  }
+}

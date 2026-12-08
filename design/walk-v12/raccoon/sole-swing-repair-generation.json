@@ -1,0 +1,56 @@
+{
+  "provider": "VARCO",
+  "jobs": [
+    {
+      "name": "sole-down",
+      "source": "https://3d.varco.ai/api/objects/73162321a9d7367c12977fe831b8290e.png",
+      "prompt": "Precise correction of this intact full-body raccoon walking cel. The lifted hind paw at BOTTOM LEFT (below the large arm, in front of the tail) currently shows its round paw pad directly at the viewer. Rotate this lifted foot naturally so the sole faces DOWN toward the floor, toes pointing slightly RIGHT/forward. We should see the brown top and outer side of the short rounded paw with three small toe lines, NOT a circular pad facing the camera. Preserve its volume, foot bottom center near x440,y870 on1024canvas, and lift37pixels above the grounded foot. Keep the planted BOTTOM RIGHT paw at x749,y907 unchanged. Preserve EVERYTHING else: big glossy eyes and highlights, round face, plump tummy, short legs, exact taupe/cream/brown colors, blue bandana, ringed tail, arms, body pose, camera and framing. Do not raise the torso or slim the character. One complete full-body cel, same cyan background, no additional limbs, floor, shadows or text.",
+      "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+      "sourceNode": "54d849a9-d0b2-49de-93e3-082c8f2a54f9",
+      "textNode": "02b50f8f-279e-4bf9-909a-453868e1f821",
+      "actionNode": "e9758b87-4bc4-403d-a2db-44a6d74b4b94"
+    },
+    {
+      "name": "swing-forward",
+      "source": "https://3d.varco.ai/api/objects/30625c5a5bf99218a12c68c66c430b0e.png",
+      "prompt": "Precise tiny animation correction of this intact raccoon cel. Change only the raised hind paw at BOTTOM RIGHT underneath the smaller arm and cream belly, opposite the tail. Move that raised paw and its short lower leg slightly RIGHT/forward by10pixels on this1024canvas: bottom center x763,y869 rather than x753,y869. Preserve its width, height, toes, angle and natural short-leg connection. Keep the planted BOTTOM LEFT paw near x443,y906 exactly unchanged. Keep the complete head, eyes/highlights, face, body, round belly, arms, bandana, striped tail, taupe/brown/cream palette, shading, camera, scale and all other locations exactly as they are. Do not lift the torso or add limbs. Output one full intact cel on the same cyan background, no text.",
+      "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+      "sourceNode": "a27e0c73-d38f-495f-96cc-dd6f50c66896",
+      "textNode": "c67d178f-5aac-4afe-a55b-eb34e2505535",
+      "actionNode": "884c8646-ae27-48a7-85dd-f74975d63565"
+    }
+  ],
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"4c18f67b-c9f2-4f14-9e69-85ba9ac49421\"\n}"
+      }
+    ]
+  },
+  "status": "downloaded_local_files_verified",
+  "downloaded_files": [
+    {
+      "file": "adult/sole-down-0.png",
+      "bytes": 978070,
+      "sha256": "2807edaddf0824001aaa195d02126bfbe04e5ba52f1ed97c50fc6eb2abbc6e0e"
+    },
+    {
+      "file": "adult/sole-down-1.png",
+      "bytes": 964508,
+      "sha256": "c81cde6b426a153fed6eb30476933dd69642e1f07d751f9f319149124d99f392"
+    },
+    {
+      "file": "adult/swing-forward-0.png",
+      "bytes": 1037052,
+      "sha256": "01c127a9516cd17d8c1a2883e9b656458e428deb4e47c9a314e83d1ffd66e737"
+    },
+    {
+      "file": "adult/swing-forward-1.png",
+      "bytes": 1075487,
+      "sha256": "08af2eec722d645850067a2f53adddd06fe2892aded821a664160d42f6030cf2"
+    }
+  ],
+  "review_report": "docs/MOTION-CURRENT-DETAILED-CHECK-2026-10-04.md",
+  "game_install_approved": false
+}

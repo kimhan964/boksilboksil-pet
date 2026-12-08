@@ -1,0 +1,32 @@
+{
+  "name": "passing-09-support-final",
+  "prompt": "In this exact full baby squirrel cel, shift the planted screen-LEFT paw and its short ankle visibly farther backward toward the tail, 30 pixels LEFT. Current bottom sole center x501,y864; target x471,y864. The paw is currently too far forward, nearly in its next contact position. At this midpoint its foot must sit nearer the tail. Move the complete paw without changing its size or stretching it. Keep the same flat sole height y864. Naturally reconnect the short thick ankle to the unchanged thigh. Remove the old foot location. Everything else stays exactly the same: raised RIGHT paw (do not lower it), head, eyes, cheeks, round body, arms, huge curled tail, tan fur and cream stripe. Exactly two feet. Same camera, scale, line thickness and colors. No recoloring or increased orange saturation, no long leg, no cutout parts. Return the complete intact character illustration on the same cyan canvas.",
+  "input": "0c604d25-d945-48de-bf2e-ed0a7029e37e",
+  "text": "c3100844-c5af-488b-8276-d86d59e1a948",
+  "node": "591e8e67-d7ff-4022-97c4-ea238626252d",
+  "run": {
+    "kind": "runStarted",
+    "executionId": "a5febe47-46fd-4067-9f12-7ac1e341a543"
+  },
+  "downloads": [
+    {
+      "nodeId": "591e8e67-d7ff-4022-97c4-ea238626252d",
+      "outputIndex": 0,
+      "type": "image",
+      "url": "/api/objects/3203d782695d9fc36151f72b97104b22.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    },
+    {
+      "nodeId": "591e8e67-d7ff-4022-97c4-ea238626252d",
+      "outputIndex": 1,
+      "type": "image",
+      "url": "/api/objects/888b1b4266c019fe54f36ec488a78edf.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    }
+  ],
+  "review": "Both outputs excluded from final bank: supporting paw remained too far forward despite requested shift"
+}

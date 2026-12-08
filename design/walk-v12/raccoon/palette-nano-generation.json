@@ -1,0 +1,28 @@
+{
+  "run": {
+    "kind": "runStarted",
+    "executionId": "ad315f7a-ab0c-42a2-8087-d010a920fd0d"
+  },
+  "jobs": [
+    {
+      "name": "passing-03-palette-nano",
+      "node": "4855712e-53c2-449a-ae38-f522741eedde",
+      "source": "https://3d.varco.ai/api/objects/ff169a3311292dac9641bc2e2d0f9aef.png",
+      "reference": "https://3d.varco.ai/api/objects/8ac36122a138a166941fd3ec6840f089.png",
+      "prompt": "Image to edit: walking baby raccoon. Reference: neutral baby raccoon with the correct colors. Keep ALL outlines, pose, eyes, dimensions and placements of the EDIT IMAGE exactly. Only recolor fur and face mask to match the reference's muted taupe brown; keep the original dark chocolate outline and contrast. Do not lighten the outline or eyes. Use the reference's ivory cream, blue scarf and subtle pink blush exactly. No pose transfer from reference, no new details, no desaturation of the entire image, no global exposure change. Same solid cyan background. Output the exact original walking pose, with matching character palette.",
+      "model": "nano-banana-pro",
+      "url": "/api/objects/de17166c43f8d227c7d1d1f9fb45fcb9.png",
+      "status": "success"
+    },
+    {
+      "name": "passing-09-palette-nano",
+      "node": "e0ed2a9d-9ee1-4484-a251-b7d068f18017",
+      "source": "https://3d.varco.ai/api/objects/2a01b003f994c41b4ad2eaa1ff10a7b8.png",
+      "reference": "https://3d.varco.ai/api/objects/8ac36122a138a166941fd3ec6840f089.png",
+      "prompt": "Image to edit: walking baby raccoon. Reference: neutral baby raccoon with the correct colors. Keep ALL outlines, pose, eyes, dimensions and placements of the EDIT IMAGE exactly. Only recolor fur and face mask to match the reference's muted taupe brown; keep the original dark chocolate outline and contrast. Do not lighten the outline or eyes. Use the reference's ivory cream, blue scarf and subtle pink blush exactly. No pose transfer from reference, no new details, no desaturation of the entire image, no global exposure change. Same solid cyan background. Output the exact original walking pose, with matching character palette.",
+      "model": "nano-banana-pro",
+      "url": "/api/objects/4c93e2e7953c74fdaf02a80b977ac124.png",
+      "status": "success"
+    }
+  ]
+}

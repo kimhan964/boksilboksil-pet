@@ -1,0 +1,49 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "jobs": [
+    {
+      "name": "swing-left-mid",
+      "source": "https://3d.varco.ai/api/objects/19acef7809f2d352d652a4698359f4f4.png",
+      "prompt": "Precise animation cel edit: the LIFTED hind paw at BOTTOM LEFT beside the tail has moved forward too early. Move that lifted paw and its short rounded lower leg LEFT by35pixels on the1024canvas, from bottom center x505,y852 to x470,y852. Its sole stays facing down, toes angled slightly forward/right, retain the same rounded paw volume and three toe lines. Keep the planted BOTTOM RIGHT paw at x716,y876 exactly fixed. Keep the head, body, arms and tail at their existing positions. Preserve the exact chubby baby squirrel identity, very large round face and glossy eyes, thick short legs, broad cream tummy, arms, curled tail and cream stripe, tan/caramel palette, outlines and shading. Preserve camera, scale and framing. Keep both arms and exactly two hind paws. No new accessories, no parts, no stretching or long thin limbs. One complete intact character on the same cyan background, no text.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "45dbfba7-8772-47e2-b016-4ba43acdefc7"
+      },
+      "promptNode": {
+        "kind": "nodeCreated",
+        "nodeId": "81812547-4667-4f44-bdfb-10fa0685f127"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "5e0959a4-6756-4a5f-a83e-a5edd66aaa46"
+      }
+    },
+    {
+      "name": "swing-right-mid",
+      "source": "https://3d.varco.ai/api/objects/cd9f17d9a80cfa895ec1a92ff6e91cc1.png",
+      "prompt": "Precise animation cel edit: the LIFTED hind paw at BOTTOM RIGHT under the cream belly is too far behind in its swing. Move that lifted paw and its short rounded lower leg RIGHT by20pixels on the1024canvas, from bottom center x705,y838 to x725,y838. Keep its sole pointing down rather than at the viewer, same paw volume and toes. Keep the planted BOTTOM LEFT paw at x471,y864 exactly fixed. Keep the head, body, arms and tail at their existing positions. Preserve the exact chubby baby squirrel identity, very large round face and glossy eyes, thick short legs, broad cream tummy, arms, curled tail and cream stripe, tan/caramel palette, outlines and shading. Preserve camera, scale and framing. Keep both arms and exactly two hind paws. No new accessories, no parts, no stretching or long thin limbs. One complete intact character on the same cyan background, no text.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "0964e405-5ac0-4d63-9ef5-38d477696ede"
+      },
+      "promptNode": {
+        "kind": "nodeCreated",
+        "nodeId": "26caab6a-1793-44f3-8b16-9dabb56509c6"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "fb6cf5ec-b0f6-486b-9ca4-cc41d82da709"
+      }
+    }
+  ],
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"4173a28c-ea92-4a97-b6ca-5520c7970586\"\n}"
+      }
+    ]
+  },
+  "status": "completed_outputs_downloaded_rejected",
+  "review": "Left outputs moved the raised foot in the wrong direction; right outputs barely changed timing. See swing-mid-0/1-review.json/png. No live asset installed."
+}

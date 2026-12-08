@@ -1,0 +1,122 @@
+{
+  "decision": "installed_in_preview_with_remaining_issues",
+  "generated_provider": "VARCO MCP",
+  "generated_candidates_this_followup": 7,
+  "chosen_new_key": "phase-38-clean-0.png",
+  "source_plan": "toe-repair-tta-keys.json",
+  "raw_assets": "toe-repair-tta-assets",
+  "source_assets_match": {
+    "adult.png": true,
+    "adult-idle.png": true
+  },
+  "baby_manifest_preserved": true,
+  "native_captures": 1341,
+  "adult_captures": 672,
+  "baby_control_captures": 669,
+  "runtime_tests": {
+    "smooth_walk_checks": 30,
+    "stride_arrival_checks": 630
+  },
+  "remaining": [
+    "Small cool-colour toe residues in frames4,5,52 at atlas resolution",
+    "Uneven recovery timing between half-cycles",
+    "Upper body, shoulders, forepaws and tail need stronger coherent weight transfer",
+    "Age/action/outfit palette and general gameplay integration pending"
+  ],
+  "directions": {
+    "right": {
+      "species": "otter",
+      "stage": "adult",
+      "captures": 290,
+      "head_band": [
+        119,
+        150
+      ],
+      "root_speed": 9.765058999243202,
+      "head_offset_range_px": 1.0070454993162912,
+      "head_100ms_travel_min_px": 0.6545154652905012,
+      "head_100ms_travel_max_px": 1.3162232918317613,
+      "head_100ms_speed_min": 6.545154652905021,
+      "head_100ms_speed_max": 13.162232918317601,
+      "reversal_windows_over_quarter_pixel": 0,
+      "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+      "slow_window_fraction": 0.0,
+      "fast_window_fraction": 0.0,
+      "vertical_review": {
+        "head_offset_range_px": 0.6987584249533256,
+        "max_adjacent_head_offset_jump_px": 0.07054557714059229,
+        "body_bbox_width_range_px": [
+          71,
+          74
+        ],
+        "body_bbox_height_range_px": [
+          71,
+          72
+        ],
+        "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+      },
+      "loop_head_jumps_px": [
+        -0.005364110296454783,
+        -0.0024558413305157956
+      ],
+      "loop_head_y_jumps_px": [
+        0.03832467925860783,
+        0.039430003222150845
+      ],
+      "stop_head_jumps_px": [
+        -0.006176740589125984
+      ],
+      "stop_head_y_jumps_px": [
+        0.04561515256852999
+      ],
+      "idle_captures": 46
+    },
+    "left": {
+      "species": "otter",
+      "stage": "adult",
+      "captures": 290,
+      "head_band": [
+        119,
+        150
+      ],
+      "root_speed": 9.765058999243202,
+      "head_offset_range_px": 1.0070454993173144,
+      "head_100ms_travel_min_px": 0.6545154652903875,
+      "head_100ms_travel_max_px": 1.316223291831875,
+      "head_100ms_speed_min": 6.545154652903884,
+      "head_100ms_speed_max": 13.162232918318738,
+      "reversal_windows_over_quarter_pixel": 0,
+      "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+      "slow_window_fraction": 0.0,
+      "fast_window_fraction": 0.0,
+      "vertical_review": {
+        "head_offset_range_px": 0.6987584249533256,
+        "max_adjacent_head_offset_jump_px": 0.07054557714059229,
+        "body_bbox_width_range_px": [
+          71,
+          74
+        ],
+        "body_bbox_height_range_px": [
+          71,
+          72
+        ],
+        "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+      },
+      "loop_head_jumps_px": [
+        0.0053641102965684695,
+        0.0024558413304021087
+      ],
+      "loop_head_y_jumps_px": [
+        0.03832467925860783,
+        0.039430003222150845
+      ],
+      "stop_head_jumps_px": [
+        0.006176740589125984
+      ],
+      "stop_head_y_jumps_px": [
+        0.04561515256852999
+      ],
+      "idle_captures": 46
+    }
+  }
+}

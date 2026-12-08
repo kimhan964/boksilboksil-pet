@@ -1,0 +1,68 @@
+{
+  "jobs": [
+    {
+      "name": "passing-09-support",
+      "x": 977000,
+      "url": "/api/objects/7f502bbc977829828f87252d4034e648.png",
+      "prompt": "Edit this complete bear illustration. Move ONLY the screen-left planted foot and its short lower leg 32 pixels LEFT: its flat sole center must be x401, y934 on this 1024 canvas. Currently the sole center is x433. Keep this supporting foot flat and compact, naturally connected to the plump body. Do not move the raised screen-right foot, torso, head, arms, bag, strap or framing. Exactly two feet. Do not elongate or slim anything. Preserve the full illustration colors, outlines, smile and cyan background. The reference is for exact tan fur and cream belly colors only, not its standing pose.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "e2b5553a-77e2-4334-9705-68f29bed022c"
+      },
+      "ref": {
+        "kind": "nodeCreated",
+        "nodeId": "99b2465f-b6ec-4f89-aca5-a5536caa0792"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "8e215793-f1f8-4e74-a9e5-fbd58dc1b46a"
+      },
+      "act": {
+        "kind": "nodeCreated",
+        "nodeId": "9cf6cb7e-1bca-425c-ac06-a47e52620f5b"
+      },
+      "downloads": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"9cf6cb7e-1bca-425c-ac06-a47e52620f5b\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/64419e3c2afb79abbd7caf5296d0f709.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"9cf6cb7e-1bca-425c-ac06-a47e52620f5b\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/2485f804a356b8e3bcbad671112b269c.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "passing-03-palette",
+      "x": 979000,
+      "url": "/api/objects/f44d77ea0d24a10f2e2fe56f972652e2.png",
+      "prompt": "Preserve EVERY contour and pose of the source image, including lifted left foot, flat right foot, face, arms, bag and strap. Match the tan fur, cream muzzle/belly, pink cheeks and olive bag colors exactly to the reference bear. Do not change position, proportions, framing, facial features, foot shapes or outlines. Only correct the source color drift to match the master reference. Whole intact image on same cyan background. Do not replace the source pose with the reference standing pose.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "cbb95383-99e6-4f6d-b69b-d1200b409bcb"
+      },
+      "ref": {
+        "kind": "nodeCreated",
+        "nodeId": "4e744f56-c5ec-43c8-85f0-1e680ef5b3c0"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "db0abe5d-6d8c-4bb5-a106-69f3d7c9f1ea"
+      },
+      "act": {
+        "kind": "nodeCreated",
+        "nodeId": "dd32727e-f553-4b68-b27f-efbbc2dc4f7d"
+      },
+      "downloads": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"dd32727e-f553-4b68-b27f-efbbc2dc4f7d\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/c99aaabb1f4663239faa2723a21519f1.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"dd32727e-f553-4b68-b27f-efbbc2dc4f7d\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/af57a8701887cd6054694f0d0ffc7152.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "d4a765f7-cf8f-4afb-90a5-56aaa8090527"
+  }
+}

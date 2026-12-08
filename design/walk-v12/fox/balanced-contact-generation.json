@@ -1,0 +1,32 @@
+{
+  "name": "pose-06-balanced",
+  "source": "https://3d.varco.ai/api/objects/6d824a9b6da3bc27b4089edaa7a63232.png",
+  "prompt": "Precise animation cleanup of this exact baby fox image. Keep the same complete character, round chubby body and original 1024x1024 cyan canvas. Move ONLY the small planted hind foot on the VIEWER'S RIGHT (the brown paw currently below the right edge of the cream belly, sole center about x=691,y=913) BACKWARD LEFT by 65 pixels so its sole midpoint is x=626,y=913. This whole far paw should tuck more underneath the tummy, with a short bent ankle naturally joining the existing body. Preserve the paw's original size and toe shape. Its entire sole remains FLAT on the same ground. Keep a small visible gap between the two paws; do not cross or merge them. The large planted hind paw on the VIEWER'S LEFT at x=494,y=913 is unchanged. Do not shift the body, head, front arms, eyes, ears, scarf bow or tail. Keep exact orange/cream/brown/pink colors, gradients, outline style and character scale. Two hind paws total, no extra limb or detached paw. Return the full unchanged-looking character with only that far hind foot placed farther back.",
+  "input": "e055e6f8-5eaf-4cff-acb0-8db63062f961",
+  "text": "a434feb3-54a7-4088-90c2-17d5fd5228ce",
+  "node": "f0f3ba22-217d-4b79-9e59-b1de252b2693",
+  "run": {
+    "kind": "runStarted",
+    "executionId": "5b83c2d4-1710-46a1-b392-8cc559550b88"
+  },
+  "downloads": [
+    {
+      "nodeId": "f0f3ba22-217d-4b79-9e59-b1de252b2693",
+      "outputIndex": 0,
+      "type": "image",
+      "url": "/api/objects/975871541787e57fdc29def0202ac0c0.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    },
+    {
+      "nodeId": "f0f3ba22-217d-4b79-9e59-b1de252b2693",
+      "outputIndex": 1,
+      "type": "image",
+      "url": "/api/objects/9785fcd8fed6ae791ec465c4d96f8ac0.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    }
+  ]
+}

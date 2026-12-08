@@ -1,0 +1,88 @@
+{
+  "renderer": "d3d12",
+  "banks": 5,
+  "captures": 1001,
+  "failures": [],
+  "results": [
+    {
+      "species": "otter",
+      "stage": "baby",
+      "captures": 201,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.32736000418663,
+          0.32736000418663
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "captures": 200,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.351999998092651,
+          0.351999998092651
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "captures": 200,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.352934986352921,
+          0.352934986352921
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "captures": 200,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.37950000166893,
+          0.37950000166893
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "captures": 200,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.439999997615814,
+          0.439999997615814
+        ]
+      ],
+      "pass": true
+    }
+  ]
+}

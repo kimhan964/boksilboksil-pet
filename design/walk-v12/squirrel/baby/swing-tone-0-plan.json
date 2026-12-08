@@ -1,0 +1,115 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/squirrel/baby.png",
+  "master_height": 737,
+  "master_ground": 898,
+  "sole_regions": [
+    [
+      360,
+      640
+    ],
+    [
+      640,
+      960
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 899,
+      "soles": [
+        [
+          427.0118577075099,
+          901
+        ],
+        [
+          740.9658703071673,
+          899
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "swing-left-tone-0.png",
+      "ground": 876,
+      "soles": [
+        [
+          477.020725388601,
+          853
+        ],
+        [
+          718.0225080385852,
+          876
+        ]
+      ],
+      "root_registration_x": -7.80149509370608
+    },
+    {
+      "file": "contact-color-only-0.png",
+      "ground": 900,
+      "soles": [
+        [
+          501.3132075471698,
+          900
+        ],
+        [
+          692.2877906976744,
+          900
+        ]
+      ],
+      "root_registration_x": -12.811635115083448
+    },
+    {
+      "file": "swing-right-tone-0.png",
+      "ground": 869,
+      "soles": [
+        [
+          474.0705882352941,
+          869
+        ],
+        [
+          731.8256410256411,
+          846
+        ]
+      ],
+      "root_registration_x": -16.313873165495977
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      25.453496913521462,
+      24.03601008976989,
+      32.195465236530765,
+      41.29445720933069
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 73.48992244586145,
+      "far": 49.48950700329135
+    },
+    "contact_travel_ratio": 1.4849596792502688,
+    "quarter_progress_ratio": 1.718024624515625,
+    "passing_clearance_source_px": [
+      23,
+      23
+    ],
+    "ground_to_top_source_px": [
+      738,
+      752,
+      741,
+      754
+    ],
+    "passing_silhouette_rise_source_px": [
+      12.5,
+      14.5
+    ],
+    "warnings": []
+  }
+}

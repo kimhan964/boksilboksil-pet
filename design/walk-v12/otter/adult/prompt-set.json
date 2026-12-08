@@ -1,0 +1,48 @@
+{
+  "method": "built-in image_gen",
+  "reason": "VARCO MCP disconnected; browser workflow timed out; prior user authorized project generation fallback",
+  "intermediates": [
+    {
+      "key": "recoil-left",
+      "source": "contact-wide.png",
+      "prompt": "One full-body animation cel of this EXACT cute chubby otter. Preserve the large round head, glossy eyes, muted caramel fur, ivory belly, olive scarf, thick brown outlines, broad soft torso and short thick limbs. Same camera, same head size and almost same position, cyan backdrop, complete tail and feet, no shadows/text/guides. No extra limbs, no crossed legs, no slimming. Show the tiny weight-settling pose just AFTER a wide-foot contact. The RIGHT hind paw supports the body, flat at approximately x732,y900 on the1024 normalized image; the LEFT hind paw has just begun to peel from the floor, its sole center aroundx340,y894, only a very slight toe lift. Gently soften the knees, allowing the round body to settle downward a mere4 pixels without any stretching. Keep the face/scarf camera stable. Front paws respond with a tiny relaxed counter-motion. This is almost the same pose as the reference, with both feet slightly nearer together."
+    },
+    {
+      "key": "reach-left",
+      "source": "contact-narrow-0.png",
+      "prompt": "One full-body animation cel of this EXACT cute chubby otter. Preserve the large round head, glossy eyes, muted caramel fur, ivory belly, olive scarf, thick brown outlines, broad soft torso and short thick limbs. Same camera, same head size and almost same position, cyan backdrop, complete tail and feet, no shadows/text/guides. No extra limbs, no crossed legs, no slimming. Show the pose just BEFORE the LEFT hind paw lands after a short forward recovery. The RIGHT paw remains flat supporting nearx693,y902 on a1024 normalized image. The LEFT paw is nearly lowered nearx400,y895, a gentle7 pixel ground clearance, toes now nearly flat. The left leg stays short and thick. This is a gentle landing preparation, not a jump. Allow a tiny natural downward settling of the belly with the head still round and identical; keep all original colours."
+    },
+    {
+      "key": "recoil-right",
+      "source": "contact-narrow-0.png",
+      "prompt": "One full-body animation cel of this EXACT cute chubby otter. Preserve the large round head, glossy eyes, muted caramel fur, ivory belly, olive scarf, thick brown outlines, broad soft torso and short thick limbs. Same camera, same head size and almost same position, cyan backdrop, complete tail and feet, no shadows/text/guides. No extra limbs, no crossed legs, no slimming. Show the tiny weight-settling pose just AFTER the narrow-foot contact. The LEFT hind paw is the flat support nearx382,y900 on a1024 normalized image. The RIGHT hind paw just begins lifting for its recovery, sole nearx685,y894, very small6 pixel clearance. The LEFT planted foot moves slightly left relative to the reference. Let the knees softly settle the belly4 pixels downward, no stretch; preserve head/face identity. A tiny forearm response and soft tail follow-through. Feet separate, short and thick."
+    },
+    {
+      "key": "reach-right",
+      "source": "contact-wide.png",
+      "prompt": "One full-body animation cel of this EXACT cute chubby otter. Preserve the large round head, glossy eyes, muted caramel fur, ivory belly, olive scarf, thick brown outlines, broad soft torso and short thick limbs. Same camera, same head size and almost same position, cyan backdrop, complete tail and feet, no shadows/text/guides. No extra limbs, no crossed legs, no slimming. Show the pose just BEFORE the RIGHT hind paw lands at the end of its recovery. The LEFT paw supports flat nearx337,y902 on a1024 normalized image. The RIGHT paw is just above the ground nearx742,y895, a small7 pixel clearance; toes approaching flat contact. This is almost the wide stance in the reference, but the left support is slightly further right and the right swing paw has not quite touched down. Belly stays broad, head same size/location, tiny relaxed forearm movement, natural short thick ankles."
+    }
+  ],
+  "corrections": [
+    {
+      "key": "otterLeftTonePrompt",
+      "prompt": "Image1 is the authoritative exact otter identity/color/camera. Image2 is a pose guide, but its fur has become too orange and dark. Output one full-body animation cel with image2's hind-leg pose but image1's exact soft muted caramel fur, ivory tummy, olive-green scarf and dark brown outline. Preserve the head/face/eyes size and position and cute broad plump body from image1. Planted RIGHT sole nearx709,y905 on normalized1024 canvas; lifted LEFT sole nearx383,y877. Keep the small relaxed arm movement from image2 and the tail; no slimming, elongation, new markings, extra feet, crossed legs. Head top aroundy160. Pure cyan backdrop with identical margins; no text, guides, ground or shadows. This is a precise color-preserving whole-image walk cel, not a redesign. Match the browns to image1 rather than making them more vivid."
+    },
+    {
+      "key": "otterRightFinalPrompt",
+      "prompt": "Make a small precise correction to the two hind paws of this EXACT otter cel. Keep the entire upper body, head, face, scarf, front paws, tail, outline thickness, colours and cyan backdrop unchanged. The planted paw at image LEFT must move LEFT by about one QUARTER of its own width, with its sole remaining at the same height. This is a modest backward step, not a large split stance. Redraw its short thick ankle naturally into the broad belly. The lifted paw at image RIGHT should lift just slightly higher, by about one eighth of its width, keeping its current angle. Do not move the animal as a whole. Keep the head at the identical location and size. Both paws must remain separate and short, not long or skinny. One complete full-body animation cel, no text, no guides. Make only these small foot corrections."
+    },
+    {
+      "key": "otterRightPaletteFinalPrompt",
+      "prompt": "Image1 is the EDIT TARGET: preserve its exact pose, silhouette, face, head, front paws, tail and all pixel positions except the small foot adjustment below. Image2 is ONLY the correct color reference, do not copy its pose. First correct image1's overly orange fur to image2's softer muted caramel brown: fur midtone approximately RGB210,148,109, cream RGB254,247,226, olive scarf RGB128,150,73. Keep all original shading and outlines, not a flat recolor. Second extend only the planted LEFT short ankle down by about10 pixels on the normalized1024 canvas, so its sole moves fromy895 toy905 while remaining atx371. Keep the lifted RIGHT foot at exactly its current position. The head and torso must stay in place and stay broad and chubby. Output one complete full-body cel on identical cyan; no sheet, text or shadow. Do not copy image2's planted right paw; image1's right paw stays raised."
+    },
+    {
+      "key": "otterReachLeftFixPrompt",
+      "prompt": "Change ONLY the planted RIGHT hind paw in this exact full-body otter cel. Slide this paw a small amount toward image RIGHT: about one EIGHTH of its own width (roughly18 pixels on a1024 image). Keep its flat sole at exactly the same vertical level. Redraw the short thick ankle smoothly joining the belly. The raised LEFT foot, head, face, eyes, scarf, body, arms, tail, all colors, size, camera and cyan backdrop must remain identical. Do not translate or stretch the whole animal. This is one tiny grounded support-position correction, one complete cel, no text/marks."
+    },
+    {
+      "key": "otterReachRightFixPrompt",
+      "prompt": "Change ONLY the planted LEFT hind paw and its short ankle in this exact full-body otter cel. Slide this planted paw toward image LEFT by approximately one THIRD of its own width, about50 pixels on a1024 image. Keep its flat sole at exactly the same height. This brings it nearer the tail-side outer hip, behind the belly. Redraw the short thick ankle naturally; no long leg. The lifted RIGHT foot and the entire rest of the otter stay exactly as pictured: same big round head, face, scarf, broad belly, front paws, tail, color palette, camera, cyan background. Do not translate the whole animal. One complete full-body cel, no text/marks/shadow."
+    }
+  ]
+}

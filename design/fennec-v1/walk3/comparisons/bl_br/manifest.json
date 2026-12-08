@@ -1,0 +1,41 @@
+{
+  "version": 14,
+  "species": "fox",
+  "candidate_only": true,
+  "quality_status": "Direct RIFE candidate: GPU support-slip validation pending",
+  "method": "Eye normalization, support sole root; measured continuous stride; no travel_curve",
+  "stages": {
+    "adult": {
+      "file": "adult.png",
+      "idle_file": "adult-idle.png",
+      "count": 60,
+      "columns": 8,
+      "reference_height": 197,
+      "cycle_seconds": 3.3496802157772736,
+      "stride": 129.0101666682547,
+      "source_key_count": 4,
+      "gait": "biped",
+      "root": [
+        128,
+        232
+      ],
+      "mean_speed_px_s": 24.0
+    },
+    "baby": {
+      "file": "baby.png",
+      "idle_file": "baby-idle.png",
+      "count": 60,
+      "columns": 8,
+      "reference_height": 197,
+      "cycle_seconds": 3.3496802157772736,
+      "stride": 129.0101666682547,
+      "source_key_count": 4,
+      "gait": "biped",
+      "root": [
+        128,
+        232
+      ],
+      "mean_speed_px_s": 15.600000000000001
+    }
+  }
+}

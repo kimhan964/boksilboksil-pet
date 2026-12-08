@@ -1,0 +1,29 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "reference": {
+    "node": "59a11a2c-cbe5-4b61-b147-cff423c211b3",
+    "url": "https://3d.varco.ai/api/objects/42c3de31b8ef5c6e082764ef74986185.png"
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "49d3f993-a105-4757-afd7-814d60e0621e"
+  },
+  "jobs": [
+    {
+      "name": "baby-master",
+      "node": "8c963381-207a-48bf-84a1-0dfc4e17b451",
+      "source": "https://3d.varco.ai/api/objects/42c3de31b8ef5c6e082764ef74986185.png",
+      "prompt": "Create the BABY version of this same cute quadrupedal hedgehog for a 2D desktop pet game. Keep the animal LOW ON ALL FOUR LEGS, belly close to the floor, a broad round soft spiny oval body, a large rounded cream face facing right in the same three-quarter camera. Four tiny thick paws underneath; three paws visible in this view and the far front paw naturally hidden behind the body, matching the reference anatomy. NEVER stand upright, no front paws used as hands, no humanoid torso. Make the glossy round eyes slightly larger, muzzle smaller and cheeks rounder for baby cuteness. Preserve the exact muted warm brown spines, pale ivory cream face/belly, pink ears/blush and green four-leaf clover on the left side of the spines. Keep the same overall rounded silhouette and canvas framing, same size baseline, same dark brown outlines and painted texture. Complete baby on pure cyan background, no text, floor or shadow.",
+      "status": "success",
+      "url": "/api/objects/3f8c9044957e580aa104dbbf5eef6f56.png"
+    },
+    {
+      "name": "adult-front-lift",
+      "node": "3fe52beb-51f2-40b4-9d4c-1baecf04b31a",
+      "source": "https://3d.varco.ai/api/objects/42c3de31b8ef5c6e082764ef74986185.png",
+      "prompt": "Edit this EXACT cute adult hedgehog into one full-body cel of a slow low quadrupedal walk to the right. Lift ONLY the RIGHTMOST visible paw underneath the face, originally around x730,y830, slightly off the ground by 30 pixels and move it forward/right by 25 pixels. The center visible paw beneath the belly and the leftmost visible rear paw remain planted. The fourth far-side front paw is naturally occluded behind the body, as in the reference. Total four anatomical legs, THREE visible paws in this view, no extra paws. The animal stays low on four legs; no standing upright and no jumping. Shift the whole round body and head very subtly toward the supporting paws, without changing body width or head size. Preserve every spine shape, clover, palette, eye shape, cream face and baby-cute plump silhouette. Same camera, framing, overall scale, solid cyan background. One complete hedgehog.",
+      "status": "success",
+      "url": "/api/objects/ebed5c389a3b41dc4d21a0109ce085d2.png"
+    }
+  ]
+}

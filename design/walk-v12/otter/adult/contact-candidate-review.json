@@ -1,0 +1,44 @@
+{
+  "method": "built-in image_gen; VARCO session unavailable after opening workflow timed out",
+  "input": "design/walk-v10/strong-06.png",
+  "output": "contact-narrow-0.png",
+  "original_generated_path": "C:/Users/rlagk/.codex/generated_images/01a0ce8c-8610-76d1-9980-15b2dcaa3342/exec-36e5a291-30b8-4649-969a-6ec1347cd561.png",
+  "instruction": "Keep exact character, body/head/camera/palette; move left sole426 to396, right sole691 to670 at y902; two thick short legs; one complete cyan-background cel.",
+  "review": {
+    "status": "representative contact accepted for next pose stage only",
+    "wide_soles": [
+      [
+        316.27,
+        902
+      ],
+      [
+        750.66,
+        902
+      ]
+    ],
+    "narrow_soles": [
+      [
+        403.94,
+        901
+      ],
+      [
+        674.08,
+        899
+      ]
+    ],
+    "head_centers": [
+      588.13,
+      588.16
+    ],
+    "approx_contact_travel_source_px": [
+      87.64,
+      76.61
+    ],
+    "previous_contact_travel_source_px": [
+      109.52,
+      59.28
+    ],
+    "preserved_head_bbox": "top160, right871, unchanged within segmentation; no per-frame rescale",
+    "next": "Generate both passing and intermediate poses; inspect whole body and palette before baking."
+  }
+}

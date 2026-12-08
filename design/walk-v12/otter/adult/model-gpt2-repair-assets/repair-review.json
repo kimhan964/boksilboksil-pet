@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "runtime_frame": 4,
+      "source_phase": 34,
+      "file": "phase-34-gpt2-clean.png",
+      "head_shift_screen_px": [
+        -0.016621333008832152,
+        -0.010565896429341137
+      ],
+      "head_mean_abs_rgb_difference": [
+        3.1841890790546046,
+        3.987231730508014,
+        7.573847686317124
+      ],
+      "head_fur_median_rgb_shift": [
+        4.0,
+        -4.0,
+        -10.0
+      ],
+      "silhouette_iou": 0.9944652740582038,
+      "issues": [
+        "Head mean colour difference exceeds4/255"
+      ]
+    }
+  ],
+  "pass": false,
+  "limits": "Local continuity gates only; visually review all60cels and native playback."
+}

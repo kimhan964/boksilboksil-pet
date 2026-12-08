@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "fca402a85cb47073a414c594804c79a27355336ace1c1a5a06620bf264dc008e",
+  "build_report_sha256": "49e32beb305d2a42313773e101842c4ecca59b2843b8fa3de2739febca4939c2",
+  "reviewed": [
+    "render_short_all.png",
+    "render_outfits.png",
+    "render_outfits_raccoon_sleep.png",
+    "actions/short/build/registered-review.png",
+    "actions/short/build/s-review.png",
+    "actions/short/build/bst-review.png",
+    "actions/short/build/hold-review.png"
+  ],
+  "findings": [
+    "Short standing keys match walk head/sole scale; projected sniff keys constrained to prevent tail clipping.",
+    "Vest covers both torso sides continuously; food overlay retained; cape covers both shoulders.",
+    "Curled fox sleep hides all three garments; raccoon and bear retain exact previous rendering.",
+    "Fourth emotion authored bored face keeps existing sleepy slot; no shared reaction rename."
+  ],
+  "limits": [
+    "No installation, live desktop interaction or subjective real-time playback review; GPU sampled frames and contract tests only."
+  ]
+}

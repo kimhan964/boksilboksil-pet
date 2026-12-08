@@ -1,0 +1,33 @@
+{
+  "name": "early-lift",
+  "node": "06194fc3-dc42-4a20-ae05-09bc761fbc61",
+  "source": "https://3d.varco.ai/api/objects/58938c47f4a9343c6bcc35056ba799ee.png",
+  "reference": "https://3d.varco.ai/api/objects/8ac36122a138a166941fd3ec6840f089.png",
+  "prompt": "Create the very next small walking step from this SOURCE baby raccoon. The VIEWER-LEFT hind paw below the striped tail begins to lift: move its entire small paw only 25px UP and 35px RIGHT from its current back-left location, knee slightly bent; its sole is at y=885, center x=435. Keep that paw CLEARLY VISIBLE as a full rounded brown foot with an unbroken dark outline, in FRONT of the striped tail, NOT merging into the tail or belly. Keep the other right hind paw planted flat near x=715,y=912. Exactly two hind feet, no extra limbs. Keep ALL head, eyes, broad tummy, front arms and scarf unchanged. Match original neutral reference's taupe-brown colors, retain dark outline contrast. No change to camera/framing or torso size. Same cyan background. One complete whole-image cel.",
+  "model": "nano-banana-pro",
+  "run": {
+    "kind": "runStarted",
+    "executionId": "08f7e9d3-db7c-4995-8945-1e198a6d16f1"
+  },
+  "outputs": [
+    {
+      "nodeId": "06194fc3-dc42-4a20-ae05-09bc761fbc61",
+      "outputIndex": 0,
+      "type": "image",
+      "url": "/api/objects/111102164c68dc2d48d53ea157fad19e.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    },
+    {
+      "nodeId": "06194fc3-dc42-4a20-ae05-09bc761fbc61",
+      "outputIndex": 1,
+      "type": "image",
+      "url": "/api/objects/7b95e0ec82eb728305ad7242ecfe1425.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    }
+  ],
+  "status": "success"
+}

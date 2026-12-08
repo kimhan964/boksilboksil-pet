@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "tests": 10,
+  "command": "python -B -m unittest discover -s design/fennec-v1/walk5/speed15 -p test_*15.py -v",
+  "scope": "temporary mock installation; actual installation read-only preflight",
+  "cases": [
+    "failed_post_test_rolls_back",
+    "install_record",
+    "process_scope",
+    "real_preflight",
+    "changed_diagnostic_rejected",
+    "extra_duplicate_failure_rejected",
+    "identical_failure_allowed",
+    "new_timeout_rejected",
+    "previously_passing_rejected",
+    "unapproved_name_rejected"
+  ]
+}

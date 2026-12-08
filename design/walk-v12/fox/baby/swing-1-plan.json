@@ -1,0 +1,117 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/fox/baby.png",
+  "master_height": 782,
+  "master_ground": 917,
+  "sole_regions": [
+    [
+      250,
+      580
+    ],
+    [
+      625,
+      945
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 912,
+      "soles": [
+        [
+          419.783185840708,
+          912
+        ],
+        [
+          695.8413173652694,
+          912
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "swing-left-1.png",
+      "ground": 914,
+      "soles": [
+        [
+          440.15277777777777,
+          880
+        ],
+        [
+          682.6734693877551,
+          914
+        ]
+      ],
+      "root_registration_x": -2.9997410859560887
+    },
+    {
+      "file": "contact-from-wide-0.png",
+      "ground": 912,
+      "soles": [
+        [
+          459.05572755417955,
+          912
+        ],
+        [
+          670.4435028248588,
+          912
+        ]
+      ],
+      "root_registration_x": -6.937363586530495
+    },
+    {
+      "file": "swing-right-1.png",
+      "ground": 900,
+      "soles": [
+        [
+          450.2386363636364,
+          900
+        ],
+        [
+          678.4974619289341,
+          866
+        ]
+      ],
+      "root_registration_x": -14.287861459457872
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      13.507648933033352,
+      12.039119974331356,
+      14.099008671903846,
+      25.02457867461368
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 39.123587346517525,
+      "far": 25.546768907364708
+    },
+    "contact_travel_ratio": 1.5314495343181675,
+    "quarter_progress_ratio": 2.0786053073620545,
+    "passing_clearance_source_px": [
+      34,
+      34
+    ],
+    "ground_to_top_source_px": [
+      776,
+      779,
+      776,
+      792
+    ],
+    "passing_silhouette_rise_source_px": [
+      3.0,
+      16.0
+    ],
+    "warnings": [
+      "Opposite passing silhouettes rise by different amounts (>10 source pixels). Inspect head/body weight transfer; ear motion also affects this proxy."
+    ]
+  }
+}

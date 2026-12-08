@@ -1,0 +1,19 @@
+{
+  "adult": {
+    "screen_scale": 0.35200000000000004,
+    "stride_screen_px": 5.6418653431872,
+    "supports": [
+      {
+        "foot": 1,
+        "horizontal_drift_screen_px": 0.5892805073182609,
+        "vertical_drift_screen_px": 0.7040000000000001
+      },
+      {
+        "foot": 0,
+        "horizontal_drift_screen_px": 0.25364866832450667,
+        "vertical_drift_screen_px": 0.0
+      }
+    ],
+    "limits": "Silhouette positions; does not validate foot identity or aesthetic quality. Inspect the whole-image and every-sole boards and native runtime."
+  }
+}

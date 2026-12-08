@@ -1,0 +1,83 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "executionId": "e2b0ee64-5120-4be0-82e9-acf559f54ce7",
+  "species": "koala",
+  "stage": "adult",
+  "purpose": "New whole-character alternating contact and passing poses after live desktop review. Candidate only; not approved.",
+  "referenceNode": "040ea639-dc6d-4628-9545-fc3cef762eaa",
+  "jobs": [
+    {
+      "pose": 0,
+      "prompt": {
+        "kind": "nodeCreated",
+        "nodeId": "333a6c01-e4a2-46ee-85c4-665d4ca9eacd"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "89cd6eae-7a01-4f07-941e-3ecd48f69bcd"
+      }
+    },
+    {
+      "pose": 1,
+      "prompt": {
+        "kind": "nodeCreated",
+        "nodeId": "092631ad-8ccf-4d0f-a547-bcf4745ea9dc"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "bc2a698c-8f02-4c26-bbea-23f9b16273df"
+      }
+    },
+    {
+      "pose": 2,
+      "prompt": {
+        "kind": "nodeCreated",
+        "nodeId": "39a48ab5-daf6-491b-99e0-9c257bbba8da"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "56a0346d-b352-4233-b306-dbe6721489b6"
+      }
+    },
+    {
+      "pose": 3,
+      "prompt": {
+        "kind": "nodeCreated",
+        "nodeId": "4d179019-2cdb-4d8f-b2a6-fae63ace46a4"
+      },
+      "action": {
+        "kind": "nodeCreated",
+        "nodeId": "3d566ba1-b082-49c2-a067-f9a94e4340ed"
+      }
+    }
+  ],
+  "prompts": [
+    "A single complete ADULT koala animation cel for a cute cozy 2D desktop pet. Reference is the exact character identity and palette: very round chubby grey koala, huge fluffy round ears with cream centers, BOTH shiny black eyes, charcoal oval nose, pink cheeks, cream muzzle/belly, olive sage scarf, warm dark brown outline. Preserve head size, chubby tummy, short legs, outline and flat soft cel shading. Same fixed right-facing THREE-QUARTER camera; NEVER side profile or turning. Body and head face slightly right as reference. Character full height about 760 pixels on a 1024 square, head top y150, grounded soles y910. Whole body centered. PURE solid CYAN #00FFFF background, no floor/shadow/text/grid. EXACTLY TWO hind feet, small rounded paws directed downward, NO sole facing camera, no elongated legs. The two feet occupy separate screen lanes: near foot stays on image LEFT around x400-460; far foot stays on image RIGHT around x610-690. NEVER CROSS OR OVERLAP THE FEET. Keep toes/heels recognizable, only tiny natural walking stride. Draw whole body coherently with subtle hip/chest weight transfer and opposite forearm motion; no disconnected parts. CONTACT A: near LEFT-lane foot x400,y910 is behind; far RIGHT-lane foot x690,y910 is in front. Both feet on ground. A SHORT gentle step, no split stance. Weight begins over far right-lane foot. Head and body stay rounded and same scale.",
+    "A single complete ADULT koala animation cel for a cute cozy 2D desktop pet. Reference is the exact character identity and palette: very round chubby grey koala, huge fluffy round ears with cream centers, BOTH shiny black eyes, charcoal oval nose, pink cheeks, cream muzzle/belly, olive sage scarf, warm dark brown outline. Preserve head size, chubby tummy, short legs, outline and flat soft cel shading. Same fixed right-facing THREE-QUARTER camera; NEVER side profile or turning. Body and head face slightly right as reference. Character full height about 760 pixels on a 1024 square, head top y150, grounded soles y910. Whole body centered. PURE solid CYAN #00FFFF background, no floor/shadow/text/grid. EXACTLY TWO hind feet, small rounded paws directed downward, NO sole facing camera, no elongated legs. The two feet occupy separate screen lanes: near foot stays on image LEFT around x400-460; far foot stays on image RIGHT around x610-690. NEVER CROSS OR OVERLAP THE FEET. Keep toes/heels recognizable, only tiny natural walking stride. Draw whole body coherently with subtle hip/chest weight transfer and opposite forearm motion; no disconnected parts. PASSING A: far RIGHT-lane foot x650,y910 is flat and supports weight. Near LEFT-lane foot x430,y878 is lifted ONLY 32px and swings forward, sole pointing DOWN. Left foot remains clearly separate to left of supporting right foot. Hips rise subtly 8px, chest follows with gentle counterarm swing. Head size and orientation exact.",
+    "A single complete ADULT koala animation cel for a cute cozy 2D desktop pet. Reference is the exact character identity and palette: very round chubby grey koala, huge fluffy round ears with cream centers, BOTH shiny black eyes, charcoal oval nose, pink cheeks, cream muzzle/belly, olive sage scarf, warm dark brown outline. Preserve head size, chubby tummy, short legs, outline and flat soft cel shading. Same fixed right-facing THREE-QUARTER camera; NEVER side profile or turning. Body and head face slightly right as reference. Character full height about 760 pixels on a 1024 square, head top y150, grounded soles y910. Whole body centered. PURE solid CYAN #00FFFF background, no floor/shadow/text/grid. EXACTLY TWO hind feet, small rounded paws directed downward, NO sole facing camera, no elongated legs. The two feet occupy separate screen lanes: near foot stays on image LEFT around x400-460; far foot stays on image RIGHT around x610-690. NEVER CROSS OR OVERLAP THE FEET. Keep toes/heels recognizable, only tiny natural walking stride. Draw whole body coherently with subtle hip/chest weight transfer and opposite forearm motion; no disconnected parts. CONTACT B: near LEFT-lane foot x460,y910 is now in front; far RIGHT-lane foot x610,y910 is behind. Both grounded, next weight shift toward near LEFT-lane foot. The feet MUST remain in their separate left/right lanes; legs do not cross. Short plump legs, no wide split, very chubby torso.",
+    "A single complete ADULT koala animation cel for a cute cozy 2D desktop pet. Reference is the exact character identity and palette: very round chubby grey koala, huge fluffy round ears with cream centers, BOTH shiny black eyes, charcoal oval nose, pink cheeks, cream muzzle/belly, olive sage scarf, warm dark brown outline. Preserve head size, chubby tummy, short legs, outline and flat soft cel shading. Same fixed right-facing THREE-QUARTER camera; NEVER side profile or turning. Body and head face slightly right as reference. Character full height about 760 pixels on a 1024 square, head top y150, grounded soles y910. Whole body centered. PURE solid CYAN #00FFFF background, no floor/shadow/text/grid. EXACTLY TWO hind feet, small rounded paws directed downward, NO sole facing camera, no elongated legs. The two feet occupy separate screen lanes: near foot stays on image LEFT around x400-460; far foot stays on image RIGHT around x610-690. NEVER CROSS OR OVERLAP THE FEET. Keep toes/heels recognizable, only tiny natural walking stride. Draw whole body coherently with subtle hip/chest weight transfer and opposite forearm motion; no disconnected parts. PASSING B: near LEFT-lane foot x430,y910 is flat and supports all weight. Far RIGHT-lane foot x650,y878 lifts ONLY32px to swing forward. RIGHT-lane foot visibly above floor and clearly separate on the right; LEFT-lane foot stays grounded. Hips rise8px; body and forearms follow weight shift subtly. NOT the same raised foot as passing A."
+  ],
+  "status": "completed_rejected_not_installed",
+  "outputs": [
+    {
+      "url": "https://3d.varco.ai/api/objects/6d8e8ace7f0b7a22c771ab741745f860.png",
+      "file": "cadence-key-0.png"
+    },
+    {
+      "url": "https://3d.varco.ai/api/objects/9fd98af057b0e0236fd12195dcf28dcf.png",
+      "file": "cadence-key-1.png"
+    },
+    {
+      "url": "https://3d.varco.ai/api/objects/54a988ce8df77efdd0bb6136b61126d9.png",
+      "file": "cadence-key-2.png"
+    },
+    {
+      "url": "https://3d.varco.ai/api/objects/8d4f425a44cc5583c2740c30a8747d9d.png",
+      "file": "cadence-key-3.png"
+    }
+  ],
+  "review": {
+    "reason": "Whole-body inspection: contact foot travel only about 11-13 source pixels; passing lift13-15px; upper body almost static, passing silhouette does not rise consistently. Numeric contact gate alone is insufficient.",
+    "next_attempt": "Built-in image generation of four coherent full-body gait keys with visible weight transfer."
+  }
+}

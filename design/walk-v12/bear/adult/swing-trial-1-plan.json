@@ -1,0 +1,120 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/bear/adult.png",
+  "master_height": 817,
+  "master_ground": 931,
+  "sole_regions": [
+    [
+      250,
+      545
+    ],
+    [
+      555,
+      860
+    ]
+  ],
+  "keys": [
+    {
+      "file": "contact-wide-balanced-1.png",
+      "ground": 931,
+      "soles": [
+        [
+          386.76351351351354,
+          930
+        ],
+        [
+          681.4364161849711,
+          931
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "swing-left-timing-1.png",
+      "ground": 926,
+      "soles": [
+        [
+          419.4631578947368,
+          907
+        ],
+        [
+          667.6395939086294,
+          926
+        ]
+      ],
+      "root_registration_x": -0.04859332193620958
+    },
+    {
+      "file": "contact-narrow-1.png",
+      "ground": 932,
+      "soles": [
+        [
+          415.06590257879657,
+          932
+        ],
+        [
+          654.3571428571429,
+          932
+        ]
+      ],
+      "root_registration_x": -0.6115578687274592
+    },
+    {
+      "file": "swing-right-rebuilt-1.png",
+      "ground": 938,
+      "soles": [
+        [
+          424.8605442176871,
+          938
+        ],
+        [
+          653.2258064516129,
+          906
+        ]
+      ],
+      "root_registration_x": -24.25161510589578
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      14.142071538619689,
+      12.55417477104811,
+      -11.77095252516881,
+      40.45636860861225
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [
+      "A supporting foot reverses relative to the head",
+      "One quarter of the gait has too little body progress"
+    ],
+    "contact_travel_source_px": {
+      "near": 28.685416083443442,
+      "far": 26.6962463096678
+    },
+    "contact_travel_ratio": 1.0745112159478123,
+    "quarter_progress_ratio": null,
+    "passing_clearance_source_px": [
+      19,
+      32
+    ],
+    "ground_to_top_source_px": [
+      816,
+      823,
+      819,
+      838
+    ],
+    "passing_silhouette_rise_source_px": [
+      5.5,
+      20.5
+    ],
+    "warnings": [
+      "Opposite passing silhouettes rise by different amounts (>10 source pixels). Inspect head/body weight transfer; ear motion also affects this proxy."
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "refs": {
+    "adult": {
+      "node": "9aead624-32e8-4053-99fb-fdc9183efd1e",
+      "url": "https://3d.varco.ai/api/objects/f5f4803626b716dd8f26d6768dc05af3.png"
+    },
+    "baby": {
+      "node": "dd9dc93c-6d4f-4b00-a049-f027c3f559ce",
+      "url": "https://3d.varco.ai/api/objects/05419dac0921cc734846b5dcce4a41a3.png"
+    }
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "eb6cf0d3-49cb-47e3-aeae-2f904ae7befd"
+  },
+  "jobs": [
+    {
+      "species": "fox",
+      "stage": "adult",
+      "name": "strong-00",
+      "prompt": "Edit this EXACT cute adult fox into a whole-body cel of a short slow walk to the right. Clearly change both SHORT THICK hind legs and paws: WIDE stance: the image LEFT hind leg below the tail angles backward LEFT; its paw clearly protrudes left of hip, centered x=400. The image RIGHT hind leg angles forward RIGHT, paw center x=800. Both entire soles flat at y=917. Keep the face, ears and broad round tummy unchanged in size. Preserve the huge fluffy tail's white tip pattern and outline, pink bow/scarf, cream belly, orange fur and brown paw colors exactly. Same big glossy eyes and pink cheeks. Two hind paws total, two front arms tucked close, tiny counter-swing without losing their outlines. Never slim the waist or lengthen the body. Preserve head/torso height and camera; tiny 5px natural lean only. One complete animal on pure cyan, no text, shadow, floor or extra limbs.",
+      "source": "https://3d.varco.ai/api/objects/f5f4803626b716dd8f26d6768dc05af3.png",
+      "node": "beea7212-3fb4-4ca0-b53b-4a5f852d60f3",
+      "url": "/api/objects/48838b5b92e2552153a10baa0b299f1b.png",
+      "status": "success"
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "name": "pose-06",
+      "prompt": "Edit this EXACT cute adult fox into a whole-body cel of a short slow walk to the right. Clearly change both SHORT THICK hind legs and paws: NARROW opposite stance: the image LEFT hind leg below the tail angles FORWARD RIGHT; its paw is beneath the cream tummy center x=555. The image RIGHT hind leg angles BACKWARD LEFT to x=660. Both entire soles flat at y=917. Keep the feet visibly separate with a small gap, same near/far depth order; never cross the feet. Keep the face, ears and broad round tummy unchanged in size. Preserve the huge fluffy tail's white tip pattern and outline, pink bow/scarf, cream belly, orange fur and brown paw colors exactly. Same big glossy eyes and pink cheeks. Two hind paws total, two front arms tucked close, tiny counter-swing without losing their outlines. Never slim the waist or lengthen the body. Preserve head/torso height and camera; tiny 5px natural lean only. One complete animal on pure cyan, no text, shadow, floor or extra limbs.",
+      "source": "https://3d.varco.ai/api/objects/f5f4803626b716dd8f26d6768dc05af3.png",
+      "node": "2f91e23b-f148-4eb9-9f5f-9b1b9c80a4f0",
+      "url": "/api/objects/80ccee25199924e7d2fef52f63046b6a.png",
+      "status": "success"
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "name": "strong-00",
+      "prompt": "Edit this EXACT cute baby fox into a whole-body cel of a short slow walk to the right. Clearly change both SHORT THICK hind legs and paws: WIDE stance: the image LEFT hind leg below the tail angles backward LEFT; its paw clearly protrudes left of hip, centered x=400. The image RIGHT hind leg angles forward RIGHT, paw center x=800. Both entire soles flat at y=917. Keep the face, ears and broad round tummy unchanged in size. Preserve the huge fluffy tail's white tip pattern and outline, pink bow/scarf, cream belly, orange fur and brown paw colors exactly. Same big glossy eyes and pink cheeks. Two hind paws total, two front arms tucked close, tiny counter-swing without losing their outlines. Never slim the waist or lengthen the body. Preserve head/torso height and camera; tiny 5px natural lean only. One complete animal on pure cyan, no text, shadow, floor or extra limbs.",
+      "source": "https://3d.varco.ai/api/objects/05419dac0921cc734846b5dcce4a41a3.png",
+      "node": "265af465-64ab-43f6-b504-bfdc71e92ed7",
+      "url": "/api/objects/59f9efe86b885c79568ecbd4ac0983ef.png",
+      "status": "success"
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "name": "pose-06",
+      "prompt": "Edit this EXACT cute baby fox into a whole-body cel of a short slow walk to the right. Clearly change both SHORT THICK hind legs and paws: NARROW opposite stance: the image LEFT hind leg below the tail angles FORWARD RIGHT; its paw is beneath the cream tummy center x=555. The image RIGHT hind leg angles BACKWARD LEFT to x=660. Both entire soles flat at y=917. Keep the feet visibly separate with a small gap, same near/far depth order; never cross the feet. Keep the face, ears and broad round tummy unchanged in size. Preserve the huge fluffy tail's white tip pattern and outline, pink bow/scarf, cream belly, orange fur and brown paw colors exactly. Same big glossy eyes and pink cheeks. Two hind paws total, two front arms tucked close, tiny counter-swing without losing their outlines. Never slim the waist or lengthen the body. Preserve head/torso height and camera; tiny 5px natural lean only. One complete animal on pure cyan, no text, shadow, floor or extra limbs.",
+      "source": "https://3d.varco.ai/api/objects/05419dac0921cc734846b5dcce4a41a3.png",
+      "node": "ceb277ba-59dd-4b47-8410-8ff08945ce13",
+      "url": "/api/objects/6d824a9b6da3bc27b4089edaa7a63232.png",
+      "status": "success"
+    }
+  ]
+}

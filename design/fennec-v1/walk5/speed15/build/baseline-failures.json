@@ -1,0 +1,117 @@
+{
+  "accepted": [
+    {
+      "name": "furniture_placement_test",
+      "status": "baseline_identical_failure",
+      "cause": "window_seat fixture lookup",
+      "signature": [
+        "SCRIPT ERROR: Invalid access to property or key 'window_seat' on a base object of type 'Dictionary'.",
+        "TIMEOUT:70"
+      ],
+      "baseline_log": "furniture_placement_test-baseline.log",
+      "candidate_log": "furniture_placement_test.log"
+    },
+    {
+      "name": "home_progression_test",
+      "status": "baseline_identical_failure",
+      "cause": "retired OpenFurniture button expectation",
+      "signature": [
+        "ERROR: missing prominent furniture button",
+        "SCRIPT ERROR: Invalid access to property or key 'pressed' on a base object of type 'null instance'.",
+        "TIMEOUT:70"
+      ],
+      "baseline_log": "home_progression_test-baseline.log",
+      "candidate_log": "home_progression_test.log"
+    },
+    {
+      "name": "living_space_test",
+      "status": "baseline_identical_failure",
+      "cause": "furniture ground / original layout lost",
+      "signature": [
+        "EXIT:1",
+        "LIVING_SPACE species=16 ages=2 monitors=3 failures=[\"furniture ground\", \"original layout lost\"]"
+      ],
+      "baseline_log": "living_space_test-baseline.log",
+      "candidate_log": "living_space_test.log"
+    },
+    {
+      "name": "toy_play_test",
+      "status": "baseline_identical_failure",
+      "cause": "mouse pursuit / interaction stuck",
+      "signature": [
+        "ERROR: interaction stuck 0toy_mouse",
+        "ERROR: interaction stuck 10toy_mouse",
+        "ERROR: interaction stuck 11toy_mouse",
+        "ERROR: interaction stuck 12toy_mouse",
+        "ERROR: interaction stuck 13toy_mouse",
+        "ERROR: interaction stuck 14toy_mouse",
+        "ERROR: interaction stuck 15toy_mouse",
+        "ERROR: interaction stuck 1toy_mouse",
+        "ERROR: interaction stuck 2toy_mouse",
+        "ERROR: interaction stuck 3toy_mouse",
+        "ERROR: interaction stuck 4toy_mouse",
+        "ERROR: interaction stuck 5toy_mouse",
+        "ERROR: interaction stuck 6toy_mouse",
+        "ERROR: interaction stuck 7toy_mouse",
+        "ERROR: interaction stuck 8toy_mouse",
+        "ERROR: interaction stuck 9toy_mouse",
+        "ERROR: no pursuit 0toy_mouse",
+        "ERROR: no pursuit 10toy_mouse",
+        "ERROR: no pursuit 11toy_mouse",
+        "ERROR: no pursuit 12toy_mouse",
+        "ERROR: no pursuit 13toy_mouse",
+        "ERROR: no pursuit 14toy_mouse",
+        "ERROR: no pursuit 15toy_mouse",
+        "ERROR: no pursuit 1toy_mouse",
+        "ERROR: no pursuit 2toy_mouse",
+        "ERROR: no pursuit 3toy_mouse",
+        "ERROR: no pursuit 4toy_mouse",
+        "ERROR: no pursuit 5toy_mouse",
+        "ERROR: no pursuit 6toy_mouse",
+        "ERROR: no pursuit 7toy_mouse",
+        "ERROR: no pursuit 8toy_mouse",
+        "ERROR: no pursuit 9toy_mouse",
+        "ERROR: user toy did not move independently",
+        "SCRIPT ERROR: Invalid access to property or key 'settled' on a base object of type 'Dictionary'.",
+        "TIMEOUT:70"
+      ],
+      "baseline_log": "toy_play_test-baseline.log",
+      "candidate_log": "toy_play_test.log"
+    },
+    {
+      "name": "unlock_progression_test",
+      "status": "baseline_identical_failure",
+      "cause": "removed ACTION_ROUTES member",
+      "signature": [
+        "EXIT:1",
+        "SCRIPT ERROR: Parse Error: Cannot find member \"ACTION_ROUTES\" in base \"res://scripts/pet_state.gd\".",
+        "SCRIPT ERROR: Parse Error: Cannot find member \"ACTION_ROUTES\" in base \"res://scripts/pet_state.gd\"."
+      ],
+      "baseline_log": "unlock_progression_test-baseline.log",
+      "candidate_log": "unlock_progression_test.log"
+    },
+    {
+      "name": "pointer_carry_stability_test",
+      "status": "baseline_identical_failure",
+      "cause": "headless 70-second timeout",
+      "signature": [
+        "TIMEOUT:70"
+      ],
+      "baseline_log": "pointer_carry_stability_test-baseline.log",
+      "candidate_log": "pointer_carry_stability_test.log"
+    },
+    {
+      "name": "menu_organization_test",
+      "status": "baseline_identical_failure",
+      "cause": "pre-album section button count/index expectation",
+      "signature": [
+        "ERROR: section action count",
+        "SCRIPT ERROR: Invalid access of index '-1' on a base object of type: 'Array'.",
+        "TIMEOUT:70"
+      ],
+      "baseline_log": "menu_organization_test-baseline.log",
+      "candidate_log": "menu_organization_test.log"
+    }
+  ],
+  "new_failures": []
+}

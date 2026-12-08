@@ -1,0 +1,436 @@
+{
+  "short_actions_checks": "PASS",
+  "status": "PASS",
+  "candidate_sha256": "fca402a85cb47073a414c594804c79a27355336ace1c1a5a06620bf264dc008e",
+  "source_build_sha256": "49e32beb305d2a42313773e101842c4ecca59b2843b8fa3de2739febca4939c2",
+  "tests": [
+    {
+      "name": "short",
+      "passed": true
+    },
+    {
+      "name": "short-render",
+      "passed": true
+    },
+    {
+      "name": "outfits",
+      "passed": true
+    },
+    {
+      "name": "render",
+      "passed": true
+    },
+    {
+      "name": "home12",
+      "passed": true
+    },
+    {
+      "name": "previous",
+      "passed": true
+    },
+    {
+      "name": "hold",
+      "passed": true
+    },
+    {
+      "name": "boundaries",
+      "passed": true
+    },
+    {
+      "name": "walk",
+      "passed": true
+    }
+  ],
+  "structural_checks": "PASS",
+  "render_mask_checks": "PASS",
+  "measurements": [
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "idle",
+      "changed_pixels": 269,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "walk0",
+      "changed_pixels": 272,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "walk30",
+      "changed_pixels": 270,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "eat",
+      "changed_pixels": 252,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "sleep",
+      "hidden": true,
+      "changed_pixels": 0,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 1,
+      "action": "home_tea",
+      "changed_pixels": 269,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "idle",
+      "changed_pixels": 364,
+      "outside_body": 0,
+      "face_pixels": 0,
+      "largest_component_ratio": 1.0,
+      "left_pixels": 191,
+      "right_pixels": 173
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "walk0",
+      "changed_pixels": 346,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "walk30",
+      "changed_pixels": 309,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "eat",
+      "changed_pixels": 386,
+      "outside_body": 0,
+      "face_pixels": 0,
+      "largest_component_ratio": 1.0,
+      "left_pixels": 202,
+      "right_pixels": 184
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "sleep",
+      "hidden": true,
+      "changed_pixels": 0,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 2,
+      "action": "home_tea",
+      "changed_pixels": 364,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "idle",
+      "changed_pixels": 359,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "walk0",
+      "changed_pixels": 336,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "walk30",
+      "changed_pixels": 290,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "eat",
+      "changed_pixels": 366,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "sleep",
+      "hidden": true,
+      "changed_pixels": 0,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "adult",
+      "style": 3,
+      "action": "home_tea",
+      "changed_pixels": 359,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "idle",
+      "changed_pixels": 111,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "walk0",
+      "changed_pixels": 112,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "walk30",
+      "changed_pixels": 113,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "eat",
+      "changed_pixels": 112,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "sleep",
+      "hidden": true,
+      "changed_pixels": 0,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 1,
+      "action": "home_tea",
+      "changed_pixels": 111,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "idle",
+      "changed_pixels": 149,
+      "outside_body": 0,
+      "face_pixels": 0,
+      "largest_component_ratio": 1.0,
+      "left_pixels": 80,
+      "right_pixels": 69
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "walk0",
+      "changed_pixels": 143,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "walk30",
+      "changed_pixels": 130,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "eat",
+      "changed_pixels": 163,
+      "outside_body": 0,
+      "face_pixels": 0,
+      "largest_component_ratio": 1.0,
+      "left_pixels": 85,
+      "right_pixels": 78
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "sleep",
+      "hidden": true,
+      "changed_pixels": 0,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 2,
+      "action": "home_tea",
+      "changed_pixels": 149,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "idle",
+      "changed_pixels": 148,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "walk0",
+      "changed_pixels": 140,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "walk30",
+      "changed_pixels": 126,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "eat",
+      "changed_pixels": 150,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "sleep",
+      "hidden": true,
+      "changed_pixels": 0,
+      "outside_body": 0,
+      "face_pixels": 0
+    },
+    {
+      "age": "baby",
+      "style": 3,
+      "action": "home_tea",
+      "changed_pixels": 148,
+      "outside_body": 0,
+      "face_pixels": 0
+    }
+  ],
+  "other_species": {
+    "status": "PASS",
+    "species": [
+      "raccoon",
+      "bear"
+    ],
+    "images": 48,
+    "pixel_exact": true,
+    "candidate_sha256": "fca402a85cb47073a414c594804c79a27355336ace1c1a5a06620bf264dc008e"
+  },
+  "visual_review": "PASS",
+  "artifact_sha256": {
+    "render_short_all.png": "0c8051b56078661f1af7cdb7b071844f0b2e862b7e96cc828e17f0b06137263b",
+    "short-render-records.json": "06c36ef3238be0fcd2d5acb14a4554178c757ed0b6e20fc6652a321e116c7237",
+    "render_outfits.png": "af0434eb7f038ee8b1514f310b609ddb2c93a81e8adef50175e0e41214632002",
+    "render_wave.png": "cb70fa98ff94ea609d00485dd8a97746ad4ba9e27a0b5344b69b4e9d2d931c38",
+    "render-records.json": "cedbce20d6fad9e396753ef83d4f87f07a4e141d97419ba4022fee9fd14c35ac",
+    "review_outfits.png": "90c0e3b8852e02e9c65954b81015313f812fe4045baa258c386922d744e4e53f",
+    "test-results.json": "2ee45ee1ebf1bb39a8fbdacccc20a0e4ebe15ba87035390cc12e255a6c90bd8c",
+    "other-species.json": "0614a2b949692e72ff95732d315d3005d19568efae9a101f34dc76bd72af066f",
+    "render_outfits_raccoon_sleep.png": "6e727826e29dd1fe7602923fb41a8ee835deb099592beccbf664196660fc03bd",
+    "short-test.log": "3754671cc4af0da195fd5b17906b9cb73c1cd9822cf29ada08783b64f98e0cca",
+    "short-render-test.log": "e2ff6d1708787974b697fcbb3343bcfe954f174172ff7b560edd5b0bfbc4791f",
+    "outfits-test.log": "a66bd98cc627f49bcff7eeeef78421a5eb597591c637a563fc7780725776b1c5",
+    "render-test.log": "a108c99112ee90cd257777b6b80ebf36e3e61618b48bab391c603d83d7c47942",
+    "home12-test.log": "cc46c1172e20e83724a9e444de26b3435957f1ce019e07236df2bd6bb8f9825b",
+    "previous-test.log": "7b4717ff9fbfe98035e5d82d5255394ab540cf4f27b7aa9f8ec64f99f33dcea2",
+    "hold-test.log": "92c8d5b176636b1948187592ed36366fa2b55b70d4bd43c914eb474e3990dcdb",
+    "boundaries-test.log": "b0f77df9a32899c3db37e953a8a93b7dfee3d2f4910ad1d15e73369005407c20",
+    "walk-test.log": "b1d79d54649c43f4790c07ea112c59d0acc61ac4826e4481b5b6a4c856a47d9f",
+    "visual-review.json": "a7d3183613384fe5fdfd4d5b9e56af3d681dfeece722dd39e16615f8da73a6c2"
+  },
+  "source_sha256": {
+    "design/fennec-v1/outfits/build_outfits13.py": "187c500b44f87fb8b60f1a746db181c7372cc8dded0df66f4c066c20a7f93a96",
+    "design/fennec-v1/outfits/prepare_patch13.py": "3e45e7a12e901c844a1aeb9257f250250fc792e91e7249c162770ebb9d352350",
+    "design/fennec-v1/outfits/run_validation13.py": "5a99bfea55c27fd0dce000f630cc0e242df4221870be1cbb31e63f680f6bc48a",
+    "design/fennec-v1/outfits/render_outfits13.gd": "cb946bb14ae41fc29d43d756a8cb8bff8f84839138f91ccc14f32afa8cd09813",
+    "design/fennec-v1/outfits/render_short13.gd": "e0d3759cec662420b96cf73a77940aa7748bacc1936c82ff6dc6a2aacdcc8333",
+    "design/fennec-v1/outfits/render_other13.gd": "3c3bf902b4231c768d04495357f66ae97170e67f163f320605c0ac9decaa34fd",
+    "design/fennec-v1/outfits/check_other13.py": "deba56f5c0d7aa777d1fc6db65e55d87fcda7e8d95b2147ea30cb06db7121b49",
+    "design/fennec-v1/outfits/assemble13.py": "c0c593611fd8ab4e1d52721d03d19288aac422884da142c957428989eb382285",
+    "design/fennec-v1/outfits/check_quality13.py": "20a6452f6367822770ac990c29c2e7cc4ef6d1410bdf65d0e9d432871f6a872d",
+    "design/fennec-v1/outfits/install_prepared13.py": "2c2044aee97431c075d0c31ec027bd887afb82ed053ad59b489eb800cb4afc2c",
+    "design/fennec-v1/outfits/cape_1.png": "c9e654694da6c8794e1d6cc45df30127422dc6a5b07ad1efd05ea7933ca3f505",
+    "design/fennec-v1/outfits/vest_1.png": "b881da869ab9b50cf289e36bfc8ec0ba14b6ee92442cd62e1fde3493e8f4b756",
+    "design/fennec-v1/outfits/sweater_1.png": "9a0075ea5960ea03301a092d1c17c19d988b7a862b177266a3671bf2823f27c2",
+    "tests/fennec_short13_test.gd": "205c7d02d21ebe57bbf97c7f5c8a1cd43d6b7f688d286e307561f11cd2d48d3f",
+    "tests/fennec_outfits13_test.gd": "3ae55710ea8f1ff1e42583c764a5c109243616318ce04a6b715b6f8a3952290f",
+    "tests/fennec_actions12_test.gd": "0116f31b035b2f784049c68860cf7f39675574f54f532bceb894c19fb6f7d933",
+    "tests/fennec_actions12_previous_test.gd": "b4b294bf800b678cb7e96289cb308e28353c7e721f03d50a85b282f2e0a88006",
+    "tests/fennec_actions11_hold_test.gd": "7789e2b7dc239d2df9088fda3b22738ffa2b2a218d404367c6ab4230fb00c4ea",
+    "tests/fennec_actions10_boundaries_test.gd": "70d41d9bb73bd9aa7f6c68735ab6aeb422f06cb66b0c0bd7b960ac94f54d1581",
+    "tests/walk_gait_v1_test.gd": "d454345918dc36cc5fa2128d3b914fee85311f9f7310a8a1cc52123ae92aa22d",
+    "design/fennec-v1/actions/build_short13.py": "dc3b9f63b4c5c36770373e43f84b60ec81103697f94696c5260c5b5c352069da",
+    "design/fennec-v1/actions/short/build/build-report.json": "e7c7252d7d398e8f23e7050679c71ccd674a029583e62d09f6294c1152b8db82",
+    "design/fennec-v1/actions/short/build/preserved.json": "5b2bd6858dd0820ab6c8028ba9b0fba045ed76f9e174b049e38b74091fa0697e",
+    "design/fennec-v1/actions/short/build/landmarks.json": "dc662043bd6567ad098a32b6c8f4520ca7575cb561038378ff730243a39ac9a5",
+    "design/fennec-v1/actions/short/carry_1.png": "937bf670d5f4ebc8b545d140c9c34bd4bb0dcc3d5737b01f8d09fdfbd1faa969",
+    "design/fennec-v1/actions/short/carry_2.png": "a3793d62051e3e0d7950433d97e3f2e4c32355bdb9697e830fa94e84a1607fba",
+    "design/fennec-v1/actions/short/compare.png": "980572140b20d7fa521a132e2f6ec0ccceb732e94e5549ea372024e58abcf77a",
+    "design/fennec-v1/actions/short/drink_1.png": "d01c140ab6d0980b1c937a2c720fb76df607028ab825540fdbfd8af225ca9adc",
+    "design/fennec-v1/actions/short/drink_2.png": "c655411dcb44e3b07eef9e69fe0ddfcaffb023ea259e3e941896fbba5cdb4c0f",
+    "design/fennec-v1/actions/short/eat_1.png": "2e493c020170bfd8c701ffa9c8168f4a621dcbd42e51334a166d529774d01a40",
+    "design/fennec-v1/actions/short/eat_2.png": "13804a84b6188676560fe56e30304201e4c6b9c9b19cded29ad97ec4edab2995",
+    "design/fennec-v1/actions/short/emotion_1.png": "c9172f829ec30794239e71bee00d940b21985732f046dc702271db27f36a1199",
+    "design/fennec-v1/actions/short/emotion_2.png": "2b92484fa0acda299d35200062509d48f5838e444ddf8e44d93cda6bf35c168c",
+    "design/fennec-v1/actions/short/groom_1.png": "555280b0d77e6eee1b213e7e783bf37cac2405983f53de814fc52f898a177118",
+    "design/fennec-v1/actions/short/idlejump_1.png": "2188212e1f9b13142f548510a644e97fc5ddd57c8a78d8bb3594c5f0273451dd",
+    "design/fennec-v1/actions/short/idlejump_2.png": "d06522cbf0020eaf465eff1f43a88fc8e91a6cad0ad2c032513a33aa087ea551",
+    "design/fennec-v1/actions/short/look_1.png": "6e47cb6af096b01b59584b49c93e47d56b6559005e73ee9145c4c0792db7c89b",
+    "design/fennec-v1/actions/short/pet_1.png": "7f9b0c9c7cab52922ebf1629afdc553affcd78c7ecd01a543559481ca5fba3be",
+    "design/fennec-v1/actions/short/pet_2.png": "57eaeb37d7941bf44b13b86856d879bcda577b66d4c7a89c8f21d87d42838afa",
+    "design/fennec-v1/actions/short/rub_1.png": "b2c354ea5cd969af67d54326de421188c2bdcd415df8382cd7a633da202a8ef0",
+    "design/fennec-v1/actions/short/sneeze_1.png": "1e7c7c5a1d7034c6919913c9060d9d2fa7569bb0934877d724ded5b9d4064b24",
+    "design/fennec-v1/actions/short/sniff_1.png": "b9875dafb35ab7323aab6df6ceea0feeb1c306fa4ae7f27abc990da68366b03f",
+    "design/fennec-v1/actions/short/stretch_1.png": "32175468f23300083e55a57f844ada9c990c04730165ece01bfc1c2ca00df0d2",
+    "design/fennec-v1/actions/short/struggle_1.png": "b0f51938f0b457f522ad77c4327d7f97bf9e77129730eea7fadb2bb782961f37",
+    "design/fennec-v1/actions/short/struggle_2.png": "8c7b3bfb1e47413ecd17690b0ee1dc9d080d8e5edff543a750e0a67df21b01be",
+    "design/fennec-v1/actions/short/stumble_1.png": "eff7e41c54ae32bf88e05d7190437833acc32b08f32a927723c1bc6cccfd97eb",
+    "design/fennec-v1/actions/short/toy_1.png": "d0753c583fae546c71ffcea08f1a1f7b35c50babe83b51bce2376a43d177f5c8",
+    "design/fennec-v1/actions/short/wave_1.png": "77ceea0bfb97f7e5984d60c94523f8597203049a9504cb17c22084e39f82345b"
+  }
+}

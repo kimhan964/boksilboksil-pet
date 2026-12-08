@@ -1,0 +1,67 @@
+{
+  "jobs": [
+    {
+      "name": "passing-03-support-balanced",
+      "source": "/api/objects/ef7a0f597d328f384f41a37e306af362.png",
+      "edit": "Move only the PLANTED screen-RIGHT hind paw 16 pixels RIGHT, from sole center x708 to x724, staying flat at y876. Keep the raised left foot unchanged.",
+      "prompt": "Correct this exact whole baby squirrel animation cel on the 1024x1024 cyan canvas. Move only the PLANTED screen-RIGHT hind paw 16 pixels RIGHT, from sole center x708 to x724, staying flat at y876. Keep the raised left foot unchanged. Same paw size, toes, thick short ankle; remove the paw from the previous location. Exactly two feet, no crossing, no long stretched leg. Preserve all other features and coordinates: round large head, eyes, cheeks, chubby round tummy, arms, curled tail and cream stripe. Preserve the exact muted tan and cream colors, shading, outline thickness; no more orange saturation or darkening. No bag or clothing. Full intact character, no separate parts, no camera or scale change. This small supporting-foot placement correction makes the middle of the stance gradual.",
+      "input": "aa6a1d07-676b-4151-8c10-2c6330a53225",
+      "text": "a46cd514-97f8-4eef-97c7-c24b72077512",
+      "node": "1b15585b-17af-4e68-82d4-d1758ec5418a",
+      "downloads": [
+        {
+          "nodeId": "1b15585b-17af-4e68-82d4-d1758ec5418a",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/c55594166083996db2a5bcb8f2392f7c.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "1b15585b-17af-4e68-82d4-d1758ec5418a",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/19acef7809f2d352d652a4698359f4f4.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "passing-09-support-balanced",
+      "source": "/api/objects/74a32d18760f49a7ce93883aafe5a1f9.png",
+      "edit": "Move only the PLANTED screen-LEFT hind paw 42 pixels LEFT toward the tail, from sole center x514 to x472, staying flat at y865. Make this backward displacement clearly visible, with its short ankle naturally connected. Keep the raised right foot unchanged.",
+      "prompt": "Correct this exact whole baby squirrel animation cel on the 1024x1024 cyan canvas. Move only the PLANTED screen-LEFT hind paw 42 pixels LEFT toward the tail, from sole center x514 to x472, staying flat at y865. Make this backward displacement clearly visible, with its short ankle naturally connected. Keep the raised right foot unchanged. Same paw size, toes, thick short ankle; remove the paw from the previous location. Exactly two feet, no crossing, no long stretched leg. Preserve all other features and coordinates: round large head, eyes, cheeks, chubby round tummy, arms, curled tail and cream stripe. Preserve the exact muted tan and cream colors, shading, outline thickness; no more orange saturation or darkening. No bag or clothing. Full intact character, no separate parts, no camera or scale change. This small supporting-foot placement correction makes the middle of the stance gradual.",
+      "input": "4f45bf26-943b-427d-bbea-4b24fcabc55d",
+      "text": "188151fc-7548-4f92-85aa-53bc4fc2d3fe",
+      "node": "4b89178d-4d7d-4aaa-83fa-607085589855",
+      "downloads": [
+        {
+          "nodeId": "4b89178d-4d7d-4aaa-83fa-607085589855",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/62fe65efd7aa75a9828ef64bec9ea61a.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "4b89178d-4d7d-4aaa-83fa-607085589855",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/3f1a14904ec6ae3a4004c1b9b243cd7d.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "b2961a45-bbe8-430c-86bf-a4c3c8b703e8"
+  },
+  "review": "passing-03-support-balanced-1 selected; other outputs moved support too little or superseded"
+}

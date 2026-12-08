@@ -1,0 +1,58 @@
+[
+  {
+    "name": "furniture_placement_test",
+    "passed": false,
+    "baseline": true,
+    "log": "furniture_placement_test-baseline.log",
+    "timed_out": true,
+    "returncode": null
+  },
+  {
+    "name": "home_progression_test",
+    "passed": false,
+    "baseline": true,
+    "log": "home_progression_test-baseline.log",
+    "timed_out": true,
+    "returncode": null
+  },
+  {
+    "name": "living_space_test",
+    "passed": false,
+    "baseline": true,
+    "log": "living_space_test-baseline.log",
+    "timed_out": false,
+    "returncode": 1
+  },
+  {
+    "name": "toy_play_test",
+    "passed": false,
+    "baseline": true,
+    "log": "toy_play_test-baseline.log",
+    "timed_out": true,
+    "returncode": null
+  },
+  {
+    "name": "unlock_progression_test",
+    "passed": false,
+    "baseline": true,
+    "log": "unlock_progression_test-baseline.log",
+    "timed_out": false,
+    "returncode": 1
+  },
+  {
+    "name": "pointer_carry_stability_test",
+    "passed": false,
+    "baseline": true,
+    "log": "pointer_carry_stability_test-baseline.log",
+    "timed_out": true,
+    "returncode": null
+  },
+  {
+    "name": "menu_organization_test",
+    "passed": false,
+    "baseline": true,
+    "log": "menu_organization_test-baseline.log",
+    "timed_out": true,
+    "returncode": null
+  }
+]

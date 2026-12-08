@@ -1,0 +1,119 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../baby-master.png",
+  "master_height": 756,
+  "master_ground": 912,
+  "sole_regions": [
+    [
+      250,
+      580
+    ],
+    [
+      625,
+      945
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 912,
+      "soles": [
+        [
+          393.6336206896552,
+          909
+        ],
+        [
+          721.8596112311016,
+          912
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-left-short-0.png",
+      "ground": 919,
+      "soles": [
+        [
+          415.4366812227074,
+          894
+        ],
+        [
+          715.7547770700637,
+          919
+        ]
+      ],
+      "root_registration_x": -18.13052402494509
+    },
+    {
+      "file": "contact-short-0.png",
+      "ground": 910,
+      "soles": [
+        [
+          454.3609271523179,
+          910
+        ],
+        [
+          685.6454849498327,
+          910
+        ]
+      ],
+      "root_registration_x": -12.256590090696989
+    },
+    {
+      "file": "passing-09-matched-1.png",
+      "ground": 908,
+      "soles": [
+        [
+          443.76243093922653,
+          908
+        ],
+        [
+          732.2868217054264,
+          880
+        ]
+      ],
+      "root_registration_x": -25.893452063588484
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      6.4027996917179735,
+      23.840497365557667,
+      4.96030865733519,
+      61.73782702932073
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 66.69813568665592,
+      "far": 30.24329705727564
+    },
+    "contact_travel_ratio": 2.205385727632177,
+    "quarter_progress_ratio": 12.446368017446707,
+    "passing_clearance_source_px": [
+      25,
+      28
+    ],
+    "ground_to_top_source_px": [
+      758,
+      765,
+      756,
+      750
+    ],
+    "passing_silhouette_rise_source_px": [
+      8.0,
+      -7.0
+    ],
+    "warnings": [
+      "Quarter-step progress differs by more than 3x. Inspect hesitation followed by a rushed step even when the minimum-progress gate passes; this ratio is diagnostic, not universal naturalness approval.",
+      "Opposite contact travel is strongly unequal. Inspect the contact drawings before repeatedly correcting passing poses; projection can affect the ratio, so this is not a universal rejection threshold.",
+      "Opposite passing silhouettes rise by different amounts (>10 source pixels). Inspect head/body weight transfer; ear motion also affects this proxy."
+    ]
+  }
+}

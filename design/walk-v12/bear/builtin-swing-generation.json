@@ -1,0 +1,20 @@
+{
+  "provider": "builtin image generation",
+  "jobs": [
+    {
+      "name": "bear-left-builtin",
+      "source": "passing-03-1.png",
+      "prompt": "Precise animation cel correction. Image1 is the edit target, Image2 is color reference only. Keep Image1's complete cute chubby bear, pose, camera, head, torso, belly, satchel, strap, arms and planted RIGHT foot exactly unchanged. Shift the lifted LEFT hind paw and its short lower leg a little LEFT, by about one tenth of that paw's width (18 pixels on a1024 canvas): its sole center should be x400,y907 rather than x418,y907. It must not move farther right. Keep it lifted and compact, toes oriented as before. Do not shorten the foot or change its volume. Preserve the natural leg connection. Match the soft tan/cream shading of Image2 without changing any other geometry. Same square canvas and cyan background. Output a single complete cel, no text, no collage, no cropped parts."
+    },
+    {
+      "name": "bear-right-builtin",
+      "source": "passing-09-lift-1.png",
+      "prompt": "Precise animation cel correction. Image1 is edit target; Image2 is color reference only. Preserve the chubby bear identity, full intact illustration, camera and size. Correct this mid-step: move the lifted RIGHT hind paw forward/right by about one fifth of its width, sole center x669,y910 instead of x637,y899 on a1024 canvas. It should be a low small step, with much less rotated paw, toes slightly right, sole facing mostly down. Keep the planted LEFT paw flat, center x401,y932, only7pixels left of current. Reduce the excessive body rise: lower head/chest/belly/attached satchel together by12pixels without scaling, slimming or stretching any part; adjust the short thick legs naturally. Keep the big round face, glossy eyes, smile, round tummy, ears and strap design. Match soft tan/cream/pink/olive colors of Image2. No extra feet, crossing, floor, shadow or text. Same cyan background. Output one complete natural low walking pose."
+    }
+  ],
+  "outputs": [
+    "adult/swing-left-builtin.png",
+    "adult/swing-right-builtin.png"
+  ],
+  "status": "pose review; not installed"
+}

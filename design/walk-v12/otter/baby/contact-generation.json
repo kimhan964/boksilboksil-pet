@@ -1,0 +1,22 @@
+{
+  "workflow": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "node": "9d7f0588-6cab-492a-bde8-4c2f358fc2a1",
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"6366c7d1-c443-40fb-9578-81f1e51b565b\"\n}"
+      }
+    ]
+  },
+  "prompt": "Edit this exact baby otter full-body animation cel. Correct ONLY the two hind legs and feet for a balanced short walking step. Keep the head, body, arms, tail, scarf, camera, scale and all colours exactly where they are. Move BOTH hind paws 60 pixels towards image RIGHT relative to the unchanged body: the tail-side LEFT paw's flat sole centre must move from x330 to x390; the RIGHT paw's flat sole centre must move from x710 to x770. Both soles stay flat at y910 on the 1024 square canvas. Redraw the short thick legs naturally joining those new paw locations to the broad tummy. Do not translate the entire otter. Preserve the huge round head, glossy eyes, broad plump belly, cute tiny limbs, warm muted caramel fur, ivory muzzle, olive scarf and identical brown line thickness. Exactly two hind feet and two front paws; no duplicated toes, no crossing, no long legs. One complete clean image on identical pure cyan background, no ground, shadows, text or guide marks.",
+  "source": "https://3d.varco.ai/api/objects/d516c4162a8e5df5f02c4caf1c1de02a.png",
+  "downloads": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"9d7f0588-6cab-492a-bde8-4c2f358fc2a1\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/f12bb039a0eb47633c4e4f3fdb316a8c.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"9d7f0588-6cab-492a-bde8-4c2f358fc2a1\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/fae8b3bfa011813c31cb87c4176f342e.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+      }
+    ]
+  }
+}

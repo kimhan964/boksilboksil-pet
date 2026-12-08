@@ -1,0 +1,35 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "executionId": "59dd2e5a-7f4c-40a7-9683-765ff8e241c3",
+  "nodes": {
+    "src": {
+      "kind": "nodeCreated",
+      "nodeId": "f4dfd6d0-4e3b-4fa2-960d-4e7171b6d8a4"
+    },
+    "txt": {
+      "kind": "nodeCreated",
+      "nodeId": "0dfaacfc-8fdb-47d0-9bee-58b29c9ca3dc"
+    },
+    "edit": {
+      "kind": "nodeCreated",
+      "nodeId": "1096377b-6dc1-41cf-b568-7a0c447e6c8f"
+    }
+  },
+  "prompt": "Clean up ONE full-body 2D animation cel. This uploaded source image is the exact edit target, not a loose style guide. KEEP the exact pose, silhouette, head position and diameter, torso width, eyes, scarf, colours, tail, planted leftmost hind paw, and framing. Only repair the small partially lifted hind paw nearest the RIGHT image edge: remove the cyan/gray ghost shapes at its toe tips and redraw those tips with three clean rounded stubby toes and a single crisp dark-brown outline, filled with the same muted caramel fur. Preserve its current slight upward tilt and low lift; do not move, resize or rotate this paw or its leg. Restore a continuous clean outline where its upper edge meets the belly. No extra toes, no blur, no motion trail, no anatomical cutouts, no skinny limbs. The head and body must remain pixel-aligned with the source; do not recenter or crop. Keep the identical plain cyan background, square canvas and full tail/feet. No text, shadow, props or added details.",
+  "upload": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"url\": \"https://3d.varco.ai/api/objects/3af2836885a17bc705085cd69db46c5e.png\",\n  \"key\": \"3af2836885a17bc705085cd69db46c5e\",\n  \"valueInput\": {\n    \"type\": \"image\",\n    \"url\": \"https://3d.varco.ai/api/objects/3af2836885a17bc705085cd69db46c5e.png\"\n  }\n}"
+      }
+    ]
+  },
+  "downloads": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"1096377b-6dc1-41cf-b568-7a0c447e6c8f\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/67b25804d6cf37f22fc51927cadcd80b.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"1096377b-6dc1-41cf-b568-7a0c447e6c8f\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/12dc523b9062d56ee2d70e821c28b397.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "provider": "builtin image generation",
+  "jobs": [
+    {
+      "name": "bear-right-palette",
+      "target": "bear/adult/swing-right-only-builtin.png",
+      "reference": "bear/adult.png",
+      "prompt": "COLOR CORRECTION ONLY. First image is edit target walking cel. Second image is exact palette reference only. Recolor the first image to the second image's soft muted tan fur, ivory muzzle/belly, pink cheeks, olive satchel and dark-brown lines. First image is too saturated orange; use the gentle beige-tan in the reference. Preserve the target's exact shapes, contours, all paw positions, face geometry, body lean, bag, strap, camera, pixel framing and shading structure. Do not copy the standing pose from the reference. Do not move, resize, stretch, rotate or redraw body parts. One complete whole cel, same cyan background."
+    },
+    {
+      "name": "owl-left-palette",
+      "target": "owl/adult/swing-left-forward-1.png",
+      "reference": "owl/adult.png",
+      "prompt": "COLOR CORRECTION ONLY. Image1 is edit target mid-step animation cel. Image2 is exact palette reference only. Match Image1's lilac feathers to Image2's soft muted lavender, with identical white face/belly, pink cheeks, yellow-orange feet and yellow/white checked scarf. Remove the pinkish bright feather hue in Image1. Preserve every outline and geometry of Image1: lifted LEFT foot centered near x436,y912 and planted RIGHT foot x694,y936 on1024canvas, head, eyes, belly, wings, scarf checks and tuft positions. Preserve exact camera and scale. Do not copy reference standing pose or change either foot. Retain original soft shading. One full intact cel, same cyan background."
+    }
+  ],
+  "bearRightGeometryPrompt": "Edit this exact whole bear animation cel. Change ONLY the raised foot at the BOTTOM RIGHT, which is currently tucked leftward. Move that entire lifted paw and its short lower leg RIGHT by about one fifth of the paw width (32 pixels on the1024canvas), and DOWN only10pixels. Its sole center should shift from x637,y899 to x669,y909. Preserve the paw's volume, color, toe lines and current angle. The other planted foot must remain exactly where it is, at x408,y934. Keep the entire head, face, shoulders, body, round belly, arms, bag, strap, colors and camera completely unchanged. Do NOT lower the torso or change body proportions. Keep natural connection to the short leg. Output the same complete intact cyan-background image, no additional limbs or text.",
+  "status": "uninstalled candidates"
+}

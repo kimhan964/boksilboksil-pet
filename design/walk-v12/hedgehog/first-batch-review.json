@@ -1,0 +1,35 @@
+{
+  "accepted_for_game": false,
+  "reason": "Planted feet reverse direction across keys; body shape consistent but requested contact trajectories not followed. Do not interpolate this sequence into game assets.",
+  "source_measurements": "adult-key-measurements.json",
+  "front_support_0_to_6": [
+    745.85,
+    737.49,
+    745.68,
+    726.24,
+    728.45,
+    723.71,
+    734.96
+  ],
+  "middle_support_4_to_2": [
+    522.88,
+    502.89,
+    509.0,
+    502.63,
+    501.38,
+    476.39,
+    488.61
+  ],
+  "palette": {
+    "baby-master.png": [
+      200.0,
+      121.0,
+      78.0
+    ],
+    "baby-master-color.png": [
+      199.0,
+      125.0,
+      85.0
+    ]
+  }
+}

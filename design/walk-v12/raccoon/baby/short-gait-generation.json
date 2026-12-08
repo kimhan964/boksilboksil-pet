@@ -1,0 +1,56 @@
+{
+  "provider": "VARCO",
+  "jobs": [
+    {
+      "name": "contact-short",
+      "source": "https://3d.varco.ai/api/objects/7965c372db5d0167d3673d8169731e37.png",
+      "prompt": "Precise small stance correction of this whole baby raccoon cel. Move ONLY the planted BOTTOM LEFT hind paw (tail side) and short lower leg LEFT about35pixels on1024canvas: sole center x430,y910 instead of x465,y910. Preserve its width, shape, ground height and natural short thick leg connection. The planted BOTTOM RIGHT paw stays x686,y909. Keep both soles flat and body round. Every other feature stays unchanged: giant glossy eyes, cute face, short plump body, colors, head/ears position, taupe and cream fur, blue scarf, arms and ringed tail. No body slimming or extra feet. One intact cel on the same cyan background.",
+      "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+      "sourceNode": "07d9ebf6-c207-47f2-b9f1-d5a4701b4356",
+      "textNode": "3f23c3a4-db4b-489d-964b-14525195cf12",
+      "actionNode": "af8bd99f-a672-4292-ab56-f82f83676e6c"
+    },
+    {
+      "name": "passing-left-short",
+      "source": "https://3d.varco.ai/api/objects/58938c47f4a9343c6bcc35056ba799ee.png",
+      "prompt": "Animate this exact cute plump baby raccoon into one gentle SMALL passing step. Lift the hind paw at BOTTOM LEFT beside the tail and move it slightly forward/right: rounded paw sole center x413,y883 on1024canvas, about28pixels above floor. Sole faces DOWN, show top/outer paw and tiny toe lines, never show the circular pad toward viewer. Keep its short thick leg naturally bent and connected. The BOTTOM RIGHT hind paw supports the body flat on floor, sole center x704,y912. A subtle4pixel whole-body rise and weight shift over that planted leg, with intact round tummy and oversized cute face. Preserve character scale, framing, exact taupe/brown/ivory/pink colors, blue bandana, ringed tail, eye highlights and outline style. Both arms remain complete. Two hind paws only, no stretching, no floating both feet. Whole intact character, cyan background, no floor/text.",
+      "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+      "sourceNode": "4e334b5f-9d77-434c-8b4c-d692a1a75754",
+      "textNode": "959e3c11-efd4-4b0a-8329-81d71f438198",
+      "actionNode": "ddc4fa37-0c36-44d8-9812-49e0bdb49b12"
+    }
+  ],
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"802327ab-7df7-4b1c-b1b0-af1b2b6bcaca\"\n}"
+      }
+    ]
+  },
+  "status": "downloaded_local_files_verified",
+  "downloaded_files": [
+    {
+      "file": "contact-short-0.png",
+      "bytes": 982608,
+      "sha256": "e16e45a20b51464de20ea1dc06cb38178dbab6558c2b9e3ac70a7aa4f1fe7f05"
+    },
+    {
+      "file": "contact-short-1.png",
+      "bytes": 982079,
+      "sha256": "2bd49e4e6a23650deeda709d2b60d3a9fbf53037e3ce5f366615844007517842"
+    },
+    {
+      "file": "passing-left-short-0.png",
+      "bytes": 964487,
+      "sha256": "f13b23c09ba42ab3f002e8f0ba327e658e15f41f3efcff8294f8d22ee7b88267"
+    },
+    {
+      "file": "passing-left-short-1.png",
+      "bytes": 978235,
+      "sha256": "4aaaa07db056210885583454150f7bfbb248412ad9fcda4990aae244fd0b06c4"
+    }
+  ],
+  "review_report": "docs/MOTION-CURRENT-DETAILED-CHECK-2026-10-04.md",
+  "game_install_approved": false
+}

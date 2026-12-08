@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "9791821cd072305c2d8df4d260cadb8ebcdd049261a8ae200c7039235a9fc0d0",
+  "sequences": {
+    "fox": {
+      "projected_slip_px": 0.6456985473632955,
+      "gpu_sole_slip_px": 1.0,
+      "stop_frame": 194,
+      "completed_cycles": 3,
+      "frames": 209
+    },
+    "fox_baby": {
+      "projected_slip_px": 0.41970062255859375,
+      "gpu_sole_slip_px": 1.0,
+      "stop_frame": 194,
+      "completed_cycles": 3,
+      "frames": 209
+    }
+  },
+  "comparisons": {
+    "br_bl": {
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "slip_px": {
+        "fox": 15.421890258789006,
+        "fox_baby": 10.024215698242983
+      },
+      "pck_sha256": "c4da194f7adfea52ad0867173f9102291e8b74b41a85ec0d7c87d14e202dcba5"
+    },
+    "br_tl": {
+      "order": [
+        0,
+        3,
+        0,
+        1
+      ],
+      "slip_px": {
+        "fox": 14.399993896485,
+        "fox_baby": 9.360000610351008
+      },
+      "pck_sha256": "1bde8832c8a3a82fdccb095f1df478b571e55265850c5a40059e3842a5a9daa1"
+    },
+    "bl_br": {
+      "order": [
+        2,
+        3,
+        2,
+        1
+      ],
+      "slip_px": {
+        "fox": 15.200004577636989,
+        "fox_baby": 9.879997253417997
+      },
+      "pck_sha256": "c4bcd1bfcdf3c3bbebf55eb004e6c5ac5b2935365df55b9585de1f9ad0f9ae3e"
+    }
+  },
+  "holds": {
+    "7": 6,
+    "8": 6,
+    "9": 6,
+    "10": 12,
+    "11": 12,
+    "21": 20,
+    "22": 20,
+    "23": 25,
+    "24": 25,
+    "36": 35,
+    "37": 35,
+    "38": 35,
+    "39": 41,
+    "40": 41,
+    "51": 50,
+    "52": 50,
+    "53": 55,
+    "54": 55
+  },
+  "speed_px_s": {
+    "adult": 24.0,
+    "baby": 15.600000000000001
+  },
+  "authored_cycle_seconds": 2.9782480058013046,
+  "runtime_cycle_seconds": 1.985498670534203
+}

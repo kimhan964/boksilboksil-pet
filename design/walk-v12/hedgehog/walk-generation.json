@@ -1,0 +1,192 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "run": {
+    "kind": "runStarted",
+    "executionId": "e8ca0441-772a-4b17-a781-5fb8d4de8d4f"
+  },
+  "jobs": [
+    {
+      "name": "baby-master-color",
+      "node": "b370af55-9f10-415b-9c3e-56471251b8bf",
+      "prompt": "Edit only the brown spines' hue on this baby hedgehog: change warm orange brown to muted caramel brown, target average midtone RGB (191,122,85), 9 less red and 7 more blue. Keep pale ivory cream RGB (254,251,230). Preserve exactly the entire baby's round low quadruped silhouette, huge glossy eyes, small nose, three visible paws, green clover, every outline and texture, camera and framing. Do not change the pose, shape, or cyan background.",
+      "url": "/api/objects/bf346ae54f4c938d51890ccf7263176d.png",
+      "status": "success"
+    },
+    {
+      "name": "adult-key-00",
+      "node": "f0f8de54-86b7-46ac-b896-eae3cbde6815",
+      "prompt": "Edit target: this EXACT adult hedgehog, whole-image animation cel 1 of 8 for a gentle low four-legged walk towards RIGHT. Keep the broad round spiny body, head size, eyes, clover, outline texture, muted brown/cream palette and 1024x1024 cyan framing IDENTICAL. Never stand upright or grow long legs. Preserve the THREE visible paws; the fourth remains naturally hidden. Identify the existing paws by their screen position: LEFT/REAR near (330,855), MIDDLE near (490,870), RIGHT/FRONT near (725,854). Repose their short attached legs to place the paw sole centers at: REAR x=346, y=869; MIDDLE x=474, y=886; FRONT x=773, y=871. All three visible paws touch their original ground levels, compact flat toe pads. Keep paws clearly separate, in the same depth order, attached to their proper leg. No extra paws, crossing feet, detached feet, added hands or motion marks. Keep spine dome, face and clover at the original coordinates; a subtle 3px natural lean of head toward supporting feet is enough. Belly remains low and plump. One complete animal, no grid/text/shadow/floor.",
+      "expected": {
+        "rear": [
+          346,
+          869
+        ],
+        "middle": [
+          474,
+          886
+        ],
+        "front": [
+          773,
+          871
+        ]
+      },
+      "lift": null,
+      "url": "/api/objects/e405c7a3970c51cc483e810ceab5a45f.png",
+      "status": "success"
+    },
+    {
+      "name": "adult-key-01",
+      "node": "1bec073b-c1ca-4dae-be71-e6e58902b812",
+      "prompt": "Edit target: this EXACT adult hedgehog, whole-image animation cel 2 of 8 for a gentle low four-legged walk towards RIGHT. Keep the broad round spiny body, head size, eyes, clover, outline texture, muted brown/cream palette and 1024x1024 cyan framing IDENTICAL. Never stand upright or grow long legs. Preserve the THREE visible paws; the fourth remains naturally hidden. Identify the existing paws by their screen position: LEFT/REAR near (330,855), MIDDLE near (490,870), RIGHT/FRONT near (725,854). Repose their short attached legs to place the paw sole centers at: REAR x=330, y=869; MIDDLE x=458, y=886; FRONT x=757, y=871. All three visible paws touch their original ground levels, compact flat toe pads. Keep paws clearly separate, in the same depth order, attached to their proper leg. No extra paws, crossing feet, detached feet, added hands or motion marks. Keep spine dome, face and clover at the original coordinates; a subtle 3px natural lean of head toward supporting feet is enough. Belly remains low and plump. One complete animal, no grid/text/shadow/floor.",
+      "expected": {
+        "rear": [
+          330,
+          869
+        ],
+        "middle": [
+          458,
+          886
+        ],
+        "front": [
+          757,
+          871
+        ]
+      },
+      "lift": null,
+      "url": "/api/objects/9425ccd27dba66f170e658b5ccc244e1.png",
+      "status": "success"
+    },
+    {
+      "name": "adult-key-02",
+      "node": "6b282545-061c-4509-8d21-2b3a2c3c8aad",
+      "prompt": "Edit target: this EXACT adult hedgehog, whole-image animation cel 3 of 8 for a gentle low four-legged walk towards RIGHT. Keep the broad round spiny body, head size, eyes, clover, outline texture, muted brown/cream palette and 1024x1024 cyan framing IDENTICAL. Never stand upright or grow long legs. Preserve the THREE visible paws; the fourth remains naturally hidden. Identify the existing paws by their screen position: LEFT/REAR near (330,855), MIDDLE near (490,870), RIGHT/FRONT near (725,854). Repose their short attached legs to place the paw sole centers at: REAR x=314, y=869; MIDDLE x=442, y=886; FRONT x=741, y=871. All three visible paws touch their original ground levels, compact flat toe pads. Keep paws clearly separate, in the same depth order, attached to their proper leg. No extra paws, crossing feet, detached feet, added hands or motion marks. Keep spine dome, face and clover at the original coordinates; a subtle 3px natural lean of head toward supporting feet is enough. Belly remains low and plump. One complete animal, no grid/text/shadow/floor.",
+      "expected": {
+        "rear": [
+          314,
+          869
+        ],
+        "middle": [
+          442,
+          886
+        ],
+        "front": [
+          741,
+          871
+        ]
+      },
+      "lift": null,
+      "url": "/api/objects/07dfaf2ef1c9d677bb90967f6cc979f8.png",
+      "status": "success"
+    },
+    {
+      "name": "adult-key-03",
+      "node": "51e4400b-b497-487d-9e6a-e98c72aab5f3",
+      "prompt": "Edit target: this EXACT adult hedgehog, whole-image animation cel 4 of 8 for a gentle low four-legged walk towards RIGHT. Keep the broad round spiny body, head size, eyes, clover, outline texture, muted brown/cream palette and 1024x1024 cyan framing IDENTICAL. Never stand upright or grow long legs. Preserve the THREE visible paws; the fourth remains naturally hidden. Identify the existing paws by their screen position: LEFT/REAR near (330,855), MIDDLE near (490,870), RIGHT/FRONT near (725,854). Repose their short attached legs to place the paw sole centers at: REAR x=298, y=869; MIDDLE x=490, y=848; FRONT x=725, y=871. Only the MIDDLE paw lifts 38 pixels, toes slightly tucked; the other two visible paws stay flat and load-bearing. Keep paws clearly separate, in the same depth order, attached to their proper leg. No extra paws, crossing feet, detached feet, added hands or motion marks. Keep spine dome, face and clover at the original coordinates; a subtle 3px natural lean of head toward supporting feet is enough. Belly remains low and plump. One complete animal, no grid/text/shadow/floor.",
+      "expected": {
+        "rear": [
+          298,
+          869
+        ],
+        "middle": [
+          490,
+          848
+        ],
+        "front": [
+          725,
+          871
+        ]
+      },
+      "lift": "middle",
+      "url": "/api/objects/063b6210b5173dd38f2afb73c585c6fc.png",
+      "status": "success"
+    },
+    {
+      "name": "adult-key-04",
+      "node": "2e15dbec-161e-4c0f-a8a8-a1afb6c1a14d",
+      "prompt": "Edit target: this EXACT adult hedgehog, whole-image animation cel 5 of 8 for a gentle low four-legged walk towards RIGHT. Keep the broad round spiny body, head size, eyes, clover, outline texture, muted brown/cream palette and 1024x1024 cyan framing IDENTICAL. Never stand upright or grow long legs. Preserve the THREE visible paws; the fourth remains naturally hidden. Identify the existing paws by their screen position: LEFT/REAR near (330,855), MIDDLE near (490,870), RIGHT/FRONT near (725,854). Repose their short attached legs to place the paw sole centers at: REAR x=282, y=869; MIDDLE x=538, y=886; FRONT x=709, y=871. All three visible paws touch their original ground levels, compact flat toe pads. Keep paws clearly separate, in the same depth order, attached to their proper leg. No extra paws, crossing feet, detached feet, added hands or motion marks. Keep spine dome, face and clover at the original coordinates; a subtle 3px natural lean of head toward supporting feet is enough. Belly remains low and plump. One complete animal, no grid/text/shadow/floor.",
+      "expected": {
+        "rear": [
+          282,
+          869
+        ],
+        "middle": [
+          538,
+          886
+        ],
+        "front": [
+          709,
+          871
+        ]
+      },
+      "lift": null,
+      "url": "/api/objects/e5222f4a63301dd172732dde03c673c0.png",
+      "status": "success"
+    },
+    {
+      "name": "adult-key-05",
+      "node": "3380bfde-a088-46f1-9796-a4908b0641b9",
+      "prompt": "Edit target: this EXACT adult hedgehog, whole-image animation cel 6 of 8 for a gentle low four-legged walk towards RIGHT. Keep the broad round spiny body, head size, eyes, clover, outline texture, muted brown/cream palette and 1024x1024 cyan framing IDENTICAL. Never stand upright or grow long legs. Preserve the THREE visible paws; the fourth remains naturally hidden. Identify the existing paws by their screen position: LEFT/REAR near (330,855), MIDDLE near (490,870), RIGHT/FRONT near (725,854). Repose their short attached legs to place the paw sole centers at: REAR x=330, y=831; MIDDLE x=522, y=886; FRONT x=693, y=871. Only the REAR paw lifts 38 pixels, toes slightly tucked; the other two visible paws stay flat and load-bearing. Keep paws clearly separate, in the same depth order, attached to their proper leg. No extra paws, crossing feet, detached feet, added hands or motion marks. Keep spine dome, face and clover at the original coordinates; a subtle 3px natural lean of head toward supporting feet is enough. Belly remains low and plump. One complete animal, no grid/text/shadow/floor.",
+      "expected": {
+        "rear": [
+          330,
+          831
+        ],
+        "middle": [
+          522,
+          886
+        ],
+        "front": [
+          693,
+          871
+        ]
+      },
+      "lift": "rear",
+      "url": "/api/objects/28a1d77006b56ff5999fb47532e7f347.png",
+      "status": "success"
+    },
+    {
+      "name": "adult-key-06",
+      "node": "45d3eae1-82e1-46a4-86ab-a926d06352d7",
+      "prompt": "Edit target: this EXACT adult hedgehog, whole-image animation cel 7 of 8 for a gentle low four-legged walk towards RIGHT. Keep the broad round spiny body, head size, eyes, clover, outline texture, muted brown/cream palette and 1024x1024 cyan framing IDENTICAL. Never stand upright or grow long legs. Preserve the THREE visible paws; the fourth remains naturally hidden. Identify the existing paws by their screen position: LEFT/REAR near (330,855), MIDDLE near (490,870), RIGHT/FRONT near (725,854). Repose their short attached legs to place the paw sole centers at: REAR x=378, y=869; MIDDLE x=506, y=886; FRONT x=677, y=871. All three visible paws touch their original ground levels, compact flat toe pads. Keep paws clearly separate, in the same depth order, attached to their proper leg. No extra paws, crossing feet, detached feet, added hands or motion marks. Keep spine dome, face and clover at the original coordinates; a subtle 3px natural lean of head toward supporting feet is enough. Belly remains low and plump. One complete animal, no grid/text/shadow/floor.",
+      "expected": {
+        "rear": [
+          378,
+          869
+        ],
+        "middle": [
+          506,
+          886
+        ],
+        "front": [
+          677,
+          871
+        ]
+      },
+      "lift": null,
+      "url": "/api/objects/03fd85fd9e4fb24e89be93eb94b6925e.png",
+      "status": "success"
+    },
+    {
+      "name": "adult-key-07",
+      "node": "ce928213-4a1d-4354-bed1-265c80f70695",
+      "prompt": "Edit target: this EXACT adult hedgehog, whole-image animation cel 8 of 8 for a gentle low four-legged walk towards RIGHT. Keep the broad round spiny body, head size, eyes, clover, outline texture, muted brown/cream palette and 1024x1024 cyan framing IDENTICAL. Never stand upright or grow long legs. Preserve the THREE visible paws; the fourth remains naturally hidden. Identify the existing paws by their screen position: LEFT/REAR near (330,855), MIDDLE near (490,870), RIGHT/FRONT near (725,854). Repose their short attached legs to place the paw sole centers at: REAR x=362, y=869; MIDDLE x=490, y=886; FRONT x=725, y=833. Only the FRONT paw lifts 38 pixels, toes slightly tucked; the other two visible paws stay flat and load-bearing. Keep paws clearly separate, in the same depth order, attached to their proper leg. No extra paws, crossing feet, detached feet, added hands or motion marks. Keep spine dome, face and clover at the original coordinates; a subtle 3px natural lean of head toward supporting feet is enough. Belly remains low and plump. One complete animal, no grid/text/shadow/floor.",
+      "expected": {
+        "rear": [
+          362,
+          869
+        ],
+        "middle": [
+          490,
+          886
+        ],
+        "front": [
+          725,
+          833
+        ]
+      },
+      "lift": "front",
+      "url": "/api/objects/8ae269028893984b59fd3b78f37845f9.png",
+      "status": "success"
+    }
+  ]
+}

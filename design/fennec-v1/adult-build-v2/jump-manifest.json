@@ -1,0 +1,41 @@
+{
+  "stages": {
+    "adult": {
+      "reference_height": 176,
+      "sequences": {
+        "jump": {
+          "file": "adult-jump.png",
+          "count": 16,
+          "columns": 16,
+          "duration": 0.9
+        }
+      }
+    }
+  },
+  "candidate_only": true,
+  "runtime_calibration": "cel0 == idle: area ratio 1; procedural lift only",
+  "key_cels": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8,
+    11,
+    15
+  ],
+  "settle_cels": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "timing": {
+    "anticipation": 0.12,
+    "flight": 0.42,
+    "landing": 0.12,
+    "recovery": 0.24,
+    "idle_hold": 0.12
+  },
+  "integration_note": "Existing jump_gait replaces cels13+ with signature-selected settle bank; generate matching jump-settle.json signatures before routing."
+}

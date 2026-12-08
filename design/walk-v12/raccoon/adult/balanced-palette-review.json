@@ -1,0 +1,116 @@
+[
+  {
+    "source": "passing-03-v2.png",
+    "candidate": "passing-03-balanced-1.png",
+    "patches": {
+      "forehead": {
+        "before_median": [
+          206.0,
+          168.0,
+          146.0
+        ],
+        "after_median": [
+          210.0,
+          167.0,
+          144.0
+        ],
+        "median_rgb_absolute_difference": [
+          4.0,
+          1.0,
+          2.0
+        ]
+      },
+      "cream": {
+        "before_median": [
+          254.0,
+          251.0,
+          233.0
+        ],
+        "after_median": [
+          254.0,
+          250.0,
+          232.0
+        ],
+        "median_rgb_absolute_difference": [
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bandana": {
+        "before_median": [
+          136.0,
+          173.0,
+          207.0
+        ],
+        "after_median": [
+          140.0,
+          174.0,
+          206.0
+        ],
+        "median_rgb_absolute_difference": [
+          3.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  {
+    "source": "passing-09-grounded-source.png",
+    "candidate": "passing-09-balanced-1.png",
+    "patches": {
+      "forehead": {
+        "before_median": [
+          212.0,
+          170.0,
+          146.0
+        ],
+        "after_median": [
+          215.0,
+          167.0,
+          141.0
+        ],
+        "median_rgb_absolute_difference": [
+          4.0,
+          3.0,
+          5.0
+        ]
+      },
+      "cream": {
+        "before_median": [
+          254.0,
+          251.0,
+          232.0
+        ],
+        "after_median": [
+          254.0,
+          250.0,
+          230.0
+        ],
+        "median_rgb_absolute_difference": [
+          0.0,
+          1.0,
+          2.0
+        ]
+      },
+      "bandana": {
+        "before_median": [
+          142.0,
+          177.0,
+          208.0
+        ],
+        "after_median": [
+          145.0,
+          179.0,
+          209.0
+        ],
+        "median_rgb_absolute_difference": [
+          3.0,
+          2.0,
+          1.0
+        ]
+      }
+    }
+  }
+]

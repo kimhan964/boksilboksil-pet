@@ -1,0 +1,210 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "4dae8f21275d3a26f2d725a3c0ead0020015f12fd74a72e2a3925939d9dfeb74",
+  "tests": [
+    {
+      "name": "actions11",
+      "passed": true
+    },
+    {
+      "name": "render",
+      "passed": true
+    },
+    {
+      "name": "walk",
+      "passed": true
+    },
+    {
+      "name": "previous",
+      "passed": true
+    },
+    {
+      "name": "hold",
+      "passed": true
+    },
+    {
+      "name": "boundaries",
+      "passed": true
+    }
+  ],
+  "gpu": {
+    "method": "gl_compatibility",
+    "renderer": "NVIDIA GeForce RTX 3070",
+    "save_access": "No PetState instantiated; isolated APPDATA",
+    "viewport": [
+      320,
+      256
+    ]
+  },
+  "source_build_sha256": "28403ca283623795a0131ac2fbfc40cd3252c49a1423f9a08a872b8785537760",
+  "structural_checks": "PASS",
+  "measurements": {
+    "look": {
+      "count": 16,
+      "maximum_identical": 1,
+      "maximum_ghost": 13,
+      "monotonic": true,
+      "authored_keys_exact": true
+    },
+    "sniff": {
+      "count": 16,
+      "maximum_identical": 1,
+      "maximum_ghost": 20,
+      "monotonic": true,
+      "authored_keys_exact": true
+    },
+    "wave": {
+      "count": 16,
+      "maximum_identical": 1,
+      "maximum_ghost": 17,
+      "monotonic": true,
+      "authored_keys_exact": true
+    },
+    "stretch": {
+      "count": 16,
+      "maximum_identical": 2,
+      "maximum_ghost": 13,
+      "monotonic": true,
+      "authored_keys_exact": true
+    },
+    "groom": {
+      "count": 16,
+      "maximum_identical": 1,
+      "maximum_ghost": 6,
+      "monotonic": true,
+      "authored_keys_exact": true
+    },
+    "rub": {
+      "count": 16,
+      "maximum_identical": 1,
+      "maximum_ghost": 19,
+      "monotonic": true,
+      "authored_keys_exact": true
+    },
+    "toy": {
+      "count": 16,
+      "maximum_identical": 2,
+      "maximum_ghost": 19,
+      "monotonic": true,
+      "authored_keys_exact": true
+    },
+    "rest": {
+      "count": 16,
+      "maximum_identical": 1,
+      "maximum_ghost": 17,
+      "monotonic": true,
+      "authored_keys_exact": true
+    },
+    "stumble": {
+      "count": 60,
+      "maximum_identical": 2,
+      "maximum_ghost": 20,
+      "monotonic": true,
+      "authored_keys_exact": true
+    },
+    "sneeze": {
+      "count": 60,
+      "maximum_identical": 2,
+      "maximum_ghost": 13,
+      "monotonic": true,
+      "authored_keys_exact": true
+    }
+  },
+  "visual_review": "PASS",
+  "registration_exceptions": [
+    {
+      "action": "look",
+      "key": 2,
+      "scale": 0.455,
+      "eye_distance": 33.67253622204601
+    },
+    {
+      "action": "sniff",
+      "key": 0,
+      "scale": 0.455,
+      "eye_distance": 35.15667258608245
+    },
+    {
+      "action": "sniff",
+      "key": 1,
+      "scale": 0.455,
+      "eye_distance": 34.41133715975738
+    },
+    {
+      "action": "sniff",
+      "key": 2,
+      "scale": 0.455,
+      "eye_distance": 34.96422535453204
+    },
+    {
+      "action": "sniff",
+      "key": 3,
+      "scale": 0.455,
+      "eye_distance": 36.32032904397343
+    },
+    {
+      "action": "stumble",
+      "key": 1,
+      "scale": 0.475,
+      "eye_distance": 39.80755771913797
+    }
+  ],
+  "existing_source_edge_contacts": [],
+  "recovered_source_cell_overflow": [
+    {
+      "action": "stretch",
+      "key": 2
+    },
+    {
+      "action": "stumble",
+      "key": 0
+    }
+  ],
+  "artifact_sha256": {
+    "review_groom.png": "7bde84ac13f64b2d7e1c0efca05610253a2393e3afb7738e9b224e86d6894f22",
+    "review_look.png": "c4746f4761cdf96909492ea498b674c9a92ae6a300a6fd8b2a3b924cb15976a5",
+    "review_rest.png": "2914a05c02f59cc34fbe67a11ac95973f1bb267149ef46e984fe09a73be3d19b",
+    "review_rub.png": "afcbdb6773e53cc78b15543daeffafac43c193b9692a167f07f15374cddee7f5",
+    "review_sneeze.png": "8b50d5a977b8a09adb4858329bb7db1f7a5d68f8b8425e981bc2acbd3b5b6f30",
+    "review_sniff.png": "3968bdde5fa2a4dd7a77e536b9e518f9b31b62d99ad8c29f7d3f9024e2b0f473",
+    "review_stretch.png": "eb26c60002a622de26f53e42460b9963b0da5dafc641f7c524a0927801807834",
+    "review_stumble.png": "d3760a48c9875ce45ed0fd93b96b130574be618cfe022e1a33835844cf6894bd",
+    "review_toy.png": "02ffeb3dae236d731f043341cdf3cb01e71af6cb1978faea909290fbe104605b",
+    "review_wave.png": "3cd882cd494d24400f1990741d6f34e2511213e2cdd5c243be9f7541eac44281",
+    "render_all.png": "a0206e29e547f44c10461794a566a915dcacec2cd7c9b5621809092c73eff94f",
+    "render-records.json": "464965d3ec4f912497eb207a4bb3c917f89e0b4da92624139bdcfd27f92639d2",
+    "actions11-test.log": "310ae7d5d58847143b925822a8f9ee1a710fa4bc625a95cc899d14c1681a6553",
+    "render-test.log": "b590b059873f4c7b2e817eeaeccfb9bb0a0c63aacf7fde7b21d9915636423edc",
+    "walk-test.log": "8793e5aaf321f3384eb16381fc1df59849a773ca3f49573aa60e1ca19b2fd112",
+    "previous-test.log": "54e18922f9a3b398425892e9d3dde80263718b7464e44f165b96f691aa69eee4",
+    "hold-test.log": "92c8d5b176636b1948187592ed36366fa2b55b70d4bd43c914eb474e3990dcdb",
+    "boundaries-test.log": "b0f77df9a32899c3db37e953a8a93b7dfee3d2f4910ad1d15e73369005407c20",
+    "test-results.json": "ca08b50f48ec07711d613c52e38de609f3863d7bc431bf45dad7bfc3b05e581a",
+    "visual-review.json": "05a58f7a612199b0fb2f1c5936399b2bf2b01eeb3ad1b3ade50828ae59d7e6dc"
+  },
+  "source_sha256": {
+    "tests/fennec_actions11_test.gd": "5b818334c4fbe22925d3fa8a3aae543a2d01810f03bf4cc5d729014efaaf6ee3",
+    "tests/fennec_actions11_previous_test.gd": "52f5875c4bbb69d6e4d8becdeb4b8d9f01150a2be8c03ad8386da386c8d1fdca",
+    "tests/fennec_actions11_hold_test.gd": "7789e2b7dc239d2df9088fda3b22738ffa2b2a218d404367c6ab4230fb00c4ea",
+    "tests/fennec_actions10_boundaries_test.gd": "70d41d9bb73bd9aa7f6c68735ab6aeb422f06cb66b0c0bd7b960ac94f54d1581",
+    "tests/walk_gait_v1_test.gd": "d454345918dc36cc5fa2128d3b914fee85311f9f7310a8a1cc52123ae92aa22d",
+    "design/fennec-v1/actions/render_actions11.gd": "1bf099ca6f4076a44855bf02b20a08a8279304a9b1d13f642f130849ee1ef66c",
+    "design/fennec-v1/actions/build_actions11.py": "62aa9e6c65e98229231721d9f9083c7c123b2f958da7268ff5613a9f8a10b70d",
+    "design/fennec-v1/actions/install_prepared11.py": "d46f0bfb4bce2fdd062c40d704d1757d3ac66c83334117d89ce05c43b8fa165c",
+    "design/fennec-v1/actions/prepare_patch11.py": "d445d434f101557d9398786f6d3d433b6f03ce88e97ae7a62cd5a7494ae390b2",
+    "design/fennec-v1/actions/check_quality11.py": "b3054ac20edb1c0c8cc3ddd590bbbd7f0e951cf0b4c0280dab677c80b7535f0e",
+    "design/fennec-v1/actions/run_validation11.py": "567263b89ff2397731438214b6612aa4c47431f7033a6920df2f485d0faff2aa",
+    "design/fennec-v1/actions/run_extra11.py": "08cdd09dbbf9f7232c1a2d9ae20a869dc53440f937577c1b50c65348ea996896",
+    "design/fennec-v1/actions/build3/landmarks.json": "c15b8da3a434f48baed57561c2aca58c25cadddbdf22dd50ea393fc76ebd7895",
+    "design/fennec-v1/actions/look_1.png": "db00b83a77e3391ca6883b3dd87e3a11ef1685fb725dbad0580de1f30d819b04",
+    "design/fennec-v1/actions/sniff_1.png": "3735b9b0f11ab305dff7b1cc8b3e4cd5c82610bddc550ad8f729037a89547a19",
+    "design/fennec-v1/actions/wave_1.png": "6492a1271eed6d26b71f8a561ce760b320fc96290b7d4ebef870cbf6a7e1fd59",
+    "design/fennec-v1/actions/stretch_1.png": "0ba1c582898795eee3347afa134fb930f1e77b005ac942a26aba5fc79638ca09",
+    "design/fennec-v1/actions/groom_1.png": "c91ca7ef59b4fe68c11487ba8933351356d6c9f1ba57df06cc367af75ec71c13",
+    "design/fennec-v1/actions/rub_1.png": "0d82bb4e2c2435296a887accb71ab004c7cd4f5817d2f0e535d993e0b4b8a6b7",
+    "design/fennec-v1/actions/toy_1.png": "0a0bd9714cf1d037a6d1da75391f6cc5389ddd4d07e16f65f497a2da4f96ce74",
+    "design/fennec-v1/actions/rest_1.png": "10d451398f8d2d9c95d4d538cd247eb7d1c2da8e5a5e16ab655e33a2fc6cd4f5",
+    "design/fennec-v1/actions/stumble_1.png": "5d8a70c8781f67d211134347b9d3c6a8e07906999a3722ed046ef27fe1b18204",
+    "design/fennec-v1/actions/sneeze_1.png": "bcd923af626e1271c55e4980a7c31a4c55934f629d1a7d82428ab2db2694d828"
+  }
+}

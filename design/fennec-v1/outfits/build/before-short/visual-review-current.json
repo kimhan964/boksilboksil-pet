@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "d1b032255139199cbbbabe6c2d78566e3ea3b9feab90af9ffd106c077fdedd9d",
+  "build_report_sha256": "076e3211208a10e05d7f825e0767c52501762ef918388b2dcd301f55589caacd",
+  "reviewed": [
+    "render_outfits.png final full body grid",
+    "render_outfits_raccoon_sleep.png raccoon/bear clothed and bare",
+    "vest V-neck two buttons and tree decal"
+  ],
+  "changes": [
+    "Symmetric vest panels completed with source fabric; occlusion contours removed",
+    "Upright fox garment fitted to continuous torso rectangle; cape shoulder width 94 canvas pixels",
+    "Curled fox sleep/rest/sniff poses hide garment, preserving all non-fox behavior"
+  ],
+  "checks": [
+    "vest idle/eat adult+baby largest changed-pixel connected component is 100%; both torso sides covered",
+    "all 6 sleep samples have no garment pixels",
+    "other-species 48 images pixel-exact versus baseline"
+  ],
+  "limits": [
+    "Full 60-frame gait and all actions not visually reviewed",
+    "No installed PCK modification"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "patches": {
+    "forehead": [
+      500,
+      280,
+      610,
+      350
+    ],
+    "tummy_side": [
+      420,
+      645,
+      465,
+      690
+    ],
+    "ear_cream": [
+      405,
+      220,
+      430,
+      250
+    ],
+    "mask": [
+      480,
+      520,
+      520,
+      550
+    ]
+  },
+  "results": [
+    {
+      "file": "baby-master.png",
+      "patches": {
+        "forehead": [
+          210.0,
+          170.0,
+          146.0
+        ],
+        "tummy_side": [
+          210.0,
+          170.0,
+          146.0
+        ],
+        "ear_cream": [
+          253.0,
+          251.0,
+          229.0
+        ],
+        "mask": [
+          192.0,
+          106.0,
+          87.0
+        ]
+      }
+    },
+    {
+      "file": "strong-00.png",
+      "patches": {
+        "forehead": [
+          214.0,
+          170.0,
+          143.0
+        ],
+        "tummy_side": [
+          216.0,
+          172.0,
+          144.0
+        ],
+        "ear_cream": [
+          254.0,
+          252.0,
+          230.0
+        ],
+        "mask": [
+          206.0,
+          104.0,
+          85.0
+        ]
+      }
+    },
+    {
+      "file": "pose-06.png",
+      "patches": {
+        "forehead": [
+          211.0,
+          171.0,
+          146.0
+        ],
+        "tummy_side": [
+          210.0,
+          170.0,
+          144.0
+        ],
+        "ear_cream": [
+          253.0,
+          252.0,
+          229.0
+        ],
+        "mask": [
+          206.0,
+          108.0,
+          87.0
+        ]
+      }
+    },
+    {
+      "file": "passing-03-v2.png",
+      "patches": {
+        "forehead": [
+          221.0,
+          172.0,
+          143.0
+        ],
+        "tummy_side": [
+          221.0,
+          172.0,
+          142.0
+        ],
+        "ear_cream": [
+          253.0,
+          251.0,
+          227.0
+        ],
+        "mask": [
+          209.0,
+          104.0,
+          84.0
+        ]
+      }
+    },
+    {
+      "file": "passing-03-palette-nano.png",
+      "patches": {
+        "forehead": [
+          207.0,
+          167.0,
+          142.0
+        ],
+        "tummy_side": [
+          211.0,
+          169.0,
+          144.0
+        ],
+        "ear_cream": [
+          254.0,
+          252.0,
+          230.0
+        ],
+        "mask": [
+          198.0,
+          97.0,
+          80.0
+        ]
+      }
+    },
+    {
+      "file": "passing-09-grounded-source.png",
+      "patches": {
+        "forehead": [
+          217.0,
+          166.0,
+          137.0
+        ],
+        "tummy_side": [
+          219.0,
+          168.0,
+          139.0
+        ],
+        "ear_cream": [
+          254.0,
+          251.0,
+          227.0
+        ],
+        "mask": [
+          211.0,
+          99.0,
+          79.0
+        ]
+      }
+    },
+    {
+      "file": "passing-09-palette.png",
+      "patches": {
+        "forehead": [
+          199.0,
+          160.0,
+          140.0
+        ],
+        "tummy_side": [
+          200.0,
+          161.0,
+          141.0
+        ],
+        "ear_cream": [
+          253.0,
+          250.0,
+          226.0
+        ],
+        "mask": [
+          225.0,
+          144.0,
+          130.0
+        ]
+      }
+    },
+    {
+      "file": "passing-09-palette-nano.png",
+      "patches": {
+        "forehead": [
+          183.0,
+          157.0,
+          144.0
+        ],
+        "tummy_side": [
+          183.0,
+          157.0,
+          142.0
+        ],
+        "ear_cream": [
+          255.0,
+          253.0,
+          228.0
+        ],
+        "mask": [
+          205.0,
+          104.0,
+          85.0
+        ]
+      }
+    },
+    {
+      "file": "passing-09-final-0.png",
+      "patches": {
+        "forehead": [
+          217.0,
+          164.0,
+          133.0
+        ],
+        "tummy_side": [
+          219.0,
+          166.0,
+          135.0
+        ],
+        "ear_cream": [
+          255.0,
+          253.0,
+          228.0
+        ],
+        "mask": [
+          210.0,
+          94.0,
+          77.0
+        ]
+      }
+    }
+  ],
+  "caution": "Fixed patches valid only after confirming unchanged camera and region identity; blanket threshold medians can exclude a shifted highlight population."
+}

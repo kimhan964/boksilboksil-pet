@@ -1,0 +1,249 @@
+{
+  "date": "2026-10-04",
+  "naturalness_approved": false,
+  "current_atlas_banks": 10,
+  "current_atlas_cels": 600,
+  "results": [
+    {
+      "species": "otter",
+      "stage": "baby",
+      "direction": "right",
+      "captures": 143,
+      "missing_indices": [],
+      "first_index": 0,
+      "last_index": 59,
+      "interior_skips": [],
+      "planted_drift_px": [
+        0.5340957573325795,
+        0.5489379978089346
+      ],
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true,
+      "stop_head_dx": [
+        -0.16213901678929687
+      ],
+      "stop_head_dy": [
+        0.005094271177654264
+      ]
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "direction": "right",
+      "captures": 142,
+      "missing_indices": [
+        0
+      ],
+      "first_index": 1,
+      "last_index": 59,
+      "interior_skips": [],
+      "planted_drift_px": [
+        0.5854693420474177,
+        0.6824942327315284
+      ],
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true,
+      "stop_head_dx": [
+        -0.004958436514129971
+      ],
+      "stop_head_dy": [
+        0.020515549721608295
+      ]
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "direction": "right",
+      "captures": 143,
+      "missing_indices": [],
+      "first_index": 0,
+      "last_index": 59,
+      "interior_skips": [],
+      "planted_drift_px": [
+        0.7220853969458858,
+        0.5859995149069164
+      ],
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true,
+      "stop_head_dx": [
+        -0.021471020797093843
+      ],
+      "stop_head_dy": [
+        0.04082786215883516
+      ]
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "direction": "right",
+      "captures": 143,
+      "missing_indices": [],
+      "first_index": 0,
+      "last_index": 59,
+      "interior_skips": [],
+      "planted_drift_px": [
+        0.5555864266018489,
+        0.5807631684492662
+      ],
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true,
+      "stop_head_dx": [
+        -0.10089955926036964
+      ],
+      "stop_head_dy": [
+        0.06758396380030263
+      ]
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "direction": "right",
+      "captures": 143,
+      "missing_indices": [
+        0
+      ],
+      "first_index": 1,
+      "last_index": 59,
+      "interior_skips": [],
+      "planted_drift_px": [
+        0.46189191683572517,
+        0.5192101465330552
+      ],
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true,
+      "stop_head_dx": [
+        -0.013528361110388687
+      ],
+      "stop_head_dy": [
+        0.004805501582836769
+      ]
+    },
+    {
+      "species": "otter",
+      "stage": "baby",
+      "direction": "left",
+      "captures": 143,
+      "missing_indices": [],
+      "first_index": 0,
+      "last_index": 59,
+      "interior_skips": [],
+      "planted_drift_px": [
+        0.5340347221756474,
+        0.5487548923399572
+      ],
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true,
+      "stop_head_dx": [
+        0.16213901678929687
+      ],
+      "stop_head_dy": [
+        0.005094271177654264
+      ]
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "direction": "left",
+      "captures": 143,
+      "missing_indices": [],
+      "first_index": 0,
+      "last_index": 59,
+      "interior_skips": [],
+      "planted_drift_px": [
+        0.5574132440783615,
+        0.5992216028768098
+      ],
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true,
+      "stop_head_dx": [
+        -0.08091520978655353
+      ],
+      "stop_head_dy": [
+        0.041981519164096426
+      ]
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "direction": "left",
+      "captures": 143,
+      "missing_indices": [],
+      "first_index": 0,
+      "last_index": 59,
+      "interior_skips": [],
+      "planted_drift_px": [
+        0.7220853969458858,
+        0.5859995149078259
+      ],
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true,
+      "stop_head_dx": [
+        0.021471020796980156
+      ],
+      "stop_head_dy": [
+        0.04082786215883516
+      ]
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "direction": "left",
+      "captures": 144,
+      "missing_indices": [],
+      "first_index": 0,
+      "last_index": 59,
+      "interior_skips": [],
+      "planted_drift_px": [
+        0.5556474617578715,
+        0.6620261557601452
+      ],
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true,
+      "stop_head_dx": [
+        0.10089955926048333
+      ],
+      "stop_head_dy": [
+        0.06758396380030263
+      ]
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "direction": "left",
+      "captures": 143,
+      "missing_indices": [
+        0
+      ],
+      "first_index": 1,
+      "last_index": 59,
+      "interior_skips": [],
+      "planted_drift_px": [
+        0.4618919168348157,
+        0.5192101465330552
+      ],
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true,
+      "stop_head_dx": [
+        0.013528361110275
+      ],
+      "stop_head_dy": [
+        0.004805501582836769
+      ]
+    }
+  ],
+  "captures": 1430,
+  "max_planted_drift_px": 0.7220853969458858,
+  "max_stop_head_dx": 0.16213901678929687,
+  "max_stop_head_dy": 0.06758396380030263,
+  "limits": "Current biped preview only. Fresh short-distance native captures plus static per-cel visual inspection. Desktop snapshots are not continuous video review. Game-time sampling does not measure desktop GPU pacing. Three captures started at index1; index0 not observed at start, no interior skips. No new artwork installed."
+}

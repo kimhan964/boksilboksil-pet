@@ -1,0 +1,96 @@
+{
+  "species": "fox",
+  "stage": "baby",
+  "rects": {
+    "forehead": [
+      545,
+      330,
+      575,
+      360
+    ],
+    "belly": [
+      610,
+      710,
+      640,
+      740
+    ]
+  },
+  "samples": [
+    {
+      "file": "baby.png",
+      "colors": {
+        "forehead": [
+          253.0,
+          167.0,
+          82.0
+        ],
+        "belly": [
+          254.0,
+          254.0,
+          241.0
+        ]
+      }
+    },
+    {
+      "file": "strong-00.png",
+      "colors": {
+        "forehead": [
+          253.0,
+          166.0,
+          79.0
+        ],
+        "belly": [
+          254.0,
+          254.0,
+          240.0
+        ]
+      }
+    },
+    {
+      "file": "swing-left-palette-exact.png",
+      "colors": {
+        "forehead": [
+          253.0,
+          166.0,
+          76.0
+        ],
+        "belly": [
+          254.0,
+          253.0,
+          241.0
+        ]
+      }
+    },
+    {
+      "file": "contact-from-wide-0.png",
+      "colors": {
+        "forehead": [
+          253.0,
+          166.0,
+          75.0
+        ],
+        "belly": [
+          254.0,
+          253.0,
+          239.0
+        ]
+      }
+    },
+    {
+      "file": "swing-right-builtin-palette.png",
+      "colors": {
+        "forehead": [
+          253.0,
+          170.0,
+          86.0
+        ],
+        "belly": [
+          254.0,
+          252.0,
+          239.0
+        ]
+      }
+    }
+  ],
+  "limits": "Fixed interior patches, selected from viewed full images; local shading and body movement still affect measurements. Not proof of whole-body color identity."
+}

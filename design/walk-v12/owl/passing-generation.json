@@ -1,0 +1,62 @@
+{
+  "jobs": [
+    {
+      "name": "passing-03",
+      "x": 1003000,
+      "url": "/api/objects/58a6ba32c4b1938f3150905e2e68f06b.png",
+      "pose": "Keep the BOTTOM-RIGHT orange bird foot planted flat on the floor, center x692 sole y950. Lift only the BOTTOM-LEFT orange bird foot into a tiny forward swing at center x443, sole y929.",
+      "prompt": "Create ONE complete mid-step cel of this exact round cute owl, a slow short waddle to the RIGHT. Keep the BOTTOM-RIGHT orange bird foot planted flat on the floor, center x692 sole y950. Lift only the BOTTOM-LEFT orange bird foot into a tiny forward swing at center x443, sole y929. These are the two orange FEET at the bottom, not the two lilac folded wings. Exactly one orange foot grounded and one orange foot lifted with a small visible gap, no crossed feet, no extra toes, no long legs or human knees. Feather belly still hides the short ankles. Tiny coherent body rise of about 5 pixels and a very small weight shift; no high hop. Preserve the big round head, plump belly, glossy eyes, lilac feather colors, white heart-shaped face and belly, yellow checked scarf with exact consistent checks. Scarf stays wrapped on neck, same two folded wings. Do not freeze only the upper body while moving detached feet: whole intact illustrated character. Same framing, size and three-quarter camera on cyan 1024 square background, no floor or shadows or text.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "cd41487d-ea41-4b8f-99dd-e748db765878"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "9252ccc3-2dcb-477b-b6a6-06b77d10494a"
+      },
+      "act": {
+        "kind": "nodeCreated",
+        "nodeId": "6aa432bd-fdfa-4262-83da-9312e62a77c0"
+      },
+      "downloads": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"6aa432bd-fdfa-4262-83da-9312e62a77c0\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/6cf43cb01dab2e69857bd4158c575f41.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"6aa432bd-fdfa-4262-83da-9312e62a77c0\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/d7c1445a83979c3f7cf7d154a0ca6a79.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "passing-09",
+      "x": 1005000,
+      "url": "/api/objects/e4540243c09c4aff14fbf1e8a3d7d703.png",
+      "pose": "Keep the BOTTOM-LEFT orange bird foot planted flat on the floor, center x443 sole y950. Lift only the BOTTOM-RIGHT orange bird foot into a tiny forward swing at center x692, sole y929.",
+      "prompt": "Create ONE complete mid-step cel of this exact round cute owl, a slow short waddle to the RIGHT. Keep the BOTTOM-LEFT orange bird foot planted flat on the floor, center x443 sole y950. Lift only the BOTTOM-RIGHT orange bird foot into a tiny forward swing at center x692, sole y929. These are the two orange FEET at the bottom, not the two lilac folded wings. Exactly one orange foot grounded and one orange foot lifted with a small visible gap, no crossed feet, no extra toes, no long legs or human knees. Feather belly still hides the short ankles. Tiny coherent body rise of about 5 pixels and a very small weight shift; no high hop. Preserve the big round head, plump belly, glossy eyes, lilac feather colors, white heart-shaped face and belly, yellow checked scarf with exact consistent checks. Scarf stays wrapped on neck, same two folded wings. Do not freeze only the upper body while moving detached feet: whole intact illustrated character. Same framing, size and three-quarter camera on cyan 1024 square background, no floor or shadows or text.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "10109cfd-3539-40ec-92a5-67e5b176ae51"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "9a46a7cf-ecef-4cd4-9b3b-4ed312129cf3"
+      },
+      "act": {
+        "kind": "nodeCreated",
+        "nodeId": "f10997f9-a944-4587-8115-61584f8672dc"
+      },
+      "downloads": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"f10997f9-a944-4587-8115-61584f8672dc\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/4bfecf919cd5b243e7e0c35f1179aa7b.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"f10997f9-a944-4587-8115-61584f8672dc\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/1fe36be04420c2c6becc9552ea2f9363.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "37ec35d9-4b66-4ca3-83c4-4d6953b91f19"
+  }
+}

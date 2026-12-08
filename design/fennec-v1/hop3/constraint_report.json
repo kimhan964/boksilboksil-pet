@@ -1,0 +1,49 @@
+{
+  "status": "Resolved by user override: translated-land fallback, <=4px eye step, air eye3px above stretch. Integrated and installed; see output/v1-hop3-20261115/completion.json.",
+  "registered_eyes": {
+    "land": [
+      138.78744239631337,
+      147.83745286971094
+    ],
+    "crouch": [
+      138.8260821917808,
+      158.7034794520548
+    ],
+    "stretch": [
+      139.48517331196155,
+      122.09141454618313
+    ],
+    "air": [
+      138.85249709639953,
+      149.1058569769371
+    ]
+  },
+  "eye_midpoint_x_spread_atlas": 0.6977309156481795,
+  "land_stretch_grounded_eye_step_adult_px": 10.69571460100262,
+  "air_eye_5px_above_stretch_required_clearance_adult_px": 16.222649586461447,
+  "walk_unique_drawings": 3,
+  "jump_unique_drawings": 4,
+  "source_sheet_sha256": "1a797d72a96a5662c00b47d0cd62242cac4d667a98315f2658b77d36718ab370",
+  "keys": {
+    "land": {
+      "scale": 0.47457508610325383,
+      "interior_translucent_pixels": 0,
+      "opaque_bottom": 233
+    },
+    "crouch": {
+      "scale": 0.4608198104508906,
+      "interior_translucent_pixels": 0,
+      "opaque_bottom": 233
+    },
+    "stretch": {
+      "scale": 0.4992883483309169,
+      "interior_translucent_pixels": 0,
+      "opaque_bottom": 233
+    },
+    "air": {
+      "scale": 0.4638132523976726,
+      "interior_translucent_pixels": 5,
+      "opaque_bottom": 233
+    }
+  }
+}

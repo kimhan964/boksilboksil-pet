@@ -1,0 +1,24 @@
+{
+  "job": {
+    "node": "ba6d46ac-b6ef-44c2-b0e6-d24844ede0ca",
+    "prompt": "COLOUR MATCH ONLY. Keep every contour, all face details, the exact two-foot walking stance and every pixel position of the SOURCE baby otter. Do not copy the reference adult anatomy or pose. Match the source fur, ivory belly and scarf to the REFERENCE adult palette. Current source fur is too orange/red and has too little blue. Muted caramel fur midtone RGB210,148,109: reduce red about7, add green about5 and blue about12 from current. Ivory cream RGB254,247,226. Olive scarf128,150,73. Preserve cheek pink, dark brown linework, original highlights, shape of eyes and plump baby belly, flat soles, tail and pure cyan backdrop. No movement, no resizing, no new details. Return the same full 1024 square image with only this subtle palette correction.",
+    "source": "https://3d.varco.ai/api/objects/8cf9dd5c31bfeaaae2acb93ac666bbbb.png",
+    "palette": "https://3d.varco.ai/api/objects/12dad54a251d17f7ba45d2447f53ba5d.png"
+  },
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"76680dec-0455-4c9b-9e18-b8b7d694e2f6\"\n}"
+      }
+    ]
+  },
+  "downloads": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"ba6d46ac-b6ef-44c2-b0e6-d24844ede0ca\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/fffe14f3056ec145ecd92fe40167ec2a.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"ba6d46ac-b6ef-44c2-b0e6-d24844ede0ca\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/814cd019b27a8a77c32761b963899f6e.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+      }
+    ]
+  }
+}

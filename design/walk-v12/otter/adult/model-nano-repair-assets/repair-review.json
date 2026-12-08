@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "runtime_frame": 4,
+      "source_phase": 34,
+      "file": "phase-34-nano-clean.png",
+      "head_shift_screen_px": [
+        -0.001176777366135866,
+        0.0067541595968623365
+      ],
+      "head_mean_abs_rgb_difference": [
+        1.6997007888294495,
+        3.24716656088494,
+        3.1084413818115877
+      ],
+      "head_fur_median_rgb_shift": [
+        0.0,
+        -4.0,
+        -4.0
+      ],
+      "sole_shift_screen_px": [
+        [
+          -0.10168888888888977,
+          0.0
+        ],
+        [
+          1.1319255813953495,
+          0.0
+        ]
+      ],
+      "supporting_foot": 0,
+      "silhouette_iou": 0.982011301051427,
+      "issues": [
+        "Swing sole shift exceeds0.5screenpx"
+      ]
+    }
+  ],
+  "pass": false,
+  "limits": "Local continuity gates only; visually review all60cels and native playback."
+}

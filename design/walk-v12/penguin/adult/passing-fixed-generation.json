@@ -1,0 +1,26 @@
+{
+  "workflow": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "source": "https://3d.varco.ai/api/objects/0dc2ecac0b1a5849aa8ba5a330979c67.png",
+  "jobs": [
+    {
+      "name": "passing-left-fixed",
+      "x": 1042000,
+      "prompt": "Walking passing: redraw LEFT foot lifted, sole centre x374,y868, and RIGHT foot planted flat, sole centre x648,y908. The right supporting foot moves LEFT from x681, left airborne foot moves RIGHT from x343. Keep left foot clearly 40 pixels above the ground. The planted right foot remains fully flat, not tilted. Edit the SOURCE 1024-square penguin, preserving all head/body/scarf pixels and proportions; keep the top of head at y151 and the broad belly exactly the same size. Do not stretch, slim or raise the torso. Exactly two short golden oval webbed feet connected with hidden tiny ankles, no long legs. Keep both eyes, lavender scarf knot at image RIGHT and original charcoal colours. One full-body cel on pure cyan without any floor or shadow. Change only the foot stance and a very small natural flipper counterbalance.",
+      "node": "7bc18ab3-fe27-4794-893e-6d546c74ddda"
+    },
+    {
+      "name": "passing-right-fixed",
+      "x": 1044000,
+      "prompt": "Opposite walking passing: redraw LEFT foot planted flat, sole centre x374,y908, and RIGHT foot lifted, sole centre x648,y868. Left supporting foot moves RIGHT from x343, right airborne foot moves LEFT from x681. Keep right foot clearly 40 pixels above the ground. Planted left foot remains fully flat, not tilted. Edit the SOURCE 1024-square penguin, preserving all head/body/scarf pixels and proportions; keep the top of head at y151 and the broad belly exactly the same size. Do not stretch, slim or raise the torso. Exactly two short golden oval webbed feet connected with hidden tiny ankles, no long legs. Keep both eyes, lavender scarf knot at image RIGHT and original charcoal colours. One full-body cel on pure cyan without any floor or shadow. Change only the foot stance and a very small natural flipper counterbalance.",
+      "node": "7712d6a3-3043-4d07-a248-f05a7f854f1c"
+    }
+  ],
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"fa5caf7a-1504-4efe-beee-94b395e6da86\"\n}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "baby": {
+    "screen_scale": 0.47569500000000003,
+    "stride_screen_px": 7.582672106068213,
+    "supports": [
+      {
+        "foot": 1,
+        "horizontal_drift_screen_px": 0.522948169374199,
+        "vertical_drift_screen_px": 0.0
+      },
+      {
+        "foot": 0,
+        "horizontal_drift_screen_px": 0.3317220708711314,
+        "vertical_drift_screen_px": 0.0
+      }
+    ],
+    "swings": [
+      {
+        "foot": 0,
+        "runtime_start": 30,
+        "total_forward_screen_px": 7.630151326590337,
+        "first_half_travel_fraction": 0.5378991555233721,
+        "forward_progress_screen_px": [
+          0.0,
+          0.2682868810395078,
+          0.6129248082975138,
+          0.6509593195891341,
+          1.2176948451664487,
+          1.4677534136009243,
+          1.793058282035389,
+          2.422159275469866,
+          2.445261255746445,
+          2.82744764820837,
+          2.824162832696345,
+          3.300089861049848,
+          3.441966564070782,
+          3.7855385081355095,
+          3.8419612295111563,
+          4.104251955088479,
+          4.3325644663800915,
+          4.5223683348145585,
+          4.675928774677608,
+          4.949545571683508,
+          5.172824273451305,
+          5.4401488085524505,
+          5.861004534129769,
+          6.092488345421387,
+          6.464868485284427,
+          6.762879897674942,
+          6.873924007867657,
+          7.1187824322027495,
+          7.554639497349832,
+          7.610678318528208,
+          7.630151326590337
+        ],
+        "minimum_four_cel_forward_screen_px": 0.736829826679049,
+        "warnings": []
+      },
+      {
+        "foot": 1,
+        "runtime_start": 0,
+        "total_forward_screen_px": 7.347915265800069,
+        "first_half_travel_fraction": 0.1997222985609999,
+        "forward_progress_screen_px": [
+          0.0,
+          -0.43036146489887983,
+          -0.17420953142374174,
+          0.37913360530340867,
+          -0.007182026262114505,
+          0.32268759217235754,
+          -0.22920999628972538,
+          -0.0508884209586995,
+          -0.15103198109567018,
+          0.40800181591023943,
+          0.8152662557732668,
+          0.7812669527791769,
+          1.2251712337136382,
+          0.9225741467909643,
+          1.5691701925653376,
+          1.4675425265170503,
+          2.3166698949515165,
+          2.1138277633859843,
+          2.9348284443204733,
+          2.870078857397786,
+          3.653368868689398,
+          3.671634237123868,
+          3.892455209006613,
+          4.309991223992824,
+          4.5213146281415675,
+          5.555621989931524,
+          5.807008079296224,
+          6.171233447730685,
+          6.521867530450891,
+          6.6325631461380965,
+          7.347915265800069
+        ],
+        "minimum_four_cel_forward_screen_px": -0.43002202626210817,
+        "warnings": [
+          "Airborne-foot travel is strongly concentrated in one half. Inspect the full cels and actual game; this is a timing diagnostic, not an automatic aesthetic rejection."
+        ]
+      }
+    ],
+    "limits": "Silhouette positions; does not validate foot identity or aesthetic quality. Inspect the whole-image and every-sole boards and native runtime. Swing time diagnostics assume the four-pose biped support schedule used by these banks, not arbitrary gaits."
+  }
+}

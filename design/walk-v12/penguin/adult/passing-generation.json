@@ -1,0 +1,34 @@
+{
+  "workflow": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "jobs": [
+    {
+      "name": "narrow-foot",
+      "x": 1035500,
+      "url": "https://3d.varco.ai/api/objects/59014d2a14911049dc3d6757574598a4.png",
+      "prompt": "Correct ONLY the RIGHT orange foot below the scarf of this complete penguin. Move that oval foot 40 pixels LEFT under the belly: its centre should be x630 instead of x667. Keep the LEFT foot at x406 unchanged. Flat right sole should touch y898, aligned with left foot's ground. The foot stays broad and flat, attached by a very short hidden ankle; no visible long leg. Preserve entire head, body, flippers, scarf, eyes, beak, colours and framing exactly. No translation of whole penguin, no new outlines or feet. One complete 1024-square cel on cyan.",
+      "node": "1a98abf1-da5c-4b18-b4c7-196f1f6597d6"
+    },
+    {
+      "name": "passing-left",
+      "x": 1037500,
+      "url": "https://3d.varco.ai/api/objects/4d34c75c76a779ddbad780c0a75ae4b1.jpg",
+      "prompt": "Create one precise full-body walking passing cel of this exact plump penguin. LEFT orange foot is lifted clear of ground: rounded sole centre x388,y855. RIGHT orange foot supports the body flat on the floor, sole centre x674,y896. Exactly two short webbed feet, no knees or long shins. Move the whole head and broad body upward by just 12 pixels while retaining their exact size and thickness; subtle natural weight over the right support, no camera turn. Flippers gently counterbalance; scarf knot and hanging end remain on image RIGHT. Keep both big eyes, beak, white face patches, muted charcoal feather colour, lavender scarf and cute chubby silhouette identical. Full body on same cyan square, fixed 1024 framing, no floor, text, props or shadow. This is a walking step, not a jump: right foot remains planted.",
+      "node": "f5792707-6e97-499b-a50d-500afb34c7ad"
+    },
+    {
+      "name": "passing-right",
+      "x": 1039500,
+      "url": "https://3d.varco.ai/api/objects/4d34c75c76a779ddbad780c0a75ae4b1.jpg",
+      "prompt": "Create one precise full-body walking passing cel of this exact plump penguin. RIGHT orange foot is lifted clear of ground: rounded sole centre x674,y855. LEFT orange foot supports the body flat on the floor, sole centre x388,y896. Exactly two short webbed feet, no knees or long shins. Move the whole head and broad body upward by just 12 pixels while retaining their exact size and thickness; subtle natural weight over the left support, no camera turn. Flippers gently counterbalance; scarf knot and hanging end remain on image RIGHT. Keep both big eyes, beak, white face patches, muted charcoal feather colour, lavender scarf and cute chubby silhouette identical. Full body on same cyan square, fixed 1024 framing, no floor, text, props or shadow. This is a walking step, not a jump: left foot remains planted.",
+      "node": "cd458482-206d-4fd0-a6cc-4649045c618a"
+    }
+  ],
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"295d9bf3-3c16-4a92-90ff-2bcbb140a792\"\n}"
+      }
+    ]
+  }
+}

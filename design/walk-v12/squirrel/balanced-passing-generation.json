@@ -1,0 +1,128 @@
+{
+  "jobs": [
+    {
+      "stage": "adult",
+      "name": "passing-03-balanced",
+      "source": "https://3d.varco.ai/api/objects/e04b33eb0b261caf333fa94bf7166952.png",
+      "edit": "Move ONLY the planted RIGHT hind paw at lower right 28 pixels RIGHT, target sole midpoint x=771,y=911. Keep its entire sole flat at the SAME y=911 ground. Keep the raised LEFT hind paw unchanged.",
+      "prompt": "Precise walking-cel correction to this exact complete adult squirrel on its same 1024x1024 cyan canvas. Move ONLY the planted RIGHT hind paw at lower right 28 pixels RIGHT, target sole midpoint x=771,y=911. Keep its entire sole flat at the SAME y=911 ground. Keep the raised LEFT hind paw unchanged. Keep each paw's EXACT original width, height, tan color and toe outlines. Naturally connect the short ankles to the original broad chubby body. Exactly two hind paws, no crossing, no extra feet, no long limbs. Preserve every other feature and its coordinates: face, ears, glossy eyes, pink cheeks, round tummy, front arms, huge curled tail with cream stripe, the acorn bag and its complete diagonal strap. Keep the original warm muted fur, pale cream and brown outlines exactly, with no increase of orange saturation and no whitening. No head/body movement, no camera or scale change. Return one full character with only the small foot-position corrections.",
+      "input": "aa233cc9-0f08-41c1-8d95-3778de7e3ee5",
+      "text": "1e6b7158-9803-43d5-9342-ccd265f5d418",
+      "node": "519726ae-ec1e-47dd-8900-436a92cf5cad",
+      "downloads": [
+        {
+          "nodeId": "519726ae-ec1e-47dd-8900-436a92cf5cad",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/fd87636ff5e256d97af117c3383cfd7e.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "519726ae-ec1e-47dd-8900-436a92cf5cad",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/7cea44353db909165cb2f36974563081.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "stage": "adult",
+      "name": "passing-09-balanced",
+      "source": "https://3d.varco.ai/api/objects/47a1aa800697f8003d7718fdcfc353b2.png",
+      "edit": "Move the planted LEFT hind paw below the tail 32 pixels LEFT, target sole midpoint x=488,y=898, flat on the SAME y=898 ground. Move the raised RIGHT hind paw 30 pixels RIGHT, target sole midpoint x=771,y=873; keep it raised by the same amount and keep its side-view toe shape.",
+      "prompt": "Precise walking-cel correction to this exact complete adult squirrel on its same 1024x1024 cyan canvas. Move the planted LEFT hind paw below the tail 32 pixels LEFT, target sole midpoint x=488,y=898, flat on the SAME y=898 ground. Move the raised RIGHT hind paw 30 pixels RIGHT, target sole midpoint x=771,y=873; keep it raised by the same amount and keep its side-view toe shape. Keep each paw's EXACT original width, height, tan color and toe outlines. Naturally connect the short ankles to the original broad chubby body. Exactly two hind paws, no crossing, no extra feet, no long limbs. Preserve every other feature and its coordinates: face, ears, glossy eyes, pink cheeks, round tummy, front arms, huge curled tail with cream stripe, the acorn bag and its complete diagonal strap. Keep the original warm muted fur, pale cream and brown outlines exactly, with no increase of orange saturation and no whitening. No head/body movement, no camera or scale change. Return one full character with only the small foot-position corrections.",
+      "input": "03b3425d-16f8-48f0-a90c-0079d927be69",
+      "text": "17b0c7eb-ca5c-41f3-8b95-4af4a71467b0",
+      "node": "9cbeb6e8-17d7-4493-a0dc-69aab3df65ee",
+      "downloads": [
+        {
+          "nodeId": "9cbeb6e8-17d7-4493-a0dc-69aab3df65ee",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/cdabc128087ce12b1c8b1dfa51dc2f64.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "9cbeb6e8-17d7-4493-a0dc-69aab3df65ee",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/c2550d796c5424d2167771005d2806c9.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "stage": "baby",
+      "name": "passing-03-balanced",
+      "source": "https://3d.varco.ai/api/objects/ef7a0f597d328f384f41a37e306af362.png",
+      "edit": "Move the planted RIGHT hind paw 16 pixels RIGHT, target sole midpoint x=724,y=876, flat on the SAME y=876 ground. Move the raised LEFT hind paw 33 pixels LEFT, target sole midpoint x=472,y=852; keep its original low lift and side-view toe shape.",
+      "prompt": "Precise walking-cel correction to this exact complete baby squirrel on its same 1024x1024 cyan canvas. Move the planted RIGHT hind paw 16 pixels RIGHT, target sole midpoint x=724,y=876, flat on the SAME y=876 ground. Move the raised LEFT hind paw 33 pixels LEFT, target sole midpoint x=472,y=852; keep its original low lift and side-view toe shape. Keep each paw's EXACT original width, height, tan color and toe outlines. Naturally connect the short ankles to the original broad chubby body. Exactly two hind paws, no crossing, no extra feet, no long limbs. Preserve every other feature and its coordinates: face, ears, glossy eyes, pink cheeks, round tummy, front arms, huge curled tail with cream stripe, no new accessories. Keep the original warm muted fur, pale cream and brown outlines exactly, with no increase of orange saturation and no whitening. No head/body movement, no camera or scale change. Return one full character with only the small foot-position corrections.",
+      "input": "17d1ccf2-93b3-4dac-9fd6-849b6cb7143d",
+      "text": "02539e34-dea2-4bcd-8ef3-29681e7e15ef",
+      "node": "54f7cbc4-673a-4b24-94b7-5303a18c2deb",
+      "downloads": [
+        {
+          "nodeId": "54f7cbc4-673a-4b24-94b7-5303a18c2deb",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/90ecf067ae651b72ddd61e985150a5b8.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "54f7cbc4-673a-4b24-94b7-5303a18c2deb",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/fc44d40240fab8149d290344bc9e496f.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "stage": "baby",
+      "name": "passing-09-balanced",
+      "source": "https://3d.varco.ai/api/objects/74a32d18760f49a7ce93883aafe5a1f9.png",
+      "edit": "Move the planted LEFT hind paw below the tail 42 pixels LEFT, target sole midpoint x=472,y=865, flat on the SAME y=865 ground. Move the raised RIGHT hind paw 18 pixels RIGHT, target sole midpoint x=723,y=838; keep its original low lift and side-view toe shape.",
+      "prompt": "Precise walking-cel correction to this exact complete baby squirrel on its same 1024x1024 cyan canvas. Move the planted LEFT hind paw below the tail 42 pixels LEFT, target sole midpoint x=472,y=865, flat on the SAME y=865 ground. Move the raised RIGHT hind paw 18 pixels RIGHT, target sole midpoint x=723,y=838; keep its original low lift and side-view toe shape. Keep each paw's EXACT original width, height, tan color and toe outlines. Naturally connect the short ankles to the original broad chubby body. Exactly two hind paws, no crossing, no extra feet, no long limbs. Preserve every other feature and its coordinates: face, ears, glossy eyes, pink cheeks, round tummy, front arms, huge curled tail with cream stripe, no new accessories. Keep the original warm muted fur, pale cream and brown outlines exactly, with no increase of orange saturation and no whitening. No head/body movement, no camera or scale change. Return one full character with only the small foot-position corrections.",
+      "input": "6d293024-1da3-4c13-9b6e-e5565d022e15",
+      "text": "efc35362-4d68-4f07-89dc-9393f7b81e42",
+      "node": "7f2f5fc3-fc39-48d0-ad7f-d47e872e9073",
+      "downloads": [
+        {
+          "nodeId": "7f2f5fc3-fc39-48d0-ad7f-d47e872e9073",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/a3647d580d0605d76f54e2b85bfcb4af.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "7f2f5fc3-fc39-48d0-ad7f-d47e872e9073",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/c861497a9afd6968313cba5c68a9aad6.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "39a9320e-8037-47c0-beda-eee30ac16755"
+  }
+}

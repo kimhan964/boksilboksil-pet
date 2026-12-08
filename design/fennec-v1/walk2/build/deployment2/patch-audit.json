@@ -1,0 +1,26 @@
+{
+  "status": "PREPARED_NOT_INSTALLED",
+  "before_sha256": "44e4e5c26073f2bae6956934ad1086e0342510d86e498f50aeaaf47f1721a73c",
+  "candidate_sha256": "af0e646ceb398f186267427d6c7d5ce2e894af3639c83340adfe7ef82389cc04",
+  "changed": [
+    ".godot/imported/adult.png-dc917ba2a0c0db0de2587e18b507d777.ctex",
+    ".godot/imported/baby.png-ceb6bd84ffbcc3f70f938ff35d5b149e.ctex",
+    "assets/emotions-v1/fox/adult.png",
+    "assets/emotions-v1/fox/baby.png",
+    "design/fennec-v1/walk2/build/manifest.json",
+    "scripts/desktop_pet_view.gd"
+  ],
+  "added": [],
+  "other_species_resource_changes": 0,
+  "untouched_resources": 686,
+  "resource_sha256": {
+    ".godot/imported/adult.png-dc917ba2a0c0db0de2587e18b507d777.ctex": "52784a3e6d414cdbc917c87a4bc7cff566233aaf78bfdfd108970516f94af536",
+    ".godot/imported/baby.png-ceb6bd84ffbcc3f70f938ff35d5b149e.ctex": "52784a3e6d414cdbc917c87a4bc7cff566233aaf78bfdfd108970516f94af536",
+    "assets/emotions-v1/fox/adult.png": "79816fcf43d4a750aa308207f4daf4f0ac62e08a7268e3cf7cd7679c898b98f6",
+    "assets/emotions-v1/fox/adult.png.import": "307500dd2e1b324bf280bbb23701a2ded133593e395765f9ef2f18c8d2e222fb",
+    "assets/emotions-v1/fox/baby.png": "79816fcf43d4a750aa308207f4daf4f0ac62e08a7268e3cf7cd7679c898b98f6",
+    "assets/emotions-v1/fox/baby.png.import": "f93b07318ea4da78539ad8cb6f00e95542952e344cc72aa8425d2fea3ec2222d",
+    "design/fennec-v1/walk2/build/manifest.json": "1bc4beec9eb0891d83f88f9dd9465292790816f855e0c1d904daea769ce6cf9b",
+    "scripts/desktop_pet_view.gd": "f0fb99b4d55d33410016468a33168892578f553b471dc05475544963d10f2c21"
+  }
+}

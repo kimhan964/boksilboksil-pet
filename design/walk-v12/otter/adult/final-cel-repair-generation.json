@@ -1,0 +1,141 @@
+{
+  "prompt": "Precise minimal cleanup of this existing full-body animation cel. Keep exactly the same pose and proportions, same head/face, same positions of every paw and tail, same muted colours and shading. Do not change the face or repaint the character. Repair only cyan/gray contamination and blurred double outlines on the hind-paw edges: replace contaminated fur with the immediately adjacent caramel tone and continue the adjacent single dark-brown contour cleanly. Keep the toes short and round in their exact current locations, no extra toes. No colour grading, no saturation increase, no sharpening elsewhere, no slimming, no recentering, no shadows or text. Preserve the original solid cyan background. This is one coherent full-body cel, not separate parts.",
+  "txt": {
+    "kind": "nodeCreated",
+    "nodeId": "6abb8ce6-9811-4757-93a6-1a342785636b"
+  },
+  "jobs": [
+    {
+      "phase": 34,
+      "upload": {
+        "url": "https://3d.varco.ai/api/objects/d760f1a422937b977056ec6c1474c53f.png",
+        "key": "d760f1a422937b977056ec6c1474c53f",
+        "valueInput": {
+          "type": "image",
+          "url": "https://3d.varco.ai/api/objects/d760f1a422937b977056ec6c1474c53f.png"
+        }
+      },
+      "src": {
+        "kind": "nodeCreated",
+        "nodeId": "edd8482c-f502-4e72-a836-c717c93ec243"
+      },
+      "edit": {
+        "kind": "nodeCreated",
+        "nodeId": "b6f8b056-2361-4655-9fac-808b792cfde9"
+      }
+    },
+    {
+      "phase": 35,
+      "upload": {
+        "url": "https://3d.varco.ai/api/objects/361d2aef81d7bacadfd13996ea11c539.png",
+        "key": "361d2aef81d7bacadfd13996ea11c539",
+        "valueInput": {
+          "type": "image",
+          "url": "https://3d.varco.ai/api/objects/361d2aef81d7bacadfd13996ea11c539.png"
+        }
+      },
+      "src": {
+        "kind": "nodeCreated",
+        "nodeId": "f0889d07-8e06-40a6-8631-ed3e8a829a8d"
+      },
+      "edit": {
+        "kind": "nodeCreated",
+        "nodeId": "24904ae2-00d0-4b41-ace4-c10eb5caebfd"
+      }
+    },
+    {
+      "phase": 22,
+      "upload": {
+        "url": "https://3d.varco.ai/api/objects/29d6dd3c7a0c6b956d235388e6dc26ed.png",
+        "key": "29d6dd3c7a0c6b956d235388e6dc26ed",
+        "valueInput": {
+          "type": "image",
+          "url": "https://3d.varco.ai/api/objects/29d6dd3c7a0c6b956d235388e6dc26ed.png"
+        }
+      },
+      "src": {
+        "kind": "nodeCreated",
+        "nodeId": "510c7030-dc88-405b-a416-c7efde478446"
+      },
+      "edit": {
+        "kind": "nodeCreated",
+        "nodeId": "e576978b-a859-4f72-9c22-14c2c0692705"
+      }
+    }
+  ],
+  "executionId": "7772f317-b351-40b1-b8c3-82fec2d8f4e9",
+  "downloads": [
+    {
+      "phase": 34,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"b6f8b056-2361-4655-9fac-808b792cfde9\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/109feb5024c746d7cb6d41f37d023dac.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "phase": 35,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"24904ae2-00d0-4b41-ace4-c10eb5caebfd\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/0972d251919f2a2d84c4b71e6dfecbfd.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "phase": 22,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"e576978b-a859-4f72-9c22-14c2c0692705\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/980e95b0eb5294d613bc9ffec64bbeec.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    }
+  ],
+  "model_comparison": {
+    "executionId": "e573cadb-3329-457f-ac45-3845a78ffb7a",
+    "jobs": [
+      {
+        "model": "gpt-image-2-medium",
+        "node": "7e9ba1fc-a789-4c7f-b9a4-9b30ca84a232"
+      },
+      {
+        "model": "nano-banana-pro",
+        "node": "850bcd1e-58e2-466f-913b-320e9a1043b4"
+      }
+    ],
+    "downloads": [
+      {
+        "model": "gpt-image-2-medium",
+        "node": "7e9ba1fc-a789-4c7f-b9a4-9b30ca84a232",
+        "download": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"7e9ba1fc-a789-4c7f-b9a4-9b30ca84a232\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/344e7f7d4ec4f2de432df12c755c7d57.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      },
+      {
+        "model": "nano-banana-pro",
+        "node": "850bcd1e-58e2-466f-913b-320e9a1043b4",
+        "download": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"850bcd1e-58e2-466f-913b-320e9a1043b4\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/5a8ecf4edf13660136748d38168feec2.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

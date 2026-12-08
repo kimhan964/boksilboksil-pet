@@ -1,0 +1,20 @@
+{
+  "adult": {
+    "screen_scale": 0.35200000000000004,
+    "stride_screen_px": 15.687385004250231,
+    "supports": [
+      {
+        "foot": 1,
+        "horizontal_drift_screen_px": 0.5566142864263066,
+        "vertical_drift_screen_px": 0.35200000000000004
+      },
+      {
+        "foot": 0,
+        "horizontal_drift_screen_px": 0.511913111507683,
+        "vertical_drift_screen_px": 0.0
+      }
+    ],
+    "limits": "Silhouette positions; does not validate foot identity or aesthetic quality. Inspect the whole-image and every-sole boards and native runtime.",
+    "asset_context": "Uninstalled four-key trial in adult/trial-assets; original source assets restored. Not the currently installed adult bank."
+  }
+}

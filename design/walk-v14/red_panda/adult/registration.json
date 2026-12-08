@@ -1,0 +1,114 @@
+{
+  "stride": 35.810481178131006,
+  "camera_scale": 0.4300952410843445,
+  "records": [
+    {
+      "index": 0,
+      "phase": 0,
+      "translation": [
+        13,
+        75
+      ],
+      "source": {
+        "head_width": 410,
+        "head_center": 248.0,
+        "mass_center_x": 259.214582323121,
+        "height": 398,
+        "feet": [
+          [
+            196.95594713656388,
+            452.0
+          ],
+          [
+            367.0452830188679,
+            452.0
+          ]
+        ],
+        "top": 55,
+        "bottom": 452
+      },
+      "rigid_dx_source": 0.0
+    },
+    {
+      "index": 1,
+      "phase": 15,
+      "translation": [
+        18,
+        75
+      ],
+      "source": {
+        "head_width": 408,
+        "head_center": 247.0,
+        "mass_center_x": 257.5505285021925,
+        "height": 394,
+        "feet": [
+          [
+            222.1344537815126,
+            451.0
+          ],
+          [
+            340.3991769547325,
+            452.0
+          ]
+        ],
+        "top": 59,
+        "bottom": 452
+      },
+      "rigid_dx_source": 5.830669297242423
+    },
+    {
+      "index": 2,
+      "phase": 30,
+      "translation": [
+        6,
+        74
+      ],
+      "source": {
+        "head_width": 403,
+        "head_center": 248.5,
+        "mass_center_x": 257.99876851886404,
+        "height": 393,
+        "feet": [
+          [
+            246.64377682403432,
+            453.0
+          ],
+          [
+            333.47136563876654,
+            453.0
+          ]
+        ],
+        "top": 61,
+        "bottom": 453
+      },
+      "rigid_dx_source": -8.056956153684553
+    },
+    {
+      "index": 3,
+      "phase": 45,
+      "translation": [
+        20,
+        75
+      ],
+      "source": {
+        "head_width": 404,
+        "head_center": 247.0,
+        "mass_center_x": 257.16950290275764,
+        "height": 400,
+        "feet": [
+          [
+            209.5608695652174,
+            452.0
+          ],
+          [
+            354.2487804878049,
+            449.0
+          ]
+        ],
+        "top": 53,
+        "bottom": 452
+      },
+      "rigid_dx_source": 8.210514338239449
+    }
+  ]
+}

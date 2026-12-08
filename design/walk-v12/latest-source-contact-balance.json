@@ -1,0 +1,252 @@
+[
+  {
+    "species": "otter",
+    "stage": "baby",
+    "head_centers": [
+      569.2043322553919,
+      578.2680756323794,
+      569.1553993643583,
+      569.8698946424569
+    ],
+    "near_forward_source_px": 141.9029845334406,
+    "far_backward_source_px": 20.781054183503215,
+    "support_progress_source_px": [
+      7.490645046746181,
+      13.290409136757035,
+      46.865722241733124,
+      95.03726229170746
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "limits": "Authored contacts and passing poses, head silhouette reference; not a foot identity or gait quality pass. Negative travel warrants visual review."
+  },
+  {
+    "species": "otter",
+    "stage": "adult",
+    "head_centers": [
+      588.1296347410065,
+      591.5702374780913,
+      588.0982945143618,
+      589.171258869233
+    ],
+    "near_forward_source_px": 109.52103111797942,
+    "far_backward_source_px": 59.278275867855086,
+    "support_progress_source_px": [
+      33.99994515889705,
+      25.278330708958038,
+      32.377976018121444,
+      77.14305509985797
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "limits": "Authored contacts and passing poses, head silhouette reference; not a foot identity or gait quality pass. Negative travel warrants visual review."
+  },
+  {
+    "species": "squirrel",
+    "stage": "baby",
+    "head_centers": [
+      527.2415124458172,
+      529.5121382696457,
+      527.8989813298181,
+      530.7929913796368
+    ],
+    "near_forward_source_px": 87.66646676642279,
+    "far_backward_source_px": 36.11866629397184,
+    "support_progress_source_px": [
+      26.86149613099576,
+      9.257170162976081,
+      47.043568589938445,
+      40.62289817648434
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "limits": "Authored contacts and passing poses, head silhouette reference; not a foot identity or gait quality pass. Negative travel warrants visual review."
+  },
+  {
+    "species": "squirrel",
+    "stage": "adult",
+    "head_centers": [
+      532.0892508285128,
+      535.1236172785401,
+      532.668680982103,
+      533.2071773456871
+    ],
+    "near_forward_source_px": 95.24582435280757,
+    "far_backward_source_px": 56.03044909733296,
+    "support_progress_source_px": [
+      43.20129552778883,
+      12.829153569544133,
+      43.35710635170943,
+      51.88871800109814
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "limits": "Authored contacts and passing poses, head silhouette reference; not a foot identity or gait quality pass. Negative travel warrants visual review."
+  },
+  {
+    "species": "raccoon",
+    "stage": "baby",
+    "head_centers": [
+      597.814960407639,
+      586.204634088746,
+      591.6686852432173,
+      586.2059436278896
+    ],
+    "near_forward_source_px": 78.04326671966447,
+    "far_backward_source_px": 29.547123532619935,
+    "support_progress_source_px": [
+      22.749284912208623,
+      6.797838620411312,
+      16.305439690343746,
+      61.73782702932073
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "limits": "Authored contacts and passing poses, head silhouette reference; not a foot identity or gait quality pass. Negative travel warrants visual review."
+  },
+  {
+    "species": "raccoon",
+    "stage": "adult",
+    "head_centers": [
+      653.9186163242473,
+      654.0033238875699,
+      654.0095530378198,
+      654.2365309309679
+    ],
+    "near_forward_source_px": 33.43928622368327,
+    "far_backward_source_px": 21.98835500359621,
+    "support_progress_source_px": [
+      13.303670100162321,
+      8.68468490343389,
+      18.768785241708144,
+      14.670500981975124
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "limits": "Authored contacts and passing poses, head silhouette reference; not a foot identity or gait quality pass. Negative travel warrants visual review."
+  },
+  {
+    "species": "fox",
+    "stage": "baby",
+    "head_centers": [
+      586.7232059790362,
+      586.9271480110865,
+      586.9723147910792,
+      587.1800333351592
+    ],
+    "near_forward_source_px": 73.5397983705048,
+    "far_backward_source_px": 35.51508371155899,
+    "support_progress_source_px": [
+      13.269035621096009,
+      22.246048090462978,
+      33.3139996015239,
+      40.225798768980894
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "limits": "Authored contacts and passing poses, head silhouette reference; not a foot identity or gait quality pass. Negative travel warrants visual review."
+  },
+  {
+    "species": "fox",
+    "stage": "adult",
+    "head_centers": [
+      627.5765372143651,
+      627.8903131960544,
+      628.1031755086518,
+      628.3773722965062
+    ],
+    "near_forward_source_px": 50.277672539519244,
+    "far_backward_source_px": 37.495144425836315,
+    "support_progress_source_px": [
+      15.384164331203806,
+      22.11098009463251,
+      17.998695981959827,
+      32.27897655755942
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "limits": "Authored contacts and passing poses, head silhouette reference; not a foot identity or gait quality pass. Negative travel warrants visual review."
+  },
+  {
+    "species": "bear",
+    "stage": "adult",
+    "head_centers": [
+      535.9344965213971,
+      536.1415888206326,
+      535.5514695032367,
+      537.1535905297544
+    ],
+    "near_forward_source_px": 28.685416083443442,
+    "far_backward_source_px": 26.6962463096678,
+    "support_progress_source_px": [
+      14.922881852352816,
+      11.773364457314983,
+      8.226163140197968,
+      20.459252943245474
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "limits": "Authored contacts and passing poses, head silhouette reference; not a foot identity or gait quality pass. Negative travel warrants visual review."
+  },
+  {
+    "species": "owl",
+    "stage": "adult",
+    "head_centers": [
+      546.9149088226479,
+      547.2569825314164,
+      546.967313041587,
+      547.2925297532074
+    ],
+    "near_forward_source_px": 34.70771819160706,
+    "far_backward_source_px": 30.495233256908705,
+    "support_progress_source_px": [
+      17.237076659781565,
+      13.25815659712714,
+      22.410631519827405,
+      12.297086671779653
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "limits": "Authored contacts and passing poses, head silhouette reference; not a foot identity or gait quality pass. Negative travel warrants visual review."
+  }
+]

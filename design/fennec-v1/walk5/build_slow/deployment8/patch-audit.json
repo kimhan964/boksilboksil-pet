@@ -1,0 +1,15 @@
+{
+  "status": "PREPARED_NOT_INSTALLED",
+  "before_sha256": "66edf6bcff1027ea4b246dfcac53cf0b2db2e8753c92b96d303632fe70e30fc0",
+  "candidate_sha256": "463ba6c34c1eca5e50e699f328f440b9d0758e918b2b513e58a5ece454c48f3f",
+  "changed": [
+    "design/fennec-v1/walk5/build/manifest.json"
+  ],
+  "added": [],
+  "other_species_resource_changes": 0,
+  "all_other_resources_unchanged": true,
+  "untouched_resources": 717,
+  "resource_sha256": {
+    "design/fennec-v1/walk5/build/manifest.json": "61c57432d6ad906c8518fa424d0c594aea0ca684a208ef6b9266589d62dc30d8"
+  }
+}

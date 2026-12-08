@@ -1,0 +1,48 @@
+{
+  "run": {
+    "kind": "runStarted",
+    "executionId": "1b13e646-4906-4eb5-ae95-0ee888cad4b9"
+  },
+  "jobs": [
+    {
+      "stage": "adult",
+      "name": "passing-03",
+      "source": "https://3d.varco.ai/api/objects/48838b5b92e2552153a10baa0b299f1b.png",
+      "reference": "https://3d.varco.ai/api/objects/f5f4803626b716dd8f26d6768dc05af3.png",
+      "node": "638bcb82-754b-42ee-8660-265abcddb19c",
+      "prompt": "Edit this adult fox walking contact pose into its next passing pose. Lift the big hind paw on the VIEWER'S LEFT below the large tail. Bend its short leg so the entire sole rises 40px and the paw swings FORWARD RIGHT about 30px. Keep the small RIGHT hind paw at the opposite edge planted, shifting it slightly backward LEFT about 15px. Toes point gently down, no enlarged paw pads facing camera. Exactly TWO hind paws and TWO front arms, no extra limbs. Whole animal remains broad, round and short-limbed. Only tiny natural head/torso weight shift, at most 6px upward and 5px toward supporting foot; never stretch the torso or supporting leg. Preserve exact orange/cream/brown/pink palette of neutral reference image. Preserve the huge tail's white tip silhouette and pattern, scarf bow, glossy eyes and all arm outlines. Same 1024 square camera/framing, cyan background, no text, floor or shadow.",
+      "url": "/api/objects/b438cd693ac4063316c9e76e5507fc7e.png",
+      "status": "success"
+    },
+    {
+      "stage": "adult",
+      "name": "passing-09",
+      "source": "https://3d.varco.ai/api/objects/80ccee25199924e7d2fef52f63046b6a.png",
+      "reference": "https://3d.varco.ai/api/objects/f5f4803626b716dd8f26d6768dc05af3.png",
+      "node": "0181fd1d-a743-4cd9-ab81-8bae2d2dbb2b",
+      "prompt": "Edit this adult fox walking contact pose into its next passing pose. Lift the small hind paw on the VIEWER'S RIGHT edge of the image, under the far front arm, opposite the large tail. Curl its short leg so the ENTIRE paw sole is 40px above the planted foot. Move it slightly forward RIGHT, not toward the camera. Keep the big LEFT paw BELOW THE TAIL planted, shifting its short leg about 25px BACKWARD LEFT. The paw beside the tail MUST stay on the ground. Toes point gently down, no enlarged paw pads facing camera. Exactly TWO hind paws and TWO front arms, no extra limbs. Whole animal remains broad, round and short-limbed. Only tiny natural head/torso weight shift, at most 6px upward and 5px toward supporting foot; never stretch the torso or supporting leg. Preserve exact orange/cream/brown/pink palette of neutral reference image. Preserve the huge tail's white tip silhouette and pattern, scarf bow, glossy eyes and all arm outlines. Same 1024 square camera/framing, cyan background, no text, floor or shadow.",
+      "url": "/api/objects/7f923d8070ea4b318797c47018e8b7ce.png",
+      "status": "success"
+    },
+    {
+      "stage": "baby",
+      "name": "passing-03",
+      "source": "https://3d.varco.ai/api/objects/59f9efe86b885c79568ecbd4ac0983ef.png",
+      "reference": "https://3d.varco.ai/api/objects/05419dac0921cc734846b5dcce4a41a3.png",
+      "node": "bef3f185-b139-4e1b-9be0-9c4f8d582df8",
+      "prompt": "Edit this baby fox walking contact pose into its next passing pose. Lift the big hind paw on the VIEWER'S LEFT below the large tail. Bend its short leg so the entire sole rises 40px and the paw swings FORWARD RIGHT about 30px. Keep the small RIGHT hind paw at the opposite edge planted, shifting it slightly backward LEFT about 15px. Toes point gently down, no enlarged paw pads facing camera. Exactly TWO hind paws and TWO front arms, no extra limbs. Whole animal remains broad, round and short-limbed. Only tiny natural head/torso weight shift, at most 6px upward and 5px toward supporting foot; never stretch the torso or supporting leg. Preserve exact orange/cream/brown/pink palette of neutral reference image. Preserve the huge tail's white tip silhouette and pattern, scarf bow, glossy eyes and all arm outlines. Same 1024 square camera/framing, cyan background, no text, floor or shadow.",
+      "url": "/api/objects/268c5ccad85ad359c6916bfb46bfcc21.png",
+      "status": "success"
+    },
+    {
+      "stage": "baby",
+      "name": "passing-09",
+      "source": "https://3d.varco.ai/api/objects/6d824a9b6da3bc27b4089edaa7a63232.png",
+      "reference": "https://3d.varco.ai/api/objects/05419dac0921cc734846b5dcce4a41a3.png",
+      "node": "31049910-2b22-4f85-aa18-e1189e45dbbf",
+      "prompt": "Edit this baby fox walking contact pose into its next passing pose. Lift the small hind paw on the VIEWER'S RIGHT edge of the image, under the far front arm, opposite the large tail. Curl its short leg so the ENTIRE paw sole is 40px above the planted foot. Move it slightly forward RIGHT, not toward the camera. Keep the big LEFT paw BELOW THE TAIL planted, shifting its short leg about 25px BACKWARD LEFT. The paw beside the tail MUST stay on the ground. Toes point gently down, no enlarged paw pads facing camera. Exactly TWO hind paws and TWO front arms, no extra limbs. Whole animal remains broad, round and short-limbed. Only tiny natural head/torso weight shift, at most 6px upward and 5px toward supporting foot; never stretch the torso or supporting leg. Preserve exact orange/cream/brown/pink palette of neutral reference image. Preserve the huge tail's white tip silhouette and pattern, scarf bow, glossy eyes and all arm outlines. Same 1024 square camera/framing, cyan background, no text, floor or shadow.",
+      "url": "/api/objects/2df1ab1b00111f6e48b96ac8ac6a9fb9.png",
+      "status": "success"
+    }
+  ]
+}

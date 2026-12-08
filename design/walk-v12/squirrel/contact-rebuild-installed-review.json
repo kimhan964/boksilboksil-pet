@@ -1,0 +1,275 @@
+{
+  "date": "2026-10-04",
+  "installed_stage": "adult",
+  "naturalness_approved": false,
+  "scope": "Squirrel adult candidate, unchanged baby control; 16-species scope remains active",
+  "native_captures": 1341,
+  "native": {
+    "right": [
+      {
+        "species": "squirrel",
+        "stage": "baby",
+        "captures": 289,
+        "head_band": [
+          120,
+          150
+        ],
+        "root_speed": 7.267062013970739,
+        "head_offset_range_px": 2.4349700001698693,
+        "head_100ms_travel_min_px": 0.11237045176051197,
+        "head_100ms_travel_max_px": 1.2183216574578637,
+        "head_100ms_speed_min": 1.1237045176051188,
+        "head_100ms_speed_max": 12.183216574578653,
+        "reversal_windows_over_quarter_pixel": 0,
+        "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+        "slow_window_fraction": 0.04240282685512368,
+        "fast_window_fraction": 0.0,
+        "vertical_review": {
+          "head_offset_range_px": 0.6284737460614451,
+          "max_adjacent_head_offset_jump_px": 0.07321169967849528,
+          "body_bbox_width_range_px": [
+            70,
+            71
+          ],
+          "body_bbox_height_range_px": [
+            70,
+            72
+          ],
+          "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+        },
+        "loop_head_jumps_px": [
+          -0.19706545034784995,
+          -0.11630016343497118
+        ],
+        "loop_head_y_jumps_px": [
+          0.059826058671660576,
+          0.04786721272421346
+        ],
+        "stop_head_jumps_px": [
+          -0.19716532106531304
+        ],
+        "stop_head_y_jumps_px": [
+          0.055760464923196196
+        ],
+        "idle_captures": 46
+      },
+      {
+        "species": "squirrel",
+        "stage": "adult",
+        "captures": 290,
+        "head_band": [
+          114,
+          147
+        ],
+        "root_speed": 8.998043495891029,
+        "head_offset_range_px": 1.1703401378526905,
+        "head_100ms_travel_min_px": 0.5002894447835615,
+        "head_100ms_travel_max_px": 1.15869625524806,
+        "head_100ms_speed_min": 5.002894447835611,
+        "head_100ms_speed_max": 11.586962552480589,
+        "reversal_windows_over_quarter_pixel": 0,
+        "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+        "slow_window_fraction": 0.0,
+        "fast_window_fraction": 0.0,
+        "vertical_review": {
+          "head_offset_range_px": 0.8272261835264771,
+          "max_adjacent_head_offset_jump_px": 0.10180027951321335,
+          "body_bbox_width_range_px": [
+            79,
+            81
+          ],
+          "body_bbox_height_range_px": [
+            76,
+            78
+          ],
+          "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+        },
+        "loop_head_jumps_px": [
+          -0.10089955926036964,
+          -0.12548804424034188
+        ],
+        "loop_head_y_jumps_px": [
+          0.06758396380030263,
+          0.07063484608102044
+        ],
+        "stop_head_jumps_px": [
+          -0.09978371776276163
+        ],
+        "stop_head_y_jumps_px": [
+          0.0672628237242634
+        ],
+        "idle_captures": 46
+      }
+    ],
+    "left": [
+      {
+        "species": "squirrel",
+        "stage": "baby",
+        "captures": 289,
+        "head_band": [
+          120,
+          150
+        ],
+        "root_speed": 7.266012620917594,
+        "head_offset_range_px": 2.435982918524246,
+        "head_100ms_travel_min_px": 0.11237045176062566,
+        "head_100ms_travel_max_px": 1.2183216574576363,
+        "head_100ms_speed_min": 1.1237045176062557,
+        "head_100ms_speed_max": 12.18321657457638,
+        "reversal_windows_over_quarter_pixel": 0,
+        "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+        "slow_window_fraction": 0.04240282685512368,
+        "fast_window_fraction": 0.0,
+        "vertical_review": {
+          "head_offset_range_px": 0.6284737460614451,
+          "max_adjacent_head_offset_jump_px": 0.0732241969876668,
+          "body_bbox_width_range_px": [
+            70,
+            71
+          ],
+          "body_bbox_height_range_px": [
+            70,
+            72
+          ],
+          "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+        },
+        "loop_head_jumps_px": [
+          0.19706545034773626,
+          0.1197283299289893
+        ],
+        "loop_head_y_jumps_px": [
+          0.059826058671660576,
+          0.04758246264884747
+        ],
+        "stop_head_jumps_px": [
+          0.19716532106531304
+        ],
+        "stop_head_y_jumps_px": [
+          0.055760464923196196
+        ],
+        "idle_captures": 46
+      },
+      {
+        "species": "squirrel",
+        "stage": "adult",
+        "captures": 289,
+        "head_band": [
+          114,
+          147
+        ],
+        "root_speed": 9.016557077100549,
+        "head_offset_range_px": 1.1777116952149527,
+        "head_100ms_travel_min_px": 0.50825122669346,
+        "head_100ms_travel_max_px": 1.15869625524806,
+        "head_100ms_speed_min": 5.082512266934596,
+        "head_100ms_speed_max": 11.58696255248064,
+        "reversal_windows_over_quarter_pixel": 0,
+        "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+        "slow_window_fraction": 0.0,
+        "fast_window_fraction": 0.0,
+        "vertical_review": {
+          "head_offset_range_px": 0.8286837879296627,
+          "max_adjacent_head_offset_jump_px": 0.10179000710604669,
+          "body_bbox_width_range_px": [
+            79,
+            81
+          ],
+          "body_bbox_height_range_px": [
+            76,
+            78
+          ],
+          "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+        },
+        "loop_head_jumps_px": [
+          0.016034219135690364,
+          0.12546618503449736
+        ],
+        "loop_head_y_jumps_px": [
+          0.07121343591620644,
+          0.07060407301355553
+        ],
+        "stop_head_jumps_px": [
+          0.09978371776276163
+        ],
+        "stop_head_y_jumps_px": [
+          0.0672628237242634
+        ],
+        "idle_captures": 46
+      }
+    ]
+  },
+  "source_review": {
+    "support_progress_source_px": [
+      43.20129552778883,
+      23.95608725597674,
+      36.022501182240376,
+      39.39774755733907
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 75.42024873957945,
+      "far": 67.15738278376557
+    },
+    "contact_travel_ratio": 1.1230373432273082,
+    "passing_clearance_source_px": [
+      21,
+      26
+    ],
+    "ground_to_top_source_px": [
+      749,
+      758,
+      744,
+      755
+    ],
+    "passing_silhouette_rise_source_px": [
+      11.5,
+      8.5
+    ],
+    "warnings": []
+  },
+  "support": {
+    "adult": {
+      "screen_scale": 0.37949999999999995,
+      "stride_screen_px": 14.497161505829894,
+      "supports": [
+        {
+          "foot": 1,
+          "horizontal_drift_screen_px": 0.5412558305777414,
+          "vertical_drift_screen_px": 0.37949999999999995
+        },
+        {
+          "foot": 0,
+          "horizontal_drift_screen_px": 0.465023941244499,
+          "vertical_drift_screen_px": 0.0
+        }
+      ],
+      "limits": "Silhouette positions; does not validate foot identity or aesthetic quality. Inspect the whole-image and every-sole boards and native runtime."
+    }
+  },
+  "tests": {
+    "movement": 30,
+    "arrival": 630
+  },
+  "asset_sha256": {
+    "adult.png": "03b00b82a7234fc3de086c3833e814dfc32fbbe0d06833d592e0aedbcd8b874c",
+    "adult-idle.png": "3bae5384712b6fdc8955f2192ab3a4b207e1d8d7afec81058f9c71fe11274f28",
+    "baby.png": "57544e3a4bd891e5b1f015d5389510afefec80808ba58b719a7e46b502508b42",
+    "baby-idle.png": "eaeae7303428f3524640f69a0554900d17840587a8fdfce6e51eda569ec7c9ad",
+    "manifest.json": "f5d830d49ef5219adc64684315c78c608263dcc0924e8e29372ec12c661c8823"
+  },
+  "remaining": [
+    "toe-shape changes cels20-27,51-57",
+    "swing timing asymmetry",
+    "body/tail/bag follow-through",
+    "palette",
+    "baby candidate palette and native review",
+    "other actions and general-game integration"
+  ],
+  "normal_speed_continuous_watching": false
+}

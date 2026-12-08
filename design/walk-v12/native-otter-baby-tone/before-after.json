@@ -1,0 +1,38 @@
+{
+  "baby": {
+    "head_offset_range_px": {
+      "before": 5.261856593539505,
+      "after": 1.388863417142602
+    },
+    "slow_window_fraction": {
+      "before": 0.18021201413427562,
+      "after": 0.0
+    },
+    "fast_window_fraction": {
+      "before": 0.19434628975265017,
+      "after": 0.0
+    },
+    "reversal_windows_over_quarter_pixel": {
+      "before": 0,
+      "after": 0
+    }
+  },
+  "adult": {
+    "head_offset_range_px": {
+      "before": 3.275312736406022,
+      "after": 3.275312736406022
+    },
+    "slow_window_fraction": {
+      "before": 0.0,
+      "after": 0.0
+    },
+    "fast_window_fraction": {
+      "before": 0.0,
+      "after": 0.0
+    },
+    "reversal_windows_over_quarter_pixel": {
+      "before": 0,
+      "after": 0
+    }
+  }
+}

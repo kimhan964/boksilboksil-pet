@@ -1,0 +1,68 @@
+{
+  "upload": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"url\": \"https://3d.varco.ai/api/objects/e899220be53f3d18f2024dd42c130797.png\",\n  \"key\": \"e899220be53f3d18f2024dd42c130797\",\n  \"valueInput\": {\n    \"type\": \"image\",\n    \"url\": \"https://3d.varco.ai/api/objects/e899220be53f3d18f2024dd42c130797.png\"\n  }\n}"
+      }
+    ]
+  },
+  "jobs": [
+    {
+      "name": "contact-wide",
+      "x": 997000,
+      "pose": "Both tiny orange feet touch the same horizontal ground. Screen-left foot center x438, sole y948, extends slightly backward; screen-right foot center x688, sole y948 extends slightly forward.",
+      "prompt": "Create ONE complete contact cel of this exact cute plump owl walking gently to the right. Both tiny orange feet touch the same horizontal ground. Screen-left foot center x438, sole y948, extends slightly backward; screen-right foot center x688, sole y948 extends slightly forward. A tiny short waddle step, with two short bird feet emerging directly from the round feathered body, no long human legs, no paw pads, exactly two feet with the original simple toe marks. Keep the large round head, glossy eyes, pink cheeks, lilac feathers, white heart face and belly, two folded wings and yellow checked scarf EXACTLY the same style, colors, proportions and overall framing as the source. Keep the scarf check pattern consistent and scarf wrapped snugly around neck; no flutter in this contact pose. Tiny coherent weight shift without head tilt or stretching. Same cyan 1024 square background. No floor/shadow/text. Whole intact character, not separate parts.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "a8ac13ac-11e6-4602-a13d-2121a05c080f"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "cabe103a-b85b-416a-9b40-400845943b29"
+      },
+      "act": {
+        "kind": "nodeCreated",
+        "nodeId": "ff1fcb7e-f21c-4561-9323-75c6ecb014c1"
+      },
+      "downloads": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"ff1fcb7e-f21c-4561-9323-75c6ecb014c1\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/72e2d77fce901d5ecb77d776d4eaed05.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"ff1fcb7e-f21c-4561-9323-75c6ecb014c1\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/9da6a2b843e2a718b3ecca6343c3053f.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "contact-narrow",
+      "x": 999000,
+      "pose": "Both tiny orange feet touch the same horizontal ground. Screen-left foot center x476, sole y948, extends slightly forward; screen-right foot center x652, sole y948 extends slightly backward.",
+      "prompt": "Create ONE complete contact cel of this exact cute plump owl walking gently to the right. Both tiny orange feet touch the same horizontal ground. Screen-left foot center x476, sole y948, extends slightly forward; screen-right foot center x652, sole y948 extends slightly backward. A tiny short waddle step, with two short bird feet emerging directly from the round feathered body, no long human legs, no paw pads, exactly two feet with the original simple toe marks. Keep the large round head, glossy eyes, pink cheeks, lilac feathers, white heart face and belly, two folded wings and yellow checked scarf EXACTLY the same style, colors, proportions and overall framing as the source. Keep the scarf check pattern consistent and scarf wrapped snugly around neck; no flutter in this contact pose. Tiny coherent weight shift without head tilt or stretching. Same cyan 1024 square background. No floor/shadow/text. Whole intact character, not separate parts.",
+      "input": {
+        "kind": "nodeCreated",
+        "nodeId": "a54322a1-0883-48ba-8b5f-216e7f04a78b"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "16d0b420-5949-409b-b357-b1003e62190e"
+      },
+      "act": {
+        "kind": "nodeCreated",
+        "nodeId": "2ce67b41-4deb-4551-8e2a-e9493708371a"
+      },
+      "downloads": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"2ce67b41-4deb-4551-8e2a-e9493708371a\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/e4540243c09c4aff14fbf1e8a3d7d703.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"2ce67b41-4deb-4551-8e2a-e9493708371a\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/fdf0e8ba3c387651c0d32d75fa43e064.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+          }
+        ]
+      }
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "66e3b3f7-217d-488a-85eb-4040a30414d1"
+  }
+}

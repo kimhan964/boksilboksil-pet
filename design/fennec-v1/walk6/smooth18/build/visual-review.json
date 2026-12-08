@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "reviewed": [
+    "smooth18.png 12 consecutive frames before/after adult/baby",
+    "outfit-review.png 6 poses x 8 actors",
+    "review-bank.png all60 thumbnails",
+    "4 key cel byte identity via resource audit"
+  ],
+  "notes": [
+    "No redraw/color correction/limb warp; original key cels exact",
+    "Garments remain below head and track body at sampled poses",
+    "Animated files created; desktop live interaction not tested"
+  ],
+  "not_checked": [
+    "Live installed game",
+    "Long-session user judgement of 1-second cadence",
+    "All DPI/monitor configurations"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "requested_stride_fraction": 0.75,
+  "renderer": "d3d12",
+  "results": [
+    {
+      "species": "otter",
+      "stage": "baby",
+      "native_captures": 143,
+      "observed_walk_cels": 60,
+      "stride_screen_px": 14.5798275752941,
+      "captured_root_displacement_px": 14.427978515625,
+      "planted_sole_drift_px": [
+        0.5568780727115836,
+        0.8119514432911501
+      ],
+      "same_cels_full_stride_drift_px": [
+        0.4189841398421237,
+        0.6600531480770826
+      ],
+      "track_source": "design\\walk-v11\\otter-baby\\validation.json",
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true
+    },
+    {
+      "species": "otter",
+      "stage": "adult",
+      "native_captures": 142,
+      "observed_walk_cels": 59,
+      "stride_screen_px": 16.00457032586808,
+      "captured_root_displacement_px": 15.671203613281023,
+      "planted_sole_drift_px": [
+        0.6109263896944412,
+        0.636645024528093
+      ],
+      "same_cels_full_stride_drift_px": [
+        0.5028214055003062,
+        0.4983257334877891
+      ],
+      "track_source": "design\\walk-v11\\otter-adult\\validation.json",
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true
+    },
+    {
+      "species": "squirrel",
+      "stage": "baby",
+      "native_captures": 143,
+      "observed_walk_cels": 60,
+      "stride_screen_px": 11.680576457352062,
+      "captured_root_displacement_px": 11.558959960937955,
+      "planted_sole_drift_px": [
+        0.3255833925169327,
+        0.48669433593704525
+      ],
+      "same_cels_full_stride_drift_px": [
+        0.23024185908520423,
+        0.38935254857840107
+      ],
+      "track_source": "design\\walk-v12\\squirrel\\baby\\squirrel-baby\\validation.json",
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true
+    },
+    {
+      "species": "squirrel",
+      "stage": "adult",
+      "native_captures": 144,
+      "observed_walk_cels": 60,
+      "stride_screen_px": 15.497306763754713,
+      "captured_root_displacement_px": 15.335876464843977,
+      "planted_sole_drift_px": [
+        0.5965116082962822,
+        0.47626983390159694
+      ],
+      "same_cels_full_stride_drift_px": [
+        0.5123030182080299,
+        0.42571435590619444
+      ],
+      "track_source": "design\\walk-v12\\squirrel\\adult\\squirrel-adult\\validation.json",
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true
+    },
+    {
+      "species": "raccoon",
+      "stage": "adult",
+      "native_captures": 143,
+      "observed_walk_cels": 59,
+      "stride_screen_px": 6.55671599635445,
+      "captured_root_displacement_px": 6.420104980468977,
+      "planted_sole_drift_px": [
+        0.4618919168348157,
+        0.5192101465330552
+      ],
+      "same_cels_full_stride_drift_px": [
+        0.44824857932690776,
+        0.46160970380009303
+      ],
+      "track_source": "design\\walk-v12\\raccoon\\adult\\raccoon-adult\\validation.json",
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true
+    },
+    {
+      "species": "fox",
+      "stage": "baby",
+      "native_captures": 143,
+      "observed_walk_cels": 59,
+      "stride_screen_px": 12.692710703551203,
+      "captured_root_displacement_px": 12.428283691406023,
+      "planted_sole_drift_px": [
+        0.549820945411966,
+        0.8779955287217263
+      ],
+      "same_cels_full_stride_drift_px": [
+        0.49677114970403835,
+        0.719452476731476
+      ],
+      "track_source": "design\\walk-v12\\fox\\baby\\fox-baby\\validation.json",
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "native_captures": 143,
+      "observed_walk_cels": 59,
+      "stride_screen_px": 11.706462221352353,
+      "captured_root_displacement_px": 11.462585449218977,
+      "planted_sole_drift_px": [
+        0.864997091081591,
+        0.6884527985919249
+      ],
+      "same_cels_full_stride_drift_px": [
+        0.8161946942929035,
+        0.5623877279397078
+      ],
+      "track_source": "design\\walk-v12\\fox\\adult\\fox-adult\\validation.json",
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true
+    },
+    {
+      "species": "bear",
+      "stage": "adult",
+      "native_captures": 143,
+      "observed_walk_cels": 59,
+      "stride_screen_px": 7.518393490164222,
+      "captured_root_displacement_px": 7.361755371093068,
+      "planted_sole_drift_px": [
+        0.7900161413641626,
+        0.7085442543027511
+      ],
+      "same_cels_full_stride_drift_px": [
+        0.7431063715829112,
+        0.6713878737097048
+      ],
+      "track_source": "design\\walk-v12\\bear\\adult\\bear-adult\\validation.json",
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true
+    },
+    {
+      "species": "owl",
+      "stage": "adult",
+      "native_captures": 143,
+      "observed_walk_cels": 59,
+      "stride_screen_px": 5.641865312616158,
+      "captured_root_displacement_px": 5.524291992187955,
+      "planted_sole_drift_px": [
+        0.31502294337224157,
+        0.5927958894991434
+      ],
+      "same_cels_full_stride_drift_px": [
+        0.2536486669500846,
+        0.5892805041251847
+      ],
+      "track_source": "design\\walk-v12\\owl\\adult\\owl-adult\\validation.json",
+      "blank": [],
+      "clipped": [],
+      "fixed_scale": true
+    }
+  ],
+  "finding": "Nearest-contact arrival review; inspect measured drift and contact sheets. Final target error is intentionally allowed within half a stride (up to one stride at bounds).",
+  "limits": "World drift uses generated sole silhouettes and actual captured root positions; small raster/contact shifts are not anatomical tracking. Captured displacement excludes the first simulation step."
+}

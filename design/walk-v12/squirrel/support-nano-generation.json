@@ -1,0 +1,26 @@
+{
+  "stage": "adult",
+  "name": "passing-09-support-nano",
+  "source": "https://3d.varco.ai/api/objects/47a1aa800697f8003d7718fdcfc353b2.png",
+  "prompt": "Edit this exact full-body adult squirrel illustration. Give its PLANTED hind leg on the VIEWER'S LEFT a visibly more BACKWARD stance toward the tail. Move its planted paw LEFT about 40 pixels, from under the belly toward the tail, so sole center is x=480,y=898 on the 1024x1024 canvas; its rightmost toe should stop around x=540 instead of x=580. Keep the flat sole on the same ground row y=898. The complete paw and short ankle move naturally together, with the lower leg angled back. Do not enlarge or stretch the paw. The raised paw on viewer's RIGHT stays unchanged. Exactly two hind paws, remove the planted paw's old position entirely, no third foot. Every other feature must stay exactly the same: head, round cheeks, eyes, arms, broad round torso, acorn bag and diagonal strap, huge curled tail and cream stripe. Keep the same tan/cream palette, shading, outline and 1024 cyan camera. Return the complete squirrel with just the clearer backward support step.",
+  "model": "nano-banana-pro",
+  "input": "ac7cb640-4a4d-4a62-9d77-1769839b8b0b",
+  "text": "0f43a2e3-4496-458c-bd27-5af2db5056e1",
+  "node": "c27819b1-ae02-43e6-a59a-b2c7846e9229",
+  "run": {
+    "kind": "runStarted",
+    "executionId": "e97f4af7-03ad-4347-8148-31855f77ead6"
+  },
+  "outputs": [
+    {
+      "file": "adult/passing-09-support-nano-0.png",
+      "url": "https://3d.varco.ai/api/objects/4a4f80e87d7856b25af2e070ce2c00bd.png",
+      "decision": "rejected: opposite raised foot became grounded"
+    },
+    {
+      "file": "adult/passing-09-support-nano-1.png",
+      "url": "https://3d.varco.ai/api/objects/6a510518deb807d4f0fb613078b4746a.png",
+      "decision": "rejected: opposite raised leg extends and changes pose"
+    }
+  ]
+}

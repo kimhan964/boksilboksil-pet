@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "build_report_sha256": "936b12a15c9dd3cdf484a60f666fddc0427fb08e90f5a23f81cb0e2cafde028d",
+  "candidate_sha256": "62ba48384e3d50f07abe7bf762f4db436f8833c6c1f58e637eec1e6d2e98bc1e",
+  "reviewed": [
+    "review_eat.png",
+    "review_drink.png",
+    "review_sleep.png",
+    "review_pet.png",
+    "review_jump.png",
+    "render_eat.png",
+    "render_drink.png",
+    "render_sleep.png",
+    "render_pet.png",
+    "render_jump.png",
+    "gpu_details.png"
+  ],
+  "corrections": "Opaque doubled contours held: eat1->0, drink10->9, sleep1->0, pet8->9. No runtime crossfade, no cut off ears/tail/feet seen. Food/cup at mouth; sleeping loop excludes wake key.",
+  "limitations": [
+    "Human image review is not a proof that every temporal artifact is absent.",
+    "Native interactive window/drag/long-run/full 105 scenarios not exercised."
+  ]
+}

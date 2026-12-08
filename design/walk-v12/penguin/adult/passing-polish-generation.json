@@ -1,0 +1,27 @@
+{
+  "workflow": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "jobs": [
+    {
+      "name": "passing-left-support",
+      "x": 1046000,
+      "url": "https://3d.varco.ai/api/objects/09ba5259be66cc750dd4b54aaf7bb0da.png",
+      "prompt": "Tiny precise foot position correction, SOURCE image only. Move the flat planted RIGHT orange foot 20 pixels LEFT, from sole centre x666 to x646, keeping the same sole floor y902. Keep the lifted LEFT foot at x365,y879 exactly as drawn. Preserve every other outline, body/head/scarf position and size, colours, both eyes and flippers. Do not move the whole penguin or change body proportions. Exactly two short oval webbed feet, no visible leg, cyan background unchanged. Complete full-body 1024 cel.",
+      "node": "88a74042-ed83-4667-bb55-bf4763b88e22"
+    },
+    {
+      "name": "passing-right-lift",
+      "x": 1048000,
+      "url": "https://3d.varco.ai/api/objects/d691bb6cabf1181861292bbfece3c1bd.png",
+      "prompt": "Tiny foot lift refinement of the SOURCE penguin. Raise the airborne RIGHT oval foot 12 pixels, keeping its x646 position: sole y874 rather than y886. The planted LEFT foot stays flat with centre x375 and moves DOWN only 6 pixels to sole y905, allowing a subtle body rise once grounded. Keep all head/body/scarf/flipper pixels in their existing positions, top of head at y151, same broad round body and exact colours. Feet connect with tiny hidden ankles, no long legs, no thin body, no extra foot or toes, no camera change. Exactly two orange oval feet on a full 1024 square pure cyan cel.",
+      "node": "0a70647a-3e91-4431-823b-27b68823636b"
+    }
+  ],
+  "run": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"798f9452-9083-4f23-8af4-48bad994a5ef\"\n}"
+      }
+    ]
+  }
+}

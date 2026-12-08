@@ -1,0 +1,95 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/raccoon/adult.png",
+  "master_height": 701,
+  "master_ground": 908,
+  "sole_regions": [
+    [
+      250,
+      580
+    ],
+    [
+      625,
+      945
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 907,
+      "soles": [
+        [
+          427.89082969432314,
+          907
+        ],
+        [
+          761.7331670822942,
+          907
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03-balanced-1.png",
+      "ground": 907,
+      "soles": [
+        [
+          439.63076923076926,
+          870
+        ],
+        [
+          748.5142045454545,
+          907
+        ]
+      ],
+      "root_registration_x": -0.6379477699800873
+    },
+    {
+      "file": "pose-06.png",
+      "ground": 904,
+      "soles": [
+        [
+          461.42105263157896,
+          904
+        ],
+        [
+          739.8357487922706,
+          905
+        ]
+      ],
+      "root_registration_x": -5.816402323616103
+    },
+    {
+      "file": "passing-09-balanced-1.png",
+      "ground": 906,
+      "soles": [
+        [
+          442.87924528301886,
+          906
+        ],
+        [
+          753.4573170731708,
+          869
+        ]
+      ],
+      "root_registration_x": -1.1315052818758318
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      13.303670100162321,
+      8.68468490343389,
+      18.768785241708144,
+      14.670500981975124
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": []
+  },
+  "reference_height": 190
+}

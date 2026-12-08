@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "a4053687859eae5de7111a3a8e32a1b84b24c39f1ac91e57b1364d28b73257f0",
+  "build_report_sha256": "076e3211208a10e05d7f825e0767c52501762ef918388b2dcd301f55589caacd",
+  "reviewed": [
+    "source cape_1/vest_1/sweater_1",
+    "extracted garment borders and decorative details",
+    "render_outfits.png adult+baby x three styles x six requested poses",
+    "render_wave.png adult+baby six frames"
+  ],
+  "observations": [
+    "Six-color variants retain cream patterns and gold/button/outline details",
+    "Body/ribbon pixels excluded from garment; runtime face and existing pink ribbon protected",
+    "home_tea is intentionally idle while clothed, preserving original gate",
+    "No body protrusion or face overlap in requested rendered samples"
+  ],
+  "limits": [
+    "Whole-body bounds fitting during sleeping is inherited from existing outfits",
+    "Full animation trajectories and all colors have not each been GPU rendered"
+  ]
+}

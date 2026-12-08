@@ -1,0 +1,86 @@
+{
+  "status": "FAIL",
+  "candidate_sha256": "eef42d26d38af1767b4e9f7677dfe306f6f9a7019f57e73e95876c487da94349",
+  "sequences": {
+    "fox": {
+      "projected_slip_px": 4.468719482421903,
+      "gpu_sole_slip_px": 5.0,
+      "stop_frame": 46,
+      "completed_cycles": 3,
+      "frames": 61
+    },
+    "fox_baby": {
+      "projected_slip_px": 2.904678344726605,
+      "gpu_sole_slip_px": 2.5,
+      "stop_frame": 46,
+      "completed_cycles": 3,
+      "frames": 61
+    }
+  },
+  "comparisons": {},
+  "holds": {},
+  "speed_px_s": {
+    "adult": 8.523998129308822,
+    "baby": 5.540598784050735
+  },
+  "authored_cycle_seconds": 0.703895039508475,
+  "runtime_cycle_seconds": 0.46926335967231664,
+  "unwarped_cels_verified": 60,
+  "max_interior_translucent_pixels": 20,
+  "reverse_travel_canvas": [],
+  "backward_distance_screen_per_cycle": 0.0,
+  "max_root_step_screen_px": 0.10000000000000056,
+  "support_handoffs": [
+    24,
+    39
+  ],
+  "travel_fit": {
+    "projected_slip_bound_px": 4.81292724609375,
+    "max_cel_step_px": 0.10000000000000009,
+    "min_increment_px": 0.0,
+    "max_to_mean": 1.5000000000000013,
+    "stride_screen": 4.0,
+    "raccoon_speed_px_s": 8.523998129308822
+  },
+  "bob": {
+    "natural_pass_rise_px": [
+      2.239616613181489,
+      1.8493620325675226
+    ],
+    "target_adult_rise_px": 1.5,
+    "method": "smooth whole-sprite vertical correction; no image warp"
+  },
+  "support_monotone_lower_bound": {
+    "value_px": 4.812734412412603,
+    "witness": [
+      39,
+      59
+    ]
+  },
+  "max_faint_brown_excess": 88.81666666666666,
+  "min_increment_screen_px": 0.0,
+  "holds_total": 0,
+  "dense_resampled_cels": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    23,
+    24,
+    25,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    50,
+    51,
+    52
+  ],
+  "max_dense_time_skip": 19
+}

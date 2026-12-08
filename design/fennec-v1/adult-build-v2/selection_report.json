@@ -1,0 +1,37 @@
+{
+  "chosen": {
+    "walk_30": "b",
+    "walk_45": "b",
+    "jump_1b": "b",
+    "jump_2b": "b",
+    "apex": "jump_3_apex_open"
+  },
+  "reason": {
+    "walk_30": "b moves right sole from x161.58 to157.52; a moves it outward to164.14; neither proves near/far anatomical swap",
+    "walk_45": "b swaps lower-side contact: left231,right233 vs original left233,right225; a repeats original left233,right223",
+    "jump_1b": "b height204 vs a205, slightly smaller anticipation gap; neither is a true intermediate crouch (anticip139,takeoff213)",
+    "jump_2b": "b height199 vs a200: slightly closer to corrected apex; both preserve alpha"
+  },
+  "no_horizontal_wrap": true,
+  "warnings": [
+    "walk_30_a: essentially repeated contact; walk_30_b: better displacement but lower-mask IoU0.892 with00, anatomical support swap unproven",
+    "walk_45_a: repeats same grounded side as15; walk_45_b: opposite side grounds but left lift only2px",
+    "jump_1b_a/b: already near fully extended takeoff; missing grounded partial-rise pose, causing ghosting at cel2",
+    "jump_2b_a/b: usable folded-leg keys but remaining shape gap to apex ghosts at cel7; additional tuck key needed"
+  ],
+  "before_after": {
+    "walk_max_ghost": [
+      71,
+      98
+    ],
+    "jump_max_ghost": [
+      349,
+      529
+    ],
+    "jump_max_height_step": [
+      74,
+      37
+    ]
+  },
+  "limits": "Paw windows are positional proxies, not anatomical limb identity. Chosen support side now follows lowest sole in passing key (corrected from previous bake); residual comparison to v1 is not controlled. No runtime test."
+}

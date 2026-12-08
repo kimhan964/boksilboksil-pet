@@ -1,0 +1,640 @@
+[
+  {
+    "id": "album/idle",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "idle",
+    "label": "편안한 대기"
+  },
+  {
+    "id": "album/walk",
+    "phase": "idle",
+    "duration": 0.8,
+    "album": "walk",
+    "label": "산책 · 깡총걸음"
+  },
+  {
+    "id": "album/look",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "look",
+    "label": "주변 둘러보기"
+  },
+  {
+    "id": "album/stretch",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "stretch",
+    "label": "기지개"
+  },
+  {
+    "id": "album/pet",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "pet",
+    "label": "기분 좋은 반응"
+  },
+  {
+    "id": "album/carry",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "carry",
+    "label": "살짝 들기"
+  },
+  {
+    "id": "album/struggle",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "struggle",
+    "label": "내려 주세요"
+  },
+  {
+    "id": "album/eat",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "eat",
+    "label": "냠냠 식사"
+  },
+  {
+    "id": "album/drink",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "drink",
+    "label": "물 한 모금"
+  },
+  {
+    "id": "album/sleep",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "sleep",
+    "label": "꾸벅꾸벅"
+  },
+  {
+    "id": "album/sofa",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "sofa",
+    "label": "소파에서 쉬기"
+  },
+  {
+    "id": "album/read",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "read",
+    "label": "책 읽는 시간"
+  },
+  {
+    "id": "album/music",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "music",
+    "label": "음악에 귀 기울이기"
+  },
+  {
+    "id": "album/play",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "play",
+    "label": "러그에서 놀기"
+  },
+  {
+    "id": "album/stumble",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "stumble",
+    "label": "앗, 꽈당!"
+  },
+  {
+    "id": "album/sneeze",
+    "phase": "idle",
+    "duration": 5.5,
+    "album": "sneeze",
+    "label": "에취!"
+  },
+  {
+    "id": "state/askplay",
+    "phase": "askplay",
+    "duration": 4.8
+  },
+  {
+    "id": "state/ball_flight",
+    "phase": "ball_flight",
+    "duration": 4.8
+  },
+  {
+    "id": "state/ball_ready",
+    "phase": "ball_ready",
+    "duration": 4.8
+  },
+  {
+    "id": "state/chase",
+    "phase": "chase",
+    "duration": 0.8
+  },
+  {
+    "id": "state/cuddle",
+    "phase": "cuddle",
+    "duration": 4.8
+  },
+  {
+    "id": "state/dizzy",
+    "phase": "dizzy",
+    "duration": 4.8
+  },
+  {
+    "id": "state/doze",
+    "phase": "doze",
+    "duration": 4.8
+  },
+  {
+    "id": "state/drink",
+    "phase": "drink",
+    "duration": 4.8
+  },
+  {
+    "id": "state/drop",
+    "phase": "drop",
+    "duration": 4.8
+  },
+  {
+    "id": "state/eat",
+    "phase": "eat",
+    "duration": 4.8
+  },
+  {
+    "id": "state/greet",
+    "phase": "greet",
+    "duration": 4.8
+  },
+  {
+    "id": "state/groom",
+    "phase": "groom",
+    "duration": 4.8
+  },
+  {
+    "id": "state/home_use",
+    "phase": "home_use",
+    "duration": 4.8
+  },
+  {
+    "id": "state/idle",
+    "phase": "idle",
+    "duration": 4.8
+  },
+  {
+    "id": "state/inspect",
+    "phase": "inspect",
+    "duration": 4.8
+  },
+  {
+    "id": "state/look",
+    "phase": "look",
+    "duration": 4.8
+  },
+  {
+    "id": "state/pet",
+    "phase": "pet",
+    "duration": 4.8
+  },
+  {
+    "id": "state/playful",
+    "phase": "playful",
+    "duration": 2.7
+  },
+  {
+    "id": "state/prop_use",
+    "phase": "prop_use",
+    "duration": 4.8
+  },
+  {
+    "id": "state/react",
+    "phase": "react",
+    "duration": 4.8
+  },
+  {
+    "id": "state/relax",
+    "phase": "relax",
+    "duration": 4.8
+  },
+  {
+    "id": "state/return",
+    "phase": "return",
+    "duration": 0.8
+  },
+  {
+    "id": "state/rub",
+    "phase": "rub",
+    "duration": 4.8
+  },
+  {
+    "id": "state/signature",
+    "phase": "signature",
+    "duration": 1.8
+  },
+  {
+    "id": "state/silly",
+    "phase": "silly",
+    "duration": 4.8
+  },
+  {
+    "id": "state/sniff",
+    "phase": "sniff",
+    "duration": 4.8
+  },
+  {
+    "id": "state/stretch",
+    "phase": "stretch",
+    "duration": 4.8
+  },
+  {
+    "id": "state/visit",
+    "phase": "visit",
+    "duration": 0.8
+  },
+  {
+    "id": "state/wander",
+    "phase": "wander",
+    "duration": 0.8
+  },
+  {
+    "id": "state/wave",
+    "phase": "wave",
+    "duration": 4.8
+  },
+  {
+    "id": "furniture/home_sofa",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_sofa"
+  },
+  {
+    "id": "furniture/home_tea",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_tea"
+  },
+  {
+    "id": "furniture/home_shelf",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_shelf"
+  },
+  {
+    "id": "furniture/home_lamp",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_lamp"
+  },
+  {
+    "id": "furniture/home_reading_chair",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_reading_chair"
+  },
+  {
+    "id": "furniture/home_daybed",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_daybed"
+  },
+  {
+    "id": "furniture/home_vanity",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_vanity"
+  },
+  {
+    "id": "furniture/home_record_player",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_record_player"
+  },
+  {
+    "id": "furniture/home_play_rug",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_play_rug"
+  },
+  {
+    "id": "furniture/home_window_seat",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_window_seat"
+  },
+  {
+    "id": "furniture/home_tv",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_tv"
+  },
+  {
+    "id": "furniture/home_turntable",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_turntable"
+  },
+  {
+    "id": "furniture/home_wall_shelf",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_wall_shelf"
+  },
+  {
+    "id": "furniture/home_dresser",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_dresser"
+  },
+  {
+    "id": "furniture/home_fireplace",
+    "phase": "home_use",
+    "duration": 24,
+    "visit_id": "home_fireplace"
+  },
+  {
+    "id": "reaction/happy",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "happy"
+  },
+  {
+    "id": "reaction/surprised",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "surprised"
+  },
+  {
+    "id": "reaction/angry",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "angry"
+  },
+  {
+    "id": "reaction/sleepy",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "sleepy"
+  },
+  {
+    "id": "reaction/pet",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "pet"
+  },
+  {
+    "id": "reaction/yum",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "yum"
+  },
+  {
+    "id": "reaction/full",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "full"
+  },
+  {
+    "id": "reaction/gift",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "gift"
+  },
+  {
+    "id": "reaction/nest",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "nest"
+  },
+  {
+    "id": "reaction/greet",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "greet"
+  },
+  {
+    "id": "reaction/askplay",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "askplay"
+  },
+  {
+    "id": "reaction/no",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "no"
+  },
+  {
+    "id": "reaction/hurt",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "hurt"
+  },
+  {
+    "id": "reaction/love",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "love"
+  },
+  {
+    "id": "reaction/curious",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "curious"
+  },
+  {
+    "id": "reaction/catch",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "catch"
+  },
+  {
+    "id": "reaction/win",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "win"
+  },
+  {
+    "id": "reaction/miss",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "miss"
+  },
+  {
+    "id": "reaction/tired",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "tired"
+  },
+  {
+    "id": "hold/pointer_grab",
+    "phase": "idle",
+    "duration": 3,
+    "held": true,
+    "pointer_grab": true
+  },
+  {
+    "id": "hold/pet_hold",
+    "phase": "idle",
+    "duration": 3,
+    "held": true,
+    "joy_left": 1.8
+  },
+  {
+    "id": "hold/pickup",
+    "phase": "idle",
+    "duration": 0.6,
+    "held": true,
+    "carried": true,
+    "pointer_grab": true
+  },
+  {
+    "id": "hold/drag",
+    "phase": "idle",
+    "duration": 3,
+    "held": true,
+    "carried": true,
+    "pointer_grab": true,
+    "carry_elapsed": 1.0
+  },
+  {
+    "id": "hold/struggle",
+    "phase": "idle",
+    "duration": 3,
+    "held": true,
+    "carried": true,
+    "pointer_grab": true,
+    "carry_elapsed": 3.0
+  },
+  {
+    "id": "hold/landing",
+    "phase": "idle",
+    "duration": 3,
+    "landing_left": 0.2
+  },
+  {
+    "id": "hold/drop",
+    "phase": "drop",
+    "duration": 3
+  },
+  {
+    "id": "hold/release",
+    "phase": "idle",
+    "duration": 3
+  },
+  {
+    "id": "outfit/1",
+    "phase": "idle",
+    "duration": 3,
+    "outfit_style": 1
+  },
+  {
+    "id": "outfit/2",
+    "phase": "idle",
+    "duration": 3,
+    "outfit_style": 2
+  },
+  {
+    "id": "outfit/3",
+    "phase": "idle",
+    "duration": 3,
+    "outfit_style": 3
+  },
+  {
+    "id": "toy/ball_chase",
+    "phase": "chase",
+    "duration": 2,
+    "reaction": "",
+    "visit_id": "ball_chase",
+    "ball_visible": true
+  },
+  {
+    "id": "toy/ball_catch",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "happy",
+    "visit_id": "ball_catch",
+    "ball_visible": true
+  },
+  {
+    "id": "toy/mouse_chase",
+    "phase": "chase",
+    "duration": 2,
+    "reaction": "",
+    "visit_id": "mouse_chase",
+    "ball_visible": false
+  },
+  {
+    "id": "toy/mouse_catch",
+    "phase": "react",
+    "duration": 2,
+    "reaction": "happy",
+    "visit_id": "mouse_catch",
+    "ball_visible": false
+  },
+  {
+    "id": "toy/yarn",
+    "phase": "sniff",
+    "duration": 2,
+    "reaction": "",
+    "visit_id": "yarn",
+    "ball_visible": false
+  },
+  {
+    "id": "toy/plant",
+    "phase": "prop_use",
+    "duration": 2,
+    "reaction": "",
+    "visit_id": "plant",
+    "ball_visible": false
+  },
+  {
+    "id": "toy/acorn",
+    "phase": "prop_use",
+    "duration": 2,
+    "reaction": "",
+    "visit_id": "acorn",
+    "ball_visible": false
+  },
+  {
+    "id": "dining/home_food",
+    "phase": "eat",
+    "duration": 5.5,
+    "visit_id": "home_food"
+  },
+  {
+    "id": "dining/home_water",
+    "phase": "drink",
+    "duration": 5.5,
+    "visit_id": "home_water"
+  },
+  {
+    "id": "dining/water",
+    "phase": "drink",
+    "duration": 5.5,
+    "visit_id": "water"
+  },
+  {
+    "id": "dining/bowl",
+    "phase": "eat",
+    "duration": 5.5,
+    "visit_id": "bowl"
+  },
+  {
+    "id": "dining/meal",
+    "phase": "eat",
+    "duration": 5.5,
+    "visit_id": "meal"
+  },
+  {
+    "id": "dining/snack",
+    "phase": "eat",
+    "duration": 5.5,
+    "visit_id": "snack"
+  },
+  {
+    "id": "dining/hand_feed",
+    "phase": "eat",
+    "duration": 5.5,
+    "visit_id": "hand_feed"
+  }
+]

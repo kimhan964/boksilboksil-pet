@@ -1,0 +1,4659 @@
+[
+  {
+    "species": "penguin",
+    "stage": "adult",
+    "captures": 288,
+    "head_band": [
+      118,
+      149
+    ],
+    "root_speed": 7.798952667014867,
+    "head_offset_range_px": 1.477699057892437,
+    "head_100ms_travel_min_px": 0.3577668592511145,
+    "head_100ms_travel_max_px": 1.2729617229126688,
+    "head_100ms_speed_min": 3.577668592511142,
+    "head_100ms_speed_max": 12.729617229126678,
+    "reversal_windows_over_quarter_pixel": 0,
+    "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+    "samples": [
+      {
+        "time": 0.0166666666666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0000.png",
+        "head_x": 861.7719625834234,
+        "head_y": 543.1359314088991,
+        "root_x": 863.869750976563,
+        "root_y": 598.559997558594,
+        "head_offset": -2.097788393139581,
+        "head_offset_y": -55.42406614969491,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.037362,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0001.png",
+        "head_x": 861.6222420617207,
+        "head_y": 543.1399755974169,
+        "root_x": 863.7080078125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0857657507792737,
+        "head_offset_y": -55.4200219611771,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.0540286666666667,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0002.png",
+        "head_x": 861.4933717922031,
+        "head_y": 543.1374914508311,
+        "root_x": 863.577758789063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0843869968598483,
+        "head_offset_y": -55.42250610776284,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.070884,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0003.png",
+        "head_x": 861.3606942702793,
+        "head_y": 543.1394097335719,
+        "root_x": 863.446044921875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.085350651595718,
+        "head_offset_y": -55.42058782502204,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 0.0875506666666667,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0004.png",
+        "head_x": 861.225957171439,
+        "head_y": 543.1255202180018,
+        "root_x": 863.315795898438,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0898387269990053,
+        "head_offset_y": -55.43447734059214,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 0.104217333333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0005.png",
+        "head_x": 861.0884966528266,
+        "head_y": 543.1171302813764,
+        "root_x": 863.185546875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0970502221733796,
+        "head_offset_y": -55.4428672772176,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.120884,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0006.png",
+        "head_x": 860.9532782339736,
+        "head_y": 543.0765341375823,
+        "root_x": 863.055297851563,
+        "root_y": 598.559997558594,
+        "head_offset": -2.102019617589349,
+        "head_offset_y": -55.48346342101172,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.137550666666667,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0007.png",
+        "head_x": 860.8239721237837,
+        "head_y": 543.0564131890534,
+        "root_x": 862.925048828125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.101076704341267,
+        "head_offset_y": -55.50358436954059,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.154383,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0008.png",
+        "head_x": 860.6994690936672,
+        "head_y": 543.0628258911643,
+        "root_x": 862.793518066406,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0940489727388467,
+        "head_offset_y": -55.49717166742971,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.171049666666667,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0009.png",
+        "head_x": 860.5837267811582,
+        "head_y": 543.0470452240804,
+        "root_x": 862.663269042969,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0795422618107295,
+        "head_offset_y": -55.51295233451356,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.187716333333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0010.png",
+        "head_x": 860.463918681014,
+        "head_y": 543.0323819184981,
+        "root_x": 862.533020019531,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0691013385170436,
+        "head_offset_y": -55.52761564009586,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.204383,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0011.png",
+        "head_x": 860.3340025293842,
+        "head_y": 543.0409654111133,
+        "root_x": 862.402770996094,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0687684667097983,
+        "head_offset_y": -55.51903214748063,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.221049666666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0012.png",
+        "head_x": 860.1949627882987,
+        "head_y": 543.0388504900154,
+        "root_x": 862.272521972656,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0775591843573693,
+        "head_offset_y": -55.52114706857856,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.237716333333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0013.png",
+        "head_x": 860.0616216758242,
+        "head_y": 543.0284927256694,
+        "root_x": 862.142272949219,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0806512733947784,
+        "head_offset_y": -55.53150483292461,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.254383,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0014.png",
+        "head_x": 859.9329808647269,
+        "head_y": 542.9980608332523,
+        "root_x": 862.011962890625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0789820258980853,
+        "head_offset_y": -55.56193672534164,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.271049666666667,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0015.png",
+        "head_x": 859.8249524807127,
+        "head_y": 542.9851145464924,
+        "root_x": 861.881713867188,
+        "root_y": 598.559997558594,
+        "head_offset": -2.056761386475273,
+        "head_offset_y": -55.57488301210162,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.287716333333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0016.png",
+        "head_x": 859.7118551365593,
+        "head_y": 542.9869851090357,
+        "root_x": 861.75146484375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0396097071907207,
+        "head_offset_y": -55.57301244955829,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.304383,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0017.png",
+        "head_x": 859.5931564852771,
+        "head_y": 542.9740130844854,
+        "root_x": 861.621215820313,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0280593350358913,
+        "head_offset_y": -55.58598447410861,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.321049666666667,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0018.png",
+        "head_x": 859.4427281222627,
+        "head_y": 542.9529445194705,
+        "root_x": 861.490966796875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.048238674612321,
+        "head_offset_y": -55.60705303912346,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.337716333333333,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0019.png",
+        "head_x": 859.3068085642244,
+        "head_y": 542.9589887163328,
+        "root_x": 861.360717773438,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0539092092135434,
+        "head_offset_y": -55.601008842261194,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.354383,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0020.png",
+        "head_x": 859.1658962972504,
+        "head_y": 542.9485467388346,
+        "root_x": 861.23046875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.064572452749644,
+        "head_offset_y": -55.6114508197594,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.371049666666667,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0021.png",
+        "head_x": 859.0312761831103,
+        "head_y": 542.9428058333773,
+        "root_x": 861.100219726563,
+        "root_y": 598.559997558594,
+        "head_offset": -2.068943543452633,
+        "head_offset_y": -55.617191725216685,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.387716333333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0022.png",
+        "head_x": 858.8980297471841,
+        "head_y": 542.9269183886356,
+        "root_x": 860.969970703125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0719409559409314,
+        "head_offset_y": -55.633079169958364,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.404383,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0023.png",
+        "head_x": 858.7875799300566,
+        "head_y": 542.9195007389415,
+        "root_x": 860.839721679688,
+        "root_y": 598.559997558594,
+        "head_offset": -2.052141749631346,
+        "head_offset_y": -55.640496819652526,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.421049666666667,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0024.png",
+        "head_x": 858.673528129854,
+        "head_y": 542.9205174032721,
+        "root_x": 860.70947265625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0359445263959515,
+        "head_offset_y": -55.63948015532185,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.437716333333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0025.png",
+        "head_x": 858.5463840917004,
+        "head_y": 542.9277110901118,
+        "root_x": 860.579223632813,
+        "root_y": 598.559997558594,
+        "head_offset": -2.032839541112594,
+        "head_offset_y": -55.63228646848222,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.454383,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0026.png",
+        "head_x": 858.4132759367428,
+        "head_y": 542.9420015451427,
+        "root_x": 860.448974609375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0356986726321793,
+        "head_offset_y": -55.61799601345126,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.471049666666667,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0027.png",
+        "head_x": 858.2726229776872,
+        "head_y": 542.9487485659432,
+        "root_x": 860.318725585938,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0461026082507487,
+        "head_offset_y": -55.61124899265076,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.487716333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0028.png",
+        "head_x": 858.1516091724591,
+        "head_y": 542.9801656725531,
+        "root_x": 860.1884765625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.036867390040925,
+        "head_offset_y": -55.57983188604089,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.504383,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0029.png",
+        "head_x": 858.0178315433245,
+        "head_y": 542.9707879955818,
+        "root_x": 860.058227539063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.040395995738436,
+        "head_offset_y": -55.58920956301222,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.521049666666667,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0030.png",
+        "head_x": 857.89527613244,
+        "head_y": 542.9687928286149,
+        "root_x": 859.927978515625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.032702383184983,
+        "head_offset_y": -55.59120472997904,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.537716333333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0031.png",
+        "head_x": 857.7858397859811,
+        "head_y": 542.9895168386882,
+        "root_x": 859.797729492188,
+        "root_y": 598.559997558594,
+        "head_offset": -2.01188970620683,
+        "head_offset_y": -55.57048071990573,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.554383,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0032.png",
+        "head_x": 857.666669608319,
+        "head_y": 542.9898395328655,
+        "root_x": 859.66748046875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.000810860430988,
+        "head_offset_y": -55.57015802572846,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.571049666666667,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0033.png",
+        "head_x": 857.5522893440957,
+        "head_y": 543.0161169117063,
+        "root_x": 859.537231445313,
+        "root_y": 598.559997558594,
+        "head_offset": -1.984942101217257,
+        "head_offset_y": -55.543880646887715,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.587716333333334,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0034.png",
+        "head_x": 857.4451135413867,
+        "head_y": 543.044766818567,
+        "root_x": 859.406982421875,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9618688804882822,
+        "head_offset_y": -55.51523074002694,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.604383,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0035.png",
+        "head_x": 857.301572019645,
+        "head_y": 543.0483064537564,
+        "root_x": 859.276733398438,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9751613787929045,
+        "head_offset_y": -55.51169110483761,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.621049666666667,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0036.png",
+        "head_x": 857.1723238215122,
+        "head_y": 543.0483391988087,
+        "root_x": 859.146484375,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9741605534877635,
+        "head_offset_y": -55.511658359785315,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.637716333333334,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0037.png",
+        "head_x": 857.036734247353,
+        "head_y": 543.0422366969927,
+        "root_x": 859.016235351563,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9795011042099304,
+        "head_offset_y": -55.51776086160123,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.654383,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0038.png",
+        "head_x": 856.9677075151533,
+        "head_y": 543.0723150110408,
+        "root_x": 858.885986328125,
+        "root_y": 598.559997558594,
+        "head_offset": -1.918278812971721,
+        "head_offset_y": -55.48768254755316,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.671049666666667,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0039.png",
+        "head_x": 856.8423392368952,
+        "head_y": 543.0965143230715,
+        "root_x": 858.755737304688,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9133980677927411,
+        "head_offset_y": -55.46348323552252,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.687716333333334,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0040.png",
+        "head_x": 856.7208367021783,
+        "head_y": 543.0911549985732,
+        "root_x": 858.62548828125,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9046515790716967,
+        "head_offset_y": -55.46884256002079,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.704383000000001,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0041.png",
+        "head_x": 856.5908550433408,
+        "head_y": 543.1127929513323,
+        "root_x": 858.495239257813,
+        "root_y": 598.559997558594,
+        "head_offset": -1.904384214472202,
+        "head_offset_y": -55.44720460726171,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.721049666666667,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0042.png",
+        "head_x": 856.4730140975794,
+        "head_y": 543.138024791987,
+        "root_x": 858.364990234375,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8919761367956198,
+        "head_offset_y": -55.42197276660693,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.737716333333334,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0043.png",
+        "head_x": 856.3254024188249,
+        "head_y": 543.1353697376286,
+        "root_x": 858.234741210938,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9093387921130898,
+        "head_offset_y": -55.424627820965384,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.754383000000001,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0044.png",
+        "head_x": 856.2160122693895,
+        "head_y": 543.1755519285797,
+        "root_x": 858.1044921875,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8884799181105336,
+        "head_offset_y": -55.384445630014284,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.771049666666667,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0045.png",
+        "head_x": 856.0748634042934,
+        "head_y": 543.1679843549398,
+        "root_x": 857.974243164063,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8993797597695448,
+        "head_offset_y": -55.39201320365419,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.787716333333334,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0046.png",
+        "head_x": 855.9564151050489,
+        "head_y": 543.1723679533023,
+        "root_x": 857.843994140625,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8875790355760955,
+        "head_offset_y": -55.387629605291636,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 0.804383000000001,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0047.png",
+        "head_x": 855.8428542386664,
+        "head_y": 543.175289693027,
+        "root_x": 857.713745117188,
+        "root_y": 598.559997558594,
+        "head_offset": -1.87089087852155,
+        "head_offset_y": -55.38470786556695,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.821049666666668,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0048.png",
+        "head_x": 855.7186199473811,
+        "head_y": 543.1764679502511,
+        "root_x": 857.58349609375,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8648761463689425,
+        "head_offset_y": -55.38352960834288,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.837716333333334,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0049.png",
+        "head_x": 855.4259683809786,
+        "head_y": 543.168261132692,
+        "root_x": 857.453247070313,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0272786893343664,
+        "head_offset_y": -55.39173642590197,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.854383000000001,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0050.png",
+        "head_x": 855.2349647898827,
+        "head_y": 543.1194203621696,
+        "root_x": 857.322998046875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0880332569922757,
+        "head_offset_y": -55.44057719642433,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.871049666666668,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0051.png",
+        "head_x": 855.0991482811089,
+        "head_y": 543.1150890352337,
+        "root_x": 857.192749023438,
+        "root_y": 598.559997558594,
+        "head_offset": -2.093600742329045,
+        "head_offset_y": -55.444908523360255,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.887716333333334,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0052.png",
+        "head_x": 854.9048944774083,
+        "head_y": 543.0887976396692,
+        "root_x": 857.0625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.157605522591666,
+        "head_offset_y": -55.47119991892475,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.904383000000001,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0053.png",
+        "head_x": 854.7828808159577,
+        "head_y": 543.0881547038824,
+        "root_x": 856.932250976563,
+        "root_y": 598.559997558594,
+        "head_offset": -2.149370160605258,
+        "head_offset_y": -55.471842854711554,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.921049666666668,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0054.png",
+        "head_x": 854.577683201687,
+        "head_y": 543.0744120338697,
+        "root_x": 856.802001953125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.224318751437977,
+        "head_offset_y": -55.48558552472423,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.937716333333335,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0055.png",
+        "head_x": 854.3063927183064,
+        "head_y": 543.0340754242837,
+        "root_x": 856.671752929688,
+        "root_y": 598.559997558594,
+        "head_offset": -2.365360211381585,
+        "head_offset_y": -55.525922134310235,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.954383000000001,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0056.png",
+        "head_x": 854.1657302044478,
+        "head_y": 543.0314846073941,
+        "root_x": 856.54150390625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.3757737018022453,
+        "head_offset_y": -55.5285129511999,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.971049666666668,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0057.png",
+        "head_x": 853.9424409314174,
+        "head_y": 543.000972928988,
+        "root_x": 856.411254882813,
+        "root_y": 598.559997558594,
+        "head_offset": -2.468813951395532,
+        "head_offset_y": -55.55902462960603,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 0.987716333333335,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0058.png",
+        "head_x": 853.7012969070589,
+        "head_y": 542.9660958159168,
+        "root_x": 856.281005859375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.579708952316082,
+        "head_offset_y": -55.59390174267719,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.004383,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0059.png",
+        "head_x": 853.5761192363843,
+        "head_y": 542.9748408644285,
+        "root_x": 856.150756835938,
+        "root_y": 598.559997558594,
+        "head_offset": -2.5746375995536255,
+        "head_offset_y": -55.58515669416545,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.02104966666667,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0060.png",
+        "head_x": 853.3983435856499,
+        "head_y": 542.9722424398948,
+        "root_x": 856.0205078125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.6221642268501455,
+        "head_offset_y": -55.58775511869919,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.03771633333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0061.png",
+        "head_x": 853.2614475410944,
+        "head_y": 542.9735276070918,
+        "root_x": 855.890258789063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.6288112479685424,
+        "head_offset_y": -55.58646995150218,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.054383,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0062.png",
+        "head_x": 852.9801418398166,
+        "head_y": 542.9279288516013,
+        "root_x": 855.759948730469,
+        "root_y": 598.559997558594,
+        "head_offset": -2.7798068906523667,
+        "head_offset_y": -55.63206870699264,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.07104966666667,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0063.png",
+        "head_x": 852.7860639519761,
+        "head_y": 542.8982473265665,
+        "root_x": 855.629699707031,
+        "root_y": 598.559997558594,
+        "head_offset": -2.8436357550549474,
+        "head_offset_y": -55.66175023202743,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.08771633333333,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0064.png",
+        "head_x": 852.6775869120654,
+        "head_y": 542.9009144025708,
+        "root_x": 855.499450683594,
+        "root_y": 598.559997558594,
+        "head_offset": -2.8218637715285695,
+        "head_offset_y": -55.659083156023144,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.104383,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0065.png",
+        "head_x": 852.4152481691485,
+        "head_y": 542.8797692370385,
+        "root_x": 855.369201660156,
+        "root_y": 598.559997558594,
+        "head_offset": -2.9539534910074963,
+        "head_offset_y": -55.68022832155543,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 1.12104966666667,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0066.png",
+        "head_x": 852.1299843917582,
+        "head_y": 542.8537882685315,
+        "root_x": 855.238952636719,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1089682449608063,
+        "head_offset_y": -55.706209290062475,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.13771633333333,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0067.png",
+        "head_x": 851.9884858181817,
+        "head_y": 542.8473396363636,
+        "root_x": 855.108703613281,
+        "root_y": 598.559997558594,
+        "head_offset": -3.120217795099279,
+        "head_offset_y": -55.71265792223039,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.154383,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0068.png",
+        "head_x": 851.8346941087284,
+        "head_y": 542.8330240001859,
+        "root_x": 854.978454589844,
+        "root_y": 598.559997558594,
+        "head_offset": -3.143760481115578,
+        "head_offset_y": -55.726973558408076,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.17104966666667,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0069.png",
+        "head_x": 851.7249727815117,
+        "head_y": 542.8350370897267,
+        "root_x": 854.848205566406,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1232327848942987,
+        "head_offset_y": -55.724960468867266,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.18771633333333,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0070.png",
+        "head_x": 851.5668520610642,
+        "head_y": 542.805472031517,
+        "root_x": 854.717956542969,
+        "root_y": 598.559997558594,
+        "head_offset": -3.151104481904781,
+        "head_offset_y": -55.75452552707702,
+        "body_bbox_size": [
+          69,
+          74
+        ]
+      },
+      {
+        "time": 1.204383,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0071.png",
+        "head_x": 851.259646121031,
+        "head_y": 542.7918229795893,
+        "root_x": 854.587707519531,
+        "root_y": 598.559997558594,
+        "head_offset": -3.32806139850004,
+        "head_offset_y": -55.76817457900472,
+        "body_bbox_size": [
+          68,
+          74
+        ]
+      },
+      {
+        "time": 1.22104966666667,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0072.png",
+        "head_x": 851.1148832918326,
+        "head_y": 542.788820540406,
+        "root_x": 854.457458496094,
+        "root_y": 598.559997558594,
+        "head_offset": -3.3425752042613794,
+        "head_offset_y": -55.77117701818793,
+        "body_bbox_size": [
+          68,
+          74
+        ]
+      },
+      {
+        "time": 1.23771633333333,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0073.png",
+        "head_x": 851.1295746584843,
+        "head_y": 542.8130895253099,
+        "root_x": 854.327209472656,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1976348141716926,
+        "head_offset_y": -55.74690803328406,
+        "body_bbox_size": [
+          68,
+          74
+        ]
+      },
+      {
+        "time": 1.254383,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0074.png",
+        "head_x": 851.0300934254049,
+        "head_y": 542.8287442697151,
+        "root_x": 854.196960449219,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1668670238141203,
+        "head_offset_y": -55.73125328887886,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.27104966666667,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0075.png",
+        "head_x": 850.8961080443817,
+        "head_y": 542.8249186211623,
+        "root_x": 854.066711425781,
+        "root_y": 598.559997558594,
+        "head_offset": -3.17060338139936,
+        "head_offset_y": -55.735078937431695,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.28771633333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0076.png",
+        "head_x": 850.8088038611386,
+        "head_y": 542.8474995638774,
+        "root_x": 853.936462402344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.127658541205392,
+        "head_offset_y": -55.712497994716614,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.304383,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0077.png",
+        "head_x": 850.6993314536523,
+        "head_y": 542.8497689155015,
+        "root_x": 853.806213378906,
+        "root_y": 598.559997558594,
+        "head_offset": -3.106881925253674,
+        "head_offset_y": -55.71022864309248,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.32104966666667,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0078.png",
+        "head_x": 850.6914519701562,
+        "head_y": 542.8604919561669,
+        "root_x": 853.675964355469,
+        "root_y": 598.559997558594,
+        "head_offset": -2.984512385312769,
+        "head_offset_y": -55.69950560242705,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.33771633333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0079.png",
+        "head_x": 850.6278856889651,
+        "head_y": 542.8825755256844,
+        "root_x": 853.545715332031,
+        "root_y": 598.559997558594,
+        "head_offset": -2.917829643065943,
+        "head_offset_y": -55.67742203290959,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.354383,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0080.png",
+        "head_x": 850.5064218579236,
+        "head_y": 542.8880495446266,
+        "root_x": 853.415466308594,
+        "root_y": 598.559997558594,
+        "head_offset": -2.9090444506704216,
+        "head_offset_y": -55.67194801396738,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 1.37104966666667,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0081.png",
+        "head_x": 850.4799044558986,
+        "head_y": 542.9179513567087,
+        "root_x": 853.285217285156,
+        "root_y": 598.559997558594,
+        "head_offset": -2.8053128292574456,
+        "head_offset_y": -55.64204620188525,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 1.38771633333333,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0082.png",
+        "head_x": 850.4454320929783,
+        "head_y": 542.9440419304655,
+        "root_x": 853.154968261719,
+        "root_y": 598.559997558594,
+        "head_offset": -2.7095361687406694,
+        "head_offset_y": -55.61595562812852,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 1.404383,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0083.png",
+        "head_x": 850.3046689813798,
+        "head_y": 542.9526538624943,
+        "root_x": 853.024719238281,
+        "root_y": 598.559997558594,
+        "head_offset": -2.7200502569012315,
+        "head_offset_y": -55.60734369609963,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 1.42104966666667,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0084.png",
+        "head_x": 850.1966067190951,
+        "head_y": 542.9596959892522,
+        "root_x": 852.894470214844,
+        "root_y": 598.559997558594,
+        "head_offset": -2.697863495748834,
+        "head_offset_y": -55.60030156934181,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.43771633333333,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0085.png",
+        "head_x": 850.0602343506924,
+        "head_y": 542.9569779797232,
+        "root_x": 852.764221191406,
+        "root_y": 598.559997558594,
+        "head_offset": -2.7039868407135828,
+        "head_offset_y": -55.60301957887077,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.454383,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0086.png",
+        "head_x": 850.029724646625,
+        "head_y": 542.9780745834435,
+        "root_x": 852.633972167969,
+        "root_y": 598.559997558594,
+        "head_offset": -2.60424752134395,
+        "head_offset_y": -55.58192297515052,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.47104966666667,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0087.png",
+        "head_x": 850.0212225985304,
+        "head_y": 543.013048950513,
+        "root_x": 852.503723144531,
+        "root_y": 598.559997558594,
+        "head_offset": -2.482500546000665,
+        "head_offset_y": -55.546948608080925,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 1.48771633333333,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0088.png",
+        "head_x": 849.8862755973578,
+        "head_y": 543.0011506087901,
+        "root_x": 852.373474121094,
+        "root_y": 598.559997558594,
+        "head_offset": -2.487198523736197,
+        "head_offset_y": -55.558846949803865,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 1.504383,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0089.png",
+        "head_x": 849.8068380459688,
+        "head_y": 543.0285947133442,
+        "root_x": 852.243225097656,
+        "root_y": 598.559997558594,
+        "head_offset": -2.436387051687234,
+        "head_offset_y": -55.53140284524977,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 1.52104966666667,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0090.png",
+        "head_x": 849.8027466037495,
+        "head_y": 543.0562405454131,
+        "root_x": 852.112976074219,
+        "root_y": 598.559997558594,
+        "head_offset": -2.310229470469494,
+        "head_offset_y": -55.503757013180916,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 1.53771633333333,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0091.png",
+        "head_x": 849.6769354255892,
+        "head_y": 543.0536125772304,
+        "root_x": 851.982727050781,
+        "root_y": 598.559997558594,
+        "head_offset": -2.305791625191773,
+        "head_offset_y": -55.50638498136357,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 1.554383,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0092.png",
+        "head_x": 849.5951199546814,
+        "head_y": 543.0878906423782,
+        "root_x": 851.852478027344,
+        "root_y": 598.559997558594,
+        "head_offset": -2.257358072662555,
+        "head_offset_y": -55.47210691621581,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 1.57104966666667,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0093.png",
+        "head_x": 849.4633916534569,
+        "head_y": 543.0945111924268,
+        "root_x": 851.722229003906,
+        "root_y": 598.559997558594,
+        "head_offset": -2.2588373504490846,
+        "head_offset_y": -55.46548636616717,
+        "body_bbox_size": [
+          67,
+          72
+        ]
+      },
+      {
+        "time": 1.58771633333333,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0094.png",
+        "head_x": 849.3490165350335,
+        "head_y": 543.1205119300964,
+        "root_x": 851.591979980469,
+        "root_y": 598.559997558594,
+        "head_offset": -2.242963445435521,
+        "head_offset_y": -55.43948562849755,
+        "body_bbox_size": [
+          67,
+          72
+        ]
+      },
+      {
+        "time": 1.604383,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0095.png",
+        "head_x": 849.4084153999856,
+        "head_y": 543.1454393539333,
+        "root_x": 851.495971679688,
+        "root_y": 598.559997558594,
+        "head_offset": -2.087556279702312,
+        "head_offset_y": -55.41455820466069,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 1.62104966666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0096.png",
+        "head_x": 849.2760428430474,
+        "head_y": 543.1455195492208,
+        "root_x": 851.36572265625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.089679813202565,
+        "head_offset_y": -55.41447800937317,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 1.63771633333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0097.png",
+        "head_x": 849.1345627379817,
+        "head_y": 543.1388876503687,
+        "root_x": 851.235473632813,
+        "root_y": 598.559997558594,
+        "head_offset": -2.1009108948312587,
+        "head_offset_y": -55.421109908225276,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.654383,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0098.png",
+        "head_x": 849.0001398247728,
+        "head_y": 543.1311110119447,
+        "root_x": 851.105224609375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.1050847846022407,
+        "head_offset_y": -55.42888654664932,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.67104966666667,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0099.png",
+        "head_x": 848.8696687684952,
+        "head_y": 543.1203014010205,
+        "root_x": 850.974975585938,
+        "root_y": 598.559997558594,
+        "head_offset": -2.105306817442738,
+        "head_offset_y": -55.43969615757351,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.68771633333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0100.png",
+        "head_x": 848.7551289256837,
+        "head_y": 543.1156450447396,
+        "root_x": 850.8447265625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.089597636816279,
+        "head_offset_y": -55.44435251385437,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.704383,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0101.png",
+        "head_x": 848.6346584305134,
+        "head_y": 543.121027458138,
+        "root_x": 850.714477539063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0798191085496,
+        "head_offset_y": -55.438970100456004,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.72104966666667,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0102.png",
+        "head_x": 848.4936330942717,
+        "head_y": 543.0872777512593,
+        "root_x": 850.584228515625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0905954213533278,
+        "head_offset_y": -55.47271980733467,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.73771633333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0103.png",
+        "head_x": 848.3644695037895,
+        "head_y": 543.0723549144781,
+        "root_x": 850.453979492188,
+        "root_y": 598.559997558594,
+        "head_offset": -2.089509988398504,
+        "head_offset_y": -55.48764264411591,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 1.754383,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0104.png",
+        "head_x": 848.2348331849944,
+        "head_y": 543.0719420205861,
+        "root_x": 850.32373046875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.088897283755614,
+        "head_offset_y": -55.48805553800787,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.77104966666667,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0105.png",
+        "head_x": 848.1036962865818,
+        "head_y": 543.0489195288224,
+        "root_x": 850.193481445313,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0897851587311607,
+        "head_offset_y": -55.511078029771625,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.78771633333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0106.png",
+        "head_x": 847.9670243585197,
+        "head_y": 543.0391184817311,
+        "root_x": 850.063232421875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.096208063355334,
+        "head_offset_y": -55.52087907686291,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.804383,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0107.png",
+        "head_x": 847.8485021170552,
+        "head_y": 543.019779849887,
+        "root_x": 849.932983398438,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0844812813827502,
+        "head_offset_y": -55.54021770870702,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.82104966666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0108.png",
+        "head_x": 847.7340968497572,
+        "head_y": 543.0164533659038,
+        "root_x": 849.802734375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0686375252428206,
+        "head_offset_y": -55.543544192690206,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.83771633333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0109.png",
+        "head_x": 847.6072193223038,
+        "head_y": 543.0191099708043,
+        "root_x": 849.672485351563,
+        "root_y": 598.559997558594,
+        "head_offset": -2.065266029259192,
+        "head_offset_y": -55.54088758778971,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.854383,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0110.png",
+        "head_x": 847.4988823266428,
+        "head_y": 543.0059119038094,
+        "root_x": 849.542236328125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0433540014821574,
+        "head_offset_y": -55.55408565478456,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 1.87104966666666,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0111.png",
+        "head_x": 847.3706877305948,
+        "head_y": 543.0004876271944,
+        "root_x": 849.411987304688,
+        "root_y": 598.559997558594,
+        "head_offset": -2.041299574093159,
+        "head_offset_y": -55.55950993139959,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 1.88771633333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0112.png",
+        "head_x": 847.2259407587185,
+        "head_y": 543.0037051510708,
+        "root_x": 849.28173828125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0557975225315204,
+        "head_offset_y": -55.55629240752319,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.904383,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0113.png",
+        "head_x": 847.0977313774723,
+        "head_y": 542.984450024228,
+        "root_x": 849.151489257813,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0537578803406404,
+        "head_offset_y": -55.575547534366024,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.92104966666666,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0114.png",
+        "head_x": 846.9602793642582,
+        "head_y": 542.9723898518816,
+        "root_x": 849.021240234375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.060960870116787,
+        "head_offset_y": -55.58760770671233,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 1.93771633333333,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0115.png",
+        "head_x": 846.8245307917889,
+        "head_y": 542.9443636363636,
+        "root_x": 848.890991210938,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0664604191490525,
+        "head_offset_y": -55.61563392223036,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 1.954383,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0116.png",
+        "head_x": 846.715909989081,
+        "head_y": 542.9272430277251,
+        "root_x": 848.7607421875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0448321984190443,
+        "head_offset_y": -55.63275453086885,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 1.97104966666666,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0117.png",
+        "head_x": 846.5955463702655,
+        "head_y": 542.9284825633986,
+        "root_x": 848.630493164063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.034946793797417,
+        "head_offset_y": -55.6315149951954,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 1.98771633333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0118.png",
+        "head_x": 846.4606328117916,
+        "head_y": 542.9335217084806,
+        "root_x": 848.500244140625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0396113288334163,
+        "head_offset_y": -55.626475850113366,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.004383,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0119.png",
+        "head_x": 846.3266191889797,
+        "head_y": 542.9421727622362,
+        "root_x": 848.369995117188,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0433759282082065,
+        "head_offset_y": -55.61782479635781,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.02104966666666,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0120.png",
+        "head_x": 846.1816969416911,
+        "head_y": 542.9370351630932,
+        "root_x": 848.239685058594,
+        "root_y": 598.559997558594,
+        "head_offset": -2.057988116902834,
+        "head_offset_y": -55.622962395500736,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.03771633333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0121.png",
+        "head_x": 846.0465216385503,
+        "head_y": 542.9377417663991,
+        "root_x": 848.109436035156,
+        "root_y": 598.559997558594,
+        "head_offset": -2.06291439660572,
+        "head_offset_y": -55.62225579219489,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.054383,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0122.png",
+        "head_x": 845.9080604939971,
+        "head_y": 542.9262608532572,
+        "root_x": 847.979187011719,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0711265177218365,
+        "head_offset_y": -55.63373670533679,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.07104966666666,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0123.png",
+        "head_x": 845.8024829509504,
+        "head_y": 542.9293606899299,
+        "root_x": 847.848937988281,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0464550373305883,
+        "head_offset_y": -55.630636868664055,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.08771633333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0124.png",
+        "head_x": 845.7096580085183,
+        "head_y": 542.9622667539428,
+        "root_x": 847.718688964844,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0090309563256596,
+        "head_offset_y": -55.59773080465118,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.104383,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0125.png",
+        "head_x": 845.5785797507212,
+        "head_y": 542.9661915285127,
+        "root_x": 847.588439941406,
+        "root_y": 598.559997558594,
+        "head_offset": -2.009860190684776,
+        "head_offset_y": -55.59380603008128,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.12104966666666,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0126.png",
+        "head_x": 845.4513562567549,
+        "head_y": 542.9885784267657,
+        "root_x": 847.458190917969,
+        "root_y": 598.559997558594,
+        "head_offset": -2.006834661214043,
+        "head_offset_y": -55.57141913182829,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.13771633333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0127.png",
+        "head_x": 845.3095573425853,
+        "head_y": 543.010332103321,
+        "root_x": 847.327941894531,
+        "root_y": 598.559997558594,
+        "head_offset": -2.018384551945701,
+        "head_offset_y": -55.54966545527293,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.154383,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0128.png",
+        "head_x": 845.1647294919403,
+        "head_y": 543.0074593487561,
+        "root_x": 847.197692871094,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0329633791536708,
+        "head_offset_y": -55.55253820983785,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.17104966666666,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0129.png",
+        "head_x": 845.0522084915185,
+        "head_y": 543.0223978413995,
+        "root_x": 847.067443847656,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0152353561375094,
+        "head_offset_y": -55.53759971719444,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.18771633333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0130.png",
+        "head_x": 844.9264783616579,
+        "head_y": 543.0179632938119,
+        "root_x": 846.937194824219,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0107164625610494,
+        "head_offset_y": -55.542034264782046,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.204383,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0131.png",
+        "head_x": 844.8464462541198,
+        "head_y": 543.0332067217452,
+        "root_x": 846.806945800781,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9604995466612536,
+        "head_offset_y": -55.52679083684882,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.22104966666666,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0132.png",
+        "head_x": 844.7329863831926,
+        "head_y": 543.033803983027,
+        "root_x": 846.676696777344,
+        "root_y": 598.559997558594,
+        "head_offset": -1.943710394151367,
+        "head_offset_y": -55.526193575566936,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.23771633333333,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0133.png",
+        "head_x": 844.600844223601,
+        "head_y": 543.0401981678929,
+        "root_x": 846.546447753906,
+        "root_y": 598.559997558594,
+        "head_offset": -1.945603530304993,
+        "head_offset_y": -55.51979939070111,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.254383,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0134.png",
+        "head_x": 844.5180959944055,
+        "head_y": 543.0823342558626,
+        "root_x": 846.416198730469,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8981027360634926,
+        "head_offset_y": -55.477663302731344,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.27104966666666,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0135.png",
+        "head_x": 844.3721732373606,
+        "head_y": 543.1037994655658,
+        "root_x": 846.285949707031,
+        "root_y": 598.559997558594,
+        "head_offset": -1.913776469670438,
+        "head_offset_y": -55.456198093028206,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.28771633333333,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0136.png",
+        "head_x": 844.2359551228251,
+        "head_y": 543.0984765130328,
+        "root_x": 846.155700683594,
+        "root_y": 598.559997558594,
+        "head_offset": -1.919745560768888,
+        "head_offset_y": -55.4615210455612,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.304383,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0137.png",
+        "head_x": 844.0910120071669,
+        "head_y": 543.1116449610606,
+        "root_x": 846.025451660156,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9344396529891128,
+        "head_offset_y": -55.44835259753336,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.32652,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0138.png",
+        "head_x": 843.942225849011,
+        "head_y": 543.1285451778433,
+        "root_x": 845.852478027344,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9102521783329394,
+        "head_offset_y": -55.43145238075067,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.34318666666666,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0139.png",
+        "head_x": 843.8250860386466,
+        "head_y": 543.1255106449546,
+        "root_x": 845.722229003906,
+        "root_y": 598.559997558594,
+        "head_offset": -1.897142965259377,
+        "head_offset_y": -55.434486913639375,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.35985333333333,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0140.png",
+        "head_x": 843.7224099755273,
+        "head_y": 543.1683474820638,
+        "root_x": 845.591979980469,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8695700049416928,
+        "head_offset_y": -55.39165007653014,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.37652,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0141.png",
+        "head_x": 843.5934756905879,
+        "head_y": 543.1779644823428,
+        "root_x": 845.461730957031,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8682552664431569,
+        "head_offset_y": -55.38203307625122,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.39318666666666,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0142.png",
+        "head_x": 843.4626641639834,
+        "head_y": 543.1864717836393,
+        "root_x": 845.331481933594,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8688177696105868,
+        "head_offset_y": -55.373525774954715,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.40985333333333,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0143.png",
+        "head_x": 843.3220041439515,
+        "head_y": 543.1867524914464,
+        "root_x": 845.201232910156,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8792287662045055,
+        "head_offset_y": -55.373245067147536,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.42652,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0144.png",
+        "head_x": 843.1836873650543,
+        "head_y": 543.1804919711997,
+        "root_x": 845.070983886719,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8872965216646662,
+        "head_offset_y": -55.379505587394306,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.44318666666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0145.png",
+        "head_x": 842.8887267453313,
+        "head_y": 543.146872220929,
+        "root_x": 844.940734863281,
+        "root_y": 598.559997558594,
+        "head_offset": -2.052008117949754,
+        "head_offset_y": -55.41312533766495,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.45985333333333,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0146.png",
+        "head_x": 842.7262017736182,
+        "head_y": 543.1107544571009,
+        "root_x": 844.810485839844,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0842840662257913,
+        "head_offset_y": -55.44924310149304,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.47652,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0147.png",
+        "head_x": 842.6013683274708,
+        "head_y": 543.1123830365452,
+        "root_x": 844.68017578125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.078807453779177,
+        "head_offset_y": -55.44761452204875,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.49318666666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0148.png",
+        "head_x": 842.398879739734,
+        "head_y": 543.0955931680153,
+        "root_x": 844.549926757813,
+        "root_y": 598.559997558594,
+        "head_offset": -2.151047018078998,
+        "head_offset_y": -55.46440439057869,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.50985333333333,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0149.png",
+        "head_x": 842.2605575489924,
+        "head_y": 543.0941387016641,
+        "root_x": 844.419677734375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.1591201853825623,
+        "head_offset_y": -55.46585885692991,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.52652,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0150.png",
+        "head_x": 842.0353017486494,
+        "head_y": 543.0678164392001,
+        "root_x": 844.289428710938,
+        "root_y": 598.559997558594,
+        "head_offset": -2.254126962288524,
+        "head_offset_y": -55.49218111939388,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.54318666666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0151.png",
+        "head_x": 841.8001199062014,
+        "head_y": 543.0189250970177,
+        "root_x": 844.1591796875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.3590597812985834,
+        "head_offset_y": -55.54107246157628,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.55985333333333,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0152.png",
+        "head_x": 841.6806126757028,
+        "head_y": 543.0140621355669,
+        "root_x": 844.028930664063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.3483179883601224,
+        "head_offset_y": -55.54593542302712,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.57652,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0153.png",
+        "head_x": 841.443155746275,
+        "head_y": 543.0056283188968,
+        "root_x": 843.898681640625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.4555258943499894,
+        "head_offset_y": -55.55436923969717,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.59318666666666,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0154.png",
+        "head_x": 841.169625831852,
+        "head_y": 542.9797094210456,
+        "root_x": 843.768432617188,
+        "root_y": 598.559997558594,
+        "head_offset": -2.59880678533591,
+        "head_offset_y": -55.58028813754834,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.60985333333333,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0155.png",
+        "head_x": 841.0377063535441,
+        "head_y": 542.9736743125467,
+        "root_x": 843.63818359375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.600477240205919,
+        "head_offset_y": -55.5863232460473,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.62652,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0156.png",
+        "head_x": 840.8937610151569,
+        "head_y": 542.9606920455881,
+        "root_x": 843.507934570313,
+        "root_y": 598.559997558594,
+        "head_offset": -2.6141735551560714,
+        "head_offset_y": -55.5993055130059,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.64318666666666,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0157.png",
+        "head_x": 840.7685214028364,
+        "head_y": 542.9544818709188,
+        "root_x": 843.377685546875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.609164144038573,
+        "head_offset_y": -55.605515687675165,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.65985333333333,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0158.png",
+        "head_x": 840.5093463138373,
+        "head_y": 542.9256946110237,
+        "root_x": 843.247436523438,
+        "root_y": 598.559997558594,
+        "head_offset": -2.738090209600614,
+        "head_offset_y": -55.63430294757029,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.67652,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0159.png",
+        "head_x": 840.2811731370315,
+        "head_y": 542.9145123126807,
+        "root_x": 843.1171875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.8360143629685126,
+        "head_offset_y": -55.64548524591328,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.69318666666666,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0160.png",
+        "head_x": 840.1349176444471,
+        "head_y": 542.9130965629445,
+        "root_x": 842.986938476563,
+        "root_y": 598.559997558594,
+        "head_offset": -2.8520208321158407,
+        "head_offset_y": -55.6469009956495,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.70985333333333,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0161.png",
+        "head_x": 839.8846141516116,
+        "head_y": 542.869739192777,
+        "root_x": 842.856689453125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.972075301513428,
+        "head_offset_y": -55.69025836581693,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.72652,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0162.png",
+        "head_x": 839.6529355468352,
+        "head_y": 542.8470077290274,
+        "root_x": 842.726440429688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.073504882852717,
+        "head_offset_y": -55.712989829566595,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.74318666666666,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0163.png",
+        "head_x": 839.5234072243622,
+        "head_y": 542.8501548077622,
+        "root_x": 842.59619140625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.072784181887755,
+        "head_offset_y": -55.70984275083174,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.75985333333333,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0164.png",
+        "head_x": 839.3496957956581,
+        "head_y": 542.8376378199366,
+        "root_x": 842.465942382813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1162465871548193,
+        "head_offset_y": -55.72235973865736,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.77652,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0165.png",
+        "head_x": 839.202320536838,
+        "head_y": 542.8363531438315,
+        "root_x": 842.335693359375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1333728225370123,
+        "head_offset_y": -55.723644414762475,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.79318666666666,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0166.png",
+        "head_x": 839.0141716127237,
+        "head_y": 542.8100163451729,
+        "root_x": 842.205444335938,
+        "root_y": 598.559997558594,
+        "head_offset": -3.191272723214297,
+        "head_offset_y": -55.74998121342105,
+        "body_bbox_size": [
+          68,
+          74
+        ]
+      },
+      {
+        "time": 2.80985333333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0167.png",
+        "head_x": 838.757171368404,
+        "head_y": 542.7895153044228,
+        "root_x": 842.0751953125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.318023944096012,
+        "head_offset_y": -55.77048225417116,
+        "body_bbox_size": [
+          69,
+          74
+        ]
+      },
+      {
+        "time": 2.82652,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0168.png",
+        "head_x": 838.6358556306033,
+        "head_y": 542.796016877051,
+        "root_x": 841.944946289063,
+        "root_y": 598.559997558594,
+        "head_offset": -3.309090658459695,
+        "head_offset_y": -55.76398068154299,
+        "body_bbox_size": [
+          69,
+          74
+        ]
+      },
+      {
+        "time": 2.84318666666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0169.png",
+        "head_x": 838.6480570428575,
+        "head_y": 542.8097518716826,
+        "root_x": 841.814697265625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1666402227674553,
+        "head_offset_y": -55.7502456869114,
+        "body_bbox_size": [
+          69,
+          74
+        ]
+      },
+      {
+        "time": 2.85985333333333,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0170.png",
+        "head_x": 838.5525074550665,
+        "head_y": 542.8281041504705,
+        "root_x": 841.684448242188,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1319407871214935,
+        "head_offset_y": -55.73189340812348,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 2.87651999999999,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0171.png",
+        "head_x": 838.4246332695542,
+        "head_y": 542.8305560387314,
+        "root_x": 841.55419921875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1295659491958077,
+        "head_offset_y": -55.729441519862576,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.89318666666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0172.png",
+        "head_x": 838.3100420828239,
+        "head_y": 542.856134246822,
+        "root_x": 841.423950195313,
+        "root_y": 598.559997558594,
+        "head_offset": -3.113908112489071,
+        "head_offset_y": -55.70386331177201,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.90985333333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0173.png",
+        "head_x": 838.1610340109177,
+        "head_y": 542.8566091344603,
+        "root_x": 841.293701171875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1326671609573395,
+        "head_offset_y": -55.703388424133664,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.92651999999999,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0174.png",
+        "head_x": 838.1666831706237,
+        "head_y": 542.877720240453,
+        "root_x": 841.163452148438,
+        "root_y": 598.559997558594,
+        "head_offset": -2.996768977814213,
+        "head_offset_y": -55.68227731814102,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.94318666666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0175.png",
+        "head_x": 838.0869329335344,
+        "head_y": 542.8881895000277,
+        "root_x": 841.033203125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.946270191465601,
+        "head_offset_y": -55.671808058566285,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.95985333333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0176.png",
+        "head_x": 837.9595351442173,
+        "head_y": 542.8853174880985,
+        "root_x": 840.902954101563,
+        "root_y": 598.559997558594,
+        "head_offset": -2.9434189573456706,
+        "head_offset_y": -55.67468007049547,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.97651999999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0177.png",
+        "head_x": 837.9351647579979,
+        "head_y": 542.9173284100019,
+        "root_x": 840.772705078125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.8375403201271183,
+        "head_offset_y": -55.64266914859206,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 2.99318666666666,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0178.png",
+        "head_x": 837.9116730627047,
+        "head_y": 542.9439583846777,
+        "root_x": 840.642456054688,
+        "root_y": 598.559997558594,
+        "head_offset": -2.730782991983233,
+        "head_offset_y": -55.616039173916306,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.00985333333333,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0179.png",
+        "head_x": 837.8032671516665,
+        "head_y": 542.9369294873486,
+        "root_x": 840.51220703125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.708939879583454,
+        "head_offset_y": -55.62306807124537,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.02651999999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0180.png",
+        "head_x": 837.7150445022875,
+        "head_y": 542.9378229827244,
+        "root_x": 840.381958007813,
+        "root_y": 598.559997558594,
+        "head_offset": -2.6669135055254856,
+        "head_offset_y": -55.62217457586962,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.04318666666666,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0181.png",
+        "head_x": 837.5769551139165,
+        "head_y": 542.9413993758652,
+        "root_x": 840.251708984375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.6747538704585168,
+        "head_offset_y": -55.61859818272876,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 3.05985333333333,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0182.png",
+        "head_x": 837.5406584176008,
+        "head_y": 542.9809887718329,
+        "root_x": 840.121459960938,
+        "root_y": 598.559997558594,
+        "head_offset": -2.580801543337202,
+        "head_offset_y": -55.57900878676105,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.07651999999999,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0183.png",
+        "head_x": 837.5229214198546,
+        "head_y": 543.0044864198841,
+        "root_x": 839.9912109375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.4682895176454167,
+        "head_offset_y": -55.5555111387099,
+        "body_bbox_size": [
+          67,
+          72
+        ]
+      },
+      {
+        "time": 3.09318666666666,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0184.png",
+        "head_x": 837.3819983027274,
+        "head_y": 543.0138492727658,
+        "root_x": 839.860961914063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.47896361133553,
+        "head_offset_y": -55.54614828582817,
+        "body_bbox_size": [
+          67,
+          72
+        ]
+      },
+      {
+        "time": 3.10985333333333,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0185.png",
+        "head_x": 837.3054623805509,
+        "head_y": 543.044168882234,
+        "root_x": 839.730712890625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.425250510074079,
+        "head_offset_y": -55.51582867636,
+        "body_bbox_size": [
+          67,
+          72
+        ]
+      },
+      {
+        "time": 3.12651999999999,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0186.png",
+        "head_x": 837.2820594696398,
+        "head_y": 543.0660599663536,
+        "root_x": 839.600463867188,
+        "root_y": 598.559997558594,
+        "head_offset": -2.3184043975481927,
+        "head_offset_y": -55.4939375922404,
+        "body_bbox_size": [
+          67,
+          72
+        ]
+      },
+      {
+        "time": 3.14318666666666,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0187.png",
+        "head_x": 837.1512835372525,
+        "head_y": 543.0598244856685,
+        "root_x": 839.47021484375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.3189313064974613,
+        "head_offset_y": -55.50017307292546,
+        "body_bbox_size": [
+          67,
+          72
+        ]
+      },
+      {
+        "time": 3.15985333333333,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0188.png",
+        "head_x": 837.0552268712281,
+        "head_y": 543.0838569887246,
+        "root_x": 839.339965820313,
+        "root_y": 598.559997558594,
+        "head_offset": -2.28473894908484,
+        "head_offset_y": -55.47614056986936,
+        "body_bbox_size": [
+          67,
+          72
+        ]
+      },
+      {
+        "time": 3.17651999999999,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0189.png",
+        "head_x": 836.938449906603,
+        "head_y": 543.08154594242,
+        "root_x": 839.209716796875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.271266890272045,
+        "head_offset_y": -55.47845161617397,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 3.19318666666666,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0190.png",
+        "head_x": 836.8484020816182,
+        "head_y": 543.1067884411342,
+        "root_x": 839.079467773438,
+        "root_y": 598.559997558594,
+        "head_offset": -2.2310656918197083,
+        "head_offset_y": -55.45320911745978,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 3.20985333333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0191.png",
+        "head_x": 836.8816313520824,
+        "head_y": 543.1276031659502,
+        "root_x": 838.991943359375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.1103120072925776,
+        "head_offset_y": -55.4323943926438,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.22651999999999,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0192.png",
+        "head_x": 836.7647237500781,
+        "head_y": 543.1364022144068,
+        "root_x": 838.861694335938,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0969705858598218,
+        "head_offset_y": -55.42359534418722,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.24318666666666,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0193.png",
+        "head_x": 836.6459497747064,
+        "head_y": 543.1398665500021,
+        "root_x": 838.7314453125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0854955377935767,
+        "head_offset_y": -55.42013100859185,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.25985333333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0194.png",
+        "head_x": 836.515894027915,
+        "head_y": 543.1404969003224,
+        "root_x": 838.601196289063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0853022611479446,
+        "head_offset_y": -55.419500658271545,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.27651999999999,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0195.png",
+        "head_x": 836.3865670843338,
+        "head_y": 543.1393399747973,
+        "root_x": 838.470947265625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0843801812911806,
+        "head_offset_y": -55.4206575837967,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 3.29318666666666,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0196.png",
+        "head_x": 836.2518514341008,
+        "head_y": 543.1264258639778,
+        "root_x": 838.340698242188,
+        "root_y": 598.559997558594,
+        "head_offset": -2.088846808087169,
+        "head_offset_y": -55.43357169461615,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 3.30985333333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0197.png",
+        "head_x": 836.1151551684716,
+        "head_y": 543.1193539670332,
+        "root_x": 838.21044921875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.095294050278426,
+        "head_offset_y": -55.44064359156073,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.32651999999999,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0198.png",
+        "head_x": 835.9803998885245,
+        "head_y": 543.0782522072732,
+        "root_x": 838.080200195313,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0998003067884383,
+        "head_offset_y": -55.4817453513208,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.34318666666666,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0199.png",
+        "head_x": 835.8453859351248,
+        "head_y": 543.0547915574006,
+        "root_x": 837.949951171875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.1045652367502043,
+        "head_offset_y": -55.505206001193415,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.35985333333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0200.png",
+        "head_x": 835.7257393592122,
+        "head_y": 543.0615870965448,
+        "root_x": 837.819702148438,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0939627892257704,
+        "head_offset_y": -55.49841046204915,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.37651999999999,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0201.png",
+        "head_x": 835.6082020046716,
+        "head_y": 543.0470772596907,
+        "root_x": 837.689453125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.081251120328375,
+        "head_offset_y": -55.51292029890328,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.39318666666666,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0202.png",
+        "head_x": 835.4762663136776,
+        "head_y": 543.0515862346097,
+        "root_x": 837.559204101563,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0829377878853848,
+        "head_offset_y": -55.50841132398432,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 3.40985333333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0203.png",
+        "head_x": 835.3613981503047,
+        "head_y": 543.0394939724226,
+        "root_x": 837.428955078125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0675569278203056,
+        "head_offset_y": -55.520503586171344,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.42651999999999,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0204.png",
+        "head_x": 835.2236766864547,
+        "head_y": 543.0394709693394,
+        "root_x": 837.298706054688,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0750293682332313,
+        "head_offset_y": -55.52052658925459,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.44318666666666,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0205.png",
+        "head_x": 835.0878401490935,
+        "head_y": 543.03086259569,
+        "root_x": 837.16845703125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.080616882156505,
+        "head_offset_y": -55.52913496290398,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.45985333333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0206.png",
+        "head_x": 834.9635006172604,
+        "head_y": 543.0019711080927,
+        "root_x": 837.038208007813,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0747073905525895,
+        "head_offset_y": -55.5580264505013,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.47651999999999,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0207.png",
+        "head_x": 834.8477083118755,
+        "head_y": 542.9847534687992,
+        "root_x": 836.907958984375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0602506724994782,
+        "head_offset_y": -55.57524408979475,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.49318666666666,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0208.png",
+        "head_x": 834.7344816025973,
+        "head_y": 542.986422505058,
+        "root_x": 836.777709960938,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0432283583406843,
+        "head_offset_y": -55.57357505353593,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.50985333333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0209.png",
+        "head_x": 834.6198073122674,
+        "head_y": 542.9730290029981,
+        "root_x": 836.6474609375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.027653625232574,
+        "head_offset_y": -55.58696855559583,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.52651999999999,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0210.png",
+        "head_x": 834.4839179355308,
+        "head_y": 542.9816238525916,
+        "root_x": 836.517211914063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0332939785321287,
+        "head_offset_y": -55.57837370600237,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.54318666666666,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0211.png",
+        "head_x": 834.3332376645892,
+        "head_y": 542.9581175905535,
+        "root_x": 836.386962890625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0537252260357945,
+        "head_offset_y": -55.60187996804052,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.55985333333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0212.png",
+        "head_x": 834.1921388305127,
+        "head_y": 542.9490595748915,
+        "root_x": 836.256713867188,
+        "root_y": 598.559997558594,
+        "head_offset": -2.064575036675251,
+        "head_offset_y": -55.610937983702456,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.57651999999999,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0213.png",
+        "head_x": 834.0586541531558,
+        "head_y": 542.9445943214672,
+        "root_x": 836.12646484375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0678106905942286,
+        "head_offset_y": -55.61540323712677,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.59318666666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0214.png",
+        "head_x": 833.9201008117691,
+        "head_y": 542.9272484834275,
+        "root_x": 835.996215820313,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0761150085438658,
+        "head_offset_y": -55.63274907516643,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.60985333333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0215.png",
+        "head_x": 833.8074633639305,
+        "head_y": 542.9236769291581,
+        "root_x": 835.865966796875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0585034329444625,
+        "head_offset_y": -55.636320629435886,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.62651999999999,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0216.png",
+        "head_x": 833.6983663141884,
+        "head_y": 542.9201029646206,
+        "root_x": 835.735656738281,
+        "root_y": 598.559997558594,
+        "head_offset": -2.037290424092589,
+        "head_offset_y": -55.639894593973395,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.64318666666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0217.png",
+        "head_x": 833.5752899593881,
+        "head_y": 542.925810189249,
+        "root_x": 835.605407714844,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0301177554558762,
+        "head_offset_y": -55.634187369345,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.65985333333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0218.png",
+        "head_x": 833.438404090695,
+        "head_y": 542.9347635944525,
+        "root_x": 835.475158691406,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0367546007109922,
+        "head_offset_y": -55.625233964141444,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.67651999999999,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0219.png",
+        "head_x": 833.3034990533213,
+        "head_y": 542.9479633970402,
+        "root_x": 835.344909667969,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0414106146477025,
+        "head_offset_y": -55.612034161553765,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.69318666666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0220.png",
+        "head_x": 833.1809747707769,
+        "head_y": 542.9815447469447,
+        "root_x": 835.214660644531,
+        "root_y": 598.559997558594,
+        "head_offset": -2.033685873754166,
+        "head_offset_y": -55.5784528116493,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.70985333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0221.png",
+        "head_x": 833.0457171557556,
+        "head_y": 542.9737974464185,
+        "root_x": 835.084411621094,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0386944653383807,
+        "head_offset_y": -55.58620011217545,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.72651999999999,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0222.png",
+        "head_x": 832.9165997499817,
+        "head_y": 542.9684565041547,
+        "root_x": 834.954162597656,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0375628476742804,
+        "head_offset_y": -55.59154105443929,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.74318666666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0223.png",
+        "head_x": 832.8092455773702,
+        "head_y": 542.9894533894563,
+        "root_x": 834.823913574219,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0146679968487433,
+        "head_offset_y": -55.570544169137634,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.75985333333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0224.png",
+        "head_x": 832.6915420982798,
+        "head_y": 542.9897560214999,
+        "root_x": 834.693664550781,
+        "root_y": 598.559997558594,
+        "head_offset": -2.002122452501226,
+        "head_offset_y": -55.570241537094034,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.77651999999999,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0225.png",
+        "head_x": 832.579746193791,
+        "head_y": 543.0142021844074,
+        "root_x": 834.563415527344,
+        "root_y": 598.559997558594,
+        "head_offset": -1.983669333552939,
+        "head_offset_y": -55.54579537418658,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.79318666666666,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0226.png",
+        "head_x": 832.4455530149451,
+        "head_y": 543.0233163217199,
+        "root_x": 834.433166503906,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9876134889609602,
+        "head_offset_y": -55.536681236874074,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.80985333333332,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0227.png",
+        "head_x": 832.3308308204836,
+        "head_y": 543.0483737112107,
+        "root_x": 834.302917480469,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9720866599853935,
+        "head_offset_y": -55.51162384738325,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.82651999999999,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0228.png",
+        "head_x": 832.1982296073936,
+        "head_y": 543.0497789963836,
+        "root_x": 834.172668457031,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9744388496374086,
+        "head_offset_y": -55.51021856221041,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.84318666666666,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0229.png",
+        "head_x": 832.065742369374,
+        "head_y": 543.0433996009164,
+        "root_x": 834.042419433594,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9766770642199845,
+        "head_offset_y": -55.51659795767762,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 3.85985333333332,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0230.png",
+        "head_x": 831.990192882208,
+        "head_y": 543.0728672704856,
+        "root_x": 833.912170410156,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9219775279480018,
+        "head_offset_y": -55.48713028810835,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.87651999999999,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0231.png",
+        "head_x": 831.8653873008233,
+        "head_y": 543.0971705989489,
+        "root_x": 833.781921386719,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9165340858957052,
+        "head_offset_y": -55.4628269596451,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.89318666666666,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0232.png",
+        "head_x": 831.7468282184516,
+        "head_y": 543.0919459935078,
+        "root_x": 833.651672363281,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9048441448294398,
+        "head_offset_y": -55.46805156508617,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.90985333333332,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0233.png",
+        "head_x": 831.6158308333161,
+        "head_y": 543.1113635079728,
+        "root_x": 833.521423339844,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9055925065279098,
+        "head_offset_y": -55.448634050621195,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.92651999999999,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0234.png",
+        "head_x": 831.4862101639335,
+        "head_y": 543.1185435794464,
+        "root_x": 833.391174316406,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9049641524725303,
+        "head_offset_y": -55.44145397914758,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.94318666666666,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0235.png",
+        "head_x": 831.3544701666741,
+        "head_y": 543.1365805789732,
+        "root_x": 833.260925292969,
+        "root_y": 598.559997558594,
+        "head_offset": -1.9064551262948726,
+        "head_offset_y": -55.42341697962081,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.95985333333332,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0236.png",
+        "head_x": 831.2431769560586,
+        "head_y": 543.176681555478,
+        "root_x": 833.130676269531,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8874993134724036,
+        "head_offset_y": -55.383316003115965,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.97651999999999,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0237.png",
+        "head_x": 831.0993688497182,
+        "head_y": 543.168401284991,
+        "root_x": 833.000427246094,
+        "root_y": 598.559997558594,
+        "head_offset": -1.901058396375788,
+        "head_offset_y": -55.391596273603,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 3.99318666666666,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0238.png",
+        "head_x": 830.980960630862,
+        "head_y": 543.1723101738455,
+        "root_x": 832.870178222656,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8892175917940222,
+        "head_offset_y": -55.38768738474846,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 4.00985333333332,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0239.png",
+        "head_x": 830.8661196059967,
+        "head_y": 543.1754390685021,
+        "root_x": 832.739929199219,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8738095932222905,
+        "head_offset_y": -55.38455849009188,
+        "body_bbox_size": [
+          69,
+          73
+        ]
+      },
+      {
+        "time": 4.02651999999999,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0240.png",
+        "head_x": 830.7437626332094,
+        "head_y": 543.1744698537238,
+        "root_x": 832.609680175781,
+        "root_y": 598.559997558594,
+        "head_offset": -1.8659175425716512,
+        "head_offset_y": -55.38552770487013,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.04318666666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0241.png",
+        "head_x": 830.453880281942,
+        "head_y": 543.1678265173471,
+        "root_x": 832.479431152344,
+        "root_y": 598.559997558594,
+        "head_offset": -2.0255508704019576,
+        "head_offset_y": -55.39217104124691,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.05985333333332,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0242.png",
+        "head_x": 830.315418318381,
+        "head_y": 543.1680754671992,
+        "root_x": 832.349182128906,
+        "root_y": 598.559997558594,
+        "head_offset": -2.033763810524988,
+        "head_offset_y": -55.391922091394804,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.07651999999999,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0243.png",
+        "head_x": 830.124950602721,
+        "head_y": 543.1163577046384,
+        "root_x": 832.218933105469,
+        "root_y": 598.559997558594,
+        "head_offset": -2.093982502747963,
+        "head_offset_y": -55.443639853955574,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.09318666666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0244.png",
+        "head_x": 829.9291295073883,
+        "head_y": 543.0896546192375,
+        "root_x": 832.088684082031,
+        "root_y": 598.559997558594,
+        "head_offset": -2.159554574642698,
+        "head_offset_y": -55.47034293935644,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.10985333333332,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0245.png",
+        "head_x": 829.807909722057,
+        "head_y": 543.0864915951402,
+        "root_x": 831.958435058594,
+        "root_y": 598.559997558594,
+        "head_offset": -2.15052533653693,
+        "head_offset_y": -55.47350596345382,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.12651999999999,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0246.png",
+        "head_x": 829.6025863166906,
+        "head_y": 543.0724417471558,
+        "root_x": 831.828186035156,
+        "root_y": 598.559997558594,
+        "head_offset": -2.225599718465446,
+        "head_offset_y": -55.48755581143814,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.14318666666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0247.png",
+        "head_x": 829.3351600220618,
+        "head_y": 543.033703291874,
+        "root_x": 831.697937011719,
+        "root_y": 598.559997558594,
+        "head_offset": -2.3627769896571635,
+        "head_offset_y": -55.526294266720015,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.15985333333332,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0248.png",
+        "head_x": 829.1940566714173,
+        "head_y": 543.032443102853,
+        "root_x": 831.567687988281,
+        "root_y": 598.559997558594,
+        "head_offset": -2.37363131686368,
+        "head_offset_y": -55.52755445574098,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.17651999999999,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0249.png",
+        "head_x": 828.9724294451403,
+        "head_y": 543.00359885049,
+        "root_x": 831.437438964844,
+        "root_y": 598.559997558594,
+        "head_offset": -2.465009519703699,
+        "head_offset_y": -55.556398708103984,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.19318666666666,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0250.png",
+        "head_x": 828.8398848737563,
+        "head_y": 542.9958331613125,
+        "root_x": 831.307189941406,
+        "root_y": 598.559997558594,
+        "head_offset": -2.467305067649704,
+        "head_offset_y": -55.5641643972815,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.20985333333332,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0251.png",
+        "head_x": 828.6029596246558,
+        "head_y": 542.972683551667,
+        "root_x": 831.176940917969,
+        "root_y": 598.559997558594,
+        "head_offset": -2.5739812933131816,
+        "head_offset_y": -55.58731400692693,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.22651999999999,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0252.png",
+        "head_x": 828.428023455109,
+        "head_y": 542.9710332926371,
+        "root_x": 831.046691894531,
+        "root_y": 598.559997558594,
+        "head_offset": -2.618668439421981,
+        "head_offset_y": -55.58896426595686,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.24318666666666,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0253.png",
+        "head_x": 828.2880791688563,
+        "head_y": 542.9733853140715,
+        "root_x": 830.916442871094,
+        "root_y": 598.559997558594,
+        "head_offset": -2.6283637022377206,
+        "head_offset_y": -55.586612244522485,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.25985333333332,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0254.png",
+        "head_x": 828.0087918138315,
+        "head_y": 542.930356651262,
+        "root_x": 830.786193847656,
+        "root_y": 598.559997558594,
+        "head_offset": -2.777402033824501,
+        "head_offset_y": -55.62964090733203,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.27651999999999,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0255.png",
+        "head_x": 827.8090617062385,
+        "head_y": 542.897299493454,
+        "root_x": 830.655944824219,
+        "root_y": 598.559997558594,
+        "head_offset": -2.8468831179804965,
+        "head_offset_y": -55.66269806513992,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.29318666666666,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0256.png",
+        "head_x": 827.7000575587493,
+        "head_y": 542.8999383507811,
+        "root_x": 830.525695800781,
+        "root_y": 598.559997558594,
+        "head_offset": -2.825638242031687,
+        "head_offset_y": -55.66005920781288,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.30985333333332,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0257.png",
+        "head_x": 827.4437019595973,
+        "head_y": 542.8783437284446,
+        "root_x": 830.395446777344,
+        "root_y": 598.559997558594,
+        "head_offset": -2.9517448177466576,
+        "head_offset_y": -55.681653830149344,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.32651999999999,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0258.png",
+        "head_x": 827.3056620036575,
+        "head_y": 542.8830209777177,
+        "root_x": 830.265197753906,
+        "root_y": 598.559997558594,
+        "head_offset": -2.959535750248506,
+        "head_offset_y": -55.67697658087627,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.34318666666666,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0259.png",
+        "head_x": 827.0168818589824,
+        "head_y": 542.8491656510598,
+        "root_x": 830.134948730469,
+        "root_y": 598.559997558594,
+        "head_offset": -3.118066871486576,
+        "head_offset_y": -55.71083190753416,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.35985333333332,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0260.png",
+        "head_x": 826.8561980254387,
+        "head_y": 542.8319328219264,
+        "root_x": 830.004699707031,
+        "root_y": 598.559997558594,
+        "head_offset": -3.148501681592279,
+        "head_offset_y": -55.728064736667534,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.37651999999999,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0261.png",
+        "head_x": 826.7477859917885,
+        "head_y": 542.8349264513731,
+        "root_x": 829.874450683594,
+        "root_y": 598.559997558594,
+        "head_offset": -3.126664691805445,
+        "head_offset_y": -55.725071107220856,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.39318666666666,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0262.png",
+        "head_x": 826.5915109835196,
+        "head_y": 542.8061379088583,
+        "root_x": 829.744201660156,
+        "root_y": 598.559997558594,
+        "head_offset": -3.152690676636439,
+        "head_offset_y": -55.75385964973566,
+        "body_bbox_size": [
+          69,
+          74
+        ]
+      },
+      {
+        "time": 4.40985333333332,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0263.png",
+        "head_x": 826.286398340105,
+        "head_y": 542.7922530530623,
+        "root_x": 829.613891601563,
+        "root_y": 598.559997558594,
+        "head_offset": -3.327493261457903,
+        "head_offset_y": -55.76774450553171,
+        "body_bbox_size": [
+          68,
+          74
+        ]
+      },
+      {
+        "time": 4.42651999999999,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0264.png",
+        "head_x": 826.1459349581742,
+        "head_y": 542.7897345296511,
+        "root_x": 829.483642578125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.3377076199508338,
+        "head_offset_y": -55.77026302894285,
+        "body_bbox_size": [
+          68,
+          74
+        ]
+      },
+      {
+        "time": 4.44318666666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0265.png",
+        "head_x": 826.1568165300455,
+        "head_y": 542.8127224134886,
+        "root_x": 829.353393554688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1965770246424654,
+        "head_offset_y": -55.74727514510539,
+        "body_bbox_size": [
+          68,
+          74
+        ]
+      },
+      {
+        "time": 4.45985333333332,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0266.png",
+        "head_x": 826.0167237651369,
+        "head_y": 542.812838750442,
+        "root_x": 829.22314453125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.2064207661130695,
+        "head_offset_y": -55.747158808151994,
+        "body_bbox_size": [
+          68,
+          74
+        ]
+      },
+      {
+        "time": 4.47651999999999,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0267.png",
+        "head_x": 825.9213651833525,
+        "head_y": 542.824758104796,
+        "root_x": 829.092895507813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.171530324460491,
+        "head_offset_y": -55.73523945379793,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.49318666666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0268.png",
+        "head_x": 825.8300243088268,
+        "head_y": 542.8473632483106,
+        "root_x": 828.962646484375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.1326221755482493,
+        "head_offset_y": -55.71263431028342,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.50985333333332,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0269.png",
+        "head_x": 825.720637476602,
+        "head_y": 542.8491384822871,
+        "root_x": 828.832397460938,
+        "root_y": 598.559997558594,
+        "head_offset": -3.111759984336004,
+        "head_offset_y": -55.71085907630686,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.52651999999999,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0270.png",
+        "head_x": 825.7163912395822,
+        "head_y": 542.8590089289098,
+        "root_x": 828.7021484375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.985757197917792,
+        "head_offset_y": -55.70098862968416,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.54318666666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0271.png",
+        "head_x": 825.6520495543433,
+        "head_y": 542.8817850759672,
+        "root_x": 828.571899414063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.9198498597196476,
+        "head_offset_y": -55.678212482626805,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.55985333333332,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0272.png",
+        "head_x": 825.5326951656614,
+        "head_y": 542.8874289710639,
+        "root_x": 828.441650390625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.90895522496362,
+        "head_offset_y": -55.67256858753012,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 4.57651999999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0273.png",
+        "head_x": 825.5076680613913,
+        "head_y": 542.9162521966182,
+        "root_x": 828.311401367188,
+        "root_y": 598.559997558594,
+        "head_offset": -2.8037333057966407,
+        "head_offset_y": -55.64374536197579,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 4.59318666666666,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0274.png",
+        "head_x": 825.367307984613,
+        "head_y": 542.9238603014253,
+        "root_x": 828.18115234375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.813844359136965,
+        "head_offset_y": -55.636137257168684,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 4.60985333333332,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0275.png",
+        "head_x": 825.3327923076697,
+        "head_y": 542.9515830860144,
+        "root_x": 828.050903320313,
+        "root_y": 598.559997558594,
+        "head_offset": -2.7181110126432486,
+        "head_offset_y": -55.608414472579625,
+        "body_bbox_size": [
+          67,
+          73
+        ]
+      },
+      {
+        "time": 4.62651999999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0276.png",
+        "head_x": 825.2231621184035,
+        "head_y": 542.9589952366426,
+        "root_x": 827.920654296875,
+        "root_y": 598.559997558594,
+        "head_offset": -2.6974921784715207,
+        "head_offset_y": -55.60100232195134,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.64318666666666,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0277.png",
+        "head_x": 825.0897765125392,
+        "head_y": 542.9583077758375,
+        "root_x": 827.790405273438,
+        "root_y": 598.559997558594,
+        "head_offset": -2.7006287608987805,
+        "head_offset_y": -55.601689782756466,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.65985333333332,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0278.png",
+        "head_x": 825.0541956603508,
+        "head_y": 542.9782224129015,
+        "root_x": 827.66015625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.6059605896491576,
+        "head_offset_y": -55.58177514569252,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.67651999999999,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0279.png",
+        "head_x": 824.9332559301608,
+        "head_y": 542.9750066135623,
+        "root_x": 827.529907226563,
+        "root_y": 598.559997558594,
+        "head_offset": -2.596651296402115,
+        "head_offset_y": -55.58499094503168,
+        "body_bbox_size": [
+          68,
+          73
+        ]
+      },
+      {
+        "time": 4.69318666666666,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0280.png",
+        "head_x": 824.9159349329716,
+        "head_y": 543.0040703762148,
+        "root_x": 827.399658203125,
+        "root_y": 598.559997558594,
+        "head_offset": -2.483723270153405,
+        "head_offset_y": -55.55592718237915,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 4.70985333333332,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0281.png",
+        "head_x": 824.8314188351188,
+        "head_y": 543.027562868381,
+        "root_x": 827.269409179688,
+        "root_y": 598.559997558594,
+        "head_offset": -2.4379903445691298,
+        "head_offset_y": -55.532434690212995,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 4.72651999999999,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0282.png",
+        "head_x": 824.7114663013731,
+        "head_y": 543.0317693218352,
+        "root_x": 827.13916015625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.4276938548769067,
+        "head_offset_y": -55.528228236758764,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 4.74318666666665,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0283.png",
+        "head_x": 824.7017145835863,
+        "head_y": 543.0532827063705,
+        "root_x": 827.008911132813,
+        "root_y": 598.559997558594,
+        "head_offset": -2.30719654922666,
+        "head_offset_y": -55.50671485222347,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 4.75985333333332,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0284.png",
+        "head_x": 824.6224074513527,
+        "head_y": 543.0862274560988,
+        "root_x": 826.878662109375,
+        "root_y": 598.559997558594,
+        "head_offset": -2.2562546580222715,
+        "head_offset_y": -55.47377010249522,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 4.77651999999999,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0285.png",
+        "head_x": 824.4892654128164,
+        "head_y": 543.0932118999212,
+        "root_x": 826.748413085938,
+        "root_y": 598.559997558594,
+        "head_offset": -2.2591476731215607,
+        "head_offset_y": -55.466785658672734,
+        "body_bbox_size": [
+          68,
+          72
+        ]
+      },
+      {
+        "time": 4.79318666666665,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0286.png",
+        "head_x": 824.3770059268888,
+        "head_y": 543.1216006458142,
+        "root_x": 826.6181640625,
+        "root_y": 598.559997558594,
+        "head_offset": -2.2411581356111583,
+        "head_offset_y": -55.43839691277981,
+        "body_bbox_size": [
+          67,
+          72
+        ]
+      },
+      {
+        "time": 4.80985333333332,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-penguin-adult/penguin-adult-0287.png",
+        "head_x": 824.236848431606,
+        "head_y": 543.1154548179629,
+        "root_x": 826.487915039063,
+        "root_y": 598.559997558594,
+        "head_offset": -2.2510666074570054,
+        "head_offset_y": -55.44454274063105,
+        "body_bbox_size": [
+          67,
+          72
+        ]
+      }
+    ],
+    "slow_window_fraction": 0.0,
+    "fast_window_fraction": 0.0,
+    "vertical_review": {
+      "head_offset_range_px": 0.39793195104039114,
+      "max_adjacent_head_offset_jump_px": 0.0517177625607701,
+      "body_bbox_width_range_px": [
+        67,
+        69
+      ],
+      "body_bbox_height_range_px": [
+        72,
+        74
+      ],
+      "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+    },
+    "loop_head_jumps_px": [
+      0.05939886495218616,
+      0.0332292704641759
+    ],
+    "loop_head_y_jumps_px": [
+      0.024927423836857088,
+      0.02081472481597757
+    ],
+    "stop_head_jumps_px": [
+      0.16399779634639344
+    ],
+    "stop_head_y_jumps_px": [
+      0.030101741939006388
+    ],
+    "idle_captures": 47
+  }
+]

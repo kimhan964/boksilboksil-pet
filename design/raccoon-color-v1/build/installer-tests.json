@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "tests": 10,
+  "command": "python -B -m unittest discover -s design/raccoon-color-v1 -p test_*16.py -v",
+  "real_install_written": false,
+  "process_scope": "mocked command lines; real CIM enumeration denied by sandbox"
+}

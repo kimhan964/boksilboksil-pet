@@ -1,0 +1,33 @@
+{
+  "name": "passing-09-final-palette",
+  "node": "24b4f227-4483-420c-a7d5-644f21cd85d3",
+  "source": "https://3d.varco.ai/api/objects/2a01b003f994c41b4ad2eaa1ff10a7b8.png",
+  "reference": "https://3d.varco.ai/api/objects/de17166c43f8d227c7d1d1f9fb45fcb9.png",
+  "prompt": "Color-match the SOURCE walking baby raccoon to the REFERENCE walking baby raccoon, preserving the SOURCE leg pose and silhouette exactly. Match the light warm TAUPE TAN body and forehead, brown face mask, chocolate paw tips, tail rings, dusty blue scarf, cream and pink blush to reference. Body midtone should remain tan approx RGB (208,168,143), NOT gray, purple, rust or orange. Preserve the dark brown outlines and full contrast; don't apply global desaturation. This is only a palette correction; do not move head, arms, feet, tail or camera. The lifted foot stays lifted and the planted foot stays in place. Same cyan background.",
+  "model": "nano-banana-pro",
+  "run": {
+    "kind": "runStarted",
+    "executionId": "3877f487-7049-4a7d-a2aa-13fa211a1abd"
+  },
+  "outputs": [
+    {
+      "nodeId": "24b4f227-4483-420c-a7d5-644f21cd85d3",
+      "outputIndex": 0,
+      "type": "image",
+      "url": "/api/objects/88ec74099ecabe0b733936f578423526.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    },
+    {
+      "nodeId": "24b4f227-4483-420c-a7d5-644f21cd85d3",
+      "outputIndex": 1,
+      "type": "image",
+      "url": "/api/objects/52e7d20eb934e5b7152f6ed8379e9bee.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    }
+  ],
+  "status": "success"
+}

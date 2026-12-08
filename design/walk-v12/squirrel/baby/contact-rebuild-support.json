@@ -1,0 +1,19 @@
+{
+  "baby": {
+    "screen_scale": 0.35293499999999994,
+    "stride_screen_px": 11.733472333639822,
+    "supports": [
+      {
+        "foot": 1,
+        "horizontal_drift_screen_px": 0.4393479639552908,
+        "vertical_drift_screen_px": 0.0
+      },
+      {
+        "foot": 0,
+        "horizontal_drift_screen_px": 0.64560387777267,
+        "vertical_drift_screen_px": 0.35293499999999994
+      }
+    ],
+    "limits": "Silhouette positions; does not validate foot identity or aesthetic quality. Inspect the whole-image and every-sole boards and native runtime."
+  }
+}

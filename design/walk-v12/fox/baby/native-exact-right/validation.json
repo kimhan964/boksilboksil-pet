@@ -1,0 +1,40 @@
+{
+  "renderer": "d3d12",
+  "banks": 2,
+  "captures": 670,
+  "failures": [],
+  "results": [
+    {
+      "species": "fox",
+      "stage": "baby",
+      "captures": 335,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.475695013999939,
+          0.475695013999939
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "species": "fox",
+      "stage": "adult",
+      "captures": 335,
+      "seen_frames": 60,
+      "missing": [],
+      "blank": [],
+      "clipped": [],
+      "scales": [
+        [
+          0.511500000953674,
+          0.511500000953674
+        ]
+      ],
+      "pass": true
+    }
+  ]
+}

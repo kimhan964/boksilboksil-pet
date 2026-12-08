@@ -1,0 +1,94 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/fox/adult.png",
+  "master_height": 781,
+  "master_ground": 917,
+  "sole_regions": [
+    [
+      250,
+      580
+    ],
+    [
+      625,
+      945
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 920,
+      "soles": [
+        [
+          434.70731707317077,
+          918
+        ],
+        [
+          727.4166666666666,
+          920
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03-balanced-final-0.png",
+      "ground": 924,
+      "soles": [
+        [
+          464.4036697247707,
+          893
+        ],
+        [
+          712.3462783171522,
+          924
+        ]
+      ],
+      "root_registration_x": -6.872815891824416
+    },
+    {
+      "file": "pose-06.png",
+      "ground": 920,
+      "soles": [
+        [
+          485.51162790697674,
+          920
+        ],
+        [
+          690.448160535117,
+          918
+        ]
+      ],
+      "root_registration_x": -6.917902351128134
+    },
+    {
+      "file": "passing-09-balanced-final-0.png",
+      "ground": 913,
+      "soles": [
+        [
+          467.7871287128713,
+          913
+        ],
+        [
+          710.6190476190476,
+          897
+        ]
+      ],
+      "root_registration_x": -11.136607398361662
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      15.384164331203806,
+      22.11098009463251,
+      17.998695981959827,
+      32.27897655755942
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": []
+  }
+}

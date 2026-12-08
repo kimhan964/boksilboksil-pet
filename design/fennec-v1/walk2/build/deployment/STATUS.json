@@ -1,0 +1,29 @@
+{
+  "status": "PREPARED_NOT_INSTALLED",
+  "reason": "Installed target and requested output folder are outside session writable roots; approval policy never",
+  "tested_candidate": "DesktopFriends.candidate-v2.pck",
+  "candidate_sha256": "44e4e5c26073f2bae6956934ad1086e0342510d86e498f50aeaaf47f1721a73c",
+  "installed_sha256_unchanged": "1561802aac6b541a724b70d56b8306bffa6beceb8589fac105042faccf87898a",
+  "tests": [
+    {
+      "test": "fennec",
+      "log": "fennec-pck-test.log",
+      "result": "FENNEC_ROUTING PASS checks=5361 unique_inspected_cels=52 failures=0"
+    },
+    {
+      "test": "walk",
+      "log": "walk-pck-test.log",
+      "result": "WALK_GAIT_V1 PASS banks=32 contacts=8 checks=101976 failures=0"
+    },
+    {
+      "test": "emotion",
+      "log": "emotion-pck-test.log",
+      "result": "EMOTION_TOY_TEST_PASSED: 128 expression and 128 dizzy cels"
+    }
+  ],
+  "other_species_resource_changes": 0,
+  "history_modified": false,
+  "backup": "DesktopFriends.before.pck",
+  "manual_handoff": "../../install_prepared.py --apply; preflight tested, apply NOT executed",
+  "rejected_artifact": "DesktopFriends.candidate.pck: do not install; superseded by candidate-v2"
+}

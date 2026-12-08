@@ -1,0 +1,96 @@
+{
+  "species": "bear",
+  "stage": "adult",
+  "rects": {
+    "forehead": [
+      520,
+      250,
+      550,
+      280
+    ],
+    "belly": [
+      590,
+      710,
+      620,
+      740
+    ]
+  },
+  "samples": [
+    {
+      "file": "adult.png",
+      "colors": {
+        "forehead": [
+          237.0,
+          171.0,
+          118.0
+        ],
+        "belly": [
+          254.0,
+          238.0,
+          212.0
+        ]
+      }
+    },
+    {
+      "file": "contact-wide-balanced-1.png",
+      "colors": {
+        "forehead": [
+          242.0,
+          169.0,
+          109.0
+        ],
+        "belly": [
+          253.0,
+          236.0,
+          210.0
+        ]
+      }
+    },
+    {
+      "file": "swing-left-builtin.png",
+      "colors": {
+        "forehead": [
+          238.0,
+          170.0,
+          111.0
+        ],
+        "belly": [
+          253.0,
+          237.0,
+          213.0
+        ]
+      }
+    },
+    {
+      "file": "contact-narrow-1.png",
+      "colors": {
+        "forehead": [
+          237.0,
+          169.0,
+          113.0
+        ],
+        "belly": [
+          253.0,
+          235.0,
+          206.0
+        ]
+      }
+    },
+    {
+      "file": "low-passing-support-between.png",
+      "colors": {
+        "forehead": [
+          243.0,
+          171.0,
+          109.0
+        ],
+        "belly": [
+          253.0,
+          237.0,
+          207.0
+        ]
+      }
+    }
+  ],
+  "limits": "Fixed interior patches, selected from viewed full images; local shading and body movement still affect measurements. Not proof of whole-body color identity."
+}

@@ -1,0 +1,36 @@
+{
+  "adult": {
+    "screen_scale": 0.5115000000000001,
+    "stride_screen_px": 11.706462199526063,
+    "supports": [
+      {
+        "foot": 1,
+        "horizontal_drift_screen_px": 0.5623877268911562,
+        "vertical_drift_screen_px": 0.5115000000000001
+      },
+      {
+        "foot": 0,
+        "horizontal_drift_screen_px": 0.8161946927711382,
+        "vertical_drift_screen_px": 0.5115000000000001
+      }
+    ],
+    "limits": "Silhouette positions; does not validate foot identity or aesthetic quality. Inspect the whole-image and every-sole boards and native runtime."
+  },
+  "baby": {
+    "screen_scale": 0.47569500000000003,
+    "stride_screen_px": 12.692710329998464,
+    "supports": [
+      {
+        "foot": 1,
+        "horizontal_drift_screen_px": 0.7194524555576367,
+        "vertical_drift_screen_px": 0.47569500000000003
+      },
+      {
+        "foot": 0,
+        "horizontal_drift_screen_px": 0.49677113508382,
+        "vertical_drift_screen_px": 0.0
+      }
+    ],
+    "limits": "Silhouette positions; does not validate foot identity or aesthetic quality. Inspect the whole-image and every-sole boards and native runtime."
+  }
+}

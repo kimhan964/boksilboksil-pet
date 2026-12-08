@@ -1,0 +1,4675 @@
+[
+  {
+    "species": "bear",
+    "stage": "adult",
+    "captures": 289,
+    "head_band": [
+      76,
+      126
+    ],
+    "root_speed": 4.717611161812155,
+    "head_offset_range_px": 0.47884392285823196,
+    "head_100ms_travel_min_px": 0.2851661820997151,
+    "head_100ms_travel_max_px": 0.6100469981214474,
+    "head_100ms_speed_min": 2.851661820997136,
+    "head_100ms_speed_max": 6.100469981214468,
+    "reversal_windows_over_quarter_pixel": 0,
+    "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+    "samples": [
+      {
+        "time": 0.0166666666666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0000.png",
+        "head_x": 867.1095372846166,
+        "head_y": 512.3579593438261,
+        "root_x": 864.078979492188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.030557792428681,
+        "head_offset_y": -86.20203821476787,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.0377316666666667,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0001.png",
+        "head_x": 867.2014680071038,
+        "head_y": 512.3409195945454,
+        "root_x": 864.178771972656,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0226960344477902,
+        "head_offset_y": -86.21907796404855,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.0543983333333333,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0002.png",
+        "head_x": 867.2504119936356,
+        "head_y": 512.2450014670205,
+        "root_x": 864.257751464844,
+        "root_y": 598.559997558594,
+        "head_offset": 2.992660528791589,
+        "head_offset_y": -86.31499609157345,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.071065,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0003.png",
+        "head_x": 867.3229319333834,
+        "head_y": 512.2425252862065,
+        "root_x": 864.336730957031,
+        "root_y": 598.559997558594,
+        "head_offset": 2.986200976352393,
+        "head_offset_y": -86.31747227238748,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.0877316666666667,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0004.png",
+        "head_x": 867.4218786489251,
+        "head_y": 512.2039733851833,
+        "root_x": 864.415710449219,
+        "root_y": 598.559997558594,
+        "head_offset": 3.006168199706167,
+        "head_offset_y": -86.35602417341067,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.104398333333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0005.png",
+        "head_x": 867.4994362017803,
+        "head_y": 512.2032099083989,
+        "root_x": 864.494689941406,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0047462603743043,
+        "head_offset_y": -86.35678765019509,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.121065,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0006.png",
+        "head_x": 867.6006769389465,
+        "head_y": 512.190053510412,
+        "root_x": 864.573669433594,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0270075053525716,
+        "head_offset_y": -86.36994404818199,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.137731666666667,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0007.png",
+        "head_x": 867.7047921770447,
+        "head_y": 512.1132415959528,
+        "root_x": 864.652648925781,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0521432512637148,
+        "head_offset_y": -86.44675596264119,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.154398333333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0008.png",
+        "head_x": 867.7908046479288,
+        "head_y": 512.1140030357283,
+        "root_x": 864.731628417969,
+        "root_y": 598.559997558594,
+        "head_offset": 3.059176229959803,
+        "head_offset_y": -86.4459945228657,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.171065,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0009.png",
+        "head_x": 867.8906188530209,
+        "head_y": 512.0768309107428,
+        "root_x": 864.810546875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0800719780208965,
+        "head_offset_y": -86.48316664785114,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.187731666666667,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0010.png",
+        "head_x": 868.0070293707619,
+        "head_y": 512.0516110201485,
+        "root_x": 864.889526367188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1175030035739155,
+        "head_offset_y": -86.5083865384455,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.204398333333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0011.png",
+        "head_x": 868.0918594810113,
+        "head_y": 512.0533367306045,
+        "root_x": 864.968505859375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1233536216362836,
+        "head_offset_y": -86.50666082798944,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.221065,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0012.png",
+        "head_x": 868.1786118233508,
+        "head_y": 512.0368232229405,
+        "root_x": 865.047485351563,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1311264717878657,
+        "head_offset_y": -86.5231743356535,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.237731666666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0013.png",
+        "head_x": 868.2607336998249,
+        "head_y": 512.0358199481998,
+        "root_x": 865.12646484375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1342688560748684,
+        "head_offset_y": -86.52417761039419,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.254398333333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0014.png",
+        "head_x": 868.373413550811,
+        "head_y": 511.9972542839556,
+        "root_x": 865.205444335938,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1679692148730965,
+        "head_offset_y": -86.56274327463836,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.271065,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0015.png",
+        "head_x": 868.471940471067,
+        "head_y": 511.947727556324,
+        "root_x": 865.284423828125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1875166429420005,
+        "head_offset_y": -86.61227000226995,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.287731666666667,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0016.png",
+        "head_x": 868.544030386684,
+        "head_y": 511.9476369590905,
+        "root_x": 865.363403320313,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1806270663710166,
+        "head_offset_y": -86.61236059950346,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.304398333333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0017.png",
+        "head_x": 868.6517636543232,
+        "head_y": 511.88849530106927,
+        "root_x": 865.4423828125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.20938084182319,
+        "head_offset_y": -86.67150225752471,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.321065,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0018.png",
+        "head_x": 868.7460435460484,
+        "head_y": 511.87681996881776,
+        "root_x": 865.521301269531,
+        "root_y": 598.559997558594,
+        "head_offset": 3.224742276517418,
+        "head_offset_y": -86.68317758977622,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.337731666666667,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0019.png",
+        "head_x": 868.8296333974761,
+        "head_y": 511.8748304997672,
+        "root_x": 865.600280761719,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2293526357570954,
+        "head_offset_y": -86.68516705882678,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.354398333333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0020.png",
+        "head_x": 868.9118429983994,
+        "head_y": 511.83178200919906,
+        "root_x": 865.679260253906,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2325827444933566,
+        "head_offset_y": -86.72821554939492,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.371065,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0021.png",
+        "head_x": 868.9906657329445,
+        "head_y": 511.83030781173426,
+        "root_x": 865.758239746094,
+        "root_y": 598.559997558594,
+        "head_offset": 3.232425986850558,
+        "head_offset_y": -86.72968974685972,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.387731666666667,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0022.png",
+        "head_x": 869.0562224016553,
+        "head_y": 511.75208422699404,
+        "root_x": 865.837219238281,
+        "root_y": 598.559997558594,
+        "head_offset": 3.219003163374282,
+        "head_offset_y": -86.80791333159993,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.404398333333333,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0023.png",
+        "head_x": 869.1480338194406,
+        "head_y": 511.74252964875444,
+        "root_x": 865.916198730469,
+        "root_y": 598.559997558594,
+        "head_offset": 3.231835088971593,
+        "head_offset_y": -86.81746790983954,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.421065,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0024.png",
+        "head_x": 869.2350728672552,
+        "head_y": 511.74300138950883,
+        "root_x": 865.995178222656,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2398946445991896,
+        "head_offset_y": -86.81699616908514,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.437731666666667,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0025.png",
+        "head_x": 869.3208989972024,
+        "head_y": 511.75792540660177,
+        "root_x": 866.074157714844,
+        "root_y": 598.559997558594,
+        "head_offset": 3.246741282358471,
+        "head_offset_y": -86.8020721519922,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.454398333333333,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0026.png",
+        "head_x": 869.4238042339717,
+        "head_y": 511.8628118603961,
+        "root_x": 866.153137207031,
+        "root_y": 598.559997558594,
+        "head_offset": 3.270667026940714,
+        "head_offset_y": -86.69718569819787,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.471065,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0027.png",
+        "head_x": 869.4954782114717,
+        "head_y": 511.8642106651315,
+        "root_x": 866.232116699219,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2633615122526862,
+        "head_offset_y": -86.69578689346247,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.487731666666667,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0028.png",
+        "head_x": 869.5675646862177,
+        "head_y": 511.881346940485,
+        "root_x": 866.31103515625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.256529529967679,
+        "head_offset_y": -86.67865061810897,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.504398333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0029.png",
+        "head_x": 869.6402759531109,
+        "head_y": 511.8829014425976,
+        "root_x": 866.390014648438,
+        "root_y": 598.559997558594,
+        "head_offset": 3.250261304672904,
+        "head_offset_y": -86.67709611599639,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.521065,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0030.png",
+        "head_x": 869.720459285677,
+        "head_y": 511.90925498260646,
+        "root_x": 866.468994140625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2514651450519523,
+        "head_offset_y": -86.65074257598752,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.537731666666667,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0031.png",
+        "head_x": 869.8389473603656,
+        "head_y": 511.98280717507095,
+        "root_x": 866.547973632813,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2909737275526822,
+        "head_offset_y": -86.57719038352303,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.554398333333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0032.png",
+        "head_x": 869.9215084137297,
+        "head_y": 511.98097776530824,
+        "root_x": 866.626953125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2945552887297254,
+        "head_offset_y": -86.57901979328574,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 0.571065,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0033.png",
+        "head_x": 869.9780940633608,
+        "head_y": 512.0272705775585,
+        "root_x": 866.705932617188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.272161446172845,
+        "head_offset_y": -86.53272698103547,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.587731666666667,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0034.png",
+        "head_x": 870.0832586574779,
+        "head_y": 512.1001024492824,
+        "root_x": 866.784912109375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.298346548102927,
+        "head_offset_y": -86.45989510931156,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.604398333333334,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0035.png",
+        "head_x": 870.1613031611002,
+        "head_y": 512.0996076548389,
+        "root_x": 866.863891601563,
+        "root_y": 598.559997558594,
+        "head_offset": 3.297411559537295,
+        "head_offset_y": -86.46038990375507,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.621065,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0036.png",
+        "head_x": 870.2426439588689,
+        "head_y": 512.119471722365,
+        "root_x": 866.94287109375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.299772865118939,
+        "head_offset_y": -86.44052583622897,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.637731666666667,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0037.png",
+        "head_x": 870.3282383776009,
+        "head_y": 512.1208097084808,
+        "root_x": 867.021850585938,
+        "root_y": 598.559997558594,
+        "head_offset": 3.306387791662928,
+        "head_offset_y": -86.43918785011317,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.654398333333334,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0038.png",
+        "head_x": 870.4282854367705,
+        "head_y": 512.1792499680747,
+        "root_x": 867.100769042969,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3275163938014884,
+        "head_offset_y": -86.38074759051926,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 0.671065,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0039.png",
+        "head_x": 870.4901274581161,
+        "head_y": 512.2266567034127,
+        "root_x": 867.179748535156,
+        "root_y": 598.559997558594,
+        "head_offset": 3.310378922960126,
+        "head_offset_y": -86.33334085518129,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 0.687731666666667,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0040.png",
+        "head_x": 870.5642290548437,
+        "head_y": 512.2276302317645,
+        "root_x": 867.258728027344,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3055010274997585,
+        "head_offset_y": -86.33236732682951,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 0.704398333333334,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0041.png",
+        "head_x": 870.6661638459811,
+        "head_y": 512.3082935555437,
+        "root_x": 867.337707519531,
+        "root_y": 598.559997558594,
+        "head_offset": 3.328456326450123,
+        "head_offset_y": -86.25170400305024,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 0.721065000000001,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0042.png",
+        "head_x": 870.7597613720716,
+        "head_y": 512.340209897937,
+        "root_x": 867.416687011719,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3430743603526025,
+        "head_offset_y": -86.21978766065695,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 0.737731666666667,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0043.png",
+        "head_x": 870.8404287682987,
+        "head_y": 512.341912166203,
+        "root_x": 867.495666503906,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3447622643926707,
+        "head_offset_y": -86.218085392391,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 0.754398333333334,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0044.png",
+        "head_x": 870.8953051814321,
+        "head_y": 512.3646308219838,
+        "root_x": 867.574645996094,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3206591853381724,
+        "head_offset_y": -86.19536673661014,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 0.771065000000001,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0045.png",
+        "head_x": 870.9775977381656,
+        "head_y": 512.3629726148295,
+        "root_x": 867.653625488281,
+        "root_y": 598.559997558594,
+        "head_offset": 3.323972249884605,
+        "head_offset_y": -86.19702494376452,
+        "body_bbox_size": [
+          89,
+          114
+        ]
+      },
+      {
+        "time": 0.787731666666668,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0046.png",
+        "head_x": 871.0626858492502,
+        "head_y": 512.4495803646469,
+        "root_x": 867.732604980469,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3300808687812378,
+        "head_offset_y": -86.11041719394711,
+        "body_bbox_size": [
+          89,
+          114
+        ]
+      },
+      {
+        "time": 0.804398333333334,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0047.png",
+        "head_x": 871.1540262668884,
+        "head_y": 512.4962147551868,
+        "root_x": 867.8115234375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3425028293884225,
+        "head_offset_y": -86.06378280340721,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.821065000000001,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0048.png",
+        "head_x": 871.2324818158721,
+        "head_y": 512.4947038809395,
+        "root_x": 867.890502929688,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3419788861841653,
+        "head_offset_y": -86.0652936776545,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.837731666666668,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0049.png",
+        "head_x": 871.3319390721351,
+        "head_y": 512.4346151133909,
+        "root_x": 867.969482421875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3624566502601283,
+        "head_offset_y": -86.12538244520306,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.854398333333334,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0050.png",
+        "head_x": 871.4087971059441,
+        "head_y": 512.3740444585765,
+        "root_x": 868.048461914063,
+        "root_y": 598.559997558594,
+        "head_offset": 3.360335191881177,
+        "head_offset_y": -86.18595310001751,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.871065000000001,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0051.png",
+        "head_x": 871.4902748634806,
+        "head_y": 512.3720314353113,
+        "root_x": 868.12744140625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3628334572306358,
+        "head_offset_y": -86.18796612328265,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.887731666666668,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0052.png",
+        "head_x": 871.5937421493757,
+        "head_y": 512.319342246219,
+        "root_x": 868.206420898438,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3873212509377026,
+        "head_offset_y": -86.240655312375,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.904398333333335,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0053.png",
+        "head_x": 871.6659719682009,
+        "head_y": 512.3208048956064,
+        "root_x": 868.285400390625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3805715775758927,
+        "head_offset_y": -86.23919266298753,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 0.921065000000001,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0054.png",
+        "head_x": 871.762207286527,
+        "head_y": 512.287400868224,
+        "root_x": 868.364379882813,
+        "root_y": 598.559997558594,
+        "head_offset": 3.397827403714018,
+        "head_offset_y": -86.27259669036994,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.937731666666668,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0055.png",
+        "head_x": 871.8246889703736,
+        "head_y": 512.2349884803842,
+        "root_x": 868.443359375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.381329595373586,
+        "head_offset_y": -86.32500907820975,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.954398333333335,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0056.png",
+        "head_x": 871.9113466800272,
+        "head_y": 512.2363880855836,
+        "root_x": 868.522338867188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3890078128392815,
+        "head_offset_y": -86.32360947301038,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.971065000000001,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0057.png",
+        "head_x": 871.9896094436509,
+        "head_y": 512.1880228003826,
+        "root_x": 868.601257324219,
+        "root_y": 598.559997558594,
+        "head_offset": 3.388352119431943,
+        "head_offset_y": -86.37197475821142,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 0.987731666666668,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0058.png",
+        "head_x": 872.0964637838676,
+        "head_y": 512.1073299174495,
+        "root_x": 868.680236816406,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4162269674616255,
+        "head_offset_y": -86.45266764114444,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.00439833333333,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0059.png",
+        "head_x": 872.1742809280183,
+        "head_y": 512.1076056374467,
+        "root_x": 868.759216308594,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4150646194243564,
+        "head_offset_y": -86.4523919211473,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.021065,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0060.png",
+        "head_x": 872.2463488386225,
+        "head_y": 512.0893421122374,
+        "root_x": 868.838195800781,
+        "root_y": 598.559997558594,
+        "head_offset": 3.40815303784143,
+        "head_offset_y": -86.47065544635655,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.03773166666667,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0061.png",
+        "head_x": 872.3237458340982,
+        "head_y": 512.0905962442893,
+        "root_x": 868.917175292969,
+        "root_y": 598.559997558594,
+        "head_offset": 3.406570541129213,
+        "head_offset_y": -86.46940131430472,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.05439833333333,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0062.png",
+        "head_x": 872.4052989423003,
+        "head_y": 512.0017497237448,
+        "root_x": 868.996154785156,
+        "root_y": 598.559997558594,
+        "head_offset": 3.409144157144283,
+        "head_offset_y": -86.55824783484923,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.071065,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0063.png",
+        "head_x": 872.4870419902843,
+        "head_y": 511.9427785515141,
+        "root_x": 869.075134277344,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4119077129403195,
+        "head_offset_y": -86.61721900707988,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.08773166666667,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0064.png",
+        "head_x": 872.5651370123142,
+        "head_y": 511.9430566909772,
+        "root_x": 869.154113769531,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4110232427831306,
+        "head_offset_y": -86.61694086761679,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.10439833333333,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0065.png",
+        "head_x": 872.6478658066505,
+        "head_y": 511.87749010638845,
+        "root_x": 869.233093261719,
+        "root_y": 598.559997558594,
+        "head_offset": 3.414772544931566,
+        "head_offset_y": -86.68250745220553,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.121065,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0066.png",
+        "head_x": 872.7499604957368,
+        "head_y": 511.8399467109971,
+        "root_x": 869.31201171875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4379487769867865,
+        "head_offset_y": -86.7200508475969,
+        "body_bbox_size": [
+          90,
+          115
+        ]
+      },
+      {
+        "time": 1.13773166666667,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0067.png",
+        "head_x": 872.8269775200183,
+        "head_y": 511.83957391741274,
+        "root_x": 869.390991210938,
+        "root_y": 598.559997558594,
+        "head_offset": 3.435986309080363,
+        "head_offset_y": -86.72042364118124,
+        "body_bbox_size": [
+          90,
+          115
+        ]
+      },
+      {
+        "time": 1.15439833333333,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0068.png",
+        "head_x": 872.9029226833516,
+        "head_y": 511.78577776407917,
+        "root_x": 869.469970703125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4329519802265622,
+        "head_offset_y": -86.7742197945148,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 1.171065,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0069.png",
+        "head_x": 872.9947966360482,
+        "head_y": 511.785781153087,
+        "root_x": 869.548950195313,
+        "root_y": 598.559997558594,
+        "head_offset": 3.445846440735295,
+        "head_offset_y": -86.77421640550699,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 1.18773166666667,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0070.png",
+        "head_x": 873.0606923888374,
+        "head_y": 511.70943835309913,
+        "root_x": 869.6279296875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.432762701337424,
+        "head_offset_y": -86.85055920549485,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 1.20439833333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0071.png",
+        "head_x": 873.1322312253697,
+        "head_y": 511.6866700156842,
+        "root_x": 869.706909179688,
+        "root_y": 598.559997558594,
+        "head_offset": 3.425322045681696,
+        "head_offset_y": -86.8733275429098,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 1.221065,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0072.png",
+        "head_x": 873.2068137092034,
+        "head_y": 511.68516880926217,
+        "root_x": 869.785888671875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.420925037328402,
+        "head_offset_y": -86.87482874933181,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 1.23773166666667,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0073.png",
+        "head_x": 873.2813790936334,
+        "head_y": 511.70749250825816,
+        "root_x": 869.864868164063,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4165109295704497,
+        "head_offset_y": -86.85250505033582,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 1.25439833333333,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0074.png",
+        "head_x": 873.3287354673679,
+        "head_y": 511.7733811982532,
+        "root_x": 869.94384765625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.384887811117892,
+        "head_offset_y": -86.78661636034076,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 1.271065,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0075.png",
+        "head_x": 873.4105431882545,
+        "head_y": 511.7729179149191,
+        "root_x": 870.022827148438,
+        "root_y": 598.559997558594,
+        "head_offset": 3.387716039816496,
+        "head_offset_y": -86.78707964367487,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 1.28773166666667,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0076.png",
+        "head_x": 873.5058119868384,
+        "head_y": 511.8132963293254,
+        "root_x": 870.101745605469,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4040663813693754,
+        "head_offset_y": -86.74670122926858,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 1.30439833333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0077.png",
+        "head_x": 873.5852123902425,
+        "head_y": 511.81365043646747,
+        "root_x": 870.180725097656,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4044872925865093,
+        "head_offset_y": -86.74634712212651,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 1.321065,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0078.png",
+        "head_x": 873.6137048115502,
+        "head_y": 511.8594655885401,
+        "root_x": 870.259704589844,
+        "root_y": 598.559997558594,
+        "head_offset": 3.354000221706201,
+        "head_offset_y": -86.70053197005387,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.33773166666667,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0079.png",
+        "head_x": 873.6420493528319,
+        "head_y": 511.9175435621099,
+        "root_x": 870.338684082031,
+        "root_y": 598.559997558594,
+        "head_offset": 3.303365270800896,
+        "head_offset_y": -86.64245399648405,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.35439833333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0080.png",
+        "head_x": 873.718622129007,
+        "head_y": 511.9164212057656,
+        "root_x": 870.417663574219,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3009585547880533,
+        "head_offset_y": -86.6435763528284,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.371065,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0081.png",
+        "head_x": 873.7548919713777,
+        "head_y": 511.9602968760855,
+        "root_x": 870.496643066406,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2582489049716514,
+        "head_offset_y": -86.59970068250846,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.38773166666667,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0082.png",
+        "head_x": 873.8176373303656,
+        "head_y": 512.0187988809546,
+        "root_x": 870.575622558594,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2420147717716645,
+        "head_offset_y": -86.54119867763939,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.40439833333333,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0083.png",
+        "head_x": 873.8963390844041,
+        "head_y": 512.0181661556845,
+        "root_x": 870.654602050781,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2417370336230533,
+        "head_offset_y": -86.54183140290945,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.421065,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0084.png",
+        "head_x": 873.9651361803565,
+        "head_y": 512.034946240021,
+        "root_x": 870.733581542969,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2315546373874895,
+        "head_offset_y": -86.52505131857299,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.43773166666667,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0085.png",
+        "head_x": 874.0425426430859,
+        "head_y": 512.0356095199096,
+        "root_x": 870.8125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2300426430858806,
+        "head_offset_y": -86.52438803868438,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.45439833333333,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0086.png",
+        "head_x": 874.0954855447428,
+        "head_y": 512.0862351085901,
+        "root_x": 870.891479492188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2040060525548597,
+        "head_offset_y": -86.47376245000385,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.471065,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0087.png",
+        "head_x": 874.1287229715333,
+        "head_y": 512.1355229431248,
+        "root_x": 870.970458984375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.158263987158307,
+        "head_offset_y": -86.4244746154692,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.48773166666667,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0088.png",
+        "head_x": 874.2138430499298,
+        "head_y": 512.1355010539803,
+        "root_x": 871.049438476563,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1644045733668236,
+        "head_offset_y": -86.42449650461367,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.50439833333333,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0089.png",
+        "head_x": 874.2764400939541,
+        "head_y": 512.1775969289033,
+        "root_x": 871.12841796875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.148022125204079,
+        "head_offset_y": -86.38240062969066,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.521065,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0090.png",
+        "head_x": 874.2738079529313,
+        "head_y": 512.2223679750789,
+        "root_x": 871.207397460938,
+        "root_y": 598.559997558594,
+        "head_offset": 3.066410491993338,
+        "head_offset_y": -86.33762958351508,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.53773166666667,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0091.png",
+        "head_x": 874.344148705001,
+        "head_y": 512.2207771546238,
+        "root_x": 871.286376953125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0577717518759755,
+        "head_offset_y": -86.33922040397022,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.55439833333333,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0092.png",
+        "head_x": 874.4149768314066,
+        "head_y": 512.2643188122761,
+        "root_x": 871.365356445313,
+        "root_y": 598.559997558594,
+        "head_offset": 3.049620386093693,
+        "head_offset_y": -86.29567874631789,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.571065,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0093.png",
+        "head_x": 874.4848445604243,
+        "head_y": 512.2624723990339,
+        "root_x": 871.4443359375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.040508622924335,
+        "head_offset_y": -86.29752515956011,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.58773166666667,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0094.png",
+        "head_x": 874.5501600425052,
+        "head_y": 512.2932665517644,
+        "root_x": 871.523315429688,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0268446128172855,
+        "head_offset_y": -86.26673100682956,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.60439833333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0095.png",
+        "head_x": 874.5953095594643,
+        "head_y": 512.3442578664301,
+        "root_x": 871.581420898438,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0138886610263853,
+        "head_offset_y": -86.21573969216388,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.621065,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0096.png",
+        "head_x": 874.6833191968026,
+        "head_y": 512.3446568459992,
+        "root_x": 871.660400390625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.022918806177586,
+        "head_offset_y": -86.21534071259475,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.63773166666667,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0097.png",
+        "head_x": 874.7658505368752,
+        "head_y": 512.3346681654863,
+        "root_x": 871.739379882813,
+        "root_y": 598.559997558594,
+        "head_offset": 3.026470654062223,
+        "head_offset_y": -86.2253293931077,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.65439833333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0098.png",
+        "head_x": 874.8442862242414,
+        "head_y": 512.337773162421,
+        "root_x": 871.818359375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0259268492413867,
+        "head_offset_y": -86.22222439617303,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.671065,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0099.png",
+        "head_x": 874.8976991781764,
+        "head_y": 512.2463687389097,
+        "root_x": 871.897338867188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0003603109884125,
+        "head_offset_y": -86.31362881968425,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.68773166666667,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0100.png",
+        "head_x": 875.0095271400256,
+        "head_y": 512.213629630012,
+        "root_x": 871.976257324219,
+        "root_y": 598.559997558594,
+        "head_offset": 3.033269815806648,
+        "head_offset_y": -86.34636792858203,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.70439833333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0101.png",
+        "head_x": 875.0904501081519,
+        "head_y": 512.2143421317543,
+        "root_x": 872.055236816406,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0352132917458903,
+        "head_offset_y": -86.3456554268397,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.721065,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0102.png",
+        "head_x": 875.1846679557748,
+        "head_y": 512.1980616940118,
+        "root_x": 872.134216308594,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0504516471808074,
+        "head_offset_y": -86.36193586458216,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.73773166666667,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0103.png",
+        "head_x": 875.2698088608539,
+        "head_y": 512.1184597265474,
+        "root_x": 872.213195800781,
+        "root_y": 598.559997558594,
+        "head_offset": 3.056613060072891,
+        "head_offset_y": -86.4415378320466,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 1.75439833333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0104.png",
+        "head_x": 875.3395984803194,
+        "head_y": 512.1167505576663,
+        "root_x": 872.292175292969,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0474231873504323,
+        "head_offset_y": -86.44324700092773,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.771065,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0105.png",
+        "head_x": 875.431536040915,
+        "head_y": 512.076653998244,
+        "root_x": 872.371154785156,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0603812557590118,
+        "head_offset_y": -86.48334356035002,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.78773166666667,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0106.png",
+        "head_x": 875.504673711845,
+        "head_y": 512.0760420352054,
+        "root_x": 872.450134277344,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0545394345010664,
+        "head_offset_y": -86.48395552338854,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.80439833333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0107.png",
+        "head_x": 875.626542522272,
+        "head_y": 512.0518932788409,
+        "root_x": 872.529113769531,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0974287527409388,
+        "head_offset_y": -86.50810427975307,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.821065,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0108.png",
+        "head_x": 875.7174184141359,
+        "head_y": 512.0320830855221,
+        "root_x": 872.608093261719,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1093251524168863,
+        "head_offset_y": -86.52791447307186,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.83773166666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0109.png",
+        "head_x": 875.8020656532387,
+        "head_y": 512.0314132777377,
+        "root_x": 872.687072753906,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1149928993327194,
+        "head_offset_y": -86.52858428085631,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 1.85439833333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0110.png",
+        "head_x": 875.9250582490185,
+        "head_y": 511.9961060930069,
+        "root_x": 872.765991210938,
+        "root_y": 598.559997558594,
+        "head_offset": 3.159067038080593,
+        "head_offset_y": -86.56389146558706,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 1.871065,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0111.png",
+        "head_x": 876.0283239348769,
+        "head_y": 511.94522460825624,
+        "root_x": 872.844970703125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1833532317518802,
+        "head_offset_y": -86.61477295033774,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 1.88773166666667,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0112.png",
+        "head_x": 876.1093866161539,
+        "head_y": 511.9464842198528,
+        "root_x": 872.923950195313,
+        "root_y": 598.559997558594,
+        "head_offset": 3.185436420840915,
+        "head_offset_y": -86.6135133387412,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 1.90439833333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0113.png",
+        "head_x": 876.2365895203934,
+        "head_y": 511.88552320607624,
+        "root_x": 873.0029296875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2336598328934087,
+        "head_offset_y": -86.67447435251773,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 1.921065,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0114.png",
+        "head_x": 876.3222790810452,
+        "head_y": 511.8855305368271,
+        "root_x": 873.081909179688,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2403699013572123,
+        "head_offset_y": -86.67446702176687,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 1.93773166666666,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0115.png",
+        "head_x": 876.4117284389145,
+        "head_y": 511.87342567032704,
+        "root_x": 873.160888671875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2508397670394515,
+        "head_offset_y": -86.68657188826694,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 1.95439833333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0116.png",
+        "head_x": 876.4808595080674,
+        "head_y": 511.8334715783102,
+        "root_x": 873.239868164063,
+        "root_y": 598.559997558594,
+        "head_offset": 3.240991344004442,
+        "head_offset_y": -86.72652598028378,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 1.971065,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0117.png",
+        "head_x": 876.552188074626,
+        "head_y": 511.83418223908495,
+        "root_x": 873.31884765625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.233340418375974,
+        "head_offset_y": -86.72581531950902,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 1.98773166666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0118.png",
+        "head_x": 876.6092974492384,
+        "head_y": 511.7559441653441,
+        "root_x": 873.397827148438,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2114703008004426,
+        "head_offset_y": -86.80405339324989,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 2.00439833333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0119.png",
+        "head_x": 876.6824964640659,
+        "head_y": 511.75726774811784,
+        "root_x": 873.476806640625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2056898234409346,
+        "head_offset_y": -86.80272981047614,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 2.021065,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0120.png",
+        "head_x": 876.7767153701554,
+        "head_y": 511.74721338633606,
+        "root_x": 873.555725097656,
+        "root_y": 598.559997558594,
+        "head_offset": 3.220990272499421,
+        "head_offset_y": -86.81278417225792,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 2.03773166666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0121.png",
+        "head_x": 876.8582915092745,
+        "head_y": 511.76023648571925,
+        "root_x": 873.634704589844,
+        "root_y": 598.559997558594,
+        "head_offset": 3.223586919430545,
+        "head_offset_y": -86.79976107287473,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 2.05439833333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0122.png",
+        "head_x": 876.9383899350755,
+        "head_y": 511.7579376594408,
+        "root_x": 873.713684082031,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2247058530444974,
+        "head_offset_y": -86.80205989915316,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 2.071065,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0123.png",
+        "head_x": 877.0481495382087,
+        "head_y": 511.86247825447464,
+        "root_x": 873.792663574219,
+        "root_y": 598.559997558594,
+        "head_offset": 3.255485963989713,
+        "head_offset_y": -86.69751930411934,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 2.08773166666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0124.png",
+        "head_x": 877.1265977481776,
+        "head_y": 511.87612185018986,
+        "root_x": 873.871643066406,
+        "root_y": 598.559997558594,
+        "head_offset": 3.254954681771551,
+        "head_offset_y": -86.68387570840412,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 2.10439833333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0125.png",
+        "head_x": 877.2115035410054,
+        "head_y": 511.87645501000566,
+        "root_x": 873.950622558594,
+        "root_y": 598.559997558594,
+        "head_offset": 3.260880982411436,
+        "head_offset_y": -86.68354254858832,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 2.121065,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0126.png",
+        "head_x": 877.3093149710337,
+        "head_y": 511.90169859741843,
+        "root_x": 874.029602050781,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2797129202526776,
+        "head_offset_y": -86.65829896117555,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 2.13773166666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0127.png",
+        "head_x": 877.4265990466547,
+        "head_y": 511.97435047297455,
+        "root_x": 874.108581542969,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3180175036857236,
+        "head_offset_y": -86.58564708561943,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 2.15439833333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0128.png",
+        "head_x": 877.4990027901473,
+        "head_y": 511.97605293628567,
+        "root_x": 874.187561035156,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3114417549912787,
+        "head_offset_y": -86.58394462230831,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 2.171065,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0129.png",
+        "head_x": 877.5485818599259,
+        "head_y": 512.027764532628,
+        "root_x": 874.266479492188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2821023677379344,
+        "head_offset_y": -86.53223302596598,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 2.18773166666666,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0130.png",
+        "head_x": 877.618555475297,
+        "head_y": 512.0285248563338,
+        "root_x": 874.345458984375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2730964909219438,
+        "head_offset_y": -86.5314727022602,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 2.20439833333333,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0131.png",
+        "head_x": 877.717350455124,
+        "head_y": 512.1043439394076,
+        "root_x": 874.424438476563,
+        "root_y": 598.559997558594,
+        "head_offset": 3.292911978561051,
+        "head_offset_y": -86.45565361918636,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 2.221065,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0132.png",
+        "head_x": 877.7915220653379,
+        "head_y": 512.1246758122855,
+        "root_x": 874.50341796875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2881040965878583,
+        "head_offset_y": -86.43532174630843,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 2.23773166666666,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0133.png",
+        "head_x": 877.8746985163664,
+        "head_y": 512.1239618420714,
+        "root_x": 874.582397460938,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2923010554284247,
+        "head_offset_y": -86.43603571652261,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 2.25439833333333,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0134.png",
+        "head_x": 877.9756579422476,
+        "head_y": 512.1798044485253,
+        "root_x": 874.661376953125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.314280989122608,
+        "head_offset_y": -86.38019311006872,
+        "body_bbox_size": [
+          89,
+          114
+        ]
+      },
+      {
+        "time": 2.271065,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0135.png",
+        "head_x": 878.0438813046254,
+        "head_y": 512.2250574528422,
+        "root_x": 874.740356445313,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3035248593124606,
+        "head_offset_y": -86.3349401057518,
+        "body_bbox_size": [
+          89,
+          114
+        ]
+      },
+      {
+        "time": 2.28773166666666,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0136.png",
+        "head_x": 878.1200170610969,
+        "head_y": 512.22512246507,
+        "root_x": 874.8193359375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.30068112359686,
+        "head_offset_y": -86.33487509352403,
+        "body_bbox_size": [
+          89,
+          114
+        ]
+      },
+      {
+        "time": 2.30439833333333,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0137.png",
+        "head_x": 878.2269491118423,
+        "head_y": 512.3061220251423,
+        "root_x": 874.898315429688,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3286336821543046,
+        "head_offset_y": -86.25387553345172,
+        "body_bbox_size": [
+          89,
+          114
+        ]
+      },
+      {
+        "time": 2.321065,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0138.png",
+        "head_x": 878.308381033968,
+        "head_y": 512.3065833365783,
+        "root_x": 874.977294921875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.331086112092976,
+        "head_offset_y": -86.25341422201564,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 2.33773166666666,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0139.png",
+        "head_x": 878.416058498519,
+        "head_y": 512.3366472269482,
+        "root_x": 875.056213378906,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3598451196129417,
+        "head_offset_y": -86.22335033164575,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 2.35439833333333,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0140.png",
+        "head_x": 878.465601612162,
+        "head_y": 512.3608983012675,
+        "root_x": 875.135192871094,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3304087410680268,
+        "head_offset_y": -86.19909925732645,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 2.371065,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0141.png",
+        "head_x": 878.5412513586868,
+        "head_y": 512.3611418827006,
+        "root_x": 875.214172363281,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3270789954058273,
+        "head_offset_y": -86.19885567589336,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 2.38773166666666,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0142.png",
+        "head_x": 878.6208333714519,
+        "head_y": 512.4449400580535,
+        "root_x": 875.293151855469,
+        "root_y": 598.559997558594,
+        "head_offset": 3.327681515982931,
+        "head_offset_y": -86.1150575005405,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 2.40439833333333,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0143.png",
+        "head_x": 878.7121080755429,
+        "head_y": 512.4973347827225,
+        "root_x": 875.372131347656,
+        "root_y": 598.559997558594,
+        "head_offset": 3.339976727886892,
+        "head_offset_y": -86.06266277587144,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 2.421065,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0144.png",
+        "head_x": 878.7874659579011,
+        "head_y": 512.4993325849202,
+        "root_x": 875.451110839844,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3363551180570994,
+        "head_offset_y": -86.06066497367374,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 2.43773166666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0145.png",
+        "head_x": 878.8929186315363,
+        "head_y": 512.440648962157,
+        "root_x": 875.530090332031,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3628282995052814,
+        "head_offset_y": -86.11934859643702,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.45439833333333,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0146.png",
+        "head_x": 878.9762105653615,
+        "head_y": 512.4390361452078,
+        "root_x": 875.609069824219,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3671407411425207,
+        "head_offset_y": -86.12096141338623,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.471065,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0147.png",
+        "head_x": 879.0403128392034,
+        "head_y": 512.3770254475041,
+        "root_x": 875.688049316406,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3522635227973296,
+        "head_offset_y": -86.18297211108984,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.48773166666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0148.png",
+        "head_x": 879.1469099266524,
+        "head_y": 512.3230443677479,
+        "root_x": 875.766967773438,
+        "root_y": 598.559997558594,
+        "head_offset": 3.379942153214415,
+        "head_offset_y": -86.23695319084607,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.50439833333333,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0149.png",
+        "head_x": 879.224472958201,
+        "head_y": 512.3221578782989,
+        "root_x": 875.845947265625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.378525692575977,
+        "head_offset_y": -86.23783968029511,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.521065,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0150.png",
+        "head_x": 879.322621068696,
+        "head_y": 512.2891167516385,
+        "root_x": 875.924926757813,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3976943108830255,
+        "head_offset_y": -86.27088080695546,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.53773166666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0151.png",
+        "head_x": 879.3906043506399,
+        "head_y": 512.2340417529657,
+        "root_x": 876.00390625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.386698100639933,
+        "head_offset_y": -86.32595580562827,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 2.55439833333333,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0152.png",
+        "head_x": 879.4744222485385,
+        "head_y": 512.2325974138837,
+        "root_x": 876.082885742188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.391536506350576,
+        "head_offset_y": -86.32740014471028,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.571065,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0153.png",
+        "head_x": 879.5434153382118,
+        "head_y": 512.1849592653248,
+        "root_x": 876.161865234375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.381550103836844,
+        "head_offset_y": -86.3750382932692,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.58773166666666,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0154.png",
+        "head_x": 879.6186144746134,
+        "head_y": 512.1855733286686,
+        "root_x": 876.240844726563,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3777697480504685,
+        "head_offset_y": -86.37442422992535,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.60439833333333,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0155.png",
+        "head_x": 879.7300269598993,
+        "head_y": 512.1070526734047,
+        "root_x": 876.31982421875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4102027411493054,
+        "head_offset_y": -86.45294488518925,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.621065,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0156.png",
+        "head_x": 879.8032093283234,
+        "head_y": 512.0858512146901,
+        "root_x": 876.398803710938,
+        "root_y": 598.559997558594,
+        "head_offset": 3.404405617385464,
+        "head_offset_y": -86.47414634390384,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.63773166666666,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0157.png",
+        "head_x": 879.8859919172941,
+        "head_y": 512.0859580128914,
+        "root_x": 876.477783203125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4082087141690636,
+        "head_offset_y": -86.47403954570257,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.65439833333333,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0158.png",
+        "head_x": 879.9752148468257,
+        "head_y": 512.0019593720716,
+        "root_x": 876.556701660156,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4185131866696565,
+        "head_offset_y": -86.55803818652237,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.671065,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0159.png",
+        "head_x": 880.0517531387004,
+        "head_y": 511.94443328233103,
+        "root_x": 876.635681152344,
+        "root_y": 598.559997558594,
+        "head_offset": 3.416071986356428,
+        "head_offset_y": -86.61556427626294,
+        "body_bbox_size": [
+          90,
+          115
+        ]
+      },
+      {
+        "time": 2.68773166666666,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0160.png",
+        "head_x": 880.1292744039204,
+        "head_y": 511.9430650299102,
+        "root_x": 876.714660644531,
+        "root_y": 598.559997558594,
+        "head_offset": 3.41461375938934,
+        "head_offset_y": -86.61693252868378,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.70439833333333,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0161.png",
+        "head_x": 880.2168304289511,
+        "head_y": 511.8747848050527,
+        "root_x": 876.793640136719,
+        "root_y": 598.559997558594,
+        "head_offset": 3.423190292232107,
+        "head_offset_y": -86.6852127535413,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.721065,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0162.png",
+        "head_x": 880.292252951226,
+        "head_y": 511.8751467584683,
+        "root_x": 876.872619628906,
+        "root_y": 598.559997558594,
+        "head_offset": 3.41963332232001,
+        "head_offset_y": -86.68485080012567,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.73773166666666,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0163.png",
+        "head_x": 880.3898622515978,
+        "head_y": 511.8373680569016,
+        "root_x": 876.951599121094,
+        "root_y": 598.559997558594,
+        "head_offset": 3.438263130503856,
+        "head_offset_y": -86.72262950169238,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.75439833333333,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0164.png",
+        "head_x": 880.4648631872698,
+        "head_y": 511.78454175173647,
+        "root_x": 877.030578613281,
+        "root_y": 598.559997558594,
+        "head_offset": 3.434284573988748,
+        "head_offset_y": -86.77545580685751,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 2.771065,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0165.png",
+        "head_x": 880.5421890410712,
+        "head_y": 511.7837520665185,
+        "root_x": 877.109558105469,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4326309356022193,
+        "head_offset_y": -86.77624549207547,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 2.78773166666666,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0166.png",
+        "head_x": 880.6117264467985,
+        "head_y": 511.70857153809783,
+        "root_x": 877.188537597656,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4231888491424343,
+        "head_offset_y": -86.85142602049615,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 2.80439833333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0167.png",
+        "head_x": 880.6809983205392,
+        "head_y": 511.6868010235252,
+        "root_x": 877.267456054688,
+        "root_y": 598.559997558594,
+        "head_offset": 3.41354226585122,
+        "head_offset_y": -86.87319653506876,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 2.821065,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0168.png",
+        "head_x": 880.7570735087493,
+        "head_y": 511.6867456170519,
+        "root_x": 877.346435546875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.410637961874272,
+        "head_offset_y": -86.8732519415421,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 2.83773166666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0169.png",
+        "head_x": 880.8351517817299,
+        "head_y": 511.70811825434066,
+        "root_x": 877.425415039063,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4097367426669507,
+        "head_offset_y": -86.85187930425332,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 2.85439833333333,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0170.png",
+        "head_x": 880.9237032897186,
+        "head_y": 511.70882864125656,
+        "root_x": 877.50439453125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.41930875846856,
+        "head_offset_y": -86.85116891733742,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 2.87106499999999,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0171.png",
+        "head_x": 880.9879523477478,
+        "head_y": 511.7733851864765,
+        "root_x": 877.583374023438,
+        "root_y": 598.559997558594,
+        "head_offset": 3.404578324309796,
+        "head_offset_y": -86.78661237211747,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 2.88773166666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0172.png",
+        "head_x": 881.0766179131156,
+        "head_y": 511.8167760597711,
+        "root_x": 877.662353515625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4142643974905695,
+        "head_offset_y": -86.74322149882289,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 2.90439833333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0173.png",
+        "head_x": 881.1515137920426,
+        "head_y": 511.814884126333,
+        "root_x": 877.741333007813,
+        "root_y": 598.559997558594,
+        "head_offset": 3.410180784229624,
+        "head_offset_y": -86.74511343226095,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 2.92106499999999,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0174.png",
+        "head_x": 881.1759804902066,
+        "head_y": 511.8576500546213,
+        "root_x": 877.8203125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.355667990206598,
+        "head_offset_y": -86.7023475039727,
+        "body_bbox_size": [
+          90,
+          115
+        ]
+      },
+      {
+        "time": 2.93773166666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0175.png",
+        "head_x": 881.2037789910282,
+        "head_y": 511.9140644757128,
+        "root_x": 877.899291992188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.304486998840275,
+        "head_offset_y": -86.64593308288119,
+        "body_bbox_size": [
+          90,
+          115
+        ]
+      },
+      {
+        "time": 2.95439833333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0176.png",
+        "head_x": 881.2820575692142,
+        "head_y": 511.9163510741272,
+        "root_x": 877.978271484375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.303786084839203,
+        "head_offset_y": -86.64364648446679,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.97106499999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0177.png",
+        "head_x": 881.313286240344,
+        "head_y": 511.96578215163703,
+        "root_x": 878.057189941406,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2560962989380187,
+        "head_offset_y": -86.59421540695695,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 2.98773166666666,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0178.png",
+        "head_x": 881.3972921253524,
+        "head_y": 511.965256486759,
+        "root_x": 878.136169433594,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2611226917583735,
+        "head_offset_y": -86.59474107183496,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.00439833333333,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0179.png",
+        "head_x": 881.4543829071323,
+        "head_y": 512.0211999067343,
+        "root_x": 878.215148925781,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2392339813512763,
+        "head_offset_y": -86.53879765185968,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.02106499999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0180.png",
+        "head_x": 881.5205348639709,
+        "head_y": 512.0372139236804,
+        "root_x": 878.294128417969,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2264064460018744,
+        "head_offset_y": -86.5227836349136,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.03773166666666,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0181.png",
+        "head_x": 881.5959237172688,
+        "head_y": 512.0366257122346,
+        "root_x": 878.373107910156,
+        "root_y": 598.559997558594,
+        "head_offset": 3.222815807112738,
+        "head_offset_y": -86.5233718463594,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.05439833333333,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0182.png",
+        "head_x": 881.637355589052,
+        "head_y": 512.0915557666299,
+        "root_x": 878.452087402344,
+        "root_y": 598.559997558594,
+        "head_offset": 3.185268186708072,
+        "head_offset_y": -86.4684417919641,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.07106499999999,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0183.png",
+        "head_x": 881.7230631867423,
+        "head_y": 512.0921299139652,
+        "root_x": 878.531066894531,
+        "root_y": 598.559997558594,
+        "head_offset": 3.191996292211229,
+        "head_offset_y": -86.46786764462877,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.08773166666666,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0184.png",
+        "head_x": 881.7616920003563,
+        "head_y": 512.1356810524834,
+        "root_x": 878.610046386719,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1516456136373563,
+        "head_offset_y": -86.42431650611059,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.10439833333333,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0185.png",
+        "head_x": 881.8167477061788,
+        "head_y": 512.1785295497943,
+        "root_x": 878.689025878906,
+        "root_y": 598.559997558594,
+        "head_offset": 3.127721827272808,
+        "head_offset_y": -86.38146800879963,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.12106499999999,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0186.png",
+        "head_x": 881.8976585922078,
+        "head_y": 512.1793579648072,
+        "root_x": 878.768005371094,
+        "root_y": 598.559997558594,
+        "head_offset": 3.129653221113813,
+        "head_offset_y": -86.38063959378678,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.13773166666666,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0187.png",
+        "head_x": 881.9082806303411,
+        "head_y": 512.2230089777192,
+        "root_x": 878.846923828125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.061356802216096,
+        "head_offset_y": -86.33698858087473,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.15439833333333,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0188.png",
+        "head_x": 881.9947311773642,
+        "head_y": 512.2702667697636,
+        "root_x": 878.925903320313,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0688278570512466,
+        "head_offset_y": -86.28973078883041,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.17106499999999,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0189.png",
+        "head_x": 882.0776822783416,
+        "head_y": 512.2721548256721,
+        "root_x": 879.0048828125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0727994658416264,
+        "head_offset_y": -86.28784273292183,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.18773166666666,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0190.png",
+        "head_x": 882.1408271933226,
+        "head_y": 512.3052001343175,
+        "root_x": 879.083862304688,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0569648886346386,
+        "head_offset_y": -86.25479742427649,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.20439833333333,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0191.png",
+        "head_x": 882.2146541476486,
+        "head_y": 512.3023814739964,
+        "root_x": 879.162841796875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0518123507736163,
+        "head_offset_y": -86.25761608459754,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.22106499999999,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0192.png",
+        "head_x": 882.1886919175647,
+        "head_y": 512.3549147275543,
+        "root_x": 879.162841796875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.025850120689711,
+        "head_offset_y": -86.2050828310397,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.23773166666666,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0193.png",
+        "head_x": 882.2602124055658,
+        "head_y": 512.3517096881462,
+        "root_x": 879.241821289063,
+        "root_y": 598.559997558594,
+        "head_offset": 3.018391116502812,
+        "head_offset_y": -86.20828787044775,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.25439833333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0194.png",
+        "head_x": 882.3300012720765,
+        "head_y": 512.3358398429895,
+        "root_x": 879.32080078125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0092004908265153,
+        "head_offset_y": -86.22415771560452,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.27106499999999,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0195.png",
+        "head_x": 882.4019320109711,
+        "head_y": 512.3331459820947,
+        "root_x": 879.399780273438,
+        "root_y": 598.559997558594,
+        "head_offset": 3.002151737533154,
+        "head_offset_y": -86.22685157649926,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.28773166666666,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0196.png",
+        "head_x": 882.4546164205453,
+        "head_y": 512.2388457074617,
+        "root_x": 879.478759765625,
+        "root_y": 598.559997558594,
+        "head_offset": 2.975856654920335,
+        "head_offset_y": -86.3211518511323,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.30439833333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0197.png",
+        "head_x": 882.5683380290411,
+        "head_y": 512.203823389785,
+        "root_x": 879.557678222656,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0106598063850925,
+        "head_offset_y": -86.35617416880893,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 3.32106499999999,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0198.png",
+        "head_x": 882.6594019756967,
+        "head_y": 512.2040370575357,
+        "root_x": 879.636657714844,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0227442608527326,
+        "head_offset_y": -86.35596050105823,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 3.33773166666666,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0199.png",
+        "head_x": 882.75672162771,
+        "head_y": 512.1906555480911,
+        "root_x": 879.715637207031,
+        "root_y": 598.559997558594,
+        "head_offset": 3.041084420678999,
+        "head_offset_y": -86.36934201050292,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 3.35439833333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0200.png",
+        "head_x": 882.8552265795795,
+        "head_y": 512.1157465064242,
+        "root_x": 879.794616699219,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0606098803605164,
+        "head_offset_y": -86.44425105216976,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 3.37106499999999,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0201.png",
+        "head_x": 882.936784105865,
+        "head_y": 512.1178654787366,
+        "root_x": 879.873596191406,
+        "root_y": 598.559997558594,
+        "head_offset": 3.063187914458922,
+        "head_offset_y": -86.4421320798574,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.38773166666666,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0202.png",
+        "head_x": 883.0378431239355,
+        "head_y": 512.0794351856717,
+        "root_x": 879.952575683594,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0852674403415676,
+        "head_offset_y": -86.48056237292224,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.40439833333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0203.png",
+        "head_x": 883.1205150555691,
+        "head_y": 512.081252643858,
+        "root_x": 880.031555175781,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0889598797880353,
+        "head_offset_y": -86.47874491473601,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.42106499999999,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0204.png",
+        "head_x": 883.2447594723992,
+        "head_y": 512.0548977767303,
+        "root_x": 880.110534667969,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1342248044302323,
+        "head_offset_y": -86.50509978186369,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.43773166666666,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0205.png",
+        "head_x": 883.316491134686,
+        "head_y": 512.0355738558646,
+        "root_x": 880.189514160156,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1269769745299527,
+        "head_offset_y": -86.52442370272934,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.45439833333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0206.png",
+        "head_x": 883.3858641690977,
+        "head_y": 512.0352538512718,
+        "root_x": 880.268493652344,
+        "root_y": 598.559997558594,
+        "head_offset": 3.117370516753681,
+        "head_offset_y": -86.52474370732216,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 3.47106499999999,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0207.png",
+        "head_x": 883.5013511131997,
+        "head_y": 511.99690572090446,
+        "root_x": 880.347412109375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1539390038246893,
+        "head_offset_y": -86.56309183768951,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.48773166666666,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0208.png",
+        "head_x": 883.601715505254,
+        "head_y": 511.94802039454584,
+        "root_x": 880.426391601563,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1753239036910372,
+        "head_offset_y": -86.61197716404814,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.50439833333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0209.png",
+        "head_x": 883.6812426788897,
+        "head_y": 511.94801629742807,
+        "root_x": 880.50537109375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.175871585139703,
+        "head_offset_y": -86.61198126116591,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.52106499999999,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0210.png",
+        "head_x": 883.7977605962942,
+        "head_y": 511.8871349163936,
+        "root_x": 880.584350585938,
+        "root_y": 598.559997558594,
+        "head_offset": 3.213410010356256,
+        "head_offset_y": -86.67286264220036,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.53773166666666,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0211.png",
+        "head_x": 883.8817397021882,
+        "head_y": 511.8854195094521,
+        "root_x": 880.663330078125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.218409624063156,
+        "head_offset_y": -86.67457804914187,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.55439833333333,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0212.png",
+        "head_x": 883.9777844582536,
+        "head_y": 511.8721318878137,
+        "root_x": 880.742309570313,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2354748879406543,
+        "head_offset_y": -86.6878656707803,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.57106499999999,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0213.png",
+        "head_x": 884.0562528808991,
+        "head_y": 511.8297698826366,
+        "root_x": 880.8212890625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2349638183991374,
+        "head_offset_y": -86.7302276759574,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.58773166666666,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0214.png",
+        "head_x": 884.1373814863546,
+        "head_y": 511.82949357775396,
+        "root_x": 880.900268554688,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2371129316666156,
+        "head_offset_y": -86.73050398084001,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 3.60439833333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0215.png",
+        "head_x": 884.2071300424668,
+        "head_y": 511.7529137617364,
+        "root_x": 880.979248046875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.227881995591815,
+        "head_offset_y": -86.80708379685757,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.62106499999999,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0216.png",
+        "head_x": 884.2952036317847,
+        "head_y": 511.7541466996737,
+        "root_x": 881.058227539063,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2369760927217612,
+        "head_offset_y": -86.80585085892028,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.63773166666666,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0217.png",
+        "head_x": 884.3837110474442,
+        "head_y": 511.7432056856356,
+        "root_x": 881.137145996094,
+        "root_y": 598.559997558594,
+        "head_offset": 3.246565051350217,
+        "head_offset_y": -86.81679187295839,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.65439833333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0218.png",
+        "head_x": 884.455222769529,
+        "head_y": 511.75948562142304,
+        "root_x": 881.216125488281,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2390972812479504,
+        "head_offset_y": -86.80051193717094,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.67106499999999,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0219.png",
+        "head_x": 884.5265776853676,
+        "head_y": 511.76076613579846,
+        "root_x": 881.295104980469,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2314727048985787,
+        "head_offset_y": -86.79923142279551,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.68773166666666,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0220.png",
+        "head_x": 884.622661918856,
+        "head_y": 511.86601384270847,
+        "root_x": 881.374084472656,
+        "root_y": 598.559997558594,
+        "head_offset": 3.248577446199988,
+        "head_offset_y": -86.69398371588551,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.70439833333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0221.png",
+        "head_x": 884.6974477457521,
+        "head_y": 511.88429484534777,
+        "root_x": 881.453063964844,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2443837809081515,
+        "head_offset_y": -86.67570271324621,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.72106499999999,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0222.png",
+        "head_x": 884.7797006643159,
+        "head_y": 511.8839185762263,
+        "root_x": 881.532043457031,
+        "root_y": 598.559997558594,
+        "head_offset": 3.247657207284874,
+        "head_offset_y": -86.6760789823677,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.73773166666666,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0223.png",
+        "head_x": 884.8710450879039,
+        "head_y": 511.90705416545956,
+        "root_x": 881.611022949219,
+        "root_y": 598.559997558594,
+        "head_offset": 3.260022138684917,
+        "head_offset_y": -86.65294339313442,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.75439833333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0224.png",
+        "head_x": 884.9864999445308,
+        "head_y": 511.9788324434884,
+        "root_x": 881.690002441406,
+        "root_y": 598.559997558594,
+        "head_offset": 3.296497503124783,
+        "head_offset_y": -86.58116511510559,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.77106499999999,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0225.png",
+        "head_x": 885.0680134285178,
+        "head_y": 511.9763598414384,
+        "root_x": 881.768981933594,
+        "root_y": 598.559997558594,
+        "head_offset": 3.299031494923838,
+        "head_offset_y": -86.58363771715557,
+        "body_bbox_size": [
+          88,
+          116
+        ]
+      },
+      {
+        "time": 3.78773166666666,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0226.png",
+        "head_x": 885.122471203546,
+        "head_y": 512.0260407879466,
+        "root_x": 881.847900390625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.274570812920956,
+        "head_offset_y": -86.53395677064736,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.80439833333332,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0227.png",
+        "head_x": 885.2070526134164,
+        "head_y": 512.0267406266576,
+        "root_x": 881.926879882813,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2801727306034536,
+        "head_offset_y": -86.53325693193642,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 3.82106499999999,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0228.png",
+        "head_x": 885.3138038353688,
+        "head_y": 512.1017620715511,
+        "root_x": 882.005859375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3079444603688444,
+        "head_offset_y": -86.45823548704288,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 3.83773166666666,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0229.png",
+        "head_x": 885.3952210585046,
+        "head_y": 512.1196612291756,
+        "root_x": 882.084838867188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3103821913166485,
+        "head_offset_y": -86.44033632941841,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 3.85439833333332,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0230.png",
+        "head_x": 885.4731836501192,
+        "head_y": 512.1196852924351,
+        "root_x": 882.163818359375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3093652907441538,
+        "head_offset_y": -86.44031226615891,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 3.87106499999999,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0231.png",
+        "head_x": 885.5619487290617,
+        "head_y": 512.1812773620001,
+        "root_x": 882.242797851563,
+        "root_y": 598.559997558594,
+        "head_offset": 3.319150877498714,
+        "head_offset_y": -86.37872019659392,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 3.88773166666666,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0232.png",
+        "head_x": 885.6235017911926,
+        "head_y": 512.2282655489867,
+        "root_x": 882.32177734375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3017244474425524,
+        "head_offset_y": -86.33173200960732,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 3.90439833333332,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0233.png",
+        "head_x": 885.6962251490379,
+        "head_y": 512.2283256686504,
+        "root_x": 882.400756835938,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2954683130999456,
+        "head_offset_y": -86.33167188994355,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 3.92106499999999,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0234.png",
+        "head_x": 885.8032229833956,
+        "head_y": 512.3111499488416,
+        "root_x": 882.479736328125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3234866552705853,
+        "head_offset_y": -86.24884760975237,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 3.93773166666666,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0235.png",
+        "head_x": 885.8868117315608,
+        "head_y": 512.3122106383807,
+        "root_x": 882.558715820313,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3280959112478286,
+        "head_offset_y": -86.24778692021323,
+        "body_bbox_size": [
+          88,
+          114
+        ]
+      },
+      {
+        "time": 3.95439833333332,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0236.png",
+        "head_x": 885.9900160138925,
+        "head_y": 512.3405915781483,
+        "root_x": 882.637634277344,
+        "root_y": 598.559997558594,
+        "head_offset": 3.352381736548523,
+        "head_offset_y": -86.21940598044569,
+        "body_bbox_size": [
+          89,
+          114
+        ]
+      },
+      {
+        "time": 3.97106499999999,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0237.png",
+        "head_x": 886.0392060134717,
+        "head_y": 512.3621815105269,
+        "root_x": 882.716613769531,
+        "root_y": 598.559997558594,
+        "head_offset": 3.322592243940676,
+        "head_offset_y": -86.19781604806712,
+        "body_bbox_size": [
+          89,
+          114
+        ]
+      },
+      {
+        "time": 3.98773166666666,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0238.png",
+        "head_x": 886.1153798096071,
+        "head_y": 512.361903980966,
+        "root_x": 882.795593261719,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3197865478881567,
+        "head_offset_y": -86.19809357762801,
+        "body_bbox_size": [
+          89,
+          114
+        ]
+      },
+      {
+        "time": 4.00439833333332,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0239.png",
+        "head_x": 886.2007821578093,
+        "head_y": 512.4475683701864,
+        "root_x": 882.874572753906,
+        "root_y": 598.559997558594,
+        "head_offset": 3.326209403903249,
+        "head_offset_y": -86.11242918840753,
+        "body_bbox_size": [
+          89,
+          114
+        ]
+      },
+      {
+        "time": 4.02106499999999,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0240.png",
+        "head_x": 886.2972024766764,
+        "head_y": 512.4953837329297,
+        "root_x": 882.953552246094,
+        "root_y": 598.559997558594,
+        "head_offset": 3.343650230582398,
+        "head_offset_y": -86.06461382566431,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.03773166666666,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0241.png",
+        "head_x": 886.3832163674531,
+        "head_y": 512.4954525394407,
+        "root_x": 883.032531738281,
+        "root_y": 598.559997558594,
+        "head_offset": 3.350684629172065,
+        "head_offset_y": -86.06454501915323,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 4.05439833333332,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0242.png",
+        "head_x": 886.4842556192616,
+        "head_y": 512.4319053900506,
+        "root_x": 883.111511230469,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3727443887926256,
+        "head_offset_y": -86.12809216854339,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 4.07106499999999,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0243.png",
+        "head_x": 886.5600789316283,
+        "head_y": 512.4322629765738,
+        "root_x": 883.190490722656,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3695882089722318,
+        "head_offset_y": -86.12773458202014,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 4.08773166666666,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0244.png",
+        "head_x": 886.6249112156902,
+        "head_y": 512.3750392605847,
+        "root_x": 883.269470214844,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3554410008462128,
+        "head_offset_y": -86.18495829800929,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 4.10439833333332,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0245.png",
+        "head_x": 886.724301967263,
+        "head_y": 512.3217010817278,
+        "root_x": 883.348388671875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3759132953880453,
+        "head_offset_y": -86.23829647686614,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.12106499999999,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0246.png",
+        "head_x": 886.799814588886,
+        "head_y": 512.3225450279484,
+        "root_x": 883.427368164063,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3724464248230106,
+        "head_offset_y": -86.23745253064556,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.13773166666666,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0247.png",
+        "head_x": 886.9054806227666,
+        "head_y": 512.2900959073213,
+        "root_x": 883.50634765625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3991329665166177,
+        "head_offset_y": -86.26990165127268,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.15439833333332,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0248.png",
+        "head_x": 886.9775071506808,
+        "head_y": 512.2362566769968,
+        "root_x": 883.585327148438,
+        "root_y": 598.559997558594,
+        "head_offset": 3.392180002242867,
+        "head_offset_y": -86.32374088159713,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.17106499999999,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0249.png",
+        "head_x": 887.0538689696155,
+        "head_y": 512.2352287854765,
+        "root_x": 883.664306640625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3895623289904506,
+        "head_offset_y": -86.32476877311751,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.18773166666666,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0250.png",
+        "head_x": 887.1255278102046,
+        "head_y": 512.1867479635822,
+        "root_x": 883.743286132813,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3822416773916757,
+        "head_offset_y": -86.37324959501177,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.20439833333332,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0251.png",
+        "head_x": 887.1993449996633,
+        "head_y": 512.1870637433476,
+        "root_x": 883.822265625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3770793746632535,
+        "head_offset_y": -86.37293381524637,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.22106499999999,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0252.png",
+        "head_x": 887.3092401630154,
+        "head_y": 512.1097675958607,
+        "root_x": 883.901245117188,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4079950458274197,
+        "head_offset_y": -86.45022996273326,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.23773166666666,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0253.png",
+        "head_x": 887.385730721996,
+        "head_y": 512.0915803761877,
+        "root_x": 883.980224609375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4055061126209694,
+        "head_offset_y": -86.46841718240626,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.25439833333332,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0254.png",
+        "head_x": 887.4674319346375,
+        "head_y": 512.0909697431249,
+        "root_x": 884.059204101563,
+        "root_y": 598.559997558594,
+        "head_offset": 3.408227833074534,
+        "head_offset_y": -86.46902781546908,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.27106499999999,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0255.png",
+        "head_x": 887.5506225286503,
+        "head_y": 511.9991913704916,
+        "root_x": 884.138122558594,
+        "root_y": 598.559997558594,
+        "head_offset": 3.412499970056274,
+        "head_offset_y": -86.56080618810239,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.28773166666666,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0256.png",
+        "head_x": 887.6252956528568,
+        "head_y": 511.9431947375401,
+        "root_x": 884.217102050781,
+        "root_y": 598.559997558594,
+        "head_offset": 3.408193602075812,
+        "head_offset_y": -86.61680282105385,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.30439833333332,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0257.png",
+        "head_x": 887.702527936864,
+        "head_y": 511.9440490004289,
+        "root_x": 884.296081542969,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4064463938950666,
+        "head_offset_y": -86.61594855816509,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.32106499999999,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0258.png",
+        "head_x": 887.7897922952423,
+        "head_y": 511.87878639846866,
+        "root_x": 884.375061035156,
+        "root_y": 598.559997558594,
+        "head_offset": 3.414731260086228,
+        "head_offset_y": -86.68121116012532,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.33773166666666,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0259.png",
+        "head_x": 887.8706532027409,
+        "head_y": 511.8793943805428,
+        "root_x": 884.454040527344,
+        "root_y": 598.559997558594,
+        "head_offset": 3.416612675396891,
+        "head_offset_y": -86.68060317805117,
+        "body_bbox_size": [
+          90,
+          115
+        ]
+      },
+      {
+        "time": 4.35439833333332,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0260.png",
+        "head_x": 887.9877205973096,
+        "head_y": 511.83808080340617,
+        "root_x": 884.533020019531,
+        "root_y": 598.559997558594,
+        "head_offset": 3.454700577778567,
+        "head_offset_y": -86.7219167551878,
+        "body_bbox_size": [
+          90,
+          115
+        ]
+      },
+      {
+        "time": 4.37106499999999,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0261.png",
+        "head_x": 888.0569509507015,
+        "head_y": 511.78596599786124,
+        "root_x": 884.611999511719,
+        "root_y": 598.559997558594,
+        "head_offset": 3.444951438982571,
+        "head_offset_y": -86.77403156073274,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 4.38773166666666,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0262.png",
+        "head_x": 888.1335581891407,
+        "head_y": 511.78547318543156,
+        "root_x": 884.690979003906,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4425791852346492,
+        "head_offset_y": -86.77452437316242,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 4.40439833333332,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0263.png",
+        "head_x": 888.1973865313712,
+        "head_y": 511.70822060486785,
+        "root_x": 884.769958496094,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4274280352772166,
+        "head_offset_y": -86.85177695372613,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 4.42106499999999,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0264.png",
+        "head_x": 888.2693967252076,
+        "head_y": 511.68589207111785,
+        "root_x": 884.848876953125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.420519772082571,
+        "head_offset_y": -86.87410548747613,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 4.43773166666666,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0265.png",
+        "head_x": 888.344562034657,
+        "head_y": 511.6864833996801,
+        "root_x": 884.927856445313,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4167055893440192,
+        "head_offset_y": -86.87351415891385,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 4.45439833333332,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0266.png",
+        "head_x": 888.4192536549044,
+        "head_y": 511.707492697854,
+        "root_x": 885.0068359375,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4124177174044235,
+        "head_offset_y": -86.85250486074,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 4.47106499999999,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0267.png",
+        "head_x": 888.4996934529207,
+        "head_y": 511.7071185340919,
+        "root_x": 885.085815429688,
+        "root_y": 598.559997558594,
+        "head_offset": 3.413878023232769,
+        "head_offset_y": -86.8528790245021,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 4.48773166666666,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0268.png",
+        "head_x": 888.5532306683638,
+        "head_y": 511.772031009499,
+        "root_x": 885.164794921875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.388435746488767,
+        "head_offset_y": -86.78796654909496,
+        "body_bbox_size": [
+          90,
+          116
+        ]
+      },
+      {
+        "time": 4.50439833333332,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0269.png",
+        "head_x": 888.6461350737507,
+        "head_y": 511.81447097908733,
+        "root_x": 885.243774414063,
+        "root_y": 598.559997558594,
+        "head_offset": 3.4023606596877016,
+        "head_offset_y": -86.74552657950665,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 4.52106499999999,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0270.png",
+        "head_x": 888.7237264188439,
+        "head_y": 511.8155727300934,
+        "root_x": 885.32275390625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.400972512593853,
+        "head_offset_y": -86.7444248285006,
+        "body_bbox_size": [
+          89,
+          116
+        ]
+      },
+      {
+        "time": 4.53773166666666,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0271.png",
+        "head_x": 888.7527825724278,
+        "head_y": 511.8605255221534,
+        "root_x": 885.401733398438,
+        "root_y": 598.559997558594,
+        "head_offset": 3.35104917398985,
+        "head_offset_y": -86.69947203644057,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.55439833333332,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0272.png",
+        "head_x": 888.7830501373247,
+        "head_y": 511.9158920063798,
+        "root_x": 885.480712890625,
+        "root_y": 598.559997558594,
+        "head_offset": 3.3023372466997216,
+        "head_offset_y": -86.64410555221417,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.57106499999999,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0273.png",
+        "head_x": 888.8714114648111,
+        "head_y": 511.91464990903387,
+        "root_x": 885.559692382813,
+        "root_y": 598.559997558594,
+        "head_offset": 3.311719081998149,
+        "head_offset_y": -86.64534764956011,
+        "body_bbox_size": [
+          90,
+          115
+        ]
+      },
+      {
+        "time": 4.58773166666666,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0274.png",
+        "head_x": 888.9023456082202,
+        "head_y": 511.9595021303842,
+        "root_x": 885.638610839844,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2637347683762528,
+        "head_offset_y": -86.6004954282098,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.60439833333332,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0275.png",
+        "head_x": 888.9772573023944,
+        "head_y": 511.9595264048208,
+        "root_x": 885.717590332031,
+        "root_y": 598.559997558594,
+        "head_offset": 3.259666970363355,
+        "head_offset_y": -86.60047115377319,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.62106499999999,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0276.png",
+        "head_x": 889.0355723592997,
+        "head_y": 512.0183159095327,
+        "root_x": 885.796569824219,
+        "root_y": 598.559997558594,
+        "head_offset": 3.239002535080772,
+        "head_offset_y": -86.54168164906127,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.63773166666666,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0277.png",
+        "head_x": 889.1045441141057,
+        "head_y": 512.0363688810536,
+        "root_x": 885.875549316406,
+        "root_y": 598.559997558594,
+        "head_offset": 3.22899479769967,
+        "head_offset_y": -86.52362867754039,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.65439833333332,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0278.png",
+        "head_x": 889.1816968936773,
+        "head_y": 512.0379130806567,
+        "root_x": 885.954528808594,
+        "root_y": 598.559997558594,
+        "head_offset": 3.227168085083349,
+        "head_offset_y": -86.52208447793726,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.67106499999999,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0279.png",
+        "head_x": 889.2420889280468,
+        "head_y": 512.0894878942636,
+        "root_x": 886.033508300781,
+        "root_y": 598.559997558594,
+        "head_offset": 3.2085806272657464,
+        "head_offset_y": -86.4705096643304,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.68773166666666,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0280.png",
+        "head_x": 889.328073446583,
+        "head_y": 512.0886378446035,
+        "root_x": 886.112487792969,
+        "root_y": 598.559997558594,
+        "head_offset": 3.215585653613971,
+        "head_offset_y": -86.47135971399052,
+        "body_bbox_size": [
+          90,
+          115
+        ]
+      },
+      {
+        "time": 4.70439833333332,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0281.png",
+        "head_x": 889.3562769405252,
+        "head_y": 512.1333860356851,
+        "root_x": 886.191467285156,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1648096553691403,
+        "head_offset_y": -86.42661152290884,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.72106499999999,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0282.png",
+        "head_x": 889.4043518910048,
+        "head_y": 512.1753972164139,
+        "root_x": 886.270446777344,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1339051136608305,
+        "head_offset_y": -86.38460034218008,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 4.73773166666666,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0283.png",
+        "head_x": 889.4745667811917,
+        "head_y": 512.1747849261449,
+        "root_x": 886.349426269531,
+        "root_y": 598.559997558594,
+        "head_offset": 3.1251405116606747,
+        "head_offset_y": -86.38521263244911,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 4.75439833333332,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0284.png",
+        "head_x": 889.466863075777,
+        "head_y": 512.2181744816455,
+        "root_x": 886.428344726563,
+        "root_y": 598.559997558594,
+        "head_offset": 3.038518349214087,
+        "head_offset_y": -86.34182307694846,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 4.77106499999999,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0285.png",
+        "head_x": 889.549955067761,
+        "head_y": 512.2624146352201,
+        "root_x": 886.50732421875,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0426308490109477,
+        "head_offset_y": -86.29758292337385,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.78773166666666,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0286.png",
+        "head_x": 889.6364200160288,
+        "head_y": 512.2632020518903,
+        "root_x": 886.586303710938,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0501163050907962,
+        "head_offset_y": -86.29679550670369,
+        "body_bbox_size": [
+          88,
+          115
+        ]
+      },
+      {
+        "time": 4.80439833333332,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0287.png",
+        "head_x": 889.7118255266316,
+        "head_y": 512.2941179520012,
+        "root_x": 886.665283203125,
+        "root_y": 598.559997558594,
+        "head_offset": 3.0465423235066282,
+        "head_offset_y": -86.26587960659276,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      },
+      {
+        "time": 4.82106499999999,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-bear-low-right/bear-adult-0288.png",
+        "head_x": 889.7942630673784,
+        "head_y": 512.2969153586652,
+        "root_x": 886.744262695313,
+        "root_y": 598.559997558594,
+        "head_offset": 3.050000372065483,
+        "head_offset_y": -86.26308219992882,
+        "body_bbox_size": [
+          89,
+          115
+        ]
+      }
+    ],
+    "slow_window_fraction": 0.0,
+    "fast_window_fraction": 0.0,
+    "vertical_review": {
+      "head_offset_range_px": 0.8141637756580735,
+      "max_adjacent_head_offset_jump_px": 0.1052477069100064,
+      "body_bbox_width_range_px": [
+        88,
+        90
+      ],
+      "body_bbox_height_range_px": [
+        114,
+        116
+      ],
+      "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+    },
+    "loop_head_jumps_px": [
+      0.045149516959099856,
+      -0.025962230083905524
+    ],
+    "loop_head_y_jumps_px": [
+      0.050991314665679965,
+      0.05253325355784
+    ],
+    "stop_head_jumps_px": [
+      -0.02350858812064871
+    ],
+    "stop_head_y_jumps_px": [
+      0.050650891747295645
+    ],
+    "idle_captures": 46
+  }
+]

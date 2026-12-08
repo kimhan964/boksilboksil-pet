@@ -1,0 +1,64 @@
+{
+  "run": {
+    "kind": "runStarted",
+    "executionId": "fcc5995f-e934-4608-b024-1cee99fdc3e8"
+  },
+  "jobs": [
+    {
+      "name": "passing-03-balanced",
+      "source": "https://3d.varco.ai/api/objects/268c5ccad85ad359c6916bfb46bfcc21.png",
+      "prompt": "Precise walking-cel correction to this exact complete baby fox on the same cyan 1024x1024 canvas. Keep the original head, eyes, ears, rounded torso, front arms, bow, large tail and all colors exactly. Adjust only the two SHORT hind paws: (1) The planted small RIGHT hind paw moves LEFT 12 pixels, keeping its flat sole at the same ground y=913; target sole midpoint x=678. (2) The raised bigger LEFT hind paw below the tail moves LEFT 16 pixels and UP 18 pixels; target sole midpoint x=459,y=883. Keep this raised paw the exact same size and side-view toe shape, no pads facing camera. Connect both paws naturally with short bent ankles to the unchanged chubby torso. This is a low, short passing step. Two hind paws total, do not cross or fuse them. No change of camera, body proportions, outline thickness, orange and cream palette, pink bow or tail white-tip pattern. Return one whole fox, not separate parts.",
+      "input": "f4ed47ad-3b1a-4c24-8ee7-59adc3f83edd",
+      "text": "57a80cc6-1dbf-46fd-8ba5-1e058a287a75",
+      "node": "31c2f2c3-c784-4ddc-a90b-e4a0c79e5523",
+      "downloads": [
+        {
+          "nodeId": "31c2f2c3-c784-4ddc-a90b-e4a0c79e5523",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/ff52a2d9bd7486625f329e204f5d40e6.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "31c2f2c3-c784-4ddc-a90b-e4a0c79e5523",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/c6262b34cb96acd363b3c979664ebdcc.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "passing-09-balanced",
+      "source": "https://3d.varco.ai/api/objects/2df1ab1b00111f6e48b96ac8ac6a9fb9.png",
+      "prompt": "Precise animation cleanup of this exact complete baby fox. On the same 1024x1024 cyan canvas, move ONLY the PLANTED LEFT hind paw below the tail BACKWARD LEFT by 21 pixels: target sole midpoint x=457,y=913. Keep this paw's exact width and height, its entire sole flat on the unchanged ground. Connect its short ankle naturally to the original round tummy. Do not move the small raised RIGHT hind paw, which stays in its original position. Keep the head, ears, face, arms, bow, broad torso and large fluffy tail at their exact original coordinates and sizes. Preserve exact colors, gradients, outline thickness and all markings. Two hind paws total with a gap between them. No new limb, crossing, stretching, raised planted paw or enlarged sole. Return the complete original character with only that small support-paw position adjustment.",
+      "input": "67428daa-f513-44d5-b5dc-b905dbdfbe19",
+      "text": "2cbc4be1-1c93-4553-aee0-7fd98da7dc59",
+      "node": "a116dc9a-5f50-4216-a25b-deffad89cbe9",
+      "downloads": [
+        {
+          "nodeId": "a116dc9a-5f50-4216-a25b-deffad89cbe9",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/577567e7997677b9dfaa84b81cddd347.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "a116dc9a-5f50-4216-a25b-deffad89cbe9",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/bc6407ae339af2182c1272771c7bc882.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

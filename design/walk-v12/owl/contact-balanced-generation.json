@@ -1,0 +1,31 @@
+{
+  "job": {
+    "name": "contact-wide-balanced",
+    "url": "/api/objects/72e2d77fce901d5ecb77d776d4eaed05.png",
+    "prompt": "Edit ONLY the small orange BOTTOM-RIGHT bird foot of the owl. Shift that entire right orange foot 35 pixels to the RIGHT while preserving its width, height, toe marks and flat ground level. Its bottom sole center is currently x676/y946; move it to x711/y946. Its short ankle must remain hidden naturally under the feather belly. Do NOT change the bottom-left orange foot, the folded purple wings, body, scarf, head, face or colors. Exactly two orange feet, no exposed long leg and no extra toes. Keep this full intact round owl with same framing on cyan. This is a slightly wider tiny walking contact stance.",
+    "input": {
+      "kind": "nodeCreated",
+      "nodeId": "31530130-ed3d-43d6-94d8-d564fb4f4472"
+    },
+    "txt": {
+      "kind": "nodeCreated",
+      "nodeId": "eab6456f-fd32-454e-8013-cf3e0e27e575"
+    },
+    "act": {
+      "kind": "nodeCreated",
+      "nodeId": "85626bd9-de25-4af5-81f2-8407d52e32af"
+    },
+    "downloads": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"85626bd9-de25-4af5-81f2-8407d52e32af\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/58a6ba32c4b1938f3150905e2e68f06b.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"85626bd9-de25-4af5-81f2-8407d52e32af\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/9e3c801ae75731ad3fa70dff186cbdd3.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+        }
+      ]
+    }
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "812d7f36-6ac8-4054-b5bb-691612fe6f89"
+  }
+}

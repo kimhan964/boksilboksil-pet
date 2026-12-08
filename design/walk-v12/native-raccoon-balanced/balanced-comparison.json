@@ -1,0 +1,36 @@
+{
+  "species": "raccoon",
+  "stage": "adult",
+  "before": {
+    "head_offset_range_px": 2.834666652414171,
+    "head_100ms_travel_min_px": -0.44444917263501793,
+    "head_100ms_travel_max_px": 1.143178714817168,
+    "reversal_windows_over_quarter_pixel": 40,
+    "slow_window_fraction": 0.40636042402826855,
+    "fast_window_fraction": 0.3745583038869258,
+    "loop_head_jumps_px": [
+      0.2105862238354348,
+      0.21789832879881033
+    ],
+    "stop_head_jumps_px": [
+      0.2348933358961176
+    ]
+  },
+  "after": {
+    "head_offset_range_px": 0.6276043386383208,
+    "head_100ms_travel_min_px": 0.1723758136691913,
+    "head_100ms_travel_max_px": 0.6161329356867782,
+    "reversal_windows_over_quarter_pixel": 0,
+    "slow_window_fraction": 0.0,
+    "fast_window_fraction": 0.0,
+    "loop_head_jumps_px": [
+      -0.003867292414042822,
+      -0.04366001959829191
+    ],
+    "stop_head_jumps_px": [
+      0.011952086070095902
+    ]
+  },
+  "relative_head_excursion_reduction": 0.7785967750021627,
+  "limits": "Silhouette proxy; native direction and raster alignment may differ. Not final approval for all actions or all species."
+}

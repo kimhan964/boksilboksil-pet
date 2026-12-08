@@ -1,0 +1,227 @@
+[
+  {
+    "name": "fennec_short13_test",
+    "passed": true,
+    "baseline": false,
+    "log": "fennec_short13_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "fennec_outfits13_test",
+    "passed": true,
+    "baseline": false,
+    "log": "fennec_outfits13_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "fennec_actions12_test",
+    "passed": true,
+    "baseline": false,
+    "log": "fennec_actions12_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "fennec_actions12_previous_test",
+    "passed": true,
+    "baseline": false,
+    "log": "fennec_actions12_previous_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "fennec_actions11_hold_test",
+    "passed": true,
+    "baseline": false,
+    "log": "fennec_actions11_hold_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "fennec_actions10_boundaries_test",
+    "passed": true,
+    "baseline": false,
+    "log": "fennec_actions10_boundaries_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "walk_gait_v1_test",
+    "passed": true,
+    "baseline": false,
+    "log": "walk_gait_v1_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "commerce_access_test",
+    "passed": true,
+    "baseline": false,
+    "log": "commerce_access_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "cozy_furniture_test",
+    "passed": true,
+    "baseline": false,
+    "log": "cozy_furniture_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "furniture_drop_test",
+    "passed": true,
+    "baseline": false,
+    "log": "furniture_drop_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "furniture_placement_test",
+    "passed": false,
+    "baseline": false,
+    "log": "furniture_placement_test.log",
+    "timed_out": true,
+    "returncode": null,
+    "timeout_seconds": 70,
+    "baseline_result": {
+      "name": "furniture_placement_test",
+      "passed": false,
+      "baseline": true,
+      "log": "furniture_placement_test-baseline.log"
+    }
+  },
+  {
+    "name": "furniture_styles_test",
+    "passed": true,
+    "baseline": false,
+    "log": "furniture_styles_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "home_progression_test",
+    "passed": false,
+    "baseline": false,
+    "log": "home_progression_test.log",
+    "timed_out": true,
+    "returncode": null,
+    "timeout_seconds": 70,
+    "baseline_result": {
+      "name": "home_progression_test",
+      "passed": false,
+      "baseline": true,
+      "log": "home_progression_test-baseline.log"
+    }
+  },
+  {
+    "name": "living_space_test",
+    "passed": false,
+    "baseline": false,
+    "log": "living_space_test.log",
+    "timed_out": false,
+    "returncode": 1,
+    "timeout_seconds": 70,
+    "baseline_result": {
+      "name": "living_space_test",
+      "passed": false,
+      "baseline": true,
+      "log": "living_space_test-baseline.log"
+    }
+  },
+  {
+    "name": "toy_play_test",
+    "passed": false,
+    "baseline": false,
+    "log": "toy_play_test.log",
+    "timed_out": true,
+    "returncode": null,
+    "timeout_seconds": 70,
+    "baseline_result": {
+      "name": "toy_play_test",
+      "passed": false,
+      "baseline": true,
+      "log": "toy_play_test-baseline.log"
+    }
+  },
+  {
+    "name": "unlock_progression_test",
+    "passed": false,
+    "baseline": false,
+    "log": "unlock_progression_test.log",
+    "timed_out": false,
+    "returncode": 1,
+    "timeout_seconds": 70,
+    "baseline_result": {
+      "name": "unlock_progression_test",
+      "passed": false,
+      "baseline": true,
+      "log": "unlock_progression_test-baseline.log"
+    }
+  },
+  {
+    "name": "context_reactions_test",
+    "passed": true,
+    "baseline": false,
+    "log": "context_reactions_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "pointer_carry_stability_test",
+    "passed": false,
+    "baseline": false,
+    "log": "pointer_carry_stability_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 180
+  },
+  {
+    "name": "outfit_current_test",
+    "passed": true,
+    "baseline": false,
+    "log": "outfit_current_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "package_config_test",
+    "passed": true,
+    "baseline": false,
+    "log": "package_config_test.log",
+    "timed_out": false,
+    "returncode": 0,
+    "timeout_seconds": 70
+  },
+  {
+    "name": "menu_organization_test",
+    "passed": false,
+    "baseline": false,
+    "log": "menu_organization_test.log",
+    "timed_out": true,
+    "returncode": null,
+    "timeout_seconds": 70,
+    "baseline_result": {
+      "name": "menu_organization_test",
+      "passed": false,
+      "baseline": true,
+      "log": "menu_organization_test-baseline.log"
+    }
+  }
+]

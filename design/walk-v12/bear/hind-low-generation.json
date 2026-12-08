@@ -1,0 +1,67 @@
+{
+  "job": {
+    "name": "passing-09-hind-low",
+    "input": {
+      "id": "d4c65f77-3550-4e03-b502-0f1564fbddd0",
+      "type": "ImageInput",
+      "label": "",
+      "position": {
+        "x": 995000,
+        "y": 0
+      },
+      "size": {
+        "width": 280,
+        "height": 280
+      },
+      "intrinsic": {
+        "value": [
+          {
+            "type": "image",
+            "url": "/api/objects/4bdb73639360d114271cefb72325d2ef.png"
+          }
+        ]
+      },
+      "output": [],
+      "status": "empty"
+    },
+    "txt": {
+      "id": "81d2395e-f065-4fa6-af82-0e0611bf8f23",
+      "type": "TextInput",
+      "label": "",
+      "position": {
+        "x": 995500,
+        "y": 0
+      },
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "intrinsic": {
+        "value": [
+          {
+            "type": "string",
+            "value": "The correction is on the BOTTOM-RIGHT HIND FOOT / LOWER LEG, under the belly at y850-920. NOT the arm/hand on the middle-right at y560-690. Keep BOTH ARMS unchanged. Lower the BOTTOM-RIGHT hind foot, which is currently raised, by about half its gap to the ground. The bottom tip of that lifted HIND FOOT is currently around (635,899); redraw it at (635,916), almost horizontal, with a short bent knee still naturally attached to the lower belly. Preserve the BOTTOM-LEFT supporting hind foot at x408/y934 exactly. That gives a 18 pixel vertical gap between the two bottom feet. Keep the face, head, ears, whole upper body, two upper arms/hands, bag, strap and colors completely unchanged. Do not alter either upper paw/hand. Full intact bear illustration with exactly two upper arms and two lower legs. Same cyan background and framing."
+          }
+        ]
+      },
+      "output": [],
+      "status": "empty"
+    },
+    "act": {
+      "kind": "nodeCreated",
+      "nodeId": "ddc1be9b-0f01-438b-9ba1-9a24583caea8"
+    },
+    "downloads": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"ddc1be9b-0f01-438b-9ba1-9a24583caea8\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/b4acc44d6162cfe9280fafaddc8b2f66.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"ddc1be9b-0f01-438b-9ba1-9a24583caea8\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/775bbd92f865b7b7aed00fe1a1f295d2.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+        }
+      ]
+    }
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "2f0f53cc-72ea-4c60-94e3-86aeebd5022c"
+  }
+}

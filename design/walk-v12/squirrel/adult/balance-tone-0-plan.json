@@ -1,0 +1,114 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/squirrel/adult.png",
+  "master_height": 743,
+  "master_ground": 917,
+  "sole_regions": [
+    [
+      360,
+      640
+    ],
+    [
+      640,
+      960
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 924,
+      "soles": [
+        [
+          439.72093023255815,
+          923
+        ],
+        [
+          798.7731343283582,
+          924
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03-balanced-1.png",
+      "ground": 911,
+      "soles": [
+        [
+          481.1284403669725,
+          890
+        ],
+        [
+          758.6062052505966,
+          911
+        ]
+      ],
+      "root_registration_x": 4.522521196925254
+    },
+    {
+      "file": "contact-balanced-0.png",
+      "ground": 917,
+      "soles": [
+        [
+          515.7985865724381,
+          917
+        ],
+        [
+          732.2731591448932,
+          913
+        ]
+      ],
+      "root_registration_x": -4.788840578207498
+    },
+    {
+      "file": "passing-balance-tone-0.png",
+      "ground": 901,
+      "soles": [
+        [
+          493.42281879194627,
+          901
+        ],
+        [
+          742.9377990430622,
+          874
+        ]
+      ],
+      "root_registration_x": -18.057480678551883
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      43.20129552778883,
+      23.95608725597674,
+      22.80277180455971,
+      52.61747693501974
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 75.42024873957945,
+      "far": 67.15738278376557
+    },
+    "contact_travel_ratio": 1.1230373432273082,
+    "passing_clearance_source_px": [
+      21,
+      27
+    ],
+    "ground_to_top_source_px": [
+      749,
+      758,
+      744,
+      755
+    ],
+    "passing_silhouette_rise_source_px": [
+      11.5,
+      8.5
+    ],
+    "warnings": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "4dae8f21275d3a26f2d725a3c0ead0020015f12fd74a72e2a3925939d9dfeb74",
+  "build_report_sha256": "28403ca283623795a0131ac2fbfc40cd3252c49a1423f9a08a872b8785537760",
+  "reviewed": [
+    "40 registered complete-body keys",
+    "128 S frames",
+    "120 slapstick frames",
+    "final stretch/toy hold corrections",
+    "original ear-tip pixels recovered across source-cell boundaries",
+    "adult and baby GPU representatives for all 10 actions"
+  ],
+  "notes": [
+    "Six explicit scale exceptions preserve full silhouettes and common apparent size where projected eye separation would otherwise clip the 256-square cel. Eye-midpoint x and root are still registered; exact numerical eye separation is not claimed for those six keys.",
+    "Source-cell overflow recovered for stretch BL and stumble TL without redrawing; no remaining source-edge crop in extracted poses.",
+    "Ordinary RIFE only; no runtime crossfade. Three visual replacement holds; at most two identical consecutive cels.",
+    "Installed stumble 2.8s and sneeze 2.4s preserved; unrelated workspace 4.8s/cooldown changes excluded.",
+    "Actual SubViewport rendering; manual native-window interaction and installation not performed."
+  ]
+}

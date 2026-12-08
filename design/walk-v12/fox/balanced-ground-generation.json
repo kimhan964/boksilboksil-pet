@@ -1,0 +1,32 @@
+{
+  "name": "pose-06-balanced-ground",
+  "source": "https://3d.varco.ai/api/objects/9785fcd8fed6ae791ec465c4d96f8ac0.png",
+  "prompt": "Tiny precise positional correction to this complete baby fox illustration. The SMALL RIGHT hind paw at the bottom, tucked below the belly, is slightly floating and still too far right. Move that paw LEFT by 18 pixels and DOWN by 9 pixels. Its lowest sole edge must be on exactly the SAME horizontal ground row as the LEFT paw: y=913 on this 1024x1024 canvas. Sole center target x=638. Keep the paw's exact width, height, side-view shape and brown color. The ankle should be short and tucked under the tummy. Both feet are planted, with a visible cyan gap between them, no overlap or crossed legs. Leave the large LEFT paw at x=494,y=913 and all other pixels/features of the character visually unchanged: head, cheeks, ears, eyes, hands, round tummy, bow and tail. Preserve cyan background, exact color palette, same framing and size. Exactly two feet, no new parts. Do not shrink or raise this right paw. Return the complete fox.",
+  "input": "cfc567bb-ce91-4a1d-b599-295a420187bf",
+  "text": "0355c52d-e58d-4d32-9850-533d49e7e868",
+  "node": "f4b27ec7-e543-4ed0-b17d-7582a685eacf",
+  "run": {
+    "kind": "runStarted",
+    "executionId": "5698d1be-af57-4fe2-bbd9-389e607da4bc"
+  },
+  "downloads": [
+    {
+      "nodeId": "f4b27ec7-e543-4ed0-b17d-7582a685eacf",
+      "outputIndex": 0,
+      "type": "image",
+      "url": "/api/objects/ff0ce7ab41ce0ba31abc69d6bcd12342.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    },
+    {
+      "nodeId": "f4b27ec7-e543-4ed0-b17d-7582a685eacf",
+      "outputIndex": 1,
+      "type": "image",
+      "url": "/api/objects/c587508e96b553c8041a243d355fff66.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    }
+  ]
+}

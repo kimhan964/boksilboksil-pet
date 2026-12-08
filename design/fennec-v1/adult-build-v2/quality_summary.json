@@ -1,0 +1,117 @@
+{
+  "walk": {
+    "ground_minmax": [
+      233,
+      233
+    ],
+    "ground_std": 0.0,
+    "interior_translucent_max": 98,
+    "ghost_flags_over15": [
+      [
+        9,
+        36
+      ],
+      [
+        10,
+        87
+      ],
+      [
+        11,
+        49
+      ],
+      [
+        12,
+        32
+      ],
+      [
+        19,
+        44
+      ],
+      [
+        20,
+        75
+      ],
+      [
+        21,
+        27
+      ],
+      [
+        36,
+        66
+      ],
+      [
+        38,
+        59
+      ],
+      [
+        39,
+        84
+      ],
+      [
+        40,
+        98
+      ],
+      [
+        50,
+        52
+      ],
+      [
+        51,
+        36
+      ]
+    ],
+    "palette_rgb_mean_max": [
+      2.897246494262131,
+      5.369505341680964
+    ],
+    "clipped": [],
+    "max_adjacent_height_delta": 1
+  },
+  "jump": {
+    "ground_minmax": [
+      233,
+      233
+    ],
+    "ground_std": 0.0,
+    "interior_translucent_max": 529,
+    "ghost_flags_over15": [
+      [
+        2,
+        529
+      ],
+      [
+        5,
+        30
+      ],
+      [
+        7,
+        177
+      ],
+      [
+        9,
+        36
+      ],
+      [
+        10,
+        62
+      ],
+      [
+        12,
+        19
+      ]
+    ],
+    "palette_rgb_mean_max": [
+      3.0676942617067997,
+      7.685332575944633
+    ],
+    "clipped": [],
+    "max_adjacent_height_delta": 37
+  },
+  "raw_walk_ground_std": 0.33993463423951903,
+  "raw_walk_ground_range": [
+    232,
+    233
+  ],
+  "validation": "PASS dimensions, count, no clipping, exact final idle; FAIL visual quality",
+  "limitations": "Ghost metric is alpha-threshold + 5x5 erosion, not anatomical proof. Compact dark components include mouth/nose/ear marks, not certified eye count. Paw residual is a lower-band centroid proxy and unreliable at occlusion/support switches. No native playback."
+}

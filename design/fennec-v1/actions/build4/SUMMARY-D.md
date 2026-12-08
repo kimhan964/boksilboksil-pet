@@ -1,0 +1,23 @@
+# candidate12 — home-v2 사막여우 4차
+- 상태: 후보 생성·7개 검사·최종 품질 게이트·읽기 전용 설치 사전검증 모두 PASS. 설치/커밋하지 않음.
+- 후보: build4/deployment12/DesktopFriends.candidate12.pck
+- SHA256: a53a8ca90f5bb27b6feee8843cc4595410e62bfb746491c9aeca70e68bd679aa
+- 기준 설치 SHA256: 4dae8f21275d3a26f2d725a3c0ead0020015f12fd74a72e2a3925939d9dfeb74
+- 6열×7행 42포즈, 성체/베이비 픽셀 공유·기존 성장 배율. 눈 간격 walk5 기준, 눈 중점 x와 엉덩이/발 root 정합.
+- 분리 효과/하트/= 제거, 컵의 인쇄 하트·책·실뭉치 및 칸 밖까지 연결된 실 보존.
+- 생성: assets/home-v2/fox/{adult,baby}.png, manifest.json; 라우팅: home_animation.gd / generated_species_art.gd / desktop_pet_view.gd.
+- 검수: review_home.png(전신 2배·번호·바닥선), render_home.png(후보 PCK OpenGL SubViewport 성체/베이비 각 42포즈).
+- 기존 공통 TRACKS를 유지함: rest/music 6번 포즈는 자연 재생 목록에 없음. 실제 렌더에서 해당 4칸은 direct_cell_selection으로 표시하여 직접 선택 렌더함.
+- 검사: home 264, 이전 행동 830, hold 330, release 경계 50, 걷기 100663; GPU 렌더 및 전체 감사 통과.
+- 감사: 기존 cases.json 105개 × 2연령 × 61시점=12,810회 실제 View.refresh/선택 텍스처 검사. 현재 idle PNG와 완전 동일 여부로 판정. 전체 105개의 GPU 연속 재생 영상 검사는 아님.
+- 성체/베이비 동일: idle-only 19개. 정상 대기/의상 정지 프로브 5개 제외 시 14개.
+- 남은 idle-only 목록: album/idle; state/ball_flight, state/home_use, state/idle, state/react, state/wave; reaction/no, reaction/hurt, reaction/love, reaction/curious, reaction/catch, reaction/win, reaction/miss, reaction/tired; hold/pointer_grab, hold/release; outfit/1, outfit/2, outfit/3.
+- 위 목록의 state/home_use는 visit_id 없는 불완전 프로브(실제 15개 가구 라우팅은 모두 통과), state/react는 reaction 없는 프로브, hold/release는 release 상태 없이 idle만 지정한 프로브. 목록을 전부 미구현 그림으로 해석하면 안 됨.
+- 정상 정지 프로브: album/idle, state/idle, outfit/1..3. 이를 제외한 14개는 감사 기준 값이며 위 불완전 입력도 포함함.
+- 설치 도구: ../install_prepared12.py (기본 읽기 전용 preflight, 명시적 --apply만 설치).
+- 요청한 외부 output 경로는 현재 쓰기 허용 범위 밖이므로 생성하지 않음. 로컬 후보/검수물은 build4에 있으며 --apply 실행 시 지정 output/v1-fennec-actions12-20261118에 백업·후보·검수물 기록.
+- 검사 안 함: 설치 적용, 실제 사용자 저장/장시간 자율 동작, 가구 전체 장면 합성·다중 DPI/모니터, Windows 실제 창 드래그. 사용자 저장 열지 않고 격리 APPDATA 사용.
+- 근거: scripts/home_animation.gd:39(fox PNG 로드), scripts/generated_species_art.gd:114 및 :120(home 라우팅), scripts/desktop_pet_view.gd:324(home_use 유지).
+- 바뀐 파일: 위 런타임 3개 + assets/home-v2/fox 3개 + actions/{build_home12,prepare_patch12,run_validation12,check_quality12,install_prepared12}.py + actions/{render_home12,audit_actions12}.gd + tests/fennec_actions12{,_previous}_test.gd + build4 산출물.
+- 패치 감사: 기존 설치 PCK 기준 변경 리소스 3개·추가 3개, 그 외 PCK 항목 및 다른 종 리소스 변경 0.
+- 참고: Godot 로그의 root certificate store 오류는 공통 환경 경고이며 SCRIPT ERROR/Parse Error는 없음.

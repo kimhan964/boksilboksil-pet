@@ -1,0 +1,117 @@
+{
+  "target": 197,
+  "scale": 1.0306280202384719,
+  "rule": "eye normalization then min(target/max_height,246/max_width), sole at 231; same adult art for baby",
+  "order": [
+    "surprised",
+    "happy",
+    "angry",
+    "sleepy (indifferent artwork)"
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "mode": "source alpha preserved",
+      "eyes": [
+        [
+          273.72148288973386,
+          241.9096958174905
+        ],
+        [
+          365.4295302013423,
+          240.8489932885906
+        ]
+      ],
+      "eye_scale": 0.4455608135913144,
+      "source_bounds": [
+        121,
+        36,
+        447,
+        465
+      ],
+      "scale": 0.45920745920745915,
+      "translation": [
+        -8,
+        18
+      ]
+    },
+    {
+      "index": 1,
+      "mode": "source alpha preserved",
+      "eyes": [
+        [
+          235.1517094017094,
+          234.85897435897436
+        ],
+        [
+          329.07238605898124,
+          233.343163538874
+        ]
+      ],
+      "eye_scale": 0.4350365181252428,
+      "source_bounds": [
+        91,
+        36,
+        404,
+        465
+      ],
+      "scale": 0.44836082540685707,
+      "translation": [
+        12,
+        23
+      ]
+    },
+    {
+      "index": 2,
+      "mode": "source alpha preserved",
+      "eyes": [
+        [
+          271.99777034559645,
+          245.96098104793757
+        ],
+        [
+          363.49667994687917,
+          245.1128818061089
+        ]
+      ],
+      "eye_scale": 0.44658991112552104,
+      "source_bounds": [
+        121,
+        81,
+        442,
+        463
+      ],
+      "scale": 0.4602680759617709,
+      "translation": [
+        -7,
+        18
+      ]
+    },
+    {
+      "index": 3,
+      "mode": "source alpha preserved",
+      "eyes": [
+        [
+          250.6687041564792,
+          245.81540342298288
+        ],
+        [
+          339.85671641791043,
+          239.70298507462687
+        ]
+      ],
+      "eye_scale": 0.4571086725268011,
+      "source_bounds": [
+        89,
+        108,
+        436,
+        464
+      ],
+      "scale": 0.47110900620013296,
+      "translation": [
+        0,
+        14
+      ]
+    }
+  ]
+}

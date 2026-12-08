@@ -1,0 +1,79 @@
+{
+  "allow_trial_bake": true,
+  "review": "Whole-image manual visual review required before --approve; no foot-count claim from numeric metrics.",
+  "master_file": "../../../all-species-v3/masters/squirrel/baby.png",
+  "master_height": 737,
+  "master_ground": 898,
+  "sole_regions": [
+    [
+      360,
+      640
+    ],
+    [
+      640,
+      960
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 899,
+      "soles": [
+        [
+          427.0118577075099,
+          901
+        ],
+        [
+          740.9658703071673,
+          899
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03.png",
+      "ground": 876,
+      "soles": [
+        [
+          505.4765625,
+          852
+        ],
+        [
+          707.9885931558936,
+          876
+        ]
+      ],
+      "root_registration_x": 2.0309938861751107
+    },
+    {
+      "file": "pose-06.png",
+      "ground": 898,
+      "soles": [
+        [
+          515.3357933579335,
+          898
+        ],
+        [
+          705.5046728971963,
+          895
+        ]
+      ],
+      "root_registration_x": -26.431369120226293
+    },
+    {
+      "file": "passing-09.png",
+      "ground": 865,
+      "soles": [
+        [
+          514.2183908045977,
+          865
+        ],
+        [
+          705.3976608187135,
+          838
+        ]
+      ],
+      "root_registration_x": -56.260249831989086
+    }
+  ]
+}

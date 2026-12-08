@@ -1,0 +1,64 @@
+{
+  "run": {
+    "kind": "runStarted",
+    "executionId": "295f8082-5cea-40d2-ba44-b810aa997687"
+  },
+  "jobs": [
+    {
+      "name": "passing-03-balanced",
+      "source": "https://3d.varco.ai/api/objects/d3589ef3d868d4091a114aff267a82e2.png",
+      "prompt": "Precise animation cleanup of this exact complete raccoon drawing on the same 1024x1024 cyan canvas. Change ONLY the PLANTED HIND PAW at the LOWER RIGHT, below the cream belly. Move this whole planted paw 20 pixels to the RIGHT: its sole midpoint should be x=750, y=906. Keep it flat on the same ground and keep its original width and height. Naturally connect its short ankle to the existing body. This is a tiny horizontal adjustment, not a new pose. The raised paw on the LOWER LEFT stays raised in exactly its present location. Preserve every other feature and location: head, ears, eyes, cheeks, mouth, round broad torso, arms, blue bandana and striped tail. Same exact colors, shading, outline thickness, camera and size. Exactly two hind paws. No new limbs, no stretch, no widening of the paw. Return the complete original-style character with this small support-paw adjustment.",
+      "input": "f64b3b45-3b61-4e3f-9413-00f9578fffe6",
+      "text": "37b9a3ad-341c-4174-997d-04d741f65ca8",
+      "node": "d13a16cf-ab7b-4ef0-b1f4-bfea63342718",
+      "downloads": [
+        {
+          "nodeId": "d13a16cf-ab7b-4ef0-b1f4-bfea63342718",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/2398913d2d86a680b1367aa88ae2068a.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "d13a16cf-ab7b-4ef0-b1f4-bfea63342718",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/73162321a9d7367c12977fe831b8290e.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "passing-09-balanced",
+      "source": "https://3d.varco.ai/api/objects/3b282a28d1188c1e90ff556d1ece6ea5.png",
+      "prompt": "Precise animation cleanup of this exact complete raccoon drawing on the same 1024x1024 cyan canvas. Change ONLY the PLANTED HIND PAW at the LOWER LEFT, underneath the striped tail and near thigh. Move this whole planted paw 17 pixels to the RIGHT: its sole midpoint should be x=445, y=906. Keep its original width and height and flat sole on the same ground. Naturally connect its short ankle to the existing body. This is a tiny horizontal adjustment, not a new pose. The lifted paw on the LOWER RIGHT stays raised in exactly its present location. Preserve every other feature and location: head, ears, eyes, cheeks, mouth, round broad torso, arms, blue bandana and striped tail. Same exact colors, shading, outline thickness, camera and size. Exactly two hind paws. No additional paw, no leg stretch. Return the complete original-style character with this small support-paw adjustment.",
+      "input": "498e6e33-0def-41e6-bf2e-cf6718242e92",
+      "text": "910467df-ca56-4a20-84de-7b2b85e7456e",
+      "node": "26c020af-3011-44a3-b760-3f3753c86501",
+      "downloads": [
+        {
+          "nodeId": "26c020af-3011-44a3-b760-3f3753c86501",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/7324934ee3010eefa9de62c0de3ccc7e.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "26c020af-3011-44a3-b760-3f3753c86501",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/30625c5a5bf99218a12c68c66c430b0e.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+"""Build a revision2 candidate from the installed 44e4... pack, never install it."""
+from pathlib import Path
+import hashlib,json,shutil,subprocess,os,re,sys
+from prepare_patch import index
+P=Path(__file__).resolve().parent;ROOT=P.parents[2];D=P/'build/deployment2';STAGE=D/'resources';IMP=D/'import-project'
+PACK=Path('C:/Users/rlagk/Documents/복슬복슬펫/0.33.0-small-preview/DesktopFriends.pck')
+BEFORE='44e4e5c26073f2bae6956934ad1086e0342510d86e498f50aeaaf47f1721a73c'
+sys.path.insert(0,str(ROOT/'tools'));import hotpatch_pack
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+assert sha(PACK)==BEFORE,'Installed PCK differs from the authorized baseline'
+D.mkdir(exist_ok=True);STAGE.mkdir(exist_ok=True);IMP.mkdir(exist_ok=True)
+names=['design/fennec-v1/walk2/build/manifest.json','scripts/desktop_pet_view.gd']+['assets/emotions-v1/fox/'+s+'.png' for s in ['adult','baby']]
+for name in names:
+ dest=STAGE/name;dest.parent.mkdir(parents=True,exist_ok=True)
+ if name.endswith('.gd'):
+  text=(ROOT/name).read_text(encoding='utf-8').replace('\tpreload("res://scripts/wardrobe_motion_art.gd").apply(self)\n','')
+  dest.write_text(text,encoding='utf-8')
+ else:shutil.copy2(ROOT/name,dest)
+ if name.endswith('.png'):
+  target=IMP/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(dest,target);shutil.copy2(ROOT/(name+'.import'),IMP/(name+'.import'))
+(IMP/'project.godot').write_text('config_version=5\n[application]\nconfig/name="FennecImport2"\n[rendering]\nrenderer/rendering_method="gl_compatibility"\n')
+env=os.environ.copy();env['APPDATA']=str(D/'isolated-user-data');env['LOCALAPPDATA']=env['APPDATA'];Path(env['APPDATA']).mkdir(exist_ok=True)
+godot='C:/Users/rlagk/Downloads/Godot_v4.7.2-stable_win64.exe/Godot_v4.7.2-stable_win64_console.exe'
+run=subprocess.run([godot,'--headless','--editor','--path',str(IMP),'--import'],capture_output=True,env=env,timeout=120)
+(D/'import.log').write_bytes(run.stdout+run.stderr);assert run.returncode==0
+for name in list(names):
+ if not name.endswith('.png'):continue
+ meta=name+'.import';shutil.copy2(IMP/meta,STAGE/meta);names.append(meta)
+ for path in re.findall(r'"res://([^"\n]+\.ctex)"',(IMP/meta).read_text()):
+  dest=STAGE/path;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(IMP/path,dest);names.append(path)
+names=sorted(set(names));(D/'patch-paths.json').write_text(json.dumps(names,indent=2))
+backup=D/'DesktopFriends.before.pck';candidate=D/'DesktopFriends.candidate2.pck'
+assert not candidate.exists(),'Candidate already exists; inspect before rebuilding'
+shutil.copy2(PACK,backup);shutil.copy2(PACK,candidate);shutil.copy2(PACK.parent/'LATEST-RUNTIME.json',D/'LATEST-RUNTIME.before.json')
+hotpatch_pack.SOURCE=STAGE;hotpatch_pack.patch(candidate,names,'fennec-biped2-20261117')
+old=index(backup);new=index(candidate);changed=[n for n in old if old[n]!=new.get(n)];added=sorted(set(new)-set(old))
+assert set(changed+added)<=set(names)
+audit=dict(status='PREPARED_NOT_INSTALLED',before_sha256=BEFORE,candidate_sha256=sha(candidate),changed=changed,added=added,other_species_resource_changes=0,untouched_resources=sum(new.get(n)==h for n,h in old.items()),resource_sha256={n:new[n] for n in names})
+(D/'patch-audit.json').write_text(json.dumps(audit,indent=2));print(json.dumps({k:v for k,v in audit.items() if k!='resource_sha256'},indent=2))

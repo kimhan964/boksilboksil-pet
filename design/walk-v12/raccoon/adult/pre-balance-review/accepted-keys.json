@@ -1,0 +1,80 @@
+{
+  "allow_trial_bake": true,
+  "review": "Reviewed full poses: two feet and broad body retained. Uniform 190px atlas height gives extra edge margin; runtime reference_height preserves physical size. Candidate requires native motion inspection.",
+  "master_file": "../../../all-species-v3/masters/raccoon/adult.png",
+  "master_height": 701,
+  "master_ground": 908,
+  "sole_regions": [
+    [
+      250,
+      580
+    ],
+    [
+      625,
+      945
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 907,
+      "soles": [
+        [
+          427.89082969432314,
+          907
+        ],
+        [
+          761.7331670822942,
+          907
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03-v2.png",
+      "ground": 905,
+      "soles": [
+        [
+          440.05384615384617,
+          870
+        ],
+        [
+          729.9972826086956,
+          905
+        ]
+      ],
+      "root_registration_x": 17.87897416677879
+    },
+    {
+      "file": "pose-06.png",
+      "ground": 904,
+      "soles": [
+        [
+          461.42105263157896,
+          904
+        ],
+        [
+          739.8357487922706,
+          905
+        ]
+      ],
+      "root_registration_x": -5.816402323616103
+    },
+    {
+      "file": "passing-09-grounded-source.png",
+      "ground": 907,
+      "soles": [
+        [
+          427.6286919831224,
+          907
+        ],
+        [
+          753.7986111111111,
+          869
+        ]
+      ],
+      "root_registration_x": 14.119048018020635
+    }
+  ],
+  "reference_height": 190
+}

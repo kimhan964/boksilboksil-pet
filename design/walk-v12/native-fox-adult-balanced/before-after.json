@@ -1,0 +1,28 @@
+{
+  "species": "fox",
+  "stage": "adult",
+  "date": "2026-10-04",
+  "metrics": {
+    "head_offset_range_px": {
+      "before": 3.524487614072086,
+      "after": 1.1833548562173064
+    },
+    "slow_window_fraction": {
+      "before": 0.21554770318021202,
+      "after": 0
+    },
+    "fast_window_fraction": {
+      "before": 0.1696113074204947,
+      "after": 0
+    },
+    "root_speed": {
+      "before": 7.124626313991533,
+      "after": 7.265903776492141
+    },
+    "reversal_windows_over_quarter_pixel": {
+      "before": 0,
+      "after": 0
+    }
+  },
+  "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion."
+}

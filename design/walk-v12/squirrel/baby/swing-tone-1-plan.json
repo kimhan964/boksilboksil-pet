@@ -1,0 +1,117 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/squirrel/baby.png",
+  "master_height": 737,
+  "master_ground": 898,
+  "sole_regions": [
+    [
+      360,
+      640
+    ],
+    [
+      640,
+      960
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 899,
+      "soles": [
+        [
+          427.0118577075099,
+          901
+        ],
+        [
+          740.9658703071673,
+          899
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "swing-left-tone-1.png",
+      "ground": 877,
+      "soles": [
+        [
+          476.5149700598802,
+          854
+        ],
+        [
+          718.5726141078839,
+          877
+        ]
+      ],
+      "root_registration_x": -8.351601163004716
+    },
+    {
+      "file": "contact-color-only-0.png",
+      "ground": 900,
+      "soles": [
+        [
+          501.3132075471698,
+          900
+        ],
+        [
+          692.2877906976744,
+          900
+        ]
+      ],
+      "root_registration_x": -12.811635115083448
+    },
+    {
+      "file": "swing-right-tone-1.png",
+      "ground": 893,
+      "soles": [
+        [
+          478.0051282051282,
+          893
+        ],
+        [
+          734.0493827160494,
+          872
+        ]
+      ],
+      "root_registration_x": -20.248413135330054
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      25.43117698289575,
+      24.0583300203956,
+      28.75660599401357,
+      44.733316451847884
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 73.48992244586145,
+      "far": 49.48950700329135
+    },
+    "contact_travel_ratio": 1.4849596792502688,
+    "quarter_progress_ratio": 1.859369142160945,
+    "passing_clearance_source_px": [
+      23,
+      21
+    ],
+    "ground_to_top_source_px": [
+      738,
+      752,
+      741,
+      765
+    ],
+    "passing_silhouette_rise_source_px": [
+      12.5,
+      25.5
+    ],
+    "warnings": [
+      "Opposite passing silhouettes rise by different amounts (>10 source pixels). Inspect head/body weight transfer; ear motion also affects this proxy."
+    ]
+  }
+}

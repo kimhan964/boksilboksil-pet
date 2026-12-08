@@ -1,0 +1,817 @@
+{
+  "reference_height": 197,
+  "root": [
+    128,
+    232
+  ],
+  "registration": {
+    "carry": [
+      {
+        "eyes": [
+          282,
+          217,
+          368,
+          215
+        ],
+        "scale": 0.47446102958816666,
+        "translation": [
+          -16,
+          30
+        ],
+        "bounds": [
+          39,
+          42,
+          192,
+          234
+        ],
+        "removed": 0
+      },
+      {
+        "eyes": [
+          261,
+          217,
+          348,
+          215
+        ],
+        "scale": 0.4690103518099264,
+        "translation": [
+          -4,
+          29
+        ],
+        "bounds": [
+          41,
+          40,
+          190,
+          234
+        ],
+        "removed": 0
+      },
+      {
+        "eyes": [
+          282,
+          232,
+          369,
+          230
+        ],
+        "scale": 0.4690103518099264,
+        "translation": [
+          -14,
+          25
+        ],
+        "bounds": [
+          40,
+          40,
+          193,
+          234
+        ],
+        "removed": 0
+      },
+      {
+        "eyes": [
+          262,
+          239,
+          349,
+          237
+        ],
+        "scale": 0.4690103518099264,
+        "translation": [
+          -5,
+          25
+        ],
+        "bounds": [
+          42,
+          44,
+          192,
+          234
+        ],
+        "removed": 0
+      }
+    ],
+    "struggle": [
+      {
+        "eyes": [
+          291,
+          235,
+          380,
+          229
+        ],
+        "scale": 0.45755333774738627,
+        "translation": [
+          -15,
+          20
+        ],
+        "bounds": [
+          37,
+          32,
+          193,
+          234
+        ],
+        "removed": 0
+      },
+      {
+        "eyes": [
+          267,
+          227,
+          354,
+          222
+        ],
+        "scale": 0.4683614160757692,
+        "translation": [
+          -7,
+          37
+        ],
+        "bounds": [
+          35,
+          48,
+          189,
+          234
+        ],
+        "removed": 0
+      },
+      {
+        "eyes": [
+          287,
+          228,
+          378,
+          223
+        ],
+        "scale": 0.4478374862750926,
+        "translation": [
+          -10,
+          28
+        ],
+        "bounds": [
+          41,
+          40,
+          191,
+          234
+        ],
+        "removed": 0
+      },
+      {
+        "eyes": [
+          265,
+          235,
+          355,
+          230
+        ],
+        "scale": 0.4527982315301409,
+        "translation": [
+          -2,
+          26
+        ],
+        "bounds": [
+          40,
+          39,
+          189,
+          234
+        ],
+        "removed": 0
+      }
+    ],
+    "dizzy": [
+      {
+        "eyes": [
+          266,
+          292,
+          356,
+          286
+        ],
+        "scale": 0.4524920328324219,
+        "translation": [
+          -2,
+          31
+        ],
+        "bounds": [
+          33,
+          107,
+          215,
+          234
+        ],
+        "removed": 0
+      },
+      {
+        "eyes": [
+          238,
+          266,
+          324,
+          226
+        ],
+        "scale": 0.4303201507602333,
+        "translation": [
+          18,
+          41
+        ],
+        "bounds": [
+          36,
+          56,
+          183,
+          234
+        ],
+        "removed": 839
+      },
+      {
+        "eyes": [
+          264,
+          268,
+          340,
+          220
+        ],
+        "scale": 0.4540573670008516,
+        "translation": [
+          1,
+          32
+        ],
+        "bounds": [
+          37,
+          51,
+          187,
+          234
+        ],
+        "removed": 423
+      },
+      {
+        "eyes": [
+          258,
+          228,
+          348,
+          222
+        ],
+        "scale": 0.4524920328324219,
+        "translation": [
+          1,
+          30
+        ],
+        "bounds": [
+          47,
+          45,
+          189,
+          234
+        ],
+        "removed": 288
+      }
+    ]
+  },
+  "actions": {
+    "carry": {
+      "count": 16,
+      "max_consecutive_identical": 2,
+      "unique": 14,
+      "maximum_ghost": 15,
+      "replacements": [
+        [
+          7,
+          6
+        ]
+      ],
+      "visual_rejected_source_indices": []
+    },
+    "struggle": {
+      "count": 60,
+      "max_consecutive_identical": 2,
+      "unique": 39,
+      "maximum_ghost": 17,
+      "replacements": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          21,
+          19
+        ],
+        [
+          22,
+          20
+        ],
+        [
+          23,
+          20
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          36,
+          35
+        ],
+        [
+          37,
+          36
+        ],
+        [
+          38,
+          36
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          48,
+          47
+        ],
+        [
+          49,
+          48
+        ],
+        [
+          50,
+          48
+        ],
+        [
+          51,
+          49
+        ],
+        [
+          52,
+          49
+        ],
+        [
+          53,
+          56
+        ],
+        [
+          54,
+          56
+        ],
+        [
+          55,
+          57
+        ],
+        [
+          56,
+          57
+        ],
+        [
+          57,
+          58
+        ]
+      ],
+      "visual_rejected_source_indices": []
+    },
+    "hold-pickup": {
+      "count": 17,
+      "max_consecutive_identical": 2,
+      "unique": 16,
+      "maximum_ghost": 18,
+      "replacements": [
+        [
+          4,
+          3
+        ]
+      ],
+      "visual_rejected_source_indices": []
+    },
+    "hold-idle_entry": {
+      "count": 17,
+      "max_consecutive_identical": 2,
+      "unique": 11,
+      "maximum_ghost": 18,
+      "replacements": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "visual_rejected_source_indices": []
+    },
+    "hold-carry_entry": {
+      "count": 17,
+      "max_consecutive_identical": 2,
+      "unique": 10,
+      "maximum_ghost": 20,
+      "replacements": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "visual_rejected_source_indices": []
+    },
+    "hold-recover": {
+      "count": 17,
+      "max_consecutive_identical": 1,
+      "unique": 17,
+      "maximum_ghost": 1,
+      "replacements": [],
+      "visual_rejected_source_indices": []
+    },
+    "hold-release0": {
+      "count": 17,
+      "max_consecutive_identical": 2,
+      "unique": 10,
+      "maximum_ghost": 14,
+      "replacements": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "visual_rejected_source_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "hold-release1": {
+      "count": 17,
+      "max_consecutive_identical": 2,
+      "unique": 9,
+      "maximum_ghost": 18,
+      "replacements": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ]
+      ],
+      "visual_rejected_source_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "hold-release2": {
+      "count": 17,
+      "max_consecutive_identical": 2,
+      "unique": 10,
+      "maximum_ghost": 2,
+      "replacements": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "visual_rejected_source_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "hold-release3": {
+      "count": 17,
+      "max_consecutive_identical": 2,
+      "unique": 10,
+      "maximum_ghost": 2,
+      "replacements": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "visual_rejected_source_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "dizzy": {
+      "count": 4,
+      "unique": 4,
+      "max_consecutive_identical": 1,
+      "maximum_ghost": 0
+    }
+  },
+  "status": "BUILT_PENDING_REVIEW"
+}

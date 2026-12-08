@@ -1,0 +1,28 @@
+{
+  "run": {
+    "kind": "runStarted",
+    "executionId": "ff011ce8-795b-46e7-bc7d-ba5cc263f745"
+  },
+  "jobs": [
+    {
+      "name": "passing-03-neutral-source",
+      "source": "https://3d.varco.ai/api/objects/8ac36122a138a166941fd3ec6840f089.png",
+      "reference": "https://3d.varco.ai/api/objects/ff169a3311292dac9641bc2e2d0f9aef.png",
+      "node": "242fe27c-932c-4644-b5dd-4670bb8875f7",
+      "prompt": "Edit the SOURCE NEUTRAL baby raccoon, keeping its exact colors, texture, head, face, eyes, broad tummy, scarf, tail and camera. The REFERENCE is ONLY a WALKING LEG POSE guide. Reproduce the reference's two hind-leg positions and which foot is lifted/planted, while painting them with the SOURCE's original colors and dark brown outline. Do not transfer the reference's orange tint or lighting. Preserve all source upper-body pixels as closely as possible. Exactly two hind paws, two front arms with full outlines. Same solid cyan background, full body on same canvas. This is a whole-image animation cel, not a new character. No pose changes above the hips.",
+      "model": "gpt-image-2-medium",
+      "url": "/api/objects/cccdfd6654d73a942b7c6ef8ce73de9d.png",
+      "status": "success"
+    },
+    {
+      "name": "passing-09-neutral-source",
+      "source": "https://3d.varco.ai/api/objects/8ac36122a138a166941fd3ec6840f089.png",
+      "reference": "https://3d.varco.ai/api/objects/2a01b003f994c41b4ad2eaa1ff10a7b8.png",
+      "node": "e620d9ad-1cc4-4d34-97d7-b2f6280f9bdd",
+      "prompt": "Edit the SOURCE NEUTRAL baby raccoon, keeping its exact colors, texture, head, face, eyes, broad tummy, scarf, tail and camera. The REFERENCE is ONLY a WALKING LEG POSE guide. Reproduce the reference's two hind-leg positions and which foot is lifted/planted, while painting them with the SOURCE's original colors and dark brown outline. Do not transfer the reference's orange tint or lighting. Preserve all source upper-body pixels as closely as possible. Exactly two hind paws, two front arms with full outlines. Same solid cyan background, full body on same canvas. This is a whole-image animation cel, not a new character. No pose changes above the hips.",
+      "model": "gpt-image-2-medium",
+      "url": "/api/objects/eeeeadb837b09b36aec64bcab85aa3b1.png",
+      "status": "success"
+    }
+  ]
+}

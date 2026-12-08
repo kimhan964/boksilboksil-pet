@@ -1,0 +1,37 @@
+{
+  "job": {
+    "name": "passing-09-matched",
+    "x": 991000,
+    "url": "/api/objects/4bdb73639360d114271cefb72325d2ef.png",
+    "refUrl": "/api/objects/f44d77ea0d24a10f2e2fe56f972652e2.png",
+    "prompt": "Create the opposite mid-step pose of this same bear. Edit SOURCE with the REFERENCE as exact guide for body height, round proportions, face, coloring and shading. The reference has the opposite foot lifted: DO NOT copy its foot pose. SOURCE must keep SCREEN-LEFT foot planted flat at center x407, sole y934, with SCREEN-RIGHT foot lifted ONLY a tiny amount (sole y914, 20 pixels above planted left foot, compact paw near x650). Bend the short right knee gently, no high kick and no paw pad. The head/torso should be the SAME height above the planted sole as in reference; top of source ear around y111 on 1024 canvas. Tiny weight transfer, no deep squat. Keep exact tan fur color and cream colors of REFERENCE, its ear highlights and soft shading. Preserve source arms, round belly, attached olive satchel and complete strap. No slim body, long limbs, crossing feet or extra limbs. Same whole-character framing, same cyan background.",
+    "input": {
+      "kind": "nodeCreated",
+      "nodeId": "74fda232-3a76-457c-8bcf-01fed01938b6"
+    },
+    "txt": {
+      "kind": "nodeCreated",
+      "nodeId": "22af491b-b1ed-4e7f-8375-2697274ba8cb"
+    },
+    "ref": {
+      "kind": "nodeCreated",
+      "nodeId": "8b908a2f-7127-4160-a290-a7caad644233"
+    },
+    "act": {
+      "kind": "nodeCreated",
+      "nodeId": "336843eb-6d57-42b9-b92e-00f6c585e7c5"
+    },
+    "downloads": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"336843eb-6d57-42b9-b92e-00f6c585e7c5\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/ca29d3c461b5caf968e742c3a861195d.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"336843eb-6d57-42b9-b92e-00f6c585e7c5\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/ce44b37855f144baee9e3c89458020ed.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"336843eb-6d57-42b9-b92e-00f6c585e7c5\",\n      \"outputIndex\": 2,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/efaae03afb7e65d0e3d8965fadfbe214.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+        }
+      ]
+    }
+  },
+  "run": {
+    "kind": "runStarted",
+    "executionId": "a6d837c9-9e21-493d-be8a-c252f6a2e7f2"
+  }
+}

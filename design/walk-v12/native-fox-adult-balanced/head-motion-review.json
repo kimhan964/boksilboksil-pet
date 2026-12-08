@@ -1,0 +1,5271 @@
+[
+  {
+    "species": "fox",
+    "stage": "baby",
+    "captures": 289,
+    "head_band": [
+      96,
+      137
+    ],
+    "root_speed": 7.894091652543667,
+    "head_offset_range_px": 2.3850432131998787,
+    "head_100ms_travel_min_px": 0.179000661447958,
+    "head_100ms_travel_max_px": 1.380456441655383,
+    "head_100ms_speed_min": 1.7900066144795705,
+    "head_100ms_speed_max": 13.553703371287614,
+    "reversal_windows_over_quarter_pixel": 0,
+    "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+    "samples": [
+      {
+        "time": 0.0166666666666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0000.png",
+        "head_x": 856.3311355065221,
+        "root_x": 863.867797851563,
+        "head_offset": -7.536662345040895
+      },
+      {
+        "time": 0.0333333333333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0001.png",
+        "head_x": 856.1653658967118,
+        "root_x": 863.735595703125,
+        "head_offset": -7.570229806413181
+      },
+      {
+        "time": 0.05,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0002.png",
+        "head_x": 856.0260809825644,
+        "root_x": 863.603332519531,
+        "head_offset": -7.577251536966628
+      },
+      {
+        "time": 0.0666666666666667,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0003.png",
+        "head_x": 855.8725881969212,
+        "root_x": 863.471130371094,
+        "head_offset": -7.598542174172735
+      },
+      {
+        "time": 0.0833333333333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0004.png",
+        "head_x": 855.6203318801619,
+        "root_x": 863.338928222656,
+        "head_offset": -7.718596342494152
+      },
+      {
+        "time": 0.1,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0005.png",
+        "head_x": 855.4933196885615,
+        "root_x": 863.206726074219,
+        "head_offset": -7.713406385657436
+      },
+      {
+        "time": 0.116666666666667,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0006.png",
+        "head_x": 855.3111297000244,
+        "root_x": 863.074462890625,
+        "head_offset": -7.763333190600633
+      },
+      {
+        "time": 0.133333333333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0007.png",
+        "head_x": 855.1468858223102,
+        "root_x": 862.942260742188,
+        "head_offset": -7.795374919877759
+      },
+      {
+        "time": 0.15,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0008.png",
+        "head_x": 855.0136822613655,
+        "root_x": 862.81005859375,
+        "head_offset": -7.796376332384511
+      },
+      {
+        "time": 0.166666666666667,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0009.png",
+        "head_x": 854.8619652399327,
+        "root_x": 862.677856445313,
+        "head_offset": -7.81589120538024
+      },
+      {
+        "time": 0.183333333333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0010.png",
+        "head_x": 854.7474314178489,
+        "root_x": 862.545654296875,
+        "head_offset": -7.798222879026071
+      },
+      {
+        "time": 0.2,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0011.png",
+        "head_x": 854.5242775711143,
+        "root_x": 862.413391113281,
+        "head_offset": -7.889113542166683
+      },
+      {
+        "time": 0.216666666666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0012.png",
+        "head_x": 854.3451467730388,
+        "root_x": 862.281188964844,
+        "head_offset": -7.9360421918052
+      },
+      {
+        "time": 0.233333333333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0013.png",
+        "head_x": 854.2016070793293,
+        "root_x": 862.148986816406,
+        "head_offset": -7.947379737076744
+      },
+      {
+        "time": 0.25,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0014.png",
+        "head_x": 853.9745855481178,
+        "root_x": 862.016784667969,
+        "head_offset": -8.042199119851148
+      },
+      {
+        "time": 0.266666666666667,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0015.png",
+        "head_x": 853.8289341619151,
+        "root_x": 861.884521484375,
+        "head_offset": -8.055587322459928
+      },
+      {
+        "time": 0.283333333333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0016.png",
+        "head_x": 853.7017292020464,
+        "root_x": 861.752319335938,
+        "head_offset": -8.050590133891546
+      },
+      {
+        "time": 0.3,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0017.png",
+        "head_x": 853.5649743121581,
+        "root_x": 861.6201171875,
+        "head_offset": -8.055142875341858
+      },
+      {
+        "time": 0.316666666666667,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0018.png",
+        "head_x": 853.4246943195496,
+        "root_x": 861.487915039063,
+        "head_offset": -8.06322071951331
+      },
+      {
+        "time": 0.333333333333333,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0019.png",
+        "head_x": 853.2273542716371,
+        "root_x": 861.355712890625,
+        "head_offset": -8.128358618987932
+      },
+      {
+        "time": 0.35,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0020.png",
+        "head_x": 852.9502583979329,
+        "root_x": 861.223449707031,
+        "head_offset": -8.273191309098138
+      },
+      {
+        "time": 0.366666666666667,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0021.png",
+        "head_x": 852.8308618373463,
+        "root_x": 861.091247558594,
+        "head_offset": -8.260385721247644
+      },
+      {
+        "time": 0.383333333333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0022.png",
+        "head_x": 852.703381580081,
+        "root_x": 860.959045410156,
+        "head_offset": -8.255663830075036
+      },
+      {
+        "time": 0.4,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0023.png",
+        "head_x": 852.5732858687272,
+        "root_x": 860.826843261719,
+        "head_offset": -8.253557392991752
+      },
+      {
+        "time": 0.416666666666667,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0024.png",
+        "head_x": 852.4092512824487,
+        "root_x": 860.694641113281,
+        "head_offset": -8.285389830832287
+      },
+      {
+        "time": 0.433333333333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0025.png",
+        "head_x": 852.0546197226165,
+        "root_x": 860.562377929688,
+        "head_offset": -8.507758207071447
+      },
+      {
+        "time": 0.45,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0026.png",
+        "head_x": 851.9268632663877,
+        "root_x": 860.43017578125,
+        "head_offset": -8.503312514862273
+      },
+      {
+        "time": 0.466666666666667,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0027.png",
+        "head_x": 851.7704876015791,
+        "root_x": 860.297973632813,
+        "head_offset": -8.52748603123382
+      },
+      {
+        "time": 0.483333333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0028.png",
+        "head_x": 851.6289057540814,
+        "root_x": 860.165771484375,
+        "head_offset": -8.536865730293584
+      },
+      {
+        "time": 0.5,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0029.png",
+        "head_x": 851.4960165494556,
+        "root_x": 860.033508300781,
+        "head_offset": -8.537491751325433
+      },
+      {
+        "time": 0.516666666666667,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0030.png",
+        "head_x": 851.150256173403,
+        "root_x": 859.901306152344,
+        "head_offset": -8.751049978940955
+      },
+      {
+        "time": 0.533333333333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0031.png",
+        "head_x": 850.93552859693,
+        "root_x": 859.769104003906,
+        "head_offset": -8.833575406976024
+      },
+      {
+        "time": 0.55,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0032.png",
+        "head_x": 850.8168837541166,
+        "root_x": 859.636901855469,
+        "head_offset": -8.820018101352389
+      },
+      {
+        "time": 0.566666666666667,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0033.png",
+        "head_x": 850.6028563840268,
+        "root_x": 859.504699707031,
+        "head_offset": -8.901843323004186
+      },
+      {
+        "time": 0.583333333333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0034.png",
+        "head_x": 850.4601810642503,
+        "root_x": 859.372436523438,
+        "head_offset": -8.91225545918769
+      },
+      {
+        "time": 0.6,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0035.png",
+        "head_x": 850.1406462123268,
+        "root_x": 859.240234375,
+        "head_offset": -9.099588162673172
+      },
+      {
+        "time": 0.616666666666667,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0036.png",
+        "head_x": 849.9718131937423,
+        "root_x": 859.108032226563,
+        "head_offset": -9.13621903282069
+      },
+      {
+        "time": 0.633333333333334,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0037.png",
+        "head_x": 849.8527216795894,
+        "root_x": 858.975830078125,
+        "head_offset": -9.123108398535578
+      },
+      {
+        "time": 0.65,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0038.png",
+        "head_x": 849.6031962389159,
+        "root_x": 858.843566894531,
+        "head_offset": -9.240370655615152
+      },
+      {
+        "time": 0.666666666666667,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0039.png",
+        "head_x": 849.3459947693041,
+        "root_x": 858.711364746094,
+        "head_offset": -9.365369976789907
+      },
+      {
+        "time": 0.683333333333334,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0040.png",
+        "head_x": 849.199815194897,
+        "root_x": 858.579162597656,
+        "head_offset": -9.379347402758981
+      },
+      {
+        "time": 0.700000000000001,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0041.png",
+        "head_x": 848.9654710386505,
+        "root_x": 858.446960449219,
+        "head_offset": -9.481489410568429
+      },
+      {
+        "time": 0.716666666666667,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0042.png",
+        "head_x": 848.8343900206239,
+        "root_x": 858.314758300781,
+        "head_offset": -9.480368280157109
+      },
+      {
+        "time": 0.733333333333334,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0043.png",
+        "head_x": 848.5493065113817,
+        "root_x": 858.182495117188,
+        "head_offset": -9.633188605806254
+      },
+      {
+        "time": 0.750000000000001,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0044.png",
+        "head_x": 848.3760512640538,
+        "root_x": 858.05029296875,
+        "head_offset": -9.674241704696215
+      },
+      {
+        "time": 0.766666666666667,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0045.png",
+        "head_x": 848.2348702895777,
+        "root_x": 857.918090820313,
+        "head_offset": -9.683220530735298
+      },
+      {
+        "time": 0.783333333333334,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0046.png",
+        "head_x": 848.078972318632,
+        "root_x": 857.785888671875,
+        "head_offset": -9.706916353242946
+      },
+      {
+        "time": 0.800000000000001,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0047.png",
+        "head_x": 847.73639129635,
+        "root_x": 857.653686523438,
+        "head_offset": -9.917295227087948
+      },
+      {
+        "time": 0.816666666666668,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0048.png",
+        "head_x": 847.6190991684339,
+        "root_x": 857.521423339844,
+        "head_offset": -9.9023241714101
+      },
+      {
+        "time": 0.833333333333334,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0049.png",
+        "head_x": 847.7165071113084,
+        "root_x": 857.389221191406,
+        "head_offset": -9.672714080097649
+      },
+      {
+        "time": 0.850000000000001,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0050.png",
+        "head_x": 847.5854340139158,
+        "root_x": 857.257019042969,
+        "head_offset": -9.671585029053176
+      },
+      {
+        "time": 0.866666666666668,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0051.png",
+        "head_x": 847.4623350793962,
+        "root_x": 857.124816894531,
+        "head_offset": -9.66248181513481
+      },
+      {
+        "time": 0.883333333333334,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0052.png",
+        "head_x": 847.419257487156,
+        "root_x": 856.992553710938,
+        "head_offset": -9.573296223781995
+      },
+      {
+        "time": 0.900000000000001,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0053.png",
+        "head_x": 847.2773500001057,
+        "root_x": 856.8603515625,
+        "head_offset": -9.583001562394315
+      },
+      {
+        "time": 0.916666666666668,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0054.png",
+        "head_x": 847.305030314134,
+        "root_x": 856.728149414063,
+        "head_offset": -9.423119099928954
+      },
+      {
+        "time": 0.933333333333335,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0055.png",
+        "head_x": 847.32746694906,
+        "root_x": 856.595947265625,
+        "head_offset": -9.268480316565046
+      },
+      {
+        "time": 0.950000000000001,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0056.png",
+        "head_x": 847.1800782226929,
+        "root_x": 856.463745117188,
+        "head_offset": -9.283666894495013
+      },
+      {
+        "time": 0.966666666666668,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0057.png",
+        "head_x": 847.1488561309868,
+        "root_x": 856.331481933594,
+        "head_offset": -9.182625802607163
+      },
+      {
+        "time": 0.983333333333335,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0058.png",
+        "head_x": 847.0141493891754,
+        "root_x": 856.199279785156,
+        "head_offset": -9.18513039598065
+      },
+      {
+        "time": 1.0,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0059.png",
+        "head_x": 847.0751270035545,
+        "root_x": 856.067077636719,
+        "head_offset": -8.991950633164493
+      },
+      {
+        "time": 1.01666666666667,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0060.png",
+        "head_x": 846.9672779282024,
+        "root_x": 855.934875488281,
+        "head_offset": -8.967597560078616
+      },
+      {
+        "time": 1.03333333333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0061.png",
+        "head_x": 846.8354481550991,
+        "root_x": 855.802612304688,
+        "head_offset": -8.967164149588825
+      },
+      {
+        "time": 1.05,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0062.png",
+        "head_x": 846.9138655462184,
+        "root_x": 855.67041015625,
+        "head_offset": -8.756544610031597
+      },
+      {
+        "time": 1.06666666666667,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0063.png",
+        "head_x": 846.8838909199027,
+        "root_x": 855.538208007813,
+        "head_offset": -8.654317087910272
+      },
+      {
+        "time": 1.08333333333333,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0064.png",
+        "head_x": 846.761397155029,
+        "root_x": 855.406005859375,
+        "head_offset": -8.644608704345956
+      },
+      {
+        "time": 1.1,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0065.png",
+        "head_x": 846.7823122593436,
+        "root_x": 855.273803710938,
+        "head_offset": -8.491491451594356
+      },
+      {
+        "time": 1.11666666666667,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0066.png",
+        "head_x": 846.6594986931032,
+        "root_x": 855.141540527344,
+        "head_offset": -8.482041834240817
+      },
+      {
+        "time": 1.13333333333333,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0067.png",
+        "head_x": 846.638246394843,
+        "root_x": 855.009338378906,
+        "head_offset": -8.371091984063014
+      },
+      {
+        "time": 1.15,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0068.png",
+        "head_x": 846.6392036422499,
+        "root_x": 854.877136230469,
+        "head_offset": -8.23793258821911
+      },
+      {
+        "time": 1.16666666666667,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0069.png",
+        "head_x": 846.5050442737056,
+        "root_x": 854.744934082031,
+        "head_offset": -8.239889808325415
+      },
+      {
+        "time": 1.18333333333333,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0070.png",
+        "head_x": 846.3833686777318,
+        "root_x": 854.612670898438,
+        "head_offset": -8.229302220706131
+      },
+      {
+        "time": 1.2,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0071.png",
+        "head_x": 846.4778158556089,
+        "root_x": 854.48046875,
+        "head_offset": -8.002652894391076
+      },
+      {
+        "time": 1.21666666666667,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0072.png",
+        "head_x": 846.3408221112414,
+        "root_x": 854.348266601563,
+        "head_offset": -8.007444490321518
+      },
+      {
+        "time": 1.23333333333333,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0073.png",
+        "head_x": 846.2124867636983,
+        "root_x": 854.216064453125,
+        "head_offset": -8.00357768942672
+      },
+      {
+        "time": 1.25,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0074.png",
+        "head_x": 846.0684714003739,
+        "root_x": 854.083862304688,
+        "head_offset": -8.015390904314017
+      },
+      {
+        "time": 1.26666666666667,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0075.png",
+        "head_x": 845.9465462883347,
+        "root_x": 853.951599121094,
+        "head_offset": -8.005052832759247
+      },
+      {
+        "time": 1.28333333333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0076.png",
+        "head_x": 845.8330643316209,
+        "root_x": 853.819396972656,
+        "head_offset": -7.986332641035119
+      },
+      {
+        "time": 1.3,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0077.png",
+        "head_x": 845.714262532117,
+        "root_x": 853.687194824219,
+        "head_offset": -7.972932292101973
+      },
+      {
+        "time": 1.31666666666667,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0078.png",
+        "head_x": 845.669142206636,
+        "root_x": 853.554992675781,
+        "head_offset": -7.885850469144998
+      },
+      {
+        "time": 1.33333333333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0079.png",
+        "head_x": 845.6337355669621,
+        "root_x": 853.422729492188,
+        "head_offset": -7.7889939252258955
+      },
+      {
+        "time": 1.35,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0080.png",
+        "head_x": 845.4976170457194,
+        "root_x": 853.29052734375,
+        "head_offset": -7.79291029803062
+      },
+      {
+        "time": 1.36666666666667,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0081.png",
+        "head_x": 845.3688974303984,
+        "root_x": 853.158325195313,
+        "head_offset": -7.789427764914535
+      },
+      {
+        "time": 1.38333333333333,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0082.png",
+        "head_x": 845.2223899743028,
+        "root_x": 853.026123046875,
+        "head_offset": -7.803733072572186
+      },
+      {
+        "time": 1.4,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0083.png",
+        "head_x": 845.1014295680798,
+        "root_x": 852.893920898438,
+        "head_offset": -7.792491330358189
+      },
+      {
+        "time": 1.41666666666667,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0084.png",
+        "head_x": 844.9791975014425,
+        "root_x": 852.761657714844,
+        "head_offset": -7.782460213401464
+      },
+      {
+        "time": 1.43333333333333,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0085.png",
+        "head_x": 844.8596277057181,
+        "root_x": 852.629455566406,
+        "head_offset": -7.769827860687883
+      },
+      {
+        "time": 1.45,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0086.png",
+        "head_x": 844.7505380264749,
+        "root_x": 852.497253417969,
+        "head_offset": -7.746715391494035
+      },
+      {
+        "time": 1.46666666666667,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0087.png",
+        "head_x": 844.6241257788896,
+        "root_x": 852.365051269531,
+        "head_offset": -7.740925490641416
+      },
+      {
+        "time": 1.48333333333333,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0088.png",
+        "head_x": 844.5245355530569,
+        "root_x": 852.232849121094,
+        "head_offset": -7.708313568037056
+      },
+      {
+        "time": 1.5,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0089.png",
+        "head_x": 844.4966452234771,
+        "root_x": 852.1005859375,
+        "head_offset": -7.603940714022883
+      },
+      {
+        "time": 1.51666666666667,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0090.png",
+        "head_x": 844.3520443230013,
+        "root_x": 851.968383789063,
+        "head_offset": -7.616339466061618
+      },
+      {
+        "time": 1.53333333333333,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0091.png",
+        "head_x": 844.2506168125477,
+        "root_x": 851.836181640625,
+        "head_offset": -7.585564828077281
+      },
+      {
+        "time": 1.55,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0092.png",
+        "head_x": 844.1337555143546,
+        "root_x": 851.703979492188,
+        "head_offset": -7.570223977833393
+      },
+      {
+        "time": 1.56666666666667,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0093.png",
+        "head_x": 843.9974511006039,
+        "root_x": 851.571716308594,
+        "head_offset": -7.574265207990038
+      },
+      {
+        "time": 1.58333333333333,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0094.png",
+        "head_x": 843.870856482697,
+        "root_x": 851.439514160156,
+        "head_offset": -7.568657677458987
+      },
+      {
+        "time": 1.6,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0095.png",
+        "head_x": 843.7424611027777,
+        "root_x": 851.307312011719,
+        "head_offset": -7.564850908941253
+      },
+      {
+        "time": 1.61666666666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0096.png",
+        "head_x": 843.7569655085492,
+        "root_x": 851.307312011719,
+        "head_offset": -7.550346503169749
+      },
+      {
+        "time": 1.63333333333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0097.png",
+        "head_x": 843.6388483344922,
+        "root_x": 851.175109863281,
+        "head_offset": -7.5362615287888275
+      },
+      {
+        "time": 1.65,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0098.png",
+        "head_x": 843.4934537113157,
+        "root_x": 851.042907714844,
+        "head_offset": -7.54945400352824
+      },
+      {
+        "time": 1.66666666666667,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0099.png",
+        "head_x": 843.353423776412,
+        "root_x": 850.91064453125,
+        "head_offset": -7.557220754837999
+      },
+      {
+        "time": 1.68333333333333,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0100.png",
+        "head_x": 843.178313121174,
+        "root_x": 850.778442382813,
+        "head_offset": -7.600129261638926
+      },
+      {
+        "time": 1.7,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0101.png",
+        "head_x": 842.9078718345249,
+        "root_x": 850.646240234375,
+        "head_offset": -7.73836839985006
+      },
+      {
+        "time": 1.71666666666667,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0102.png",
+        "head_x": 842.786865839196,
+        "root_x": 850.514038085938,
+        "head_offset": -7.7271722467419295
+      },
+      {
+        "time": 1.73333333333333,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0103.png",
+        "head_x": 842.6256272519112,
+        "root_x": 850.381774902344,
+        "head_offset": -7.756147650432808
+      },
+      {
+        "time": 1.75,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0104.png",
+        "head_x": 842.4733416198521,
+        "root_x": 850.249572753906,
+        "head_offset": -7.776231134053887
+      },
+      {
+        "time": 1.76666666666667,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0105.png",
+        "head_x": 842.3321991263713,
+        "root_x": 850.117370605469,
+        "head_offset": -7.7851714790976985
+      },
+      {
+        "time": 1.78333333333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0106.png",
+        "head_x": 842.1651375563079,
+        "root_x": 849.985168457031,
+        "head_offset": -7.820030900723168
+      },
+      {
+        "time": 1.8,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0107.png",
+        "head_x": 842.0255805861661,
+        "root_x": 849.852966308594,
+        "head_offset": -7.8273857224278345
+      },
+      {
+        "time": 1.81666666666667,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0108.png",
+        "head_x": 841.8098429765263,
+        "root_x": 849.720703125,
+        "head_offset": -7.910860148473716
+      },
+      {
+        "time": 1.83333333333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0109.png",
+        "head_x": 841.6612174743782,
+        "root_x": 849.588500976563,
+        "head_offset": -7.927283502184764
+      },
+      {
+        "time": 1.85,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0110.png",
+        "head_x": 841.5283821008553,
+        "root_x": 849.456298828125,
+        "head_offset": -7.9279167272696895
+      },
+      {
+        "time": 1.86666666666666,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0111.png",
+        "head_x": 841.3017218933144,
+        "root_x": 849.324096679688,
+        "head_offset": -8.022374786373575
+      },
+      {
+        "time": 1.88333333333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0112.png",
+        "head_x": 841.1365672230983,
+        "root_x": 849.19189453125,
+        "head_offset": -8.055327308151732
+      },
+      {
+        "time": 1.9,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0113.png",
+        "head_x": 840.9978659018059,
+        "root_x": 849.059631347656,
+        "head_offset": -8.061765445850142
+      },
+      {
+        "time": 1.91666666666666,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0114.png",
+        "head_x": 840.8546356915225,
+        "root_x": 848.927429199219,
+        "head_offset": -8.072793507696474
+      },
+      {
+        "time": 1.93333333333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0115.png",
+        "head_x": 840.7295756943495,
+        "root_x": 848.795227050781,
+        "head_offset": -8.065651356431545
+      },
+      {
+        "time": 1.95,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0116.png",
+        "head_x": 840.5593432744861,
+        "root_x": 848.663024902344,
+        "head_offset": -8.103681627857895
+      },
+      {
+        "time": 1.96666666666666,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0117.png",
+        "head_x": 840.2703880307843,
+        "root_x": 848.53076171875,
+        "head_offset": -8.260373687965739
+      },
+      {
+        "time": 1.98333333333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0118.png",
+        "head_x": 840.1255939322567,
+        "root_x": 848.398559570313,
+        "head_offset": -8.272965638056235
+      },
+      {
+        "time": 2.0,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0119.png",
+        "head_x": 839.9820094378838,
+        "root_x": 848.266357421875,
+        "head_offset": -8.28434798399121
+      },
+      {
+        "time": 2.01666666666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0120.png",
+        "head_x": 839.8607919308158,
+        "root_x": 848.134155273438,
+        "head_offset": -8.273363342622133
+      },
+      {
+        "time": 2.03333333333333,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0121.png",
+        "head_x": 839.726932149897,
+        "root_x": 848.001953125,
+        "head_offset": -8.275020975102962
+      },
+      {
+        "time": 2.05,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0122.png",
+        "head_x": 839.3892692243026,
+        "root_x": 847.869689941406,
+        "head_offset": -8.48042071710347
+      },
+      {
+        "time": 2.06666666666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0123.png",
+        "head_x": 839.2474495127411,
+        "root_x": 847.737487792969,
+        "head_offset": -8.49003828022785
+      },
+      {
+        "time": 2.08333333333333,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0124.png",
+        "head_x": 839.0706220647678,
+        "root_x": 847.605285644531,
+        "head_offset": -8.534663579763219
+      },
+      {
+        "time": 2.1,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0125.png",
+        "head_x": 838.9156636096286,
+        "root_x": 847.473083496094,
+        "head_offset": -8.557419886465368
+      },
+      {
+        "time": 2.11666666666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0126.png",
+        "head_x": 838.7921528547299,
+        "root_x": 847.3408203125,
+        "head_offset": -8.54866745777008
+      },
+      {
+        "time": 2.13333333333333,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0127.png",
+        "head_x": 838.4928827609905,
+        "root_x": 847.208618164063,
+        "head_offset": -8.715735403072472
+      },
+      {
+        "time": 2.15,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0128.png",
+        "head_x": 838.2683647995341,
+        "root_x": 847.076416015625,
+        "head_offset": -8.808051216090917
+      },
+      {
+        "time": 2.16666666666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0129.png",
+        "head_x": 838.1213837798015,
+        "root_x": 846.944213867188,
+        "head_offset": -8.822830087386478
+      },
+      {
+        "time": 2.18333333333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0130.png",
+        "head_x": 837.870629280822,
+        "root_x": 846.81201171875,
+        "head_offset": -8.941382437928041
+      },
+      {
+        "time": 2.2,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0131.png",
+        "head_x": 837.7514263754756,
+        "root_x": 846.679748535156,
+        "head_offset": -8.92832215968042
+      },
+      {
+        "time": 2.21666666666666,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0132.png",
+        "head_x": 837.479949456724,
+        "root_x": 846.547546386719,
+        "head_offset": -9.067596929995034
+      },
+      {
+        "time": 2.23333333333333,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0133.png",
+        "head_x": 837.296159743712,
+        "root_x": 846.415344238281,
+        "head_offset": -9.119184494569026
+      },
+      {
+        "time": 2.25,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0134.png",
+        "head_x": 837.1489094148117,
+        "root_x": 846.283142089844,
+        "head_offset": -9.134232675032308
+      },
+      {
+        "time": 2.26666666666666,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0135.png",
+        "head_x": 836.8815932969526,
+        "root_x": 846.15087890625,
+        "head_offset": -9.269285609297413
+      },
+      {
+        "time": 2.28333333333333,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0136.png",
+        "head_x": 836.664164627231,
+        "root_x": 846.018676757813,
+        "head_offset": -9.354512130581952
+      },
+      {
+        "time": 2.3,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0137.png",
+        "head_x": 836.5300511045662,
+        "root_x": 845.886474609375,
+        "head_offset": -9.356423504808845
+      },
+      {
+        "time": 2.32353533333333,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0138.png",
+        "head_x": 836.2284112506768,
+        "root_x": 845.699768066406,
+        "head_offset": -9.471356815729223
+      },
+      {
+        "time": 2.340202,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0139.png",
+        "head_x": 835.9157033020566,
+        "root_x": 845.567565917969,
+        "head_offset": -9.651862615912364
+      },
+      {
+        "time": 2.35686866666666,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0140.png",
+        "head_x": 835.7958017248136,
+        "root_x": 845.435363769531,
+        "head_offset": -9.639562044717422
+      },
+      {
+        "time": 2.37353533333333,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0141.png",
+        "head_x": 835.637312615149,
+        "root_x": 845.303100585938,
+        "head_offset": -9.665787970788983
+      },
+      {
+        "time": 2.390202,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0142.png",
+        "head_x": 835.4903986215791,
+        "root_x": 845.1708984375,
+        "head_offset": -9.680499815920939
+      },
+      {
+        "time": 2.40686866666666,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0143.png",
+        "head_x": 835.3449488254483,
+        "root_x": 845.038696289063,
+        "head_offset": -9.693747463614613
+      },
+      {
+        "time": 2.42353533333333,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0144.png",
+        "head_x": 834.9854519941166,
+        "root_x": 844.906494140625,
+        "head_offset": -9.921042146508398
+      },
+      {
+        "time": 2.440202,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0145.png",
+        "head_x": 834.8529872501992,
+        "root_x": 844.774291992188,
+        "head_offset": -9.921304741988706
+      },
+      {
+        "time": 2.45686866666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0146.png",
+        "head_x": 834.9461037588262,
+        "root_x": 844.642028808594,
+        "head_offset": -9.695925049767766
+      },
+      {
+        "time": 2.47353533333333,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0147.png",
+        "head_x": 834.8413379037509,
+        "root_x": 844.509826660156,
+        "head_offset": -9.668488756405168
+      },
+      {
+        "time": 2.490202,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0148.png",
+        "head_x": 834.7147689720164,
+        "root_x": 844.377624511719,
+        "head_offset": -9.662855539702605
+      },
+      {
+        "time": 2.50686866666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0149.png",
+        "head_x": 834.6632588183356,
+        "root_x": 844.245422363281,
+        "head_offset": -9.582163544945388
+      },
+      {
+        "time": 2.52353533333333,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0150.png",
+        "head_x": 834.6887330026016,
+        "root_x": 844.113159179688,
+        "head_offset": -9.424426177086389
+      },
+      {
+        "time": 2.540202,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0151.png",
+        "head_x": 834.5687608508774,
+        "root_x": 843.98095703125,
+        "head_offset": -9.412196180372575
+      },
+      {
+        "time": 2.55686866666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0152.png",
+        "head_x": 834.5883281884783,
+        "root_x": 843.848754882813,
+        "head_offset": -9.260426694334683
+      },
+      {
+        "time": 2.57353533333333,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0153.png",
+        "head_x": 834.4551039022176,
+        "root_x": 843.716552734375,
+        "head_offset": -9.261448832157384
+      },
+      {
+        "time": 2.590202,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0154.png",
+        "head_x": 834.4203692636745,
+        "root_x": 843.584350585938,
+        "head_offset": -9.163981322263453
+      },
+      {
+        "time": 2.60686866666666,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0155.png",
+        "head_x": 834.4793260198605,
+        "root_x": 843.452087402344,
+        "head_offset": -8.97276138248344
+      },
+      {
+        "time": 2.62353533333333,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0156.png",
+        "head_x": 834.3396331260196,
+        "root_x": 843.319885253906,
+        "head_offset": -8.980252127886388
+      },
+      {
+        "time": 2.640202,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0157.png",
+        "head_x": 834.2281515077275,
+        "root_x": 843.187683105469,
+        "head_offset": -8.959531597741488
+      },
+      {
+        "time": 2.65686866666666,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0158.png",
+        "head_x": 834.3046405979607,
+        "root_x": 843.055480957031,
+        "head_offset": -8.750840359070367
+      },
+      {
+        "time": 2.67353533333333,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0159.png",
+        "head_x": 834.1641592336821,
+        "root_x": 842.923217773438,
+        "head_offset": -8.75905853975587
+      },
+      {
+        "time": 2.690202,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0160.png",
+        "head_x": 834.1386817587721,
+        "root_x": 842.791015625,
+        "head_offset": -8.652333866227877
+      },
+      {
+        "time": 2.70686866666666,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0161.png",
+        "head_x": 834.0021214259835,
+        "root_x": 842.658813476563,
+        "head_offset": -8.656692050579409
+      },
+      {
+        "time": 2.72353533333333,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0162.png",
+        "head_x": 834.0310683249206,
+        "root_x": 842.526611328125,
+        "head_offset": -8.495543003204375
+      },
+      {
+        "time": 2.740202,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0163.png",
+        "head_x": 833.9867138728686,
+        "root_x": 842.394409179688,
+        "head_offset": -8.407695306819392
+      },
+      {
+        "time": 2.75686866666666,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0164.png",
+        "head_x": 833.8613270859976,
+        "root_x": 842.262145996094,
+        "head_offset": -8.400818910096405
+      },
+      {
+        "time": 2.77353533333333,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0165.png",
+        "head_x": 833.8738273472798,
+        "root_x": 842.129943847656,
+        "head_offset": -8.256116500376265
+      },
+      {
+        "time": 2.790202,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0166.png",
+        "head_x": 833.7743828295993,
+        "root_x": 841.997741699219,
+        "head_offset": -8.223358869619688
+      },
+      {
+        "time": 2.80686866666666,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0167.png",
+        "head_x": 833.6461294860579,
+        "root_x": 841.865539550781,
+        "head_offset": -8.219410064723093
+      },
+      {
+        "time": 2.82353533333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0168.png",
+        "head_x": 833.7204125115775,
+        "root_x": 841.733337402344,
+        "head_offset": -8.012924890766499
+      },
+      {
+        "time": 2.84020199999999,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0169.png",
+        "head_x": 833.5980909846281,
+        "root_x": 841.60107421875,
+        "head_offset": -8.00298323412187
+      },
+      {
+        "time": 2.85686866666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0170.png",
+        "head_x": 833.4784875517681,
+        "root_x": 841.468872070313,
+        "head_offset": -7.990384518544829
+      },
+      {
+        "time": 2.87353533333333,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0171.png",
+        "head_x": 833.3498052008769,
+        "root_x": 841.336669921875,
+        "head_offset": -7.986864720998142
+      },
+      {
+        "time": 2.89020199999999,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0172.png",
+        "head_x": 833.2084875216486,
+        "root_x": 841.204467773438,
+        "head_offset": -7.9959802517893195
+      },
+      {
+        "time": 2.90686866666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0173.png",
+        "head_x": 833.0790574937146,
+        "root_x": 841.072204589844,
+        "head_offset": -7.993147096129405
+      },
+      {
+        "time": 2.92353533333333,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0174.png",
+        "head_x": 833.0211789460527,
+        "root_x": 840.940002441406,
+        "head_offset": -7.918823495353308
+      },
+      {
+        "time": 2.94020199999999,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0175.png",
+        "head_x": 832.8915577784724,
+        "root_x": 840.807800292969,
+        "head_offset": -7.916242514496616
+      },
+      {
+        "time": 2.95686866666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0176.png",
+        "head_x": 832.8658621659048,
+        "root_x": 840.675598144531,
+        "head_offset": -7.809735978626236
+      },
+      {
+        "time": 2.97353533333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0177.png",
+        "head_x": 832.7530137422898,
+        "root_x": 840.543395996094,
+        "head_offset": -7.790382253804182
+      },
+      {
+        "time": 2.99020199999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0178.png",
+        "head_x": 832.6341678387248,
+        "root_x": 840.4111328125,
+        "head_offset": -7.776964973775193
+      },
+      {
+        "time": 3.00686866666666,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0179.png",
+        "head_x": 832.5073960141092,
+        "root_x": 840.278930664063,
+        "head_offset": -7.7715346499537645
+      },
+      {
+        "time": 3.02353533333333,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0180.png",
+        "head_x": 832.3707321147081,
+        "root_x": 840.146728515625,
+        "head_offset": -7.775996400916938
+      },
+      {
+        "time": 3.04020199999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0181.png",
+        "head_x": 832.2406461021594,
+        "root_x": 840.014526367188,
+        "head_offset": -7.773880265028538
+      },
+      {
+        "time": 3.05686866666666,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0182.png",
+        "head_x": 832.1188641917353,
+        "root_x": 839.882263183594,
+        "head_offset": -7.763398991858708
+      },
+      {
+        "time": 3.07353533333333,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0183.png",
+        "head_x": 831.9836004761626,
+        "root_x": 839.750061035156,
+        "head_offset": -7.766460558993458
+      },
+      {
+        "time": 3.09020199999999,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0184.png",
+        "head_x": 831.8795457501668,
+        "root_x": 839.617858886719,
+        "head_offset": -7.738313136552165
+      },
+      {
+        "time": 3.10686866666666,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0185.png",
+        "head_x": 831.7617637677631,
+        "root_x": 839.485656738281,
+        "head_offset": -7.723892970517909
+      },
+      {
+        "time": 3.12353533333333,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0186.png",
+        "head_x": 831.7347070024866,
+        "root_x": 839.353454589844,
+        "head_offset": -7.618747587357348
+      },
+      {
+        "time": 3.14020199999999,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0187.png",
+        "head_x": 831.6506463840044,
+        "root_x": 839.22119140625,
+        "head_offset": -7.5705450222455966
+      },
+      {
+        "time": 3.15686866666666,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0188.png",
+        "head_x": 831.5246055080913,
+        "root_x": 839.088989257813,
+        "head_offset": -7.564383749721628
+      },
+      {
+        "time": 3.17353533333333,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0189.png",
+        "head_x": 831.3992467399341,
+        "root_x": 838.956787109375,
+        "head_offset": -7.557540369440858
+      },
+      {
+        "time": 3.19020199999999,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0190.png",
+        "head_x": 831.2636227862513,
+        "root_x": 838.824584960938,
+        "head_offset": -7.560962174686665
+      },
+      {
+        "time": 3.20686866666666,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0191.png",
+        "head_x": 831.1239846617779,
+        "root_x": 838.692321777344,
+        "head_offset": -7.568337115566123
+      },
+      {
+        "time": 3.22353533333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0192.png",
+        "head_x": 831.0598060819746,
+        "root_x": 838.614624023438,
+        "head_offset": -7.554817941463398
+      },
+      {
+        "time": 3.24020199999999,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0193.png",
+        "head_x": 830.9291365365718,
+        "root_x": 838.482421875,
+        "head_offset": -7.553285338428168
+      },
+      {
+        "time": 3.25686866666666,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0194.png",
+        "head_x": 830.7841151318694,
+        "root_x": 838.350219726563,
+        "head_offset": -7.56610459469357
+      },
+      {
+        "time": 3.27353533333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0195.png",
+        "head_x": 830.6633321842367,
+        "root_x": 838.217956542969,
+        "head_offset": -7.554624358732326
+      },
+      {
+        "time": 3.29020199999999,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0196.png",
+        "head_x": 830.5164811342,
+        "root_x": 838.085754394531,
+        "head_offset": -7.569273260330988
+      },
+      {
+        "time": 3.30686866666666,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0197.png",
+        "head_x": 830.2238434554289,
+        "root_x": 837.953552246094,
+        "head_offset": -7.729708790665086
+      },
+      {
+        "time": 3.32353533333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0198.png",
+        "head_x": 830.0822545545117,
+        "root_x": 837.821350097656,
+        "head_offset": -7.7390955431443444
+      },
+      {
+        "time": 3.34020199999999,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0199.png",
+        "head_x": 829.916122541908,
+        "root_x": 837.689086914063,
+        "head_offset": -7.772964372155002
+      },
+      {
+        "time": 3.35686866666666,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0200.png",
+        "head_x": 829.7843933759258,
+        "root_x": 837.556884765625,
+        "head_offset": -7.772491389699212
+      },
+      {
+        "time": 3.37353533333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0201.png",
+        "head_x": 829.6525173820752,
+        "root_x": 837.424682617188,
+        "head_offset": -7.772165235112766
+      },
+      {
+        "time": 3.39020199999999,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0202.png",
+        "head_x": 829.4946306547739,
+        "root_x": 837.29248046875,
+        "head_offset": -7.797849813976086
+      },
+      {
+        "time": 3.40686866666666,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0203.png",
+        "head_x": 829.3558292613125,
+        "root_x": 837.160278320313,
+        "head_offset": -7.80444905900049
+      },
+      {
+        "time": 3.42353533333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0204.png",
+        "head_x": 829.1135429257248,
+        "root_x": 837.028015136719,
+        "head_offset": -7.914472210994177
+      },
+      {
+        "time": 3.44020199999999,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0205.png",
+        "head_x": 828.9387703344082,
+        "root_x": 836.895812988281,
+        "head_offset": -7.957042653872804
+      },
+      {
+        "time": 3.45686866666666,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0206.png",
+        "head_x": 828.8106684747381,
+        "root_x": 836.763610839844,
+        "head_offset": -7.952942365105855
+      },
+      {
+        "time": 3.47353533333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0207.png",
+        "head_x": 828.6231931114477,
+        "root_x": 836.631408691406,
+        "head_offset": -8.008215579958346
+      },
+      {
+        "time": 3.49020199999999,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0208.png",
+        "head_x": 828.4608300639218,
+        "root_x": 836.499145507813,
+        "head_offset": -8.038315443891179
+      },
+      {
+        "time": 3.50686866666666,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0209.png",
+        "head_x": 828.3202062982443,
+        "root_x": 836.366943359375,
+        "head_offset": -8.04673706113067
+      },
+      {
+        "time": 3.52353533333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0210.png",
+        "head_x": 828.1543273731411,
+        "root_x": 836.234741210938,
+        "head_offset": -8.080413837796868
+      },
+      {
+        "time": 3.54020199999999,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0211.png",
+        "head_x": 828.0196727755962,
+        "root_x": 836.1025390625,
+        "head_offset": -8.082866286903823
+      },
+      {
+        "time": 3.55686866666666,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0212.png",
+        "head_x": 827.8487472835823,
+        "root_x": 835.970336914063,
+        "head_offset": -8.121589630480685
+      },
+      {
+        "time": 3.57353533333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0213.png",
+        "head_x": 827.5968784785543,
+        "root_x": 835.838073730469,
+        "head_offset": -8.241195251914633
+      },
+      {
+        "time": 3.59020199999999,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0214.png",
+        "head_x": 827.462515390775,
+        "root_x": 835.705871582031,
+        "head_offset": -8.243356191255998
+      },
+      {
+        "time": 3.60686866666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0215.png",
+        "head_x": 827.3032287095926,
+        "root_x": 835.573669433594,
+        "head_offset": -8.270440724001332
+      },
+      {
+        "time": 3.62353533333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0216.png",
+        "head_x": 827.1589105809044,
+        "root_x": 835.441467285156,
+        "head_offset": -8.282556704251647
+      },
+      {
+        "time": 3.64020199999999,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0217.png",
+        "head_x": 827.0011953864544,
+        "root_x": 835.309265136719,
+        "head_offset": -8.308069750264622
+      },
+      {
+        "time": 3.65686866666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0218.png",
+        "head_x": 826.6921647502145,
+        "root_x": 835.177001953125,
+        "head_offset": -8.484837202910512
+      },
+      {
+        "time": 3.67353533333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0219.png",
+        "head_x": 826.5750534879307,
+        "root_x": 835.044799804688,
+        "head_offset": -8.46974631675721
+      },
+      {
+        "time": 3.69020199999999,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0220.png",
+        "head_x": 826.3937204934698,
+        "root_x": 834.91259765625,
+        "head_offset": -8.5188771627802
+      },
+      {
+        "time": 3.70686866666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0221.png",
+        "head_x": 826.2154860924302,
+        "root_x": 834.780395507813,
+        "head_offset": -8.564909415382772
+      },
+      {
+        "time": 3.72353533333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0222.png",
+        "head_x": 826.0807397034561,
+        "root_x": 834.648132324219,
+        "head_offset": -8.567392620762917
+      },
+      {
+        "time": 3.74020199999999,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0223.png",
+        "head_x": 825.7916623698052,
+        "root_x": 834.515930175781,
+        "head_offset": -8.724267805975842
+      },
+      {
+        "time": 3.75686866666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0224.png",
+        "head_x": 825.5932392567853,
+        "root_x": 834.383728027344,
+        "head_offset": -8.790488770558682
+      },
+      {
+        "time": 3.77353533333332,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0225.png",
+        "head_x": 825.4618272144241,
+        "root_x": 834.251525878906,
+        "head_offset": -8.789698664481875
+      },
+      {
+        "time": 3.79020199999999,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0226.png",
+        "head_x": 825.1842090629892,
+        "root_x": 834.119323730469,
+        "head_offset": -8.935114667479752
+      },
+      {
+        "time": 3.80686866666666,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0227.png",
+        "head_x": 825.0407494545921,
+        "root_x": 833.987060546875,
+        "head_offset": -8.94631109228294
+      },
+      {
+        "time": 3.82353533333332,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0228.png",
+        "head_x": 824.7710125475797,
+        "root_x": 833.854858398438,
+        "head_offset": -9.08384585085821
+      },
+      {
+        "time": 3.84020199999999,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0229.png",
+        "head_x": 824.6154520402688,
+        "root_x": 833.72265625,
+        "head_offset": -9.107204209731208
+      },
+      {
+        "time": 3.85686866666666,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0230.png",
+        "head_x": 824.4887840215874,
+        "root_x": 833.590454101563,
+        "head_offset": -9.10167007997552
+      },
+      {
+        "time": 3.87353533333332,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0231.png",
+        "head_x": 824.1898803278827,
+        "root_x": 833.458190917969,
+        "head_offset": -9.26831059008623
+      },
+      {
+        "time": 3.89020199999999,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0232.png",
+        "head_x": 823.9413466618944,
+        "root_x": 833.325988769531,
+        "head_offset": -9.384642107636637
+      },
+      {
+        "time": 3.90686866666666,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0233.png",
+        "head_x": 823.8136005439707,
+        "root_x": 833.193786621094,
+        "head_offset": -9.380186077123312
+      },
+      {
+        "time": 3.92353533333332,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0234.png",
+        "head_x": 823.6007753420001,
+        "root_x": 833.061584472656,
+        "head_offset": -9.460809130655889
+      },
+      {
+        "time": 3.94020199999999,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0235.png",
+        "head_x": 823.4712647584897,
+        "root_x": 832.929382324219,
+        "head_offset": -9.458117565729253
+      },
+      {
+        "time": 3.95686866666666,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0236.png",
+        "head_x": 823.1445205595519,
+        "root_x": 832.797119140625,
+        "head_offset": -9.652598581073107
+      },
+      {
+        "time": 3.97353533333332,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0237.png",
+        "head_x": 822.9746999682507,
+        "root_x": 832.664916992188,
+        "head_offset": -9.690217023937294
+      },
+      {
+        "time": 3.99020199999999,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0238.png",
+        "head_x": 822.856322739007,
+        "root_x": 832.53271484375,
+        "head_offset": -9.676392104742945
+      },
+      {
+        "time": 4.00686866666666,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0239.png",
+        "head_x": 822.7211336858118,
+        "root_x": 832.400512695313,
+        "head_offset": -9.67937900950119
+      },
+      {
+        "time": 4.02353533333332,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0240.png",
+        "head_x": 822.3651190961923,
+        "root_x": 832.268310546875,
+        "head_offset": -9.903191450682698
+      },
+      {
+        "time": 4.04020199999999,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0241.png",
+        "head_x": 822.2251952761764,
+        "root_x": 832.136047363281,
+        "head_offset": -9.910852087104672
+      },
+      {
+        "time": 4.05686866666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0242.png",
+        "head_x": 822.3178953948036,
+        "root_x": 832.003845214844,
+        "head_offset": -9.685949820040378
+      },
+      {
+        "time": 4.07353533333332,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0243.png",
+        "head_x": 822.1803941288451,
+        "root_x": 831.871643066406,
+        "head_offset": -9.691248937560886
+      },
+      {
+        "time": 4.09020199999999,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0244.png",
+        "head_x": 822.0562599852915,
+        "root_x": 831.739440917969,
+        "head_offset": -9.683180932677487
+      },
+      {
+        "time": 4.10686866666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0245.png",
+        "head_x": 822.0090877396863,
+        "root_x": 831.607177734375,
+        "head_offset": -9.598089994688735
+      },
+      {
+        "time": 4.12353533333332,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0246.png",
+        "head_x": 821.881145177339,
+        "root_x": 831.474975585938,
+        "head_offset": -9.593830408598933
+      },
+      {
+        "time": 4.14020199999999,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0247.png",
+        "head_x": 821.9045364260032,
+        "root_x": 831.3427734375,
+        "head_offset": -9.438237011496767
+      },
+      {
+        "time": 4.15686866666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0248.png",
+        "head_x": 821.9180237854305,
+        "root_x": 831.210571289063,
+        "head_offset": -9.292547503632477
+      },
+      {
+        "time": 4.17353533333332,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0249.png",
+        "head_x": 821.802097575546,
+        "root_x": 831.078369140625,
+        "head_offset": -9.276271565079014
+      },
+      {
+        "time": 4.19020199999999,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0250.png",
+        "head_x": 821.7832607126065,
+        "root_x": 830.946105957031,
+        "head_offset": -9.162845244424489
+      },
+      {
+        "time": 4.20686866666666,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0251.png",
+        "head_x": 821.653839214156,
+        "root_x": 830.813903808594,
+        "head_offset": -9.160064594437927
+      },
+      {
+        "time": 4.22353533333332,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0252.png",
+        "head_x": 821.7021445158911,
+        "root_x": 830.681701660156,
+        "head_offset": -8.979557144264959
+      },
+      {
+        "time": 4.24020199999999,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0253.png",
+        "head_x": 821.6001902479089,
+        "root_x": 830.549499511719,
+        "head_offset": -8.94930926381005
+      },
+      {
+        "time": 4.25686866666666,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0254.png",
+        "head_x": 821.4671575970251,
+        "root_x": 830.417236328125,
+        "head_offset": -8.950078731099893
+      },
+      {
+        "time": 4.27353533333332,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0255.png",
+        "head_x": 821.5487900617373,
+        "root_x": 830.285034179688,
+        "head_offset": -8.736244117950605
+      },
+      {
+        "time": 4.29020199999999,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0256.png",
+        "head_x": 821.5259582625292,
+        "root_x": 830.15283203125,
+        "head_offset": -8.62687376872077
+      },
+      {
+        "time": 4.30686866666666,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0257.png",
+        "head_x": 821.3912635688939,
+        "root_x": 830.020629882813,
+        "head_offset": -8.629366313919036
+      },
+      {
+        "time": 4.32353533333332,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0258.png",
+        "head_x": 821.4090538939117,
+        "root_x": 829.888427734375,
+        "head_offset": -8.479373840463268
+      },
+      {
+        "time": 4.34020199999999,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0259.png",
+        "head_x": 821.2711613496958,
+        "root_x": 829.756164550781,
+        "head_offset": -8.485003201085192
+      },
+      {
+        "time": 4.35686866666666,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0260.png",
+        "head_x": 821.2247662723435,
+        "root_x": 829.623962402344,
+        "head_offset": -8.399196130000519
+      },
+      {
+        "time": 4.37353533333332,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0261.png",
+        "head_x": 821.2276156293879,
+        "root_x": 829.491760253906,
+        "head_offset": -8.264144624518167
+      },
+      {
+        "time": 4.39020199999999,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0262.png",
+        "head_x": 821.0882806396382,
+        "root_x": 829.359558105469,
+        "head_offset": -8.271277465830735
+      },
+      {
+        "time": 4.40686866666666,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0263.png",
+        "head_x": 820.9789746286369,
+        "root_x": 829.227294921875,
+        "head_offset": -8.248320293238066
+      },
+      {
+        "time": 4.42353533333332,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0264.png",
+        "head_x": 821.0732802536536,
+        "root_x": 829.095092773438,
+        "head_offset": -8.021812519784362
+      },
+      {
+        "time": 4.44020199999999,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0265.png",
+        "head_x": 820.9428158062434,
+        "root_x": 828.962890625,
+        "head_offset": -8.020074818756598
+      },
+      {
+        "time": 4.45686866666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0266.png",
+        "head_x": 820.8223846152248,
+        "root_x": 828.830688476563,
+        "head_offset": -8.008303861338163
+      },
+      {
+        "time": 4.47353533333332,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0267.png",
+        "head_x": 820.7012867207839,
+        "root_x": 828.698486328125,
+        "head_offset": -7.997199607341145
+      },
+      {
+        "time": 4.49020199999999,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0268.png",
+        "head_x": 820.5922656735722,
+        "root_x": 828.566223144531,
+        "head_offset": -7.973957470958794
+      },
+      {
+        "time": 4.50686866666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0269.png",
+        "head_x": 820.4676469303126,
+        "root_x": 828.434020996094,
+        "head_offset": -7.966374065781338
+      },
+      {
+        "time": 4.52353533333332,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0270.png",
+        "head_x": 820.3255458515284,
+        "root_x": 828.301818847656,
+        "head_offset": -7.976272996127591
+      },
+      {
+        "time": 4.54020199999999,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0271.png",
+        "head_x": 820.266322154389,
+        "root_x": 828.169616699219,
+        "head_offset": -7.9032945448300325
+      },
+      {
+        "time": 4.55686866666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0272.png",
+        "head_x": 820.2210291544523,
+        "root_x": 828.037353515625,
+        "head_offset": -7.816324361172747
+      },
+      {
+        "time": 4.57353533333332,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0273.png",
+        "head_x": 820.0805474319613,
+        "root_x": 827.905151367188,
+        "head_offset": -7.824603935226605
+      },
+      {
+        "time": 4.59020199999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0274.png",
+        "head_x": 819.9610879533138,
+        "root_x": 827.77294921875,
+        "head_offset": -7.811861265436164
+      },
+      {
+        "time": 4.60686866666666,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0275.png",
+        "head_x": 819.8465813773687,
+        "root_x": 827.640747070313,
+        "head_offset": -7.7941656929442615
+      },
+      {
+        "time": 4.62353533333332,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0276.png",
+        "head_x": 819.7367554442991,
+        "root_x": 827.508544921875,
+        "head_offset": -7.771789477575908
+      },
+      {
+        "time": 4.64020199999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0277.png",
+        "head_x": 819.6152125747251,
+        "root_x": 827.376281738281,
+        "head_offset": -7.761069163555931
+      },
+      {
+        "time": 4.65686866666666,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0278.png",
+        "head_x": 819.4841014648089,
+        "root_x": 827.244079589844,
+        "head_offset": -7.759978125035104
+      },
+      {
+        "time": 4.67353533333332,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0279.png",
+        "head_x": 819.3702959551813,
+        "root_x": 827.111877441406,
+        "head_offset": -7.741581486224732
+      },
+      {
+        "time": 4.69020199999999,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0280.png",
+        "head_x": 819.2246315163047,
+        "root_x": 826.979675292969,
+        "head_offset": -7.755043776664252
+      },
+      {
+        "time": 4.70686866666666,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0281.png",
+        "head_x": 819.1061823782704,
+        "root_x": 826.847473144531,
+        "head_offset": -7.74129076626059
+      },
+      {
+        "time": 4.72353533333332,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0282.png",
+        "head_x": 819.0813507194396,
+        "root_x": 826.715209960938,
+        "head_offset": -7.633859241498385
+      },
+      {
+        "time": 4.74020199999999,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0283.png",
+        "head_x": 818.948531367756,
+        "root_x": 826.5830078125,
+        "head_offset": -7.634476444743996
+      },
+      {
+        "time": 4.75686866666666,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0284.png",
+        "head_x": 818.8633679524912,
+        "root_x": 826.450805664063,
+        "head_offset": -7.587437711571738
+      },
+      {
+        "time": 4.77353533333332,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0285.png",
+        "head_x": 818.7525708884688,
+        "root_x": 826.318603515625,
+        "head_offset": -7.566032627156233
+      },
+      {
+        "time": 4.79020199999999,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0286.png",
+        "head_x": 818.6311365397823,
+        "root_x": 826.186340332031,
+        "head_offset": -7.555203792248676
+      },
+      {
+        "time": 4.80686866666665,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0287.png",
+        "head_x": 818.504549370653,
+        "root_x": 826.054138183594,
+        "head_offset": -7.5495888129410105
+      },
+      {
+        "time": 4.82353533333332,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-baby-0288.png",
+        "head_x": 818.3649394138013,
+        "root_x": 825.921936035156,
+        "head_offset": -7.556996621354756
+      }
+    ],
+    "slow_window_fraction": 0.01060070671378092,
+    "fast_window_fraction": 0.0,
+    "loop_head_jumps_px": [
+      0.014504405771504025,
+      -0.064178579803297
+    ],
+    "stop_head_jumps_px": [
+      0.02170056839031531
+    ],
+    "idle_captures": 46
+  },
+  {
+    "species": "fox",
+    "stage": "adult",
+    "captures": 290,
+    "head_band": [
+      88,
+      132
+    ],
+    "root_speed": 7.265903776492141,
+    "head_offset_range_px": 1.1833548562173064,
+    "head_100ms_travel_min_px": 0.4573916255213817,
+    "head_100ms_travel_max_px": 1.0937819992213917,
+    "head_100ms_speed_min": 4.573916255213793,
+    "head_100ms_speed_max": 10.93781999221392,
+    "reversal_windows_over_quarter_pixel": 0,
+    "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+    "samples": [
+      {
+        "time": 0.0166666666666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0000.png",
+        "head_x": 878.086991601371,
+        "root_x": 864.121948242188,
+        "head_offset": 13.965043359183028
+      },
+      {
+        "time": 0.0333333333333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0001.png",
+        "head_x": 878.1970799755823,
+        "root_x": 864.243896484375,
+        "head_offset": 13.953183491207255
+      },
+      {
+        "time": 0.05,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0002.png",
+        "head_x": 878.3280863929949,
+        "root_x": 864.365844726563,
+        "head_offset": 13.962241666431964
+      },
+      {
+        "time": 0.0666666666666667,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0003.png",
+        "head_x": 878.4512532150519,
+        "root_x": 864.48779296875,
+        "head_offset": 13.963460246301906
+      },
+      {
+        "time": 0.0833333333333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0004.png",
+        "head_x": 878.5753672168797,
+        "root_x": 864.609741210938,
+        "head_offset": 13.965626005941772
+      },
+      {
+        "time": 0.1,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0005.png",
+        "head_x": 878.6934364810805,
+        "root_x": 864.731628417969,
+        "head_offset": 13.961808063111562
+      },
+      {
+        "time": 0.116666666666667,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0006.png",
+        "head_x": 878.7796726442303,
+        "root_x": 864.853576660156,
+        "head_offset": 13.926095984074323
+      },
+      {
+        "time": 0.133333333333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0007.png",
+        "head_x": 878.8085720699592,
+        "root_x": 864.975524902344,
+        "head_offset": 13.833047167615177
+      },
+      {
+        "time": 0.15,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0008.png",
+        "head_x": 878.9217250355032,
+        "root_x": 865.097473144531,
+        "head_offset": 13.824251890972164
+      },
+      {
+        "time": 0.166666666666667,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0009.png",
+        "head_x": 878.9782109589441,
+        "root_x": 865.219421386719,
+        "head_offset": 13.758789572225169
+      },
+      {
+        "time": 0.183333333333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0010.png",
+        "head_x": 879.1147791998744,
+        "root_x": 865.341369628906,
+        "head_offset": 13.773409570968397
+      },
+      {
+        "time": 0.2,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0011.png",
+        "head_x": 879.2273205583137,
+        "root_x": 865.463317871094,
+        "head_offset": 13.764002687219772
+      },
+      {
+        "time": 0.216666666666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0012.png",
+        "head_x": 879.3490475126138,
+        "root_x": 865.585266113281,
+        "head_offset": 13.763781399332743
+      },
+      {
+        "time": 0.233333333333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0013.png",
+        "head_x": 879.4701203535351,
+        "root_x": 865.707214355469,
+        "head_offset": 13.762905998066117
+      },
+      {
+        "time": 0.25,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0014.png",
+        "head_x": 879.5707567932391,
+        "root_x": 865.829162597656,
+        "head_offset": 13.741594195583048
+      },
+      {
+        "time": 0.266666666666667,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0015.png",
+        "head_x": 879.6473827078978,
+        "root_x": 865.951049804688,
+        "head_offset": 13.69633290320985
+      },
+      {
+        "time": 0.283333333333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0016.png",
+        "head_x": 879.7602601142814,
+        "root_x": 866.072998046875,
+        "head_offset": 13.687262067406436
+      },
+      {
+        "time": 0.3,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0017.png",
+        "head_x": 879.7638386156971,
+        "root_x": 866.194946289063,
+        "head_offset": 13.568892326634113
+      },
+      {
+        "time": 0.316666666666667,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0018.png",
+        "head_x": 879.8904759014986,
+        "root_x": 866.31689453125,
+        "head_offset": 13.573581370248576
+      },
+      {
+        "time": 0.333333333333333,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0019.png",
+        "head_x": 880.0210968596334,
+        "root_x": 866.438842773438,
+        "head_offset": 13.582254086195462
+      },
+      {
+        "time": 0.35,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0020.png",
+        "head_x": 880.1073242057197,
+        "root_x": 866.560791015625,
+        "head_offset": 13.546533190094692
+      },
+      {
+        "time": 0.366666666666667,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0021.png",
+        "head_x": 880.2302913830456,
+        "root_x": 866.682739257813,
+        "head_offset": 13.547552125232642
+      },
+      {
+        "time": 0.383333333333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0022.png",
+        "head_x": 880.3415692016829,
+        "root_x": 866.8046875,
+        "head_offset": 13.536881701682887
+      },
+      {
+        "time": 0.4,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0023.png",
+        "head_x": 880.4616338399892,
+        "root_x": 866.926635742188,
+        "head_offset": 13.534998097801235
+      },
+      {
+        "time": 0.416666666666667,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0024.png",
+        "head_x": 880.5722444455154,
+        "root_x": 867.048583984375,
+        "head_offset": 13.523660461140366
+      },
+      {
+        "time": 0.433333333333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0025.png",
+        "head_x": 880.7382078619196,
+        "root_x": 867.170532226563,
+        "head_offset": 13.567675635356636
+      },
+      {
+        "time": 0.45,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0026.png",
+        "head_x": 880.8640910582126,
+        "root_x": 867.292419433594,
+        "head_offset": 13.571671624618602
+      },
+      {
+        "time": 0.466666666666667,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0027.png",
+        "head_x": 881.1349391608494,
+        "root_x": 867.414367675781,
+        "head_offset": 13.720571485068376
+      },
+      {
+        "time": 0.483333333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0028.png",
+        "head_x": 881.326568998616,
+        "root_x": 867.536315917969,
+        "head_offset": 13.790253080647062
+      },
+      {
+        "time": 0.5,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0029.png",
+        "head_x": 881.4561932753394,
+        "root_x": 867.658264160156,
+        "head_offset": 13.797929115183365
+      },
+      {
+        "time": 0.516666666666667,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0030.png",
+        "head_x": 881.5954892139773,
+        "root_x": 867.780212402344,
+        "head_offset": 13.815276811633339
+      },
+      {
+        "time": 0.533333333333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0031.png",
+        "head_x": 881.831989861141,
+        "root_x": 867.902160644531,
+        "head_offset": 13.92982921660996
+      },
+      {
+        "time": 0.55,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0032.png",
+        "head_x": 881.9459418806429,
+        "root_x": 868.024108886719,
+        "head_offset": 13.921832993923886
+      },
+      {
+        "time": 0.566666666666667,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0033.png",
+        "head_x": 882.1657925568447,
+        "root_x": 868.146057128906,
+        "head_offset": 14.019735427938713
+      },
+      {
+        "time": 0.583333333333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0034.png",
+        "head_x": 882.2847635051376,
+        "root_x": 868.268005371094,
+        "head_offset": 14.016758134043585
+      },
+      {
+        "time": 0.6,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0035.png",
+        "head_x": 882.4898759997656,
+        "root_x": 868.389953613281,
+        "head_offset": 14.099922386484536
+      },
+      {
+        "time": 0.616666666666667,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0036.png",
+        "head_x": 882.6400302855177,
+        "root_x": 868.511901855469,
+        "head_offset": 14.128128430048719
+      },
+      {
+        "time": 0.633333333333334,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0037.png",
+        "head_x": 882.758104236268,
+        "root_x": 868.6337890625,
+        "head_offset": 14.124315173767968
+      },
+      {
+        "time": 0.65,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0038.png",
+        "head_x": 882.9421448377964,
+        "root_x": 868.755737304688,
+        "head_offset": 14.186407533108422
+      },
+      {
+        "time": 0.666666666666667,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0039.png",
+        "head_x": 883.1946730261415,
+        "root_x": 868.877685546875,
+        "head_offset": 14.316987479266459
+      },
+      {
+        "time": 0.683333333333334,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0040.png",
+        "head_x": 883.3240216114292,
+        "root_x": 868.999633789063,
+        "head_offset": 14.324387822366248
+      },
+      {
+        "time": 0.700000000000001,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0041.png",
+        "head_x": 883.5503038573509,
+        "root_x": 869.12158203125,
+        "head_offset": 14.428721826100855
+      },
+      {
+        "time": 0.716666666666667,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0042.png",
+        "head_x": 883.6715570735397,
+        "root_x": 869.243530273438,
+        "head_offset": 14.428026800101748
+      },
+      {
+        "time": 0.733333333333334,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0043.png",
+        "head_x": 883.8206143961013,
+        "root_x": 869.365478515625,
+        "head_offset": 14.455135880476291
+      },
+      {
+        "time": 0.750000000000001,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0044.png",
+        "head_x": 883.9526929795187,
+        "root_x": 869.487426757813,
+        "head_offset": 14.465266221705747
+      },
+      {
+        "time": 0.766666666666667,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0045.png",
+        "head_x": 884.0680705793764,
+        "root_x": 869.609375,
+        "head_offset": 14.458695579376354
+      },
+      {
+        "time": 0.783333333333334,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0046.png",
+        "head_x": 884.3704800630965,
+        "root_x": 869.731323242188,
+        "head_offset": 14.63915682090851
+      },
+      {
+        "time": 0.800000000000001,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0047.png",
+        "head_x": 884.5472857692232,
+        "root_x": 869.853271484375,
+        "head_offset": 14.694014284848208
+      },
+      {
+        "time": 0.816666666666668,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0048.png",
+        "head_x": 884.6542405264449,
+        "root_x": 869.975158691406,
+        "head_offset": 14.679081835038915
+      },
+      {
+        "time": 0.833333333333334,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0049.png",
+        "head_x": 884.7612739999133,
+        "root_x": 870.097106933594,
+        "head_offset": 14.66416706631935
+      },
+      {
+        "time": 0.850000000000001,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0050.png",
+        "head_x": 884.8782959041716,
+        "root_x": 870.219055175781,
+        "head_offset": 14.659240728390614
+      },
+      {
+        "time": 0.866666666666668,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0051.png",
+        "head_x": 885.0055726603764,
+        "root_x": 870.341003417969,
+        "head_offset": 14.664569242407424
+      },
+      {
+        "time": 0.883333333333334,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0052.png",
+        "head_x": 885.0630530633495,
+        "root_x": 870.462951660156,
+        "head_offset": 14.600101403193435
+      },
+      {
+        "time": 0.900000000000001,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0053.png",
+        "head_x": 885.193546870961,
+        "root_x": 870.584899902344,
+        "head_offset": 14.608646968616995
+      },
+      {
+        "time": 0.916666666666668,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0054.png",
+        "head_x": 885.1568617567104,
+        "root_x": 870.706848144531,
+        "head_offset": 14.450013612179418
+      },
+      {
+        "time": 0.933333333333335,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0055.png",
+        "head_x": 885.2529785037921,
+        "root_x": 870.828796386719,
+        "head_offset": 14.424182117073087
+      },
+      {
+        "time": 0.950000000000001,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0056.png",
+        "head_x": 885.3839281706754,
+        "root_x": 870.950744628906,
+        "head_offset": 14.433183541769381
+      },
+      {
+        "time": 0.966666666666668,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0057.png",
+        "head_x": 885.5056364726452,
+        "root_x": 871.072692871094,
+        "head_offset": 14.432943601551187
+      },
+      {
+        "time": 0.983333333333335,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0058.png",
+        "head_x": 885.6269073796884,
+        "root_x": 871.194580078125,
+        "head_offset": 14.432327301563419
+      },
+      {
+        "time": 1.0,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0059.png",
+        "head_x": 885.6707026701142,
+        "root_x": 871.316528320313,
+        "head_offset": 14.35417434980127
+      },
+      {
+        "time": 1.01666666666667,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0060.png",
+        "head_x": 885.7306270812896,
+        "root_x": 871.4384765625,
+        "head_offset": 14.29215051878964
+      },
+      {
+        "time": 1.03333333333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0061.png",
+        "head_x": 885.8374206782537,
+        "root_x": 871.560424804688,
+        "head_offset": 14.276995873565738
+      },
+      {
+        "time": 1.05,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0062.png",
+        "head_x": 885.8737110908015,
+        "root_x": 871.682373046875,
+        "head_offset": 14.191338043926521
+      },
+      {
+        "time": 1.06666666666667,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0063.png",
+        "head_x": 885.996435502467,
+        "root_x": 871.804321289063,
+        "head_offset": 14.192114213404011
+      },
+      {
+        "time": 1.08333333333333,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0064.png",
+        "head_x": 886.1285383586635,
+        "root_x": 871.92626953125,
+        "head_offset": 14.20226882741349
+      },
+      {
+        "time": 1.1,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0065.png",
+        "head_x": 886.2480609235531,
+        "root_x": 872.048217773438,
+        "head_offset": 14.199843150115157
+      },
+      {
+        "time": 1.11666666666667,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0066.png",
+        "head_x": 886.3725762834533,
+        "root_x": 872.170166015625,
+        "head_offset": 14.202410267828327
+      },
+      {
+        "time": 1.13333333333333,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0067.png",
+        "head_x": 886.4156131721431,
+        "root_x": 872.292114257813,
+        "head_offset": 14.123498914330185
+      },
+      {
+        "time": 1.15,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0068.png",
+        "head_x": 886.3960121159917,
+        "root_x": 872.4140625,
+        "head_offset": 13.981949615991653
+      },
+      {
+        "time": 1.16666666666667,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0069.png",
+        "head_x": 886.5160959690234,
+        "root_x": 872.535949707031,
+        "head_offset": 13.980146261992331
+      },
+      {
+        "time": 1.18333333333333,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0070.png",
+        "head_x": 886.634518804641,
+        "root_x": 872.657897949219,
+        "head_offset": 13.97662085542197
+      },
+      {
+        "time": 1.2,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0071.png",
+        "head_x": 886.7483856293469,
+        "root_x": 872.779846191406,
+        "head_offset": 13.968539437940876
+      },
+      {
+        "time": 1.21666666666667,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0072.png",
+        "head_x": 886.8658483705753,
+        "root_x": 872.901794433594,
+        "head_offset": 13.964053936981372
+      },
+      {
+        "time": 1.23333333333333,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0073.png",
+        "head_x": 886.9774261790901,
+        "root_x": 873.023742675781,
+        "head_offset": 13.953683503309094
+      },
+      {
+        "time": 1.25,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0074.png",
+        "head_x": 887.094634744806,
+        "root_x": 873.145690917969,
+        "head_offset": 13.948943826836967
+      },
+      {
+        "time": 1.26666666666667,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0075.png",
+        "head_x": 887.2202615820877,
+        "root_x": 873.267639160156,
+        "head_offset": 13.952622421931665
+      },
+      {
+        "time": 1.28333333333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0076.png",
+        "head_x": 887.3481768915174,
+        "root_x": 873.389587402344,
+        "head_offset": 13.958589489173391
+      },
+      {
+        "time": 1.3,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0077.png",
+        "head_x": 887.4735665107012,
+        "root_x": 873.511535644531,
+        "head_offset": 13.962030866170153
+      },
+      {
+        "time": 1.31666666666667,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0078.png",
+        "head_x": 887.6086605543824,
+        "root_x": 873.633483886719,
+        "head_offset": 13.97517666766339
+      },
+      {
+        "time": 1.33333333333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0079.png",
+        "head_x": 887.7271553058155,
+        "root_x": 873.75537109375,
+        "head_offset": 13.971784212065472
+      },
+      {
+        "time": 1.35,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0080.png",
+        "head_x": 887.8407971947903,
+        "root_x": 873.877319335938,
+        "head_offset": 13.963477858852343
+      },
+      {
+        "time": 1.36666666666667,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0081.png",
+        "head_x": 887.950593653255,
+        "root_x": 873.999267578125,
+        "head_offset": 13.951326075130055
+      },
+      {
+        "time": 1.38333333333333,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0082.png",
+        "head_x": 888.0660595110403,
+        "root_x": 874.121215820313,
+        "head_offset": 13.944843690727339
+      },
+      {
+        "time": 1.4,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0083.png",
+        "head_x": 888.1949475306706,
+        "root_x": 874.2431640625,
+        "head_offset": 13.95178346817056
+      },
+      {
+        "time": 1.41666666666667,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0084.png",
+        "head_x": 888.3309639228116,
+        "root_x": 874.365112304688,
+        "head_offset": 13.96585161812368
+      },
+      {
+        "time": 1.43333333333333,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0085.png",
+        "head_x": 888.4585019353751,
+        "root_x": 874.487060546875,
+        "head_offset": 13.971441388500125
+      },
+      {
+        "time": 1.45,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0086.png",
+        "head_x": 888.5892644063844,
+        "root_x": 874.609008789063,
+        "head_offset": 13.980255617321404
+      },
+      {
+        "time": 1.46666666666667,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0087.png",
+        "head_x": 888.710828804811,
+        "root_x": 874.73095703125,
+        "head_offset": 13.979871773560944
+      },
+      {
+        "time": 1.48333333333333,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0088.png",
+        "head_x": 888.8280474792798,
+        "root_x": 874.852905273438,
+        "head_offset": 13.975142205841848
+      },
+      {
+        "time": 1.5,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0089.png",
+        "head_x": 888.9435352958451,
+        "root_x": 874.974853515625,
+        "head_offset": 13.968681780220095
+      },
+      {
+        "time": 1.51666666666667,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0090.png",
+        "head_x": 889.0592833887958,
+        "root_x": 875.096740722656,
+        "head_offset": 13.962542666139825
+      },
+      {
+        "time": 1.53333333333333,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0091.png",
+        "head_x": 889.1833646994714,
+        "root_x": 875.218688964844,
+        "head_offset": 13.964675734627463
+      },
+      {
+        "time": 1.55,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0092.png",
+        "head_x": 889.3120855518455,
+        "root_x": 875.340637207031,
+        "head_offset": 13.971448344814462
+      },
+      {
+        "time": 1.56666666666667,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0093.png",
+        "head_x": 889.4392147801002,
+        "root_x": 875.462585449219,
+        "head_offset": 13.976629330881224
+      },
+      {
+        "time": 1.58333333333333,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0094.png",
+        "head_x": 889.5689245733129,
+        "root_x": 875.584533691406,
+        "head_offset": 13.984390881906847
+      },
+      {
+        "time": 1.6,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0095.png",
+        "head_x": 889.69067239636,
+        "root_x": 875.706481933594,
+        "head_offset": 13.984190462766037
+      },
+      {
+        "time": 1.61666666666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0096.png",
+        "head_x": 889.6902046617294,
+        "root_x": 875.706481933594,
+        "head_offset": 13.983722728135376
+      },
+      {
+        "time": 1.63333333333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0097.png",
+        "head_x": 889.810712113089,
+        "root_x": 875.828430175781,
+        "head_offset": 13.982281937308016
+      },
+      {
+        "time": 1.65,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0098.png",
+        "head_x": 889.9141356606012,
+        "root_x": 875.950378417969,
+        "head_offset": 13.963757242632255
+      },
+      {
+        "time": 1.66666666666667,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0099.png",
+        "head_x": 890.0266106290869,
+        "root_x": 876.072326660156,
+        "head_offset": 13.954283968930895
+      },
+      {
+        "time": 1.68333333333333,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0100.png",
+        "head_x": 890.1445976031112,
+        "root_x": 876.194274902344,
+        "head_offset": 13.950322700767174
+      },
+      {
+        "time": 1.7,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0101.png",
+        "head_x": 890.2645050575413,
+        "root_x": 876.316223144531,
+        "head_offset": 13.948281913010305
+      },
+      {
+        "time": 1.71666666666667,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0102.png",
+        "head_x": 890.3932661312997,
+        "root_x": 876.438110351563,
+        "head_offset": 13.955155779736742
+      },
+      {
+        "time": 1.73333333333333,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0103.png",
+        "head_x": 890.4879238487827,
+        "root_x": 876.56005859375,
+        "head_offset": 13.927865255032657
+      },
+      {
+        "time": 1.75,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0104.png",
+        "head_x": 890.5327964331619,
+        "root_x": 876.682006835938,
+        "head_offset": 13.85078959722398
+      },
+      {
+        "time": 1.76666666666667,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0105.png",
+        "head_x": 890.6545009945437,
+        "root_x": 876.803955078125,
+        "head_offset": 13.850545916418696
+      },
+      {
+        "time": 1.78333333333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0106.png",
+        "head_x": 890.7020108722412,
+        "root_x": 876.925903320313,
+        "head_offset": 13.776107551928249
+      },
+      {
+        "time": 1.8,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0107.png",
+        "head_x": 890.8093502088159,
+        "root_x": 877.0478515625,
+        "head_offset": 13.761498646315886
+      },
+      {
+        "time": 1.81666666666667,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0108.png",
+        "head_x": 890.9213240286754,
+        "root_x": 877.169799804688,
+        "head_offset": 13.751524223987417
+      },
+      {
+        "time": 1.83333333333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0109.png",
+        "head_x": 891.0375712319251,
+        "root_x": 877.291748046875,
+        "head_offset": 13.745823185050085
+      },
+      {
+        "time": 1.85,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0110.png",
+        "head_x": 891.1666352100417,
+        "root_x": 877.413696289063,
+        "head_offset": 13.75293892097875
+      },
+      {
+        "time": 1.86666666666666,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0111.png",
+        "head_x": 891.2710286719998,
+        "root_x": 877.53564453125,
+        "head_offset": 13.73538414074983
+      },
+      {
+        "time": 1.88333333333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0112.png",
+        "head_x": 891.3666233082417,
+        "root_x": 877.657592773438,
+        "head_offset": 13.709030534803787
+      },
+      {
+        "time": 1.9,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0113.png",
+        "head_x": 891.4910884407384,
+        "root_x": 877.779479980469,
+        "head_offset": 13.711608460269417
+      },
+      {
+        "time": 1.91666666666666,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0114.png",
+        "head_x": 891.4833674424419,
+        "root_x": 877.901428222656,
+        "head_offset": 13.581939219785909
+      },
+      {
+        "time": 1.93333333333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0115.png",
+        "head_x": 891.5968280820471,
+        "root_x": 878.023376464844,
+        "head_offset": 13.57345161720309
+      },
+      {
+        "time": 1.95,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0116.png",
+        "head_x": 891.7188741092723,
+        "root_x": 878.145324707031,
+        "head_offset": 13.57354940224127
+      },
+      {
+        "time": 1.96666666666666,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0117.png",
+        "head_x": 891.8083196679545,
+        "root_x": 878.267272949219,
+        "head_offset": 13.541046718735515
+      },
+      {
+        "time": 1.98333333333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0118.png",
+        "head_x": 891.9317768299506,
+        "root_x": 878.389221191406,
+        "head_offset": 13.542555638544627
+      },
+      {
+        "time": 2.0,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0119.png",
+        "head_x": 892.0462454102125,
+        "root_x": 878.511169433594,
+        "head_offset": 13.535075976618486
+      },
+      {
+        "time": 2.01666666666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0120.png",
+        "head_x": 892.1682821800439,
+        "root_x": 878.633117675781,
+        "head_offset": 13.535164504262866
+      },
+      {
+        "time": 2.03333333333333,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0121.png",
+        "head_x": 892.2732808268563,
+        "root_x": 878.755065917969,
+        "head_offset": 13.51821490888733
+      },
+      {
+        "time": 2.05,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0122.png",
+        "head_x": 892.4666173838611,
+        "root_x": 878.877014160156,
+        "head_offset": 13.589603223705126
+      },
+      {
+        "time": 2.06666666666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0123.png",
+        "head_x": 892.5778358347229,
+        "root_x": 878.998901367188,
+        "head_offset": 13.578934467534964
+      },
+      {
+        "time": 2.08333333333333,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0124.png",
+        "head_x": 892.8295706105632,
+        "root_x": 879.120849609375,
+        "head_offset": 13.708721001188223
+      },
+      {
+        "time": 2.1,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0125.png",
+        "head_x": 893.0044685510475,
+        "root_x": 879.242797851563,
+        "head_offset": 13.761670699484512
+      },
+      {
+        "time": 2.11666666666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0126.png",
+        "head_x": 893.1403641348933,
+        "root_x": 879.36474609375,
+        "head_offset": 13.775618041143275
+      },
+      {
+        "time": 2.13333333333333,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0127.png",
+        "head_x": 893.2923454237027,
+        "root_x": 879.486694335938,
+        "head_offset": 13.805651087764772
+      },
+      {
+        "time": 2.15,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0128.png",
+        "head_x": 893.5431843454454,
+        "root_x": 879.608642578125,
+        "head_offset": 13.934541767320411
+      },
+      {
+        "time": 2.16666666666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0129.png",
+        "head_x": 893.662504723228,
+        "root_x": 879.730590820313,
+        "head_offset": 13.931913902915085
+      },
+      {
+        "time": 2.18333333333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0130.png",
+        "head_x": 893.8765683232664,
+        "root_x": 879.8525390625,
+        "head_offset": 14.024029260766383
+      },
+      {
+        "time": 2.2,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0131.png",
+        "head_x": 893.9958817135596,
+        "root_x": 879.974487304688,
+        "head_offset": 14.021394408871629
+      },
+      {
+        "time": 2.21666666666666,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0132.png",
+        "head_x": 894.2050135091816,
+        "root_x": 880.096435546875,
+        "head_offset": 14.10857796230664
+      },
+      {
+        "time": 2.23333333333333,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0133.png",
+        "head_x": 894.3668305688179,
+        "root_x": 880.218383789063,
+        "head_offset": 14.148446779754977
+      },
+      {
+        "time": 2.25,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0134.png",
+        "head_x": 894.4827084357968,
+        "root_x": 880.340270996094,
+        "head_offset": 14.142437439702803
+      },
+      {
+        "time": 2.26666666666666,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0135.png",
+        "head_x": 894.6558515681984,
+        "root_x": 880.462219238281,
+        "head_offset": 14.193632329917364
+      },
+      {
+        "time": 2.28333333333333,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0136.png",
+        "head_x": 894.8878514573356,
+        "root_x": 880.584167480469,
+        "head_offset": 14.303683976866637
+      },
+      {
+        "time": 2.3,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0137.png",
+        "head_x": 895.0092682962492,
+        "root_x": 880.706115722656,
+        "head_offset": 14.303152573593138
+      },
+      {
+        "time": 2.31666666666666,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0138.png",
+        "head_x": 895.2404541683646,
+        "root_x": 880.828063964844,
+        "head_offset": 14.412390203520658
+      },
+      {
+        "time": 2.33333333333333,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0139.png",
+        "head_x": 895.3694354432268,
+        "root_x": 880.950012207031,
+        "head_offset": 14.419423236195826
+      },
+      {
+        "time": 2.35,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0140.png",
+        "head_x": 895.5324856963528,
+        "root_x": 881.071960449219,
+        "head_offset": 14.460525247133774
+      },
+      {
+        "time": 2.36666666666666,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0141.png",
+        "head_x": 895.6679264416939,
+        "root_x": 881.193908691406,
+        "head_offset": 14.474017750287885
+      },
+      {
+        "time": 2.38333333333333,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0142.png",
+        "head_x": 895.7928837914014,
+        "root_x": 881.315856933594,
+        "head_offset": 14.47702685780746
+      },
+      {
+        "time": 2.4,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0143.png",
+        "head_x": 896.0624071000402,
+        "root_x": 881.437805175781,
+        "head_offset": 14.624601924259196
+      },
+      {
+        "time": 2.41666666666666,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0144.png",
+        "head_x": 896.2580083999458,
+        "root_x": 881.559692382813,
+        "head_offset": 14.69831601713281
+      },
+      {
+        "time": 2.43333333333333,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0145.png",
+        "head_x": 896.3832017537525,
+        "root_x": 881.681640625,
+        "head_offset": 14.701561128752473
+      },
+      {
+        "time": 2.45,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0146.png",
+        "head_x": 896.4957401923365,
+        "root_x": 881.803588867188,
+        "head_offset": 14.69215132514853
+      },
+      {
+        "time": 2.46666666666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0147.png",
+        "head_x": 896.6035327372035,
+        "root_x": 881.925537109375,
+        "head_offset": 14.677995627828523
+      },
+      {
+        "time": 2.48333333333333,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0148.png",
+        "head_x": 896.7071386929031,
+        "root_x": 882.047485351563,
+        "head_offset": 14.659653341340118
+      },
+      {
+        "time": 2.5,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0149.png",
+        "head_x": 896.7546732182113,
+        "root_x": 882.16943359375,
+        "head_offset": 14.585239624461337
+      },
+      {
+        "time": 2.51666666666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0150.png",
+        "head_x": 896.8827254452503,
+        "root_x": 882.291381835938,
+        "head_offset": 14.59134360931239
+      },
+      {
+        "time": 2.53333333333333,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0151.png",
+        "head_x": 896.8759077582623,
+        "root_x": 882.413330078125,
+        "head_offset": 14.462577680137315
+      },
+      {
+        "time": 2.55,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0152.png",
+        "head_x": 896.9562247626568,
+        "root_x": 882.535278320313,
+        "head_offset": 14.420946442343848
+      },
+      {
+        "time": 2.56666666666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0153.png",
+        "head_x": 897.073368082479,
+        "root_x": 882.6572265625,
+        "head_offset": 14.416141519978964
+      },
+      {
+        "time": 2.58333333333333,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0154.png",
+        "head_x": 897.1927710843374,
+        "root_x": 882.779174804688,
+        "head_offset": 14.413596279649482
+      },
+      {
+        "time": 2.6,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0155.png",
+        "head_x": 897.3242536195348,
+        "root_x": 882.901062011719,
+        "head_offset": 14.423191607815852
+      },
+      {
+        "time": 2.61666666666666,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0156.png",
+        "head_x": 897.3788516122779,
+        "root_x": 883.023010253906,
+        "head_offset": 14.35584135837189
+      },
+      {
+        "time": 2.63333333333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0157.png",
+        "head_x": 897.4633311322921,
+        "root_x": 883.144958496094,
+        "head_offset": 14.318372636198092
+      },
+      {
+        "time": 2.65,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0158.png",
+        "head_x": 897.5841899005479,
+        "root_x": 883.266906738281,
+        "head_offset": 14.317283162266904
+      },
+      {
+        "time": 2.66666666666666,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0159.png",
+        "head_x": 897.6057175514533,
+        "root_x": 883.388854980469,
+        "head_offset": 14.21686257098429
+      },
+      {
+        "time": 2.68333333333333,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0160.png",
+        "head_x": 897.7083501108659,
+        "root_x": 883.510803222656,
+        "head_offset": 14.1975468882099
+      },
+      {
+        "time": 2.7,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0161.png",
+        "head_x": 897.821894930539,
+        "root_x": 883.632751464844,
+        "head_offset": 14.189143465694997
+      },
+      {
+        "time": 2.71666666666666,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0162.png",
+        "head_x": 897.9327944622166,
+        "root_x": 883.754699707031,
+        "head_offset": 14.178094755185612
+      },
+      {
+        "time": 2.73333333333333,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0163.png",
+        "head_x": 898.064407081855,
+        "root_x": 883.876647949219,
+        "head_offset": 14.187759132636074
+      },
+      {
+        "time": 2.75,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0164.png",
+        "head_x": 898.1208990118573,
+        "root_x": 883.998596191406,
+        "head_offset": 14.122302820451296
+      },
+      {
+        "time": 2.76666666666666,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0165.png",
+        "head_x": 898.1120757639142,
+        "root_x": 884.120544433594,
+        "head_offset": 13.991531330320186
+      },
+      {
+        "time": 2.78333333333333,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0166.png",
+        "head_x": 898.2254988009549,
+        "root_x": 884.242431640625,
+        "head_offset": 13.983067160329938
+      },
+      {
+        "time": 2.79999999999999,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0167.png",
+        "head_x": 898.330600913099,
+        "root_x": 884.364379882813,
+        "head_offset": 13.966221030286079
+      },
+      {
+        "time": 2.81666666666666,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0168.png",
+        "head_x": 898.4450616943777,
+        "root_x": 884.486328125,
+        "head_offset": 13.958733569377728
+      },
+      {
+        "time": 2.83333333333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0169.png",
+        "head_x": 898.5750060886616,
+        "root_x": 884.608276367188,
+        "head_offset": 13.966729721473598
+      },
+      {
+        "time": 2.84999999999999,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0170.png",
+        "head_x": 898.6947304426968,
+        "root_x": 884.730224609375,
+        "head_offset": 13.964505833321823
+      },
+      {
+        "time": 2.86666666666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0171.png",
+        "head_x": 898.8171095430228,
+        "root_x": 884.852172851563,
+        "head_offset": 13.964936691459798
+      },
+      {
+        "time": 2.88333333333333,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0172.png",
+        "head_x": 898.9359845224801,
+        "root_x": 884.97412109375,
+        "head_offset": 13.961863428730112
+      },
+      {
+        "time": 2.89999999999999,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0173.png",
+        "head_x": 899.0526649125336,
+        "root_x": 885.096069335938,
+        "head_offset": 13.956595576595646
+      },
+      {
+        "time": 2.91666666666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0174.png",
+        "head_x": 899.1729130372112,
+        "root_x": 885.218017578125,
+        "head_offset": 13.954895459086174
+      },
+      {
+        "time": 2.93333333333333,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0175.png",
+        "head_x": 899.3029494724876,
+        "root_x": 885.339965820313,
+        "head_offset": 13.962983652174671
+      },
+      {
+        "time": 2.94999999999999,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0176.png",
+        "head_x": 899.4235668334013,
+        "root_x": 885.4619140625,
+        "head_offset": 13.96165277090131
+      },
+      {
+        "time": 2.96666666666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0177.png",
+        "head_x": 899.5539478110261,
+        "root_x": 885.583801269531,
+        "head_offset": 13.970146541495069
+      },
+      {
+        "time": 2.98333333333333,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0178.png",
+        "head_x": 899.6697830750552,
+        "root_x": 885.705749511719,
+        "head_offset": 13.964033563336216
+      },
+      {
+        "time": 2.99999999999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0179.png",
+        "head_x": 899.7907124556651,
+        "root_x": 885.827697753906,
+        "head_offset": 13.963014701759107
+      },
+      {
+        "time": 3.01666666666666,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0180.png",
+        "head_x": 899.9142446027696,
+        "root_x": 885.949645996094,
+        "head_offset": 13.964598606675622
+      },
+      {
+        "time": 3.03333333333333,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0181.png",
+        "head_x": 900.0318148899707,
+        "root_x": 886.071594238281,
+        "head_offset": 13.960220651689724
+      },
+      {
+        "time": 3.04999999999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0182.png",
+        "head_x": 900.1512605192672,
+        "root_x": 886.193542480469,
+        "head_offset": 13.957718038798248
+      },
+      {
+        "time": 3.06666666666666,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0183.png",
+        "head_x": 900.2812384536189,
+        "root_x": 886.315490722656,
+        "head_offset": 13.965747730962903
+      },
+      {
+        "time": 3.08333333333333,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0184.png",
+        "head_x": 900.408802188439,
+        "root_x": 886.437438964844,
+        "head_offset": 13.971363223595063
+      },
+      {
+        "time": 3.09999999999999,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0185.png",
+        "head_x": 900.5363589321585,
+        "root_x": 886.559387207031,
+        "head_offset": 13.976971725127441
+      },
+      {
+        "time": 3.11666666666666,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0186.png",
+        "head_x": 900.6618804885434,
+        "root_x": 886.681335449219,
+        "head_offset": 13.980545039324397
+      },
+      {
+        "time": 3.13333333333333,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0187.png",
+        "head_x": 900.7826890680601,
+        "root_x": 886.80322265625,
+        "head_offset": 13.979466411810108
+      },
+      {
+        "time": 3.14999999999999,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0188.png",
+        "head_x": 900.9027650243452,
+        "root_x": 886.925170898438,
+        "head_offset": 13.977594125907217
+      },
+      {
+        "time": 3.16666666666666,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0189.png",
+        "head_x": 901.0153351485069,
+        "root_x": 887.047119140625,
+        "head_offset": 13.968216007881892
+      },
+      {
+        "time": 3.18333333333333,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0190.png",
+        "head_x": 901.133472289896,
+        "root_x": 887.169067382813,
+        "head_offset": 13.964404907083008
+      },
+      {
+        "time": 3.19999999999999,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0191.png",
+        "head_x": 901.2590810789344,
+        "root_x": 887.291015625,
+        "head_offset": 13.9680654539344
+      },
+      {
+        "time": 3.21666666666666,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0192.png",
+        "head_x": 901.3890412343775,
+        "root_x": 887.412963867188,
+        "head_offset": 13.976077367189532
+      },
+      {
+        "time": 3.23333333333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0193.png",
+        "head_x": 901.3888449524222,
+        "root_x": 887.412963867188,
+        "head_offset": 13.975881085234278
+      },
+      {
+        "time": 3.24999999999999,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0194.png",
+        "head_x": 901.5148272219162,
+        "root_x": 887.534912109375,
+        "head_offset": 13.97991511254122
+      },
+      {
+        "time": 3.26666666666666,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0195.png",
+        "head_x": 901.6326346272313,
+        "root_x": 887.656860351563,
+        "head_offset": 13.9757742756683
+      },
+      {
+        "time": 3.28333333333333,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0196.png",
+        "head_x": 901.7559039051185,
+        "root_x": 887.77880859375,
+        "head_offset": 13.977095311368544
+      },
+      {
+        "time": 3.29999999999999,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0197.png",
+        "head_x": 901.8633112501423,
+        "root_x": 887.900756835938,
+        "head_offset": 13.962554414204305
+      },
+      {
+        "time": 3.31666666666666,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0198.png",
+        "head_x": 901.9680374404567,
+        "root_x": 888.022644042969,
+        "head_offset": 13.945393397487692
+      },
+      {
+        "time": 3.33333333333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0199.png",
+        "head_x": 902.084741274393,
+        "root_x": 888.144592285156,
+        "head_offset": 13.940148989236945
+      },
+      {
+        "time": 3.34999999999999,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0200.png",
+        "head_x": 902.1733654754773,
+        "root_x": 888.266540527344,
+        "head_offset": 13.906824948133362
+      },
+      {
+        "time": 3.36666666666666,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0201.png",
+        "head_x": 902.2270848515732,
+        "root_x": 888.388488769531,
+        "head_offset": 13.838596082042159
+      },
+      {
+        "time": 3.38333333333333,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0202.png",
+        "head_x": 902.3601564825756,
+        "root_x": 888.510437011719,
+        "head_offset": 13.849719470856598
+      },
+      {
+        "time": 3.39999999999999,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0203.png",
+        "head_x": 902.4293698510158,
+        "root_x": 888.632385253906,
+        "head_offset": 13.796984597109827
+      },
+      {
+        "time": 3.41666666666666,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0204.png",
+        "head_x": 902.5472249678128,
+        "root_x": 888.754333496094,
+        "head_offset": 13.792891471718804
+      },
+      {
+        "time": 3.43333333333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0205.png",
+        "head_x": 902.6454405505419,
+        "root_x": 888.876281738281,
+        "head_offset": 13.769158812260912
+      },
+      {
+        "time": 3.44999999999999,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0206.png",
+        "head_x": 902.7457093198097,
+        "root_x": 888.998229980469,
+        "head_offset": 13.74747933934077
+      },
+      {
+        "time": 3.46666666666666,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0207.png",
+        "head_x": 902.8650389701761,
+        "root_x": 889.120178222656,
+        "head_offset": 13.744860747520079
+      },
+      {
+        "time": 3.48333333333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0208.png",
+        "head_x": 902.9516946087224,
+        "root_x": 889.242065429688,
+        "head_offset": 13.709629179034437
+      },
+      {
+        "time": 3.49999999999999,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0209.png",
+        "head_x": 903.0560621938529,
+        "root_x": 889.364013671875,
+        "head_offset": 13.692048521977881
+      },
+      {
+        "time": 3.51666666666666,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0210.png",
+        "head_x": 903.1871951286653,
+        "root_x": 889.485961914063,
+        "head_offset": 13.701233214602325
+      },
+      {
+        "time": 3.53333333333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0211.png",
+        "head_x": 903.1925031310518,
+        "root_x": 889.60791015625,
+        "head_offset": 13.584592974801808
+      },
+      {
+        "time": 3.54999999999999,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0212.png",
+        "head_x": 903.3166843196964,
+        "root_x": 889.729858398438,
+        "head_offset": 13.586825921258423
+      },
+      {
+        "time": 3.56666666666666,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0213.png",
+        "head_x": 903.433144033362,
+        "root_x": 889.851806640625,
+        "head_offset": 13.581337392737055
+      },
+      {
+        "time": 3.58333333333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0214.png",
+        "head_x": 903.5160739265367,
+        "root_x": 889.973754882813,
+        "head_offset": 13.54231904372375
+      },
+      {
+        "time": 3.59999999999999,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0215.png",
+        "head_x": 903.6366648199241,
+        "root_x": 890.095703125,
+        "head_offset": 13.540961694924135
+      },
+      {
+        "time": 3.61666666666666,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0216.png",
+        "head_x": 903.7498707129048,
+        "root_x": 890.217651367188,
+        "head_offset": 13.53221934571684
+      },
+      {
+        "time": 3.63333333333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0217.png",
+        "head_x": 903.8749481089415,
+        "root_x": 890.339599609375,
+        "head_offset": 13.535348499566453
+      },
+      {
+        "time": 3.64999999999999,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0218.png",
+        "head_x": 903.9796930889412,
+        "root_x": 890.461486816406,
+        "head_offset": 13.518206272535167
+      },
+      {
+        "time": 3.66666666666666,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0219.png",
+        "head_x": 904.1753476147935,
+        "root_x": 890.583435058594,
+        "head_offset": 13.591912556199532
+      },
+      {
+        "time": 3.68333333333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0220.png",
+        "head_x": 904.2999859165892,
+        "root_x": 890.705383300781,
+        "head_offset": 13.594602615808185
+      },
+      {
+        "time": 3.69999999999999,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0221.png",
+        "head_x": 904.5653884045304,
+        "root_x": 890.827331542969,
+        "head_offset": 13.738056861561404
+      },
+      {
+        "time": 3.71666666666666,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0222.png",
+        "head_x": 904.731479173015,
+        "root_x": 890.949279785156,
+        "head_offset": 13.78219938785901
+      },
+      {
+        "time": 3.73333333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0223.png",
+        "head_x": 904.8386088164191,
+        "root_x": 891.071228027344,
+        "head_offset": 13.767380789075105
+      },
+      {
+        "time": 3.74999999999999,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0224.png",
+        "head_x": 904.977044130474,
+        "root_x": 891.193176269531,
+        "head_offset": 13.783867860943019
+      },
+      {
+        "time": 3.76666666666666,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0225.png",
+        "head_x": 905.2400590858213,
+        "root_x": 891.315124511719,
+        "head_offset": 13.92493457410228
+      },
+      {
+        "time": 3.78333333333332,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0226.png",
+        "head_x": 905.3651033629897,
+        "root_x": 891.437072753906,
+        "head_offset": 13.928030609083635
+      },
+      {
+        "time": 3.79999999999999,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0227.png",
+        "head_x": 905.5774590728379,
+        "root_x": 891.558959960938,
+        "head_offset": 14.018499111899928
+      },
+      {
+        "time": 3.81666666666666,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0228.png",
+        "head_x": 905.7003868972747,
+        "root_x": 891.680908203125,
+        "head_offset": 14.019478694149711
+      },
+      {
+        "time": 3.83333333333332,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0229.png",
+        "head_x": 905.8953543771692,
+        "root_x": 891.802856445313,
+        "head_offset": 14.092497931856201
+      },
+      {
+        "time": 3.84999999999999,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0230.png",
+        "head_x": 906.0665305465297,
+        "root_x": 891.9248046875,
+        "head_offset": 14.141725859029748
+      },
+      {
+        "time": 3.86666666666666,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0231.png",
+        "head_x": 906.1947290718798,
+        "root_x": 892.046752929688,
+        "head_offset": 14.147976142191851
+      },
+      {
+        "time": 3.88333333333332,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0232.png",
+        "head_x": 906.380728801043,
+        "root_x": 892.168701171875,
+        "head_offset": 14.212027629168006
+      },
+      {
+        "time": 3.89999999999999,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0233.png",
+        "head_x": 906.6183991968605,
+        "root_x": 892.290649414063,
+        "head_offset": 14.327749782797582
+      },
+      {
+        "time": 3.91666666666666,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0234.png",
+        "head_x": 906.7276185955657,
+        "root_x": 892.41259765625,
+        "head_offset": 14.315020939315673
+      },
+      {
+        "time": 3.93333333333332,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0235.png",
+        "head_x": 906.9411413901191,
+        "root_x": 892.534545898438,
+        "head_offset": 14.406595491681173
+      },
+      {
+        "time": 3.94999999999999,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0236.png",
+        "head_x": 907.0604306261869,
+        "root_x": 892.656494140625,
+        "head_offset": 14.403936485561871
+      },
+      {
+        "time": 3.96666666666666,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0237.png",
+        "head_x": 907.2187633215847,
+        "root_x": 892.778381347656,
+        "head_offset": 14.440381973928652
+      },
+      {
+        "time": 3.98333333333332,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0238.png",
+        "head_x": 907.3644840353784,
+        "root_x": 892.900329589844,
+        "head_offset": 14.464154445534405
+      },
+      {
+        "time": 3.99999999999999,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0239.png",
+        "head_x": 907.493656400906,
+        "root_x": 893.022277832031,
+        "head_offset": 14.471378568875025
+      },
+      {
+        "time": 4.01666666666666,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0240.png",
+        "head_x": 907.7589101335323,
+        "root_x": 893.144226074219,
+        "head_offset": 14.614684059313277
+      },
+      {
+        "time": 4.03333333333332,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0241.png",
+        "head_x": 907.9377229472589,
+        "root_x": 893.266174316406,
+        "head_offset": 14.67154863085284
+      },
+      {
+        "time": 4.04999999999999,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0242.png",
+        "head_x": 908.0715070374185,
+        "root_x": 893.388122558594,
+        "head_offset": 14.683384478824564
+      },
+      {
+        "time": 4.06666666666666,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0243.png",
+        "head_x": 908.1949809913401,
+        "root_x": 893.510070800781,
+        "head_offset": 14.684910190559094
+      },
+      {
+        "time": 4.08333333333332,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0244.png",
+        "head_x": 908.3253531069621,
+        "root_x": 893.632019042969,
+        "head_offset": 14.69333406399312
+      },
+      {
+        "time": 4.09999999999999,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0245.png",
+        "head_x": 908.4430573648334,
+        "root_x": 893.753967285156,
+        "head_offset": 14.689090079677385
+      },
+      {
+        "time": 4.11666666666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0246.png",
+        "head_x": 908.4729226221239,
+        "root_x": 893.875854492188,
+        "head_offset": 14.597068129935906
+      },
+      {
+        "time": 4.13333333333332,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0247.png",
+        "head_x": 908.5857063345488,
+        "root_x": 893.997802734375,
+        "head_offset": 14.587903600173831
+      },
+      {
+        "time": 4.14999999999999,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0248.png",
+        "head_x": 908.5909419924519,
+        "root_x": 894.119750976563,
+        "head_offset": 14.471191015888962
+      },
+      {
+        "time": 4.16666666666666,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0249.png",
+        "head_x": 908.6858104044708,
+        "root_x": 894.24169921875,
+        "head_offset": 14.444111185720772
+      },
+      {
+        "time": 4.18333333333332,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0250.png",
+        "head_x": 908.8003916317872,
+        "root_x": 894.363647460938,
+        "head_offset": 14.436744170849238
+      },
+      {
+        "time": 4.19999999999999,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0251.png",
+        "head_x": 908.9004489903548,
+        "root_x": 894.485595703125,
+        "head_offset": 14.41485328722979
+      },
+      {
+        "time": 4.21666666666666,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0252.png",
+        "head_x": 909.0167233499078,
+        "root_x": 894.607543945313,
+        "head_offset": 14.409179404594852
+      },
+      {
+        "time": 4.23333333333332,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0253.png",
+        "head_x": 909.0550280713343,
+        "root_x": 894.7294921875,
+        "head_offset": 14.325535883834277
+      },
+      {
+        "time": 4.24999999999999,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0254.png",
+        "head_x": 909.1447717524482,
+        "root_x": 894.851440429688,
+        "head_offset": 14.293331322760196
+      },
+      {
+        "time": 4.26666666666666,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0255.png",
+        "head_x": 909.279080783143,
+        "root_x": 894.973388671875,
+        "head_offset": 14.305692111267945
+      },
+      {
+        "time": 4.28333333333332,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0256.png",
+        "head_x": 909.3258854550377,
+        "root_x": 895.095275878906,
+        "head_offset": 14.230609576131656
+      },
+      {
+        "time": 4.29999999999999,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0257.png",
+        "head_x": 909.4374014331463,
+        "root_x": 895.217224121094,
+        "head_offset": 14.220177312052328
+      },
+      {
+        "time": 4.31666666666666,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0258.png",
+        "head_x": 909.5562053723224,
+        "root_x": 895.339172363281,
+        "head_offset": 14.217033009041415
+      },
+      {
+        "time": 4.33333333333332,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0259.png",
+        "head_x": 909.6525515550265,
+        "root_x": 895.461120605469,
+        "head_offset": 14.19143094955757
+      },
+      {
+        "time": 4.34999999999999,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0260.png",
+        "head_x": 909.7661494701498,
+        "root_x": 895.583068847656,
+        "head_offset": 14.183080622493776
+      },
+      {
+        "time": 4.36666666666666,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0261.png",
+        "head_x": 909.8156899591891,
+        "root_x": 895.705017089844,
+        "head_offset": 14.11067286934508
+      },
+      {
+        "time": 4.38333333333332,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0262.png",
+        "head_x": 909.8240124116851,
+        "root_x": 895.826965332031,
+        "head_offset": 13.997047079654067
+      },
+      {
+        "time": 4.39999999999999,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0263.png",
+        "head_x": 909.9439804524204,
+        "root_x": 895.948913574219,
+        "head_offset": 13.995066878201442
+      },
+      {
+        "time": 4.41666666666666,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0264.png",
+        "head_x": 910.0408301187485,
+        "root_x": 896.070861816406,
+        "head_offset": 13.969968302342522
+      },
+      {
+        "time": 4.43333333333332,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0265.png",
+        "head_x": 910.1441255798323,
+        "root_x": 896.192749023438,
+        "head_offset": 13.951376556394393
+      },
+      {
+        "time": 4.44999999999999,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0266.png",
+        "head_x": 910.2671765632473,
+        "root_x": 896.314697265625,
+        "head_offset": 13.95247929762229
+      },
+      {
+        "time": 4.46666666666666,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0267.png",
+        "head_x": 910.3933682658951,
+        "root_x": 896.436645507813,
+        "head_offset": 13.956722758082151
+      },
+      {
+        "time": 4.48333333333332,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0268.png",
+        "head_x": 910.5202135774218,
+        "root_x": 896.55859375,
+        "head_offset": 13.961619827421828
+      },
+      {
+        "time": 4.49999999999999,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0269.png",
+        "head_x": 910.6467727336582,
+        "root_x": 896.680541992188,
+        "head_offset": 13.966230741470213
+      },
+      {
+        "time": 4.51666666666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0270.png",
+        "head_x": 910.7751090149883,
+        "root_x": 896.802490234375,
+        "head_offset": 13.972618780613288
+      },
+      {
+        "time": 4.53333333333332,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0271.png",
+        "head_x": 910.8922852000198,
+        "root_x": 896.924438476563,
+        "head_offset": 13.967846723456887
+      },
+      {
+        "time": 4.54999999999999,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0272.png",
+        "head_x": 911.012096551503,
+        "root_x": 897.04638671875,
+        "head_offset": 13.965709832752964
+      },
+      {
+        "time": 4.56666666666666,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0273.png",
+        "head_x": 911.1169391925504,
+        "root_x": 897.168334960938,
+        "head_offset": 13.948604231612421
+      },
+      {
+        "time": 4.58333333333332,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0274.png",
+        "head_x": 911.241351915703,
+        "root_x": 897.290283203125,
+        "head_offset": 13.951068712578035
+      },
+      {
+        "time": 4.59999999999999,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0275.png",
+        "head_x": 911.3652020076315,
+        "root_x": 897.412170410156,
+        "head_offset": 13.953031597475501
+      },
+      {
+        "time": 4.61666666666666,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0276.png",
+        "head_x": 911.4943513599175,
+        "root_x": 897.534118652344,
+        "head_offset": 13.960232707573482
+      },
+      {
+        "time": 4.63333333333332,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0277.png",
+        "head_x": 911.6301266988925,
+        "root_x": 897.656066894531,
+        "head_offset": 13.974059804361445
+      },
+      {
+        "time": 4.64999999999999,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0278.png",
+        "head_x": 911.7585350202016,
+        "root_x": 897.778015136719,
+        "head_offset": 13.980519883482657
+      },
+      {
+        "time": 4.66666666666666,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0279.png",
+        "head_x": 911.8717389355943,
+        "root_x": 897.899963378906,
+        "head_offset": 13.971775556688272
+      },
+      {
+        "time": 4.68333333333332,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0280.png",
+        "head_x": 911.98578935098,
+        "root_x": 898.021911621094,
+        "head_offset": 13.963877729886008
+      },
+      {
+        "time": 4.69999999999999,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0281.png",
+        "head_x": 912.1041398023985,
+        "root_x": 898.143859863281,
+        "head_offset": 13.960279939117527
+      },
+      {
+        "time": 4.71666666666666,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0282.png",
+        "head_x": 912.2244690790183,
+        "root_x": 898.265808105469,
+        "head_offset": 13.958660973549286
+      },
+      {
+        "time": 4.73333333333332,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0283.png",
+        "head_x": 912.356309306035,
+        "root_x": 898.387756347656,
+        "head_offset": 13.96855295837895
+      },
+      {
+        "time": 4.74999999999999,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0284.png",
+        "head_x": 912.4839372522724,
+        "root_x": 898.509704589844,
+        "head_offset": 13.974232662428449
+      },
+      {
+        "time": 4.76666666666666,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0285.png",
+        "head_x": 912.6185020658734,
+        "root_x": 898.631591796875,
+        "head_offset": 13.986910268998372
+      },
+      {
+        "time": 4.78333333333332,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0286.png",
+        "head_x": 912.739412875301,
+        "root_x": 898.753540039063,
+        "head_offset": 13.985872836238059
+      },
+      {
+        "time": 4.79999999999999,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0287.png",
+        "head_x": 912.8543195618633,
+        "root_x": 898.87548828125,
+        "head_offset": 13.978831280613349
+      },
+      {
+        "time": 4.81666666666665,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0288.png",
+        "head_x": 912.9688655001155,
+        "root_x": 898.997436523438,
+        "head_offset": 13.971428976677544
+      },
+      {
+        "time": 4.83333333333332,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/fox-adult-0289.png",
+        "head_x": 913.0832800921163,
+        "root_x": 899.119384765625,
+        "head_offset": 13.963895326491297
+      }
+    ],
+    "slow_window_fraction": 0.0,
+    "fast_window_fraction": 0.0,
+    "loop_head_jumps_px": [
+      -0.0004677346306607433,
+      -0.0001962819552545625
+    ],
+    "stop_head_jumps_px": [
+      0.0003521232448520095
+    ],
+    "idle_captures": 46
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "46712bdbb017adfa5faaea1aa7db542f0489b36b6cc6fb6ddb5422caef740e32",
+  "build_report_sha256": "053118dc7c50119bbc49aaafcb012014651b3c8e08bc3f0d16f3d6ede6b84607",
+  "reviewed": [
+    "registered full-body source keys",
+    "carry 16 cells",
+    "struggle all 60 cells",
+    "dizzy 4 keys and removed detached effects",
+    "all eight 17-cell bridges",
+    "adult and baby GPU playback incl release/recovery"
+  ],
+  "notes": [
+    "Release RIFE source indices 5..11 excluded after opaque doubled-contour inspection. Monotonic clean-frame retiming; same image held at most twice. Central release pose change is deliberately brisk.",
+    "Existing engine speech and dizzy ring effects retained; only detached marks in source bitmap removed.",
+    "GPU scenario is deterministic motion-state sampling, not manual native-window dragging."
+  ]
+}

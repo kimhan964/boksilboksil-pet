@@ -1,0 +1,4675 @@
+[
+  {
+    "species": "owl",
+    "stage": "adult",
+    "captures": 289,
+    "head_band": [
+      120,
+      150
+    ],
+    "root_speed": 3.5017772910757836,
+    "head_offset_range_px": 0.5853906366075989,
+    "head_100ms_travel_min_px": 0.16427988225530044,
+    "head_100ms_travel_max_px": 0.5557483770842282,
+    "head_100ms_speed_min": 1.6429576417917682,
+    "head_100ms_speed_max": 5.557557871613711,
+    "reversal_windows_over_quarter_pixel": 0,
+    "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+    "samples": [
+      {
+        "time": 0.033329,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0000.png",
+        "head_x": 860.2015745492652,
+        "head_y": 545.1116022247897,
+        "root_x": 863.882507324219,
+        "root_y": 598.559997558594,
+        "head_offset": -3.680932774953817,
+        "head_offset_y": -53.44839533380423,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.0499956666666667,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0001.png",
+        "head_x": 860.1418089871793,
+        "head_y": 545.1095828772137,
+        "root_x": 863.82373046875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6819214815707255,
+        "head_offset_y": -53.450414681380266,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.0666623333333333,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0002.png",
+        "head_x": 860.0724416797311,
+        "head_y": 545.1089999026457,
+        "root_x": 863.764953613281,
+        "root_y": 598.559997558594,
+        "head_offset": -3.692511933549895,
+        "head_offset_y": -53.4509976559483,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.0833273333333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0003.png",
+        "head_x": 859.9142655557049,
+        "head_y": 545.1149509474533,
+        "root_x": 863.706176757813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7919112021080537,
+        "head_offset_y": -53.4450466111407,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.099994,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0004.png",
+        "head_x": 859.8594996605703,
+        "head_y": 545.1191599620914,
+        "root_x": 863.647399902344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7879002417736274,
+        "head_offset_y": -53.44083759650255,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.116660666666667,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0005.png",
+        "head_x": 859.761885577501,
+        "head_y": 545.1213989075442,
+        "root_x": 863.588623046875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.826737469374052,
+        "head_offset_y": -53.4385986510498,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.133327333333333,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0006.png",
+        "head_x": 859.7044963926128,
+        "head_y": 545.1210531086648,
+        "root_x": 863.529846191406,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8253497987932406,
+        "head_offset_y": -53.43894444992918,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.149994,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0007.png",
+        "head_x": 859.6298541447671,
+        "head_y": 545.1220844905814,
+        "root_x": 863.471069335938,
+        "root_y": 598.559997558594,
+        "head_offset": -3.841215191170818,
+        "head_offset_y": -53.43791306801256,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.166660666666667,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0008.png",
+        "head_x": 859.5529876649407,
+        "head_y": 545.1196141219797,
+        "root_x": 863.412353515625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8593658506842985,
+        "head_offset_y": -53.4403834366143,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.183327333333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0009.png",
+        "head_x": 859.4913648538293,
+        "head_y": 545.1147252850657,
+        "root_x": 863.353576660156,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8622118063267408,
+        "head_offset_y": -53.4452722735283,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.199994,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0010.png",
+        "head_x": 859.3604352532254,
+        "head_y": 545.0930106695531,
+        "root_x": 863.294799804688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9343645514625223,
+        "head_offset_y": -53.46698688904087,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.216660666666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0011.png",
+        "head_x": 859.2683430053798,
+        "head_y": 545.0877641611194,
+        "root_x": 863.236022949219,
+        "root_y": 598.559997558594,
+        "head_offset": -3.96767994383913,
+        "head_offset_y": -53.47223339747461,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.233327333333333,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0012.png",
+        "head_x": 859.2083904569893,
+        "head_y": 545.0851176075269,
+        "root_x": 863.17724609375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.968855636760736,
+        "head_offset_y": -53.47487995106712,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.249994,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0013.png",
+        "head_x": 859.0950603496556,
+        "head_y": 545.0831849325405,
+        "root_x": 863.118469238281,
+        "root_y": 598.559997558594,
+        "head_offset": -4.023408888625454,
+        "head_offset_y": -53.476812626053515,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.266660666666667,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0014.png",
+        "head_x": 859.0386829426931,
+        "head_y": 545.0865990994766,
+        "root_x": 863.059692382813,
+        "root_y": 598.559997558594,
+        "head_offset": -4.021009440119883,
+        "head_offset_y": -53.473398459117334,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.283319333333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0015.png",
+        "head_x": 858.9688446588929,
+        "head_y": 545.089793593352,
+        "root_x": 863.0009765625,
+        "root_y": 598.559997558594,
+        "head_offset": -4.032131903607137,
+        "head_offset_y": -53.47020396524192,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.299986,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0016.png",
+        "head_x": 858.8989838753447,
+        "head_y": 545.0918900990663,
+        "root_x": 862.942199707031,
+        "root_y": 598.559997558594,
+        "head_offset": -4.043215831686325,
+        "head_offset_y": -53.46810745952769,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.316652666666667,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0017.png",
+        "head_x": 858.8373273216941,
+        "head_y": 545.0920705318023,
+        "root_x": 862.883422851563,
+        "root_y": 598.559997558594,
+        "head_offset": -4.046095529868808,
+        "head_offset_y": -53.4679270267917,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.333319333333333,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0018.png",
+        "head_x": 858.7230857376439,
+        "head_y": 545.0911019007764,
+        "root_x": 862.824645996094,
+        "root_y": 598.559997558594,
+        "head_offset": -4.101560258450036,
+        "head_offset_y": -53.4688956578176,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.349986,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0019.png",
+        "head_x": 858.5631500444117,
+        "head_y": 545.0782081147664,
+        "root_x": 862.765869140625,
+        "root_y": 598.559997558594,
+        "head_offset": -4.202719096213286,
+        "head_offset_y": -53.48178944382755,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.366641333333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0020.png",
+        "head_x": 858.5069176653633,
+        "head_y": 545.0743975964215,
+        "root_x": 862.707153320313,
+        "root_y": 598.559997558594,
+        "head_offset": -4.200235654949665,
+        "head_offset_y": -53.4855999621725,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.383308,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0021.png",
+        "head_x": 858.4383896588272,
+        "head_y": 545.0712431409904,
+        "root_x": 862.648376464844,
+        "root_y": 598.559997558594,
+        "head_offset": -4.209986806016786,
+        "head_offset_y": -53.48875441760356,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.399974666666667,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0022.png",
+        "head_x": 858.3874369970672,
+        "head_y": 545.0686069221013,
+        "root_x": 862.589599609375,
+        "root_y": 598.559997558594,
+        "head_offset": -4.202162612307802,
+        "head_offset_y": -53.491390636492724,
+        "body_bbox_size": [
+          62,
+          71
+        ]
+      },
+      {
+        "time": 0.416641333333333,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0023.png",
+        "head_x": 858.3140259557202,
+        "head_y": 545.0681044001221,
+        "root_x": 862.530883789063,
+        "root_y": 598.559997558594,
+        "head_offset": -4.216857833342715,
+        "head_offset_y": -53.49189315847184,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.433305333333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0024.png",
+        "head_x": 858.2734648953555,
+        "head_y": 545.0719105798818,
+        "root_x": 862.472106933594,
+        "root_y": 598.559997558594,
+        "head_offset": -4.198642038238518,
+        "head_offset_y": -53.488086978712204,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.449972,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0025.png",
+        "head_x": 858.2131734077298,
+        "head_y": 545.0752593705361,
+        "root_x": 862.413330078125,
+        "root_y": 598.559997558594,
+        "head_offset": -4.200156670395245,
+        "head_offset_y": -53.48473818805792,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.466638666666667,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0026.png",
+        "head_x": 858.1588433970935,
+        "head_y": 545.081180886067,
+        "root_x": 862.354553222656,
+        "root_y": 598.559997558594,
+        "head_offset": -4.195709825562517,
+        "head_offset_y": -53.47881667252693,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.483305333333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0027.png",
+        "head_x": 858.1209566837479,
+        "head_y": 545.1401941263472,
+        "root_x": 862.295776367188,
+        "root_y": 598.559997558594,
+        "head_offset": -4.1748196834400915,
+        "head_offset_y": -53.419803432246795,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.499972,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0028.png",
+        "head_x": 858.0506484319737,
+        "head_y": 545.1445076969718,
+        "root_x": 862.236999511719,
+        "root_y": 598.559997558594,
+        "head_offset": -4.186351079745236,
+        "head_offset_y": -53.41548986162218,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.516638666666667,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0029.png",
+        "head_x": 858.025904863536,
+        "head_y": 545.1582658498862,
+        "root_x": 862.17822265625,
+        "root_y": 598.559997558594,
+        "head_offset": -4.15231779271403,
+        "head_offset_y": -53.40173170870776,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.533305333333333,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0030.png",
+        "head_x": 857.9724145852053,
+        "head_y": 545.1609689689419,
+        "root_x": 862.119506835938,
+        "root_y": 598.559997558594,
+        "head_offset": -4.147092250732612,
+        "head_offset_y": -53.39902858965206,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.549972,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0031.png",
+        "head_x": 858.0121907578459,
+        "head_y": 545.1621732026144,
+        "root_x": 862.060729980469,
+        "root_y": 598.559997558594,
+        "head_offset": -4.048539222623049,
+        "head_offset_y": -53.39782435597954,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.566636333333334,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0032.png",
+        "head_x": 857.976223866021,
+        "head_y": 545.1750431694303,
+        "root_x": 862.001953125,
+        "root_y": 598.559997558594,
+        "head_offset": -4.025729258979027,
+        "head_offset_y": -53.38495438916368,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.583299333333334,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0033.png",
+        "head_x": 857.9185160906645,
+        "head_y": 545.1783590360469,
+        "root_x": 861.943176269531,
+        "root_y": 598.559997558594,
+        "head_offset": -4.0246601788664975,
+        "head_offset_y": -53.381638522547064,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 0.599966,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0034.png",
+        "head_x": 857.8805311387025,
+        "head_y": 545.232052339774,
+        "root_x": 861.884399414063,
+        "root_y": 598.559997558594,
+        "head_offset": -4.003868275360446,
+        "head_offset_y": -53.32794521881999,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.616632666666667,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0035.png",
+        "head_x": 857.8223232457078,
+        "head_y": 545.2390858960115,
+        "root_x": 861.82568359375,
+        "root_y": 598.559997558594,
+        "head_offset": -4.003360348042179,
+        "head_offset_y": -53.32091166258249,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.633299333333334,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0036.png",
+        "head_x": 857.764373226393,
+        "head_y": 545.238066917025,
+        "root_x": 861.766906738281,
+        "root_y": 598.559997558594,
+        "head_offset": -4.002533511888032,
+        "head_offset_y": -53.321930641569,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.649966,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0037.png",
+        "head_x": 857.7297953366905,
+        "head_y": 545.2683670233984,
+        "root_x": 861.708129882813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9783345461224826,
+        "head_offset_y": -53.29163053519562,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.666632666666667,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0038.png",
+        "head_x": 857.6707952708097,
+        "head_y": 545.2710722545521,
+        "root_x": 861.649353027344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9785577565343146,
+        "head_offset_y": -53.28892530404187,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.683299333333334,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0039.png",
+        "head_x": 857.6302395107401,
+        "head_y": 545.2775976574499,
+        "root_x": 861.590576171875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9603366611348747,
+        "head_offset_y": -53.28239990114412,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.699966000000001,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0040.png",
+        "head_x": 857.6809208057903,
+        "head_y": 545.2863038836474,
+        "root_x": 861.531799316406,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8508785106157575,
+        "head_offset_y": -53.27369367494657,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.716632666666667,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0041.png",
+        "head_x": 857.6187789904502,
+        "head_y": 545.2868963165075,
+        "root_x": 861.473022460938,
+        "root_y": 598.559997558594,
+        "head_offset": -3.854243470487745,
+        "head_offset_y": -53.273101242086454,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.733299333333334,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0042.png",
+        "head_x": 857.5690598471914,
+        "head_y": 545.3029962944081,
+        "root_x": 861.414245605469,
+        "root_y": 598.559997558594,
+        "head_offset": -3.84518575827758,
+        "head_offset_y": -53.257001264185874,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.749966000000001,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0043.png",
+        "head_x": 857.5187554221347,
+        "head_y": 545.3705469642931,
+        "root_x": 861.355529785156,
+        "root_y": 598.559997558594,
+        "head_offset": -3.836774363021277,
+        "head_offset_y": -53.189450594300865,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.766632666666667,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0044.png",
+        "head_x": 857.4527865962414,
+        "head_y": 545.367597942333,
+        "root_x": 861.296752929688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8439663334465877,
+        "head_offset_y": -53.192399616261014,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 0.783299333333334,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0045.png",
+        "head_x": 857.3967109864628,
+        "head_y": 545.3672525056936,
+        "root_x": 861.237976074219,
+        "root_y": 598.559997558594,
+        "head_offset": -3.841265087756142,
+        "head_offset_y": -53.192745052900364,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 0.799966000000001,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0046.png",
+        "head_x": 857.3389414627086,
+        "head_y": 545.3654531419079,
+        "root_x": 861.17919921875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.84025775604141,
+        "head_offset_y": -53.194544416686085,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.816632666666668,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0047.png",
+        "head_x": 857.2862851965286,
+        "head_y": 545.3666984768986,
+        "root_x": 861.120422363281,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8341371667523845,
+        "head_offset_y": -53.193299081695386,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.833299333333334,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0048.png",
+        "head_x": 857.2444766551098,
+        "head_y": 545.3606863855616,
+        "root_x": 861.061645507813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.817168852703162,
+        "head_offset_y": -53.199311173032356,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.849966000000001,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0049.png",
+        "head_x": 857.1904621005948,
+        "head_y": 545.358787686951,
+        "root_x": 861.002868652344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.812406551749177,
+        "head_offset_y": -53.20120987164296,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.866632666666668,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0050.png",
+        "head_x": 857.1390607649862,
+        "head_y": 545.2851427302389,
+        "root_x": 860.944091796875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8050310318888023,
+        "head_offset_y": -53.274854828355046,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.883299333333334,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0051.png",
+        "head_x": 857.0747019596472,
+        "head_y": 545.2736581788413,
+        "root_x": 860.885375976563,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8106740169157547,
+        "head_offset_y": -53.28633937975269,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.899966000000001,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0052.png",
+        "head_x": 857.0117700424963,
+        "head_y": 545.2747798446123,
+        "root_x": 860.826599121094,
+        "root_y": 598.559997558594,
+        "head_offset": -3.814829078597654,
+        "head_offset_y": -53.28521771398164,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.916632666666668,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0053.png",
+        "head_x": 856.9616174433916,
+        "head_y": 545.27580725489,
+        "root_x": 860.767822265625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8062048222334397,
+        "head_offset_y": -53.28419030370401,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.933299333333335,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0054.png",
+        "head_x": 856.9119320217721,
+        "head_y": 545.2808879485385,
+        "root_x": 860.709045410156,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7971133883838775,
+        "head_offset_y": -53.27910961005546,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.949966000000001,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0055.png",
+        "head_x": 856.8768962463568,
+        "head_y": 545.2173027920753,
+        "root_x": 860.650268554688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7733723083312043,
+        "head_offset_y": -53.34269476651866,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.966632666666668,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0056.png",
+        "head_x": 856.8147445067425,
+        "head_y": 545.2095912514661,
+        "root_x": 860.591491699219,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7767471924764777,
+        "head_offset_y": -53.350406307127855,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.983299333333335,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0057.png",
+        "head_x": 856.758501476086,
+        "head_y": 545.2087195843233,
+        "root_x": 860.53271484375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.774213367663947,
+        "head_offset_y": -53.351277974270715,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 0.999966000000001,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0058.png",
+        "head_x": 856.7073579896166,
+        "head_y": 545.1821554800197,
+        "root_x": 860.473937988281,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7665799986643833,
+        "head_offset_y": -53.377842078574304,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.01662233333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0059.png",
+        "head_x": 856.6488390956099,
+        "head_y": 545.1633512453952,
+        "root_x": 860.415222167969,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7663830723590763,
+        "head_offset_y": -53.396646313198744,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.033289,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0060.png",
+        "head_x": 856.5914355451583,
+        "head_y": 545.1586962989006,
+        "root_x": 860.3564453125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7650097673416667,
+        "head_offset_y": -53.401301259693355,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.04995566666667,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0061.png",
+        "head_x": 856.5294728641911,
+        "head_y": 545.1196349742182,
+        "root_x": 860.297668457031,
+        "root_y": 598.559997558594,
+        "head_offset": -3.768195592839902,
+        "head_offset_y": -53.44036258437575,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 1.06662233333333,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0062.png",
+        "head_x": 856.476558810433,
+        "head_y": 545.1144634399752,
+        "root_x": 860.238952636719,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7623938262860293,
+        "head_offset_y": -53.44553411861875,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 1.083289,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0063.png",
+        "head_x": 856.41669335185,
+        "head_y": 545.1017329077187,
+        "root_x": 860.18017578125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.763482429400028,
+        "head_offset_y": -53.45826465087532,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 1.09995566666667,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0064.png",
+        "head_x": 856.3884464894456,
+        "head_y": 545.0615425951737,
+        "root_x": 860.121398925781,
+        "root_y": 598.559997558594,
+        "head_offset": -3.732952436335381,
+        "head_offset_y": -53.49845496342027,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 1.11662233333333,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0065.png",
+        "head_x": 856.3305901345532,
+        "head_y": 545.0616917660404,
+        "root_x": 860.062622070313,
+        "root_y": 598.559997558594,
+        "head_offset": -3.732031935759778,
+        "head_offset_y": -53.49830579255354,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 1.133289,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0066.png",
+        "head_x": 856.2696966143434,
+        "head_y": 545.0515303301895,
+        "root_x": 860.003845214844,
+        "root_y": 598.559997558594,
+        "head_offset": -3.734148600500589,
+        "head_offset_y": -53.50846722840447,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.14995566666667,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0067.png",
+        "head_x": 856.1985765053105,
+        "head_y": 545.0462150567859,
+        "root_x": 859.945068359375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.746491854064516,
+        "head_offset_y": -53.51378250180812,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.16662233333333,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0068.png",
+        "head_x": 856.1383249537533,
+        "head_y": 545.049882752784,
+        "root_x": 859.886291503906,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7479665501526824,
+        "head_offset_y": -53.51011480580996,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.183289,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0069.png",
+        "head_x": 856.0939021755389,
+        "head_y": 544.9809968588476,
+        "root_x": 859.827514648438,
+        "root_y": 598.559997558594,
+        "head_offset": -3.73361247289904,
+        "head_offset_y": -53.579000699746416,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.19995566666667,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0070.png",
+        "head_x": 856.0371820351082,
+        "head_y": 544.9827316898085,
+        "root_x": 859.768798828125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7316167930167694,
+        "head_offset_y": -53.5772658687855,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.21662233333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0071.png",
+        "head_x": 855.9870417970126,
+        "head_y": 544.9760728209828,
+        "root_x": 859.710021972656,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7229801756434426,
+        "head_offset_y": -53.58392473761114,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.233289,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0072.png",
+        "head_x": 855.9326309216165,
+        "head_y": 544.9831660344519,
+        "root_x": 859.651245117188,
+        "root_y": 598.559997558594,
+        "head_offset": -3.71861419557149,
+        "head_offset_y": -53.57683152414211,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.24995566666667,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0073.png",
+        "head_x": 855.8754005279498,
+        "head_y": 544.9830657612937,
+        "root_x": 859.592468261719,
+        "root_y": 598.559997558594,
+        "head_offset": -3.717067733769227,
+        "head_offset_y": -53.57693179730029,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.26661533333333,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0074.png",
+        "head_x": 855.8194277933679,
+        "head_y": 544.9871211995417,
+        "root_x": 859.53369140625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.714263612882064,
+        "head_offset_y": -53.572876359052316,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.283282,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0075.png",
+        "head_x": 855.7642777862702,
+        "head_y": 544.9950053502237,
+        "root_x": 859.474975585938,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7106977996677415,
+        "head_offset_y": -53.56499220837031,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.29994866666667,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0076.png",
+        "head_x": 855.7053672973962,
+        "head_y": 544.9926839812443,
+        "root_x": 859.416198730469,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7108314330728263,
+        "head_offset_y": -53.56731357734964,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.31661533333333,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0077.png",
+        "head_x": 855.623210135442,
+        "head_y": 545.0277395613496,
+        "root_x": 859.357421875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7342117395579635,
+        "head_offset_y": -53.532257997244415,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.33327933333333,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0078.png",
+        "head_x": 855.5650396585322,
+        "head_y": 545.0272311893549,
+        "root_x": 859.298645019531,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7336053609988085,
+        "head_offset_y": -53.532766369239084,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 1.349946,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0079.png",
+        "head_x": 855.5168604826471,
+        "head_y": 545.0430449043316,
+        "root_x": 859.239868164063,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7230076814158792,
+        "head_offset_y": -53.516952654262354,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.36661266666667,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0080.png",
+        "head_x": 855.4732366216642,
+        "head_y": 545.0455524033721,
+        "root_x": 859.181091308594,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7078546869297497,
+        "head_offset_y": -53.51444515522189,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 1.38327933333333,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0081.png",
+        "head_x": 855.4144058677412,
+        "head_y": 545.0452148611005,
+        "root_x": 859.122314453125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.707908585383848,
+        "head_offset_y": -53.5147826974935,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 1.399946,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0082.png",
+        "head_x": 855.3694796882016,
+        "head_y": 545.053304646814,
+        "root_x": 859.063598632813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6941189446113185,
+        "head_offset_y": -53.506692911779965,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 1.41661266666667,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0083.png",
+        "head_x": 855.3135149801693,
+        "head_y": 545.0568355397149,
+        "root_x": 859.004821777344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6913067971746614,
+        "head_offset_y": -53.50316201887904,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 1.43327933333333,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0084.png",
+        "head_x": 855.253153877059,
+        "head_y": 545.0565622070443,
+        "root_x": 858.946044921875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6928910448159513,
+        "head_offset_y": -53.50343535154968,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.449946,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0085.png",
+        "head_x": 855.2006786006785,
+        "head_y": 545.0524327667184,
+        "root_x": 858.887268066406,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6865894657274794,
+        "head_offset_y": -53.50756479187555,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.46661266666667,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0086.png",
+        "head_x": 855.1388146197345,
+        "head_y": 545.0525948157159,
+        "root_x": 858.828491210938,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6896765912034653,
+        "head_offset_y": -53.50740274287807,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.48327933333333,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0087.png",
+        "head_x": 855.1018280949327,
+        "head_y": 545.0532125293992,
+        "root_x": 858.769714355469,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6678862605363065,
+        "head_offset_y": -53.506785029194816,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.499946,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0088.png",
+        "head_x": 855.0660888008672,
+        "head_y": 545.0789251829946,
+        "root_x": 858.7109375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.644848699132808,
+        "head_offset_y": -53.48107237559941,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.51661266666667,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0089.png",
+        "head_x": 855.0131203040219,
+        "head_y": 545.08478017971,
+        "root_x": 858.652221679688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.639101375666087,
+        "head_offset_y": -53.47521737888394,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.53327933333333,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0090.png",
+        "head_x": 854.9319535262915,
+        "head_y": 545.1164694475292,
+        "root_x": 858.593444824219,
+        "root_y": 598.559997558594,
+        "head_offset": -3.661491297927455,
+        "head_offset_y": -53.44352811106478,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.549946,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0091.png",
+        "head_x": 854.8783307334911,
+        "head_y": 545.120941310656,
+        "root_x": 858.53466796875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6563372352588885,
+        "head_offset_y": -53.43905624793797,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.56661266666667,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0092.png",
+        "head_x": 854.8100600273126,
+        "head_y": 545.1245742892518,
+        "root_x": 858.475891113281,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6658310859684207,
+        "head_offset_y": -53.43542326934221,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.58327933333333,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0093.png",
+        "head_x": 854.7515099223468,
+        "head_y": 545.1250977798518,
+        "root_x": 858.417114257813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.665604335466128,
+        "head_offset_y": -53.43489977874219,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.599946,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0094.png",
+        "head_x": 854.6933497702416,
+        "head_y": 545.1246170693037,
+        "root_x": 858.358337402344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6649876321023385,
+        "head_offset_y": -53.43538048929031,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 1.61661266666667,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0095.png",
+        "head_x": 854.6934341381824,
+        "head_y": 545.1234713858204,
+        "root_x": 858.358154296875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.664720158692603,
+        "head_offset_y": -53.4365261727736,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.63327933333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0096.png",
+        "head_x": 854.6365151586433,
+        "head_y": 545.1228888455774,
+        "root_x": 858.299377441406,
+        "root_y": 598.559997558594,
+        "head_offset": -3.662862282762717,
+        "head_offset_y": -53.43710871301653,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.649946,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0097.png",
+        "head_x": 854.5731087746669,
+        "head_y": 545.1224391670842,
+        "root_x": 858.240600585938,
+        "root_y": 598.559997558594,
+        "head_offset": -3.66749181127102,
+        "head_offset_y": -53.43755839150981,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.66661266666667,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0098.png",
+        "head_x": 854.5212293659442,
+        "head_y": 545.1214432740042,
+        "root_x": 858.181823730469,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6605943645247407,
+        "head_offset_y": -53.43855428458983,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.68327933333333,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0099.png",
+        "head_x": 854.4526905724065,
+        "head_y": 545.1162967395762,
+        "root_x": 858.123046875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.670356302593518,
+        "head_offset_y": -53.44370081901775,
+        "body_bbox_size": [
+          62,
+          71
+        ]
+      },
+      {
+        "time": 1.699946,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0100.png",
+        "head_x": 854.3003524655774,
+        "head_y": 545.1036511128899,
+        "root_x": 858.064331054688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.763978589110593,
+        "head_offset_y": -53.45634644570407,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.71661266666667,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0101.png",
+        "head_x": 854.2391279503606,
+        "head_y": 545.1042768885334,
+        "root_x": 858.005554199219,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7664262488583518,
+        "head_offset_y": -53.4557206700606,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.73327933333333,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0102.png",
+        "head_x": 854.1314685173942,
+        "head_y": 545.1025805304629,
+        "root_x": 857.94677734375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8153088263558175,
+        "head_offset_y": -53.45741702813109,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.749946,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0103.png",
+        "head_x": 854.0457224270867,
+        "head_y": 545.1066811934295,
+        "root_x": 857.888000488281,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8422780611942926,
+        "head_offset_y": -53.45331636516448,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.76661266666667,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0104.png",
+        "head_x": 853.979136847398,
+        "head_y": 545.1103561551998,
+        "root_x": 857.829223632813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8500867854149874,
+        "head_offset_y": -53.44964140339414,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.78327733333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0105.png",
+        "head_x": 853.905497527035,
+        "head_y": 545.1085455612373,
+        "root_x": 857.770446777344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.864949250308996,
+        "head_offset_y": -53.451451997356685,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.799944,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0106.png",
+        "head_x": 853.852349466099,
+        "head_y": 545.1115908336101,
+        "root_x": 857.711669921875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8593204557760146,
+        "head_offset_y": -53.4484067249839,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.81659833333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0107.png",
+        "head_x": 853.7257708955024,
+        "head_y": 545.1109262843778,
+        "root_x": 857.652954101563,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9271832060605902,
+        "head_offset_y": -53.44907127421618,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.833265,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0108.png",
+        "head_x": 853.6408753432438,
+        "head_y": 545.1094481546337,
+        "root_x": 857.594177246094,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9533019028501712,
+        "head_offset_y": -53.45054940396028,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.84993166666667,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0109.png",
+        "head_x": 853.5871877626491,
+        "head_y": 545.108579593209,
+        "root_x": 857.535461425781,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9482736631318858,
+        "head_offset_y": -53.45141796538496,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.86659833333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0110.png",
+        "head_x": 853.4658887195429,
+        "head_y": 545.0924304581071,
+        "root_x": 857.476684570313,
+        "root_y": 598.559997558594,
+        "head_offset": -4.010795850770023,
+        "head_offset_y": -53.46756710048692,
+        "body_bbox_size": [
+          62,
+          71
+        ]
+      },
+      {
+        "time": 1.88326233333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0111.png",
+        "head_x": 853.4074071587991,
+        "head_y": 545.089587353795,
+        "root_x": 857.417907714844,
+        "root_y": 598.559997558594,
+        "head_offset": -4.010500556044917,
+        "head_offset_y": -53.47041020479901,
+        "body_bbox_size": [
+          62,
+          71
+        ]
+      },
+      {
+        "time": 1.899929,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0112.png",
+        "head_x": 853.3303619637869,
+        "head_y": 545.0833895076447,
+        "root_x": 857.359130859375,
+        "root_y": 598.559997558594,
+        "head_offset": -4.028768895588087,
+        "head_offset_y": -53.47660805094927,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.91659566666667,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0113.png",
+        "head_x": 853.2515618659897,
+        "head_y": 545.0842485437674,
+        "root_x": 857.300354003906,
+        "root_y": 598.559997558594,
+        "head_offset": -4.04879213791628,
+        "head_offset_y": -53.47574901482653,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.93326233333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0114.png",
+        "head_x": 853.1870532061857,
+        "head_y": 545.0840274145307,
+        "root_x": 857.241577148438,
+        "root_y": 598.559997558594,
+        "head_offset": -4.054523942252217,
+        "head_offset_y": -53.47597014406324,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.949929,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0115.png",
+        "head_x": 853.0733705760331,
+        "head_y": 545.0830018464962,
+        "root_x": 857.182800292969,
+        "root_y": 598.559997558594,
+        "head_offset": -4.109429716935892,
+        "head_offset_y": -53.47699571209773,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.96659566666667,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0116.png",
+        "head_x": 852.9107392798066,
+        "head_y": 545.0860495174825,
+        "root_x": 857.124084472656,
+        "root_y": 598.559997558594,
+        "head_offset": -4.213345192849374,
+        "head_offset_y": -53.4739480411115,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.98326233333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0117.png",
+        "head_x": 852.8572399955785,
+        "head_y": 545.0875250801392,
+        "root_x": 857.065307617188,
+        "root_y": 598.559997558594,
+        "head_offset": -4.208067621609416,
+        "head_offset_y": -53.47247247845473,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 1.999929,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0118.png",
+        "head_x": 852.7921958248165,
+        "head_y": 545.0925409643803,
+        "root_x": 857.006530761719,
+        "root_y": 598.559997558594,
+        "head_offset": -4.214334936902446,
+        "head_offset_y": -53.46745659421367,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.01658733333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0119.png",
+        "head_x": 852.7343806022913,
+        "head_y": 545.0912484460187,
+        "root_x": 856.94775390625,
+        "root_y": 598.559997558594,
+        "head_offset": -4.213373303958747,
+        "head_offset_y": -53.468749112575324,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.033254,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0120.png",
+        "head_x": 852.6731336183215,
+        "head_y": 545.0849637511224,
+        "root_x": 856.889038085938,
+        "root_y": 598.559997558594,
+        "head_offset": -4.215904467616497,
+        "head_offset_y": -53.47503380747162,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.04992066666667,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0121.png",
+        "head_x": 852.6183041398072,
+        "head_y": 545.0845216237586,
+        "root_x": 856.830261230469,
+        "root_y": 598.559997558594,
+        "head_offset": -4.211957090661826,
+        "head_offset_y": -53.475475934835345,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.06658733333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0122.png",
+        "head_x": 852.5570506010529,
+        "head_y": 545.0796198302239,
+        "root_x": 856.771484375,
+        "root_y": 598.559997558594,
+        "head_offset": -4.214433773947121,
+        "head_offset_y": -53.48037772837006,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.08324133333333,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0123.png",
+        "head_x": 852.5049424554575,
+        "head_y": 545.0809582927893,
+        "root_x": 856.712768554688,
+        "root_y": 598.559997558594,
+        "head_offset": -4.207826099230488,
+        "head_offset_y": -53.47903926580466,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.099908,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0124.png",
+        "head_x": 852.4826668196297,
+        "head_y": 545.1390467256924,
+        "root_x": 856.653991699219,
+        "root_y": 598.559997558594,
+        "head_offset": -4.171324879589292,
+        "head_offset_y": -53.42095083290155,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.11656633333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0125.png",
+        "head_x": 852.4315080283939,
+        "head_y": 545.134199236484,
+        "root_x": 856.59521484375,
+        "root_y": 598.559997558594,
+        "head_offset": -4.163706815356136,
+        "head_offset_y": -53.42579832210993,
+        "body_bbox_size": [
+          62,
+          71
+        ]
+      },
+      {
+        "time": 2.13323233333333,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0126.png",
+        "head_x": 852.4080744353548,
+        "head_y": 545.1487217846613,
+        "root_x": 856.536499023438,
+        "root_y": 598.559997558594,
+        "head_offset": -4.128424588083135,
+        "head_offset_y": -53.41127577393263,
+        "body_bbox_size": [
+          62,
+          71
+        ]
+      },
+      {
+        "time": 2.14989833333333,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0127.png",
+        "head_x": 852.3481267231609,
+        "head_y": 545.1506402124456,
+        "root_x": 856.477722167969,
+        "root_y": 598.559997558594,
+        "head_offset": -4.1295954448080465,
+        "head_offset_y": -53.40935734614834,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.166565,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0128.png",
+        "head_x": 852.3763396899623,
+        "head_y": 545.1656451460312,
+        "root_x": 856.4189453125,
+        "root_y": 598.559997558594,
+        "head_offset": -4.042605622537735,
+        "head_offset_y": -53.39435241256274,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.18323166666666,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0129.png",
+        "head_x": 852.3406625732022,
+        "head_y": 545.1734740799848,
+        "root_x": 856.360168457031,
+        "root_y": 598.559997558594,
+        "head_offset": -4.019505883828856,
+        "head_offset_y": -53.386523478609206,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.19989833333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0130.png",
+        "head_x": 852.2711025189521,
+        "head_y": 545.1688404303139,
+        "root_x": 856.301391601563,
+        "root_y": 598.559997558594,
+        "head_offset": -4.030289082610807,
+        "head_offset_y": -53.39115712828004,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.216565,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0131.png",
+        "head_x": 852.2156936648771,
+        "head_y": 545.2147123439308,
+        "root_x": 856.242614746094,
+        "root_y": 598.559997558594,
+        "head_offset": -4.026921081216869,
+        "head_offset_y": -53.345285214663136,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.23323166666666,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0132.png",
+        "head_x": 852.1673103729643,
+        "head_y": 545.2189712032094,
+        "root_x": 856.183837890625,
+        "root_y": 598.559997558594,
+        "head_offset": -4.016527517660734,
+        "head_offset_y": -53.34102635538454,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.24989833333333,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0133.png",
+        "head_x": 852.1117990249077,
+        "head_y": 545.2204905380687,
+        "root_x": 856.125122070313,
+        "root_y": 598.559997558594,
+        "head_offset": -4.013323045405286,
+        "head_offset_y": -53.339507020525275,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.266565,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0134.png",
+        "head_x": 852.0908923486179,
+        "head_y": 545.2532510274032,
+        "root_x": 856.066345214844,
+        "root_y": 598.559997558594,
+        "head_offset": -3.975452866226078,
+        "head_offset_y": -53.30674653119081,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.28323166666666,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0135.png",
+        "head_x": 852.0413005601984,
+        "head_y": 545.2573468490125,
+        "root_x": 856.007568359375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9662677991766486,
+        "head_offset_y": -53.302650709581485,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.29989333333333,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0136.png",
+        "head_x": 851.9974660837181,
+        "head_y": 545.2688884190136,
+        "root_x": 855.948791503906,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9513254201879136,
+        "head_offset_y": -53.291109139580385,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.31656,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0137.png",
+        "head_x": 852.0303480316356,
+        "head_y": 545.2712555433694,
+        "root_x": 855.890014648438,
+        "root_y": 598.559997558594,
+        "head_offset": -3.859666616802315,
+        "head_offset_y": -53.28874201522456,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.33322666666666,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0138.png",
+        "head_x": 851.9606825961816,
+        "head_y": 545.273706081714,
+        "root_x": 855.831237792969,
+        "root_y": 598.559997558594,
+        "head_offset": -3.870555196787336,
+        "head_offset_y": -53.286291476880024,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.34989333333333,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0139.png",
+        "head_x": 851.9182771307833,
+        "head_y": 545.2908639967751,
+        "root_x": 855.772521972656,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8542448418727417,
+        "head_offset_y": -53.269133561818876,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.36656,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0140.png",
+        "head_x": 851.8835088346757,
+        "head_y": 545.3684358944379,
+        "root_x": 855.713745117188,
+        "root_y": 598.559997558594,
+        "head_offset": -3.83023628251226,
+        "head_offset_y": -53.1915616641561,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.38322633333333,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0141.png",
+        "head_x": 851.8322927094406,
+        "head_y": 545.3723747897252,
+        "root_x": 855.654968261719,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8226755522783833,
+        "head_offset_y": -53.18762276886878,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.399893,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0142.png",
+        "head_x": 851.7888711880619,
+        "head_y": 545.3761513661559,
+        "root_x": 855.59619140625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8073202181881243,
+        "head_offset_y": -53.18384619243807,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.41655966666666,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0143.png",
+        "head_x": 851.7334239457701,
+        "head_y": 545.3765049980215,
+        "root_x": 855.537414550781,
+        "root_y": 598.559997558594,
+        "head_offset": -3.803990605010881,
+        "head_offset_y": -53.18349256057252,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.43321933333333,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0144.png",
+        "head_x": 851.6787999132766,
+        "head_y": 545.378420326314,
+        "root_x": 855.478698730469,
+        "root_y": 598.559997558594,
+        "head_offset": -3.799898817192343,
+        "head_offset_y": -53.181577232280006,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.449886,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0145.png",
+        "head_x": 851.6151923831553,
+        "head_y": 545.3731007799968,
+        "root_x": 855.419921875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8047294918446823,
+        "head_offset_y": -53.1868967785972,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.46654833333333,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0146.png",
+        "head_x": 851.5469828818188,
+        "head_y": 545.3705908888988,
+        "root_x": 855.361145019531,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8141621377121737,
+        "head_offset_y": -53.18940666969513,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.483215,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0147.png",
+        "head_x": 851.4878565439831,
+        "head_y": 545.2939171500436,
+        "root_x": 855.302368164063,
+        "root_y": 598.559997558594,
+        "head_offset": -3.814511620079884,
+        "head_offset_y": -53.26608040855035,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 2.49988166666666,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0148.png",
+        "head_x": 851.4243768866038,
+        "head_y": 545.2749082978091,
+        "root_x": 855.243591308594,
+        "root_y": 598.559997558594,
+        "head_offset": -3.819214421990182,
+        "head_offset_y": -53.285089260784844,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 2.51654833333333,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0149.png",
+        "head_x": 851.3720489608306,
+        "head_y": 545.2739186790561,
+        "root_x": 855.184814453125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.812765492294375,
+        "head_offset_y": -53.286078879537854,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.533215,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0150.png",
+        "head_x": 851.3282068991455,
+        "head_y": 545.2766564890194,
+        "root_x": 855.126098632813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.797891733667484,
+        "head_offset_y": -53.28334106957459,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.54987433333333,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0151.png",
+        "head_x": 851.2714919294217,
+        "head_y": 545.2757698142605,
+        "root_x": 855.067321777344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7958298479222776,
+        "head_offset_y": -53.28422774433352,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.566541,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0152.png",
+        "head_x": 851.2436211980848,
+        "head_y": 545.2008605741007,
+        "root_x": 855.008544921875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7649237237901616,
+        "head_offset_y": -53.35913698449326,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.58320633333333,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0153.png",
+        "head_x": 851.1666226484093,
+        "head_y": 545.1891092059107,
+        "root_x": 854.949768066406,
+        "root_y": 598.559997558594,
+        "head_offset": -3.783145417996707,
+        "head_offset_y": -53.37088835268332,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.599873,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0154.png",
+        "head_x": 851.1001953197726,
+        "head_y": 545.1916537186921,
+        "root_x": 854.891052246094,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7908569263213394,
+        "head_offset_y": -53.368343839901854,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.61653966666666,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0155.png",
+        "head_x": 851.0496183206108,
+        "head_y": 545.173434438965,
+        "root_x": 854.832275390625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7826570700142383,
+        "head_offset_y": -53.38656311962893,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.63320633333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0156.png",
+        "head_x": 850.9950312907167,
+        "head_y": 545.1604704071506,
+        "root_x": 854.773498535156,
+        "root_y": 598.559997558594,
+        "head_offset": -3.778467244439298,
+        "head_offset_y": -53.39952715144341,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.64987233333333,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0157.png",
+        "head_x": 850.9403722849299,
+        "head_y": 545.1634933872662,
+        "root_x": 854.714721679688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.774349394758019,
+        "head_offset_y": -53.39650417132782,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.666539,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0158.png",
+        "head_x": 850.8913603616045,
+        "head_y": 545.1341129475006,
+        "root_x": 854.655944824219,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7645844626144935,
+        "head_offset_y": -53.42588461109335,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.68320566666666,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0159.png",
+        "head_x": 850.8325726315788,
+        "head_y": 545.1359966315789,
+        "root_x": 854.59716796875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7645953371711585,
+        "head_offset_y": -53.42400092701507,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.69987233333333,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0160.png",
+        "head_x": 850.7722510888026,
+        "head_y": 545.1290622004742,
+        "root_x": 854.538391113281,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7661400244784318,
+        "head_offset_y": -53.43093535811977,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.716539,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0161.png",
+        "head_x": 850.7362849828436,
+        "head_y": 545.0816199335192,
+        "root_x": 854.479675292969,
+        "root_y": 598.559997558594,
+        "head_offset": -3.743390310125392,
+        "head_offset_y": -53.47837762507481,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.73320533333333,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0162.png",
+        "head_x": 850.6768001180076,
+        "head_y": 545.0763663061625,
+        "root_x": 854.4208984375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.744098319492423,
+        "head_offset_y": -53.48363125243145,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.74987033333333,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0163.png",
+        "head_x": 850.625613569855,
+        "head_y": 545.0545733973522,
+        "root_x": 854.362121582031,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7365080121760457,
+        "head_offset_y": -53.50542416124176,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.766537,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0164.png",
+        "head_x": 850.5687384693683,
+        "head_y": 545.0466716444397,
+        "root_x": 854.303344726563,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7346062571946277,
+        "head_offset_y": -53.51332591415428,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 2.78320033333333,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0165.png",
+        "head_x": 850.511949234599,
+        "head_y": 545.042992451528,
+        "root_x": 854.244567871094,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7326186364949763,
+        "head_offset_y": -53.517005107065984,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 2.799867,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0166.png",
+        "head_x": 850.4736947362808,
+        "head_y": 544.9758346221535,
+        "root_x": 854.185791015625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.712096279344223,
+        "head_offset_y": -53.58416293644052,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 2.81653366666666,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0167.png",
+        "head_x": 850.407995547661,
+        "head_y": 544.9775283520014,
+        "root_x": 854.127075195313,
+        "root_y": 598.559997558594,
+        "head_offset": -3.719079647651938,
+        "head_offset_y": -53.58246920659258,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 2.83320033333333,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0168.png",
+        "head_x": 850.350810504943,
+        "head_y": 544.9681989148887,
+        "root_x": 854.068298339844,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7174878349010214,
+        "head_offset_y": -53.59179864370526,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.849867,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0169.png",
+        "head_x": 850.2885955396421,
+        "head_y": 544.9728032637414,
+        "root_x": 854.009521484375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.720925944732926,
+        "head_offset_y": -53.587194294852566,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.86653333333333,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0170.png",
+        "head_x": 850.223144563728,
+        "head_y": 544.9736899868301,
+        "root_x": 853.950744628906,
+        "root_y": 598.559997558594,
+        "head_offset": -3.727600065177967,
+        "head_offset_y": -53.58630757176388,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.8832,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0171.png",
+        "head_x": 850.165523204576,
+        "head_y": 544.979756896523,
+        "root_x": 853.891967773438,
+        "root_y": 598.559997558594,
+        "head_offset": -3.726444568862007,
+        "head_offset_y": -53.58024066207099,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 2.89986666666666,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0172.png",
+        "head_x": 850.1073364955394,
+        "head_y": 544.9892793230306,
+        "root_x": 853.833190917969,
+        "root_y": 598.559997558594,
+        "head_offset": -3.72585442242962,
+        "head_offset_y": -53.57071823556339,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.91653333333333,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0173.png",
+        "head_x": 850.05195591297,
+        "head_y": 544.990830722567,
+        "root_x": 853.7744140625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7224581495299844,
+        "head_offset_y": -53.569166836026966,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.9332,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0174.png",
+        "head_x": 849.9861069868778,
+        "head_y": 545.031853169135,
+        "root_x": 853.715637207031,
+        "root_y": 598.559997558594,
+        "head_offset": -3.729530220153265,
+        "head_offset_y": -53.52814438945893,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.94986666666666,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0175.png",
+        "head_x": 849.9294253425663,
+        "head_y": 545.0329123804187,
+        "root_x": 853.656921386719,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7274960441526446,
+        "head_offset_y": -53.5270851781753,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.96652833333333,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0176.png",
+        "head_x": 849.872796655762,
+        "head_y": 545.056933579718,
+        "root_x": 853.59814453125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.725347875487955,
+        "head_offset_y": -53.50306397887596,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.98319333333333,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0177.png",
+        "head_x": 849.8269749350906,
+        "head_y": 545.0605086495825,
+        "root_x": 853.539367675781,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7123927406904613,
+        "head_offset_y": -53.49948890901146,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 2.99986,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0178.png",
+        "head_x": 849.7666372586369,
+        "head_y": 545.060005747933,
+        "root_x": 853.480590820313,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7139535616760213,
+        "head_offset_y": -53.49999181066096,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.01652666666666,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0179.png",
+        "head_x": 849.7240675630017,
+        "head_y": 545.0691553955728,
+        "root_x": 853.421813964844,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6977464018423234,
+        "head_offset_y": -53.49084216302117,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.03319333333333,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0180.png",
+        "head_x": 849.6624941816269,
+        "head_y": 545.0709891736403,
+        "root_x": 853.363098144531,
+        "root_y": 598.559997558594,
+        "head_offset": -3.700603962904097,
+        "head_offset_y": -53.48900838495365,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.04986,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0181.png",
+        "head_x": 849.6031522609749,
+        "head_y": 545.0691848560101,
+        "root_x": 853.304321289063,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7011690280880885,
+        "head_offset_y": -53.49081270258387,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.06652666666666,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0182.png",
+        "head_x": 849.5654033575197,
+        "head_y": 545.0637634207075,
+        "root_x": 853.245544433594,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6801410760742783,
+        "head_offset_y": -53.49623413788652,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.08319333333333,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0183.png",
+        "head_x": 849.5108735321987,
+        "head_y": 545.06126343915,
+        "root_x": 853.186767578125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6758940459262703,
+        "head_offset_y": -53.49873411944395,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.09985733333333,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0184.png",
+        "head_x": 849.4703852346253,
+        "head_y": 545.0636713271499,
+        "root_x": 853.127990722656,
+        "root_y": 598.559997558594,
+        "head_offset": -3.657605488030754,
+        "head_offset_y": -53.49632623144407,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 3.116524,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0185.png",
+        "head_x": 849.425823246215,
+        "head_y": 545.0786577460022,
+        "root_x": 853.069213867188,
+        "root_y": 598.559997558594,
+        "head_offset": -3.643390620972923,
+        "head_offset_y": -53.48133981259173,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 3.13319066666666,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0186.png",
+        "head_x": 849.3666546107271,
+        "head_y": 545.0754634838986,
+        "root_x": 853.010498046875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.643843436147904,
+        "head_offset_y": -53.484534074695375,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.14985733333333,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0187.png",
+        "head_x": 849.2762182194492,
+        "head_y": 545.1095801120194,
+        "root_x": 852.951721191406,
+        "root_y": 598.559997558594,
+        "head_offset": -3.675502971956803,
+        "head_offset_y": -53.450417446574534,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.16651933333333,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0188.png",
+        "head_x": 849.2249644808835,
+        "head_y": 545.108209870116,
+        "root_x": 852.892944335938,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6679798550544547,
+        "head_offset_y": -53.45178768847802,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.183186,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0189.png",
+        "head_x": 849.1644720271618,
+        "head_y": 545.1065348875478,
+        "root_x": 852.834167480469,
+        "root_y": 598.559997558594,
+        "head_offset": -3.669695453307213,
+        "head_offset_y": -53.45346267104617,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.19985133333333,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0190.png",
+        "head_x": 849.1115614098117,
+        "head_y": 545.1066491620975,
+        "root_x": 852.775390625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6638292151883434,
+        "head_offset_y": -53.453348396496494,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.216518,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0191.png",
+        "head_x": 849.0594312643493,
+        "head_y": 545.1094977242518,
+        "root_x": 852.716613769531,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6571825051817086,
+        "head_offset_y": -53.45049983434217,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.23318466666666,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0192.png",
+        "head_x": 849.0575573374865,
+        "head_y": 545.1099456581937,
+        "root_x": 852.71630859375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6587512562634856,
+        "head_offset_y": -53.45005190040024,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.24985133333333,
+        "index": 0,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0193.png",
+        "head_x": 849.0050876922148,
+        "head_y": 545.1147650466148,
+        "root_x": 852.657531738281,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6524440460661936,
+        "head_offset_y": -53.44523251197916,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.266518,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0194.png",
+        "head_x": 848.9364605844216,
+        "head_y": 545.120595696702,
+        "root_x": 852.598754882813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6622942983913163,
+        "head_offset_y": -53.43940186189195,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.28318466666666,
+        "index": 1,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0195.png",
+        "head_x": 848.8772537257349,
+        "head_y": 545.122632204038,
+        "root_x": 852.539978027344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.662724301609046,
+        "head_offset_y": -53.437365354555936,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.29984833333333,
+        "index": 2,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0196.png",
+        "head_x": 848.8005149430844,
+        "head_y": 545.1251573530449,
+        "root_x": 852.481262207031,
+        "root_y": 598.559997558594,
+        "head_offset": -3.680747263946614,
+        "head_offset_y": -53.43484020554911,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.316515,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0197.png",
+        "head_x": 848.6325729175422,
+        "head_y": 545.1154375052535,
+        "root_x": 852.422485351563,
+        "root_y": 598.559997558594,
+        "head_offset": -3.789912434020721,
+        "head_offset_y": -53.444560053340524,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.33318033333333,
+        "index": 3,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0198.png",
+        "head_x": 848.5741668152145,
+        "head_y": 545.1115487197425,
+        "root_x": 852.363708496094,
+        "root_y": 598.559997558594,
+        "head_offset": -3.789541680879438,
+        "head_offset_y": -53.448448838851505,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.34984633333333,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0199.png",
+        "head_x": 848.473357645833,
+        "head_y": 545.1044955716518,
+        "root_x": 852.304931640625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.831573994792052,
+        "head_offset_y": -53.45550198694218,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.366513,
+        "index": 4,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0200.png",
+        "head_x": 848.4230639923078,
+        "head_y": 545.0980829876077,
+        "root_x": 852.246154785156,
+        "root_y": 598.559997558594,
+        "head_offset": -3.823090792848234,
+        "head_offset_y": -53.46191457098632,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.38317966666666,
+        "index": 5,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0201.png",
+        "head_x": 848.3528749197255,
+        "head_y": 545.0975599915271,
+        "root_x": 852.187377929688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.834503009962418,
+        "head_offset_y": -53.4624375670669,
+        "body_bbox_size": [
+          62,
+          71
+        ]
+      },
+      {
+        "time": 3.39984633333333,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0202.png",
+        "head_x": 848.2729044113942,
+        "head_y": 545.0960589395319,
+        "root_x": 852.128662109375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8557576979808346,
+        "head_offset_y": -53.463938619062105,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.41651299999999,
+        "index": 6,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0203.png",
+        "head_x": 848.2187828387448,
+        "head_y": 545.0978691116878,
+        "root_x": 852.069885253906,
+        "root_y": 598.559997558594,
+        "head_offset": -3.851102415161222,
+        "head_offset_y": -53.46212844690615,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.43317833333333,
+        "index": 7,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0204.png",
+        "head_x": 848.0823693356391,
+        "head_y": 545.0929131478651,
+        "root_x": 852.011108398438,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9287390627988543,
+        "head_offset_y": -53.46708441072883,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.44984499999999,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0205.png",
+        "head_x": 847.9817302273154,
+        "head_y": 545.0969378170205,
+        "root_x": 851.952331542969,
+        "root_y": 598.559997558594,
+        "head_offset": -3.970601315653539,
+        "head_offset_y": -53.46305974157349,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.46651166666666,
+        "index": 8,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0206.png",
+        "head_x": 847.920341904417,
+        "head_y": 545.0995466312556,
+        "root_x": 851.8935546875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9732127830829995,
+        "head_offset_y": -53.46045092733834,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.48317833333333,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0207.png",
+        "head_x": 847.7971265426413,
+        "head_y": 545.0951255044458,
+        "root_x": 851.834777832031,
+        "root_y": 598.559997558594,
+        "head_offset": -4.037651289389714,
+        "head_offset_y": -53.464872054148145,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.49984499999999,
+        "index": 9,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0208.png",
+        "head_x": 847.7389728056185,
+        "head_y": 545.0946006621008,
+        "root_x": 851.776000976563,
+        "root_y": 598.559997558594,
+        "head_offset": -4.037028170944495,
+        "head_offset_y": -53.46539689649319,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.51650633333333,
+        "index": 10,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0209.png",
+        "head_x": 847.6736341357937,
+        "head_y": 545.0906028006209,
+        "root_x": 851.71728515625,
+        "root_y": 598.559997558594,
+        "head_offset": -4.043651020456309,
+        "head_offset_y": -53.46939475797308,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.53317233333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0210.png",
+        "head_x": 847.608460565134,
+        "head_y": 545.0942449496051,
+        "root_x": 851.658508300781,
+        "root_y": 598.559997558594,
+        "head_offset": -4.050047735647013,
+        "head_offset_y": -53.46575260898885,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.54983833333333,
+        "index": 11,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0211.png",
+        "head_x": 847.5562711545693,
+        "head_y": 545.09319427282,
+        "root_x": 851.599731445313,
+        "root_y": 598.559997558594,
+        "head_offset": -4.04346029074361,
+        "head_offset_y": -53.46680328577395,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.56650433333333,
+        "index": 12,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0212.png",
+        "head_x": 847.4473646199685,
+        "head_y": 545.081055025378,
+        "root_x": 851.540954589844,
+        "root_y": 598.559997558594,
+        "head_offset": -4.093589969875438,
+        "head_offset_y": -53.47894253321601,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.58317033333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0213.png",
+        "head_x": 847.3028721240155,
+        "head_y": 545.0708161854058,
+        "root_x": 851.482177734375,
+        "root_y": 598.559997558594,
+        "head_offset": -4.179305610359506,
+        "head_offset_y": -53.48918137318822,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.59983633333333,
+        "index": 13,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0214.png",
+        "head_x": 847.2452061779585,
+        "head_y": 545.074547455148,
+        "root_x": 851.423461914063,
+        "root_y": 598.559997558594,
+        "head_offset": -4.178255736104461,
+        "head_offset_y": -53.48545010344594,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.61650233333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0215.png",
+        "head_x": 847.1687629657185,
+        "head_y": 545.0766431063432,
+        "root_x": 851.364685058594,
+        "root_y": 598.559997558594,
+        "head_offset": -4.195922092875435,
+        "head_offset_y": -53.48335445225075,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.63316833333333,
+        "index": 14,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0216.png",
+        "head_x": 847.1023227772846,
+        "head_y": 545.0797414298394,
+        "root_x": 851.305908203125,
+        "root_y": 598.559997558594,
+        "head_offset": -4.2035854258404015,
+        "head_offset_y": -53.480256128754604,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.64983433333333,
+        "index": 15,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0217.png",
+        "head_x": 847.0241067512964,
+        "head_y": 545.0825608527248,
+        "root_x": 851.247131347656,
+        "root_y": 598.559997558594,
+        "head_offset": -4.223024596359664,
+        "head_offset_y": -53.477436705869195,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.66650033333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0218.png",
+        "head_x": 846.9638624799143,
+        "head_y": 545.0874497857526,
+        "root_x": 851.188354492188,
+        "root_y": 598.559997558594,
+        "head_offset": -4.224492012273686,
+        "head_offset_y": -53.47254777284138,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.68316633333333,
+        "index": 16,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0219.png",
+        "head_x": 846.9070991591911,
+        "head_y": 545.0879015272518,
+        "root_x": 851.129577636719,
+        "root_y": 598.559997558594,
+        "head_offset": -4.2224784775278295,
+        "head_offset_y": -53.472096031342176,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.69983233333333,
+        "index": 17,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0220.png",
+        "head_x": 846.8558229969829,
+        "head_y": 545.094642976869,
+        "root_x": 851.070861816406,
+        "root_y": 598.559997558594,
+        "head_offset": -4.215038819423171,
+        "head_offset_y": -53.46535458172502,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.71649833333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0221.png",
+        "head_x": 846.830129123853,
+        "head_y": 545.1604588972034,
+        "root_x": 851.012084960938,
+        "root_y": 598.559997558594,
+        "head_offset": -4.181955837084956,
+        "head_offset_y": -53.39953866139058,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.73316433333333,
+        "index": 18,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0222.png",
+        "head_x": 846.7764605894633,
+        "head_y": 545.1618545262,
+        "root_x": 850.953308105469,
+        "root_y": 598.559997558594,
+        "head_offset": -4.176847516005637,
+        "head_offset_y": -53.39814303239393,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.74983033333333,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0223.png",
+        "head_x": 846.7749238637016,
+        "head_y": 545.1699301337497,
+        "root_x": 850.89453125,
+        "root_y": 598.559997558594,
+        "head_offset": -4.119607386298412,
+        "head_offset_y": -53.39006742484423,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.76649633333333,
+        "index": 19,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0224.png",
+        "head_x": 846.713304961854,
+        "head_y": 545.1687922741239,
+        "root_x": 850.835754394531,
+        "root_y": 598.559997558594,
+        "head_offset": -4.122449432677058,
+        "head_offset_y": -53.39120528447006,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.78316233333333,
+        "index": 20,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0225.png",
+        "head_x": 846.7241145196484,
+        "head_y": 545.1719753828693,
+        "root_x": 850.776977539063,
+        "root_y": 598.559997558594,
+        "head_offset": -4.052863019414531,
+        "head_offset_y": -53.3880221757247,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.79982833333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0226.png",
+        "head_x": 846.6829118955397,
+        "head_y": 545.1839723965293,
+        "root_x": 850.71826171875,
+        "root_y": 598.559997558594,
+        "head_offset": -4.035349823210254,
+        "head_offset_y": -53.37602516206471,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.81649433333333,
+        "index": 21,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0227.png",
+        "head_x": 846.6248959228848,
+        "head_y": 545.185399419199,
+        "root_x": 850.659484863281,
+        "root_y": 598.559997558594,
+        "head_offset": -4.034588940396247,
+        "head_offset_y": -53.37459813939495,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 3.83316033333333,
+        "index": 22,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0228.png",
+        "head_x": 846.5937747556311,
+        "head_y": 545.235311517212,
+        "root_x": 850.600708007813,
+        "root_y": 598.559997558594,
+        "head_offset": -4.006933252181852,
+        "head_offset_y": -53.32468604138194,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.84982633333333,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0229.png",
+        "head_x": 846.5516399970052,
+        "head_y": 545.2372873857379,
+        "root_x": 850.541931152344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9902911553388094,
+        "head_offset_y": -53.32271017285609,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.86649233333333,
+        "index": 23,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0230.png",
+        "head_x": 846.49463854397,
+        "head_y": 545.2367239326416,
+        "root_x": 850.483154296875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9885157529049593,
+        "head_offset_y": -53.323273625952424,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.88315833333332,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0231.png",
+        "head_x": 846.4477669969135,
+        "head_y": 545.2626093480892,
+        "root_x": 850.424377441406,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9766104444925077,
+        "head_offset_y": -53.29738821050478,
+        "body_bbox_size": [
+          62,
+          70
+        ]
+      },
+      {
+        "time": 3.89982433333332,
+        "index": 24,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0232.png",
+        "head_x": 846.3833398687239,
+        "head_y": 545.2561452561589,
+        "root_x": 850.365661621094,
+        "root_y": 598.559997558594,
+        "head_offset": -3.982321752370126,
+        "head_offset_y": -53.303852302435075,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.91649033333332,
+        "index": 25,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0233.png",
+        "head_x": 846.3328295630163,
+        "head_y": 545.2604640372813,
+        "root_x": 850.306884765625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.9740552026087244,
+        "head_offset_y": -53.299533521312696,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.93315633333332,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0234.png",
+        "head_x": 846.3718192266897,
+        "head_y": 545.2705119591278,
+        "root_x": 850.248107910156,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8762886834663277,
+        "head_offset_y": -53.28948559946616,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.94982233333332,
+        "index": 26,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0235.png",
+        "head_x": 846.3186368164636,
+        "head_y": 545.269494520791,
+        "root_x": 850.189331054688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8706942382243597,
+        "head_offset_y": -53.29050303780298,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.96648833333332,
+        "index": 27,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0236.png",
+        "head_x": 846.270772305418,
+        "head_y": 545.2925438716566,
+        "root_x": 850.130554199219,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8597818938010278,
+        "head_offset_y": -53.267453686937415,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.98315433333332,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0237.png",
+        "head_x": 846.2321726707861,
+        "head_y": 545.3627601163531,
+        "root_x": 850.07177734375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.839604672963901,
+        "head_offset_y": -53.19723744224086,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 3.99982033333332,
+        "index": 28,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0238.png",
+        "head_x": 846.1794868266234,
+        "head_y": 545.3611307979716,
+        "root_x": 850.013061523438,
+        "root_y": 598.559997558594,
+        "head_offset": -3.833574696814594,
+        "head_offset_y": -53.19886676062242,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.01648633333332,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0239.png",
+        "head_x": 846.1262987738819,
+        "head_y": 545.360726384757,
+        "root_x": 849.954284667969,
+        "root_y": 598.559997558594,
+        "head_offset": -3.827985894087078,
+        "head_offset_y": -53.19927117383702,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.03315233333332,
+        "index": 29,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0240.png",
+        "head_x": 846.0661762178144,
+        "head_y": 545.3599092440442,
+        "root_x": 849.8955078125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.829331594685641,
+        "head_offset_y": -53.20008831454982,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.04981833333332,
+        "index": 30,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0241.png",
+        "head_x": 846.0108947516794,
+        "head_y": 545.3633153874187,
+        "root_x": 849.836730957031,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8258362053516066,
+        "head_offset_y": -53.196682171175325,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.06648433333332,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0242.png",
+        "head_x": 845.9601470077595,
+        "head_y": 545.3625205848681,
+        "root_x": 849.777954101563,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8178070938034807,
+        "head_offset_y": -53.197476973725884,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.08315033333332,
+        "index": 31,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0243.png",
+        "head_x": 845.9089061446828,
+        "head_y": 545.3669099137516,
+        "root_x": 849.719177246094,
+        "root_y": 598.559997558594,
+        "head_offset": -3.8102711014112174,
+        "head_offset_y": -53.19308764484242,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.09981633333332,
+        "index": 32,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0244.png",
+        "head_x": 845.8686559411693,
+        "head_y": 545.2956608209516,
+        "root_x": 849.660461425781,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7918054846117,
+        "head_offset_y": -53.26433673764234,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.11648233333332,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0245.png",
+        "head_x": 845.8130213722055,
+        "head_y": 545.2902201415708,
+        "root_x": 849.601684570313,
+        "root_y": 598.559997558594,
+        "head_offset": -3.788663198107429,
+        "head_offset_y": -53.26977741702319,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.13314833333332,
+        "index": 33,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0246.png",
+        "head_x": 845.7552745065233,
+        "head_y": 545.2908686759699,
+        "root_x": 849.542907714844,
+        "root_y": 598.559997558594,
+        "head_offset": -3.787633208320699,
+        "head_offset_y": -53.269128882624045,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.14981433333332,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0247.png",
+        "head_x": 845.7007596199168,
+        "head_y": 545.2916202720149,
+        "root_x": 849.484130859375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7833712394582335,
+        "head_offset_y": -53.26837728657904,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.16648033333332,
+        "index": 34,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0248.png",
+        "head_x": 845.637052854556,
+        "head_y": 545.2892787590966,
+        "root_x": 849.425354003906,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7883011493499907,
+        "head_offset_y": -53.27071879949733,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.18314633333332,
+        "index": 35,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0249.png",
+        "head_x": 845.5966649349591,
+        "head_y": 545.2103277681006,
+        "root_x": 849.366577148438,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7699122134788468,
+        "head_offset_y": -53.34966979049341,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.19981233333332,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0250.png",
+        "head_x": 845.5272369648156,
+        "head_y": 545.1909927935566,
+        "root_x": 849.307861328125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7806243633093572,
+        "head_offset_y": -53.3690047650374,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 4.21647833333332,
+        "index": 36,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0251.png",
+        "head_x": 845.470943800711,
+        "head_y": 545.1861143523921,
+        "root_x": 849.249084472656,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7781406719450388,
+        "head_offset_y": -53.37388320620187,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 4.23314433333332,
+        "index": 37,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0252.png",
+        "head_x": 845.4251131980263,
+        "head_y": 545.1569227747317,
+        "root_x": 849.190307617188,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7651944191616167,
+        "head_offset_y": -53.40307478386228,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 4.24981033333332,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0253.png",
+        "head_x": 845.3750063405644,
+        "head_y": 545.1454440931302,
+        "root_x": 849.131530761719,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7565244211546087,
+        "head_offset_y": -53.41455346546377,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.26647633333332,
+        "index": 38,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0254.png",
+        "head_x": 845.3181424901989,
+        "head_y": 545.1480938218197,
+        "root_x": 849.07275390625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.754611416051148,
+        "head_offset_y": -53.41190373677432,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.28314233333332,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0255.png",
+        "head_x": 845.2571917658199,
+        "head_y": 545.116005027581,
+        "root_x": 849.013977050781,
+        "root_y": 598.559997558594,
+        "head_offset": -3.756785284961097,
+        "head_offset_y": -53.44399253101301,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.29980833333332,
+        "index": 39,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0256.png",
+        "head_x": 845.1922702547953,
+        "head_y": 545.1176672673078,
+        "root_x": 848.955200195313,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7629299405176653,
+        "head_offset_y": -53.442330291286225,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.31647433333332,
+        "index": 40,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0257.png",
+        "head_x": 845.1316752553045,
+        "head_y": 545.1130706510771,
+        "root_x": 848.896484375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.764809119695542,
+        "head_offset_y": -53.446926907516854,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.33314033333332,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0258.png",
+        "head_x": 845.0892617202292,
+        "head_y": 545.0741496530256,
+        "root_x": 848.837707519531,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7484457993018623,
+        "head_offset_y": -53.485847905568335,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.34980633333332,
+        "index": 41,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0259.png",
+        "head_x": 845.0322736305237,
+        "head_y": 545.0780015883813,
+        "root_x": 848.778930664063,
+        "root_y": 598.559997558594,
+        "head_offset": -3.746657033539236,
+        "head_offset_y": -53.481995970212665,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.36647233333332,
+        "index": 42,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0260.png",
+        "head_x": 844.9808409760863,
+        "head_y": 545.064982082331,
+        "root_x": 848.720153808594,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7393128325077214,
+        "head_offset_y": -53.495015476263006,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.38313833333332,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0261.png",
+        "head_x": 844.9228889564871,
+        "head_y": 545.0573786657664,
+        "root_x": 848.661376953125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7384879966379003,
+        "head_offset_y": -53.50261889282763,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.39980433333332,
+        "index": 43,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0262.png",
+        "head_x": 844.8644262645706,
+        "head_y": 545.0570594054111,
+        "root_x": 848.602600097656,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7381738330853977,
+        "head_offset_y": -53.50293815318287,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.41647033333332,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0263.png",
+        "head_x": 844.829139288335,
+        "head_y": 544.9850521779263,
+        "root_x": 848.543884277344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7147449890089774,
+        "head_offset_y": -53.574945380667714,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.43313633333332,
+        "index": 44,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0264.png",
+        "head_x": 844.7714023898297,
+        "head_y": 544.9848236844814,
+        "root_x": 848.485107421875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7137050320452545,
+        "head_offset_y": -53.57517387411258,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.44980233333332,
+        "index": 45,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0265.png",
+        "head_x": 844.7142605744871,
+        "head_y": 544.9743536107154,
+        "root_x": 848.426330566406,
+        "root_y": 598.559997558594,
+        "head_offset": -3.712069991918952,
+        "head_offset_y": -53.585643947878566,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.46646833333332,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0266.png",
+        "head_x": 844.6541647828515,
+        "head_y": 544.9786807531715,
+        "root_x": 848.367553710938,
+        "root_y": 598.559997558594,
+        "head_offset": -3.713388928086488,
+        "head_offset_y": -53.58131680542249,
+        "body_bbox_size": [
+          63,
+          71
+        ]
+      },
+      {
+        "time": 4.48313433333332,
+        "index": 46,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0267.png",
+        "head_x": 844.5976739929788,
+        "head_y": 544.9786832604029,
+        "root_x": 848.308776855469,
+        "root_y": 598.559997558594,
+        "head_offset": -3.711102862490179,
+        "head_offset_y": -53.581314298191046,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 4.49980033333332,
+        "index": 47,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0268.png",
+        "head_x": 844.5396814291379,
+        "head_y": 544.9807698073982,
+        "root_x": 848.25,
+        "root_y": 598.559997558594,
+        "head_offset": -3.710318570862114,
+        "head_offset_y": -53.57922775119573,
+        "body_bbox_size": [
+          64,
+          71
+        ]
+      },
+      {
+        "time": 4.51646633333332,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0269.png",
+        "head_x": 844.4798786815123,
+        "head_y": 544.9866836610423,
+        "root_x": 848.191284179688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7114054981756226,
+        "head_offset_y": -53.57331389755166,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 4.53313233333332,
+        "index": 48,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0270.png",
+        "head_x": 844.4161940726706,
+        "head_y": 544.9871165316715,
+        "root_x": 848.132507324219,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7163132515483994,
+        "head_offset_y": -53.57288102692246,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 4.54979833333332,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0271.png",
+        "head_x": 844.3379263511434,
+        "head_y": 545.0237947091646,
+        "root_x": 848.07373046875,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7358041176065626,
+        "head_offset_y": -53.5362028494294,
+        "body_bbox_size": [
+          64,
+          70
+        ]
+      },
+      {
+        "time": 4.56646433333332,
+        "index": 49,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0272.png",
+        "head_x": 844.2772375524394,
+        "head_y": 545.0230081395932,
+        "root_x": 848.014953613281,
+        "root_y": 598.559997558594,
+        "head_offset": -3.737716060841649,
+        "head_offset_y": -53.53698941900075,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.58313033333332,
+        "index": 50,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0273.png",
+        "head_x": 844.2291184381314,
+        "head_y": 545.040448408291,
+        "root_x": 847.956176757813,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7270583196815323,
+        "head_offset_y": -53.519549150302964,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.59979633333332,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0274.png",
+        "head_x": 844.1861524720082,
+        "head_y": 545.0470415854038,
+        "root_x": 847.897399902344,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7112474303357885,
+        "head_offset_y": -53.512955973190174,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.61646233333332,
+        "index": 51,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0275.png",
+        "head_x": 844.1226979295582,
+        "head_y": 545.051600495033,
+        "root_x": 847.838684082031,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7159861524728512,
+        "head_offset_y": -53.508397063561006,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.63312833333332,
+        "index": 52,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0276.png",
+        "head_x": 844.079626773545,
+        "head_y": 545.0610357067583,
+        "root_x": 847.779907226563,
+        "root_y": 598.559997558594,
+        "head_offset": -3.7002804530179674,
+        "head_offset_y": -53.4989618518357,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.64979433333332,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0277.png",
+        "head_x": 844.0304137229716,
+        "head_y": 545.0664472275744,
+        "root_x": 847.721130371094,
+        "root_y": 598.559997558594,
+        "head_offset": -3.690716648122361,
+        "head_offset_y": -53.493550331019605,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.66646033333332,
+        "index": 53,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0278.png",
+        "head_x": 843.975692145098,
+        "head_y": 545.0693181894194,
+        "root_x": 847.662353515625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.686661370526963,
+        "head_offset_y": -53.490679369174586,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.68312633333332,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0279.png",
+        "head_x": 843.926736991141,
+        "head_y": 545.0655827481309,
+        "root_x": 847.603576660156,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6768396690150666,
+        "head_offset_y": -53.49441481046313,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.69979233333332,
+        "index": 54,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0280.png",
+        "head_x": 843.8676122536863,
+        "head_y": 545.066742999062,
+        "root_x": 847.544799804688,
+        "root_y": 598.559997558594,
+        "head_offset": -3.67718755100168,
+        "head_offset_y": -53.49325455953203,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.71645833333332,
+        "index": 55,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0281.png",
+        "head_x": 843.8242764146219,
+        "head_y": 545.0692071440494,
+        "root_x": 847.486083984375,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6618075697531367,
+        "head_offset_y": -53.49079041454456,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.73312433333332,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0282.png",
+        "head_x": 843.7804192434343,
+        "head_y": 545.092549460552,
+        "root_x": 847.427307128906,
+        "root_y": 598.559997558594,
+        "head_offset": -3.646887885471756,
+        "head_offset_y": -53.46744809804193,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.74979033333332,
+        "index": 56,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0283.png",
+        "head_x": 843.7183577257006,
+        "head_y": 545.0907456329794,
+        "root_x": 847.368530273438,
+        "root_y": 598.559997558594,
+        "head_offset": -3.650172547737384,
+        "head_offset_y": -53.46925192561457,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.76645633333332,
+        "index": 57,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0284.png",
+        "head_x": 843.6348968924892,
+        "head_y": 545.1211441824507,
+        "root_x": 847.309753417969,
+        "root_y": 598.559997558594,
+        "head_offset": -3.674856525479754,
+        "head_offset_y": -53.43885337614324,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.78312233333332,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0285.png",
+        "head_x": 843.589717301422,
+        "head_y": 545.1198931056506,
+        "root_x": 847.2509765625,
+        "root_y": 598.559997558594,
+        "head_offset": -3.661259261078044,
+        "head_offset_y": -53.44010445294339,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.79978833333332,
+        "index": 58,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0286.png",
+        "head_x": 843.5386726119018,
+        "head_y": 545.1185112700542,
+        "root_x": 847.192199707031,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6535270951292205,
+        "head_offset_y": -53.44148628853975,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.81645433333332,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0287.png",
+        "head_x": 843.4872066438033,
+        "head_y": 545.1218411673727,
+        "root_x": 847.133483886719,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6462772429156303,
+        "head_offset_y": -53.43815639122124,
+        "body_bbox_size": [
+          63,
+          70
+        ]
+      },
+      {
+        "time": 4.83312033333332,
+        "index": 59,
+        "bank": "walk",
+        "file": "walk-native-transitions/owl-adult-0288.png",
+        "head_x": 843.4270105629778,
+        "head_y": 545.1209531557821,
+        "root_x": 847.07470703125,
+        "root_y": 598.559997558594,
+        "head_offset": -3.6476964682722155,
+        "head_offset_y": -53.439044402811874,
+        "body_bbox_size": [
+          62,
+          70
+        ]
+      }
+    ],
+    "slow_window_fraction": 0.0,
+    "fast_window_fraction": 0.0,
+    "vertical_review": {
+      "head_offset_range_px": 0.4102214114252547,
+      "max_adjacent_head_offset_jump_px": 0.07895099099607705,
+      "body_bbox_width_range_px": [
+        62,
+        64
+      ],
+      "body_bbox_height_range_px": [
+        70,
+        71
+      ],
+      "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+    },
+    "loop_head_jumps_px": [
+      8.436794075805665e-05,
+      -0.0018739268627996353
+    ],
+    "loop_head_y_jumps_px": [
+      -0.00114568348328703,
+      0.00044793394192765845
+    ],
+    "stop_head_jumps_px": [
+      -0.0019196367742324583
+    ],
+    "stop_head_y_jumps_px": [
+      -0.0011524203050612414
+    ],
+    "idle_captures": 44
+  }
+]

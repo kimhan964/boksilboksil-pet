@@ -1,0 +1,269 @@
+{
+  "allow_trial_bake": false,
+  "master_file": "../../../all-species-v3/masters/otter/adult.png",
+  "master_height": 734,
+  "master_ground": 894,
+  "sole_regions": [
+    [
+      270,
+      565
+    ],
+    [
+      565,
+      920
+    ]
+  ],
+  "keys": [
+    {
+      "file": "contact-wide.png",
+      "phase_frame": 0,
+      "ground": 902,
+      "soles": [
+        [
+          316.2671480144404,
+          902
+        ],
+        [
+          750.6627906976744,
+          902
+        ]
+      ],
+      "root_registration_x": 0.0
+    },
+    {
+      "file": "recoil-left.png",
+      "phase_frame": 3,
+      "ground": 895,
+      "soles": [
+        [
+          366.0837209302326,
+          890
+        ],
+        [
+          744.6851851851852,
+          895
+        ]
+      ],
+      "root_registration_x": -2.2340893932922654
+    },
+    {
+      "file": "passing-left-tone-2.png",
+      "phase_frame": 15,
+      "ground": 907,
+      "soles": [
+        [
+          385.25,
+          872
+        ],
+        [
+          712.5503080082135,
+          907
+        ]
+      ],
+      "root_registration_x": -2.945991839446492
+    },
+    {
+      "file": "reach-left-fix.png",
+      "phase_frame": 23,
+      "ground": 899,
+      "soles": [
+        [
+          424.12025316455697,
+          885
+        ],
+        [
+          673.6840390879479,
+          899
+        ]
+      ],
+      "root_registration_x": 14.022423998735235
+    },
+    {
+      "file": "contact-narrow-0.png",
+      "phase_frame": 30,
+      "ground": 901,
+      "soles": [
+        [
+          403.9172932330827,
+          901
+        ],
+        [
+          674.0790378006873,
+          899
+        ]
+      ],
+      "root_registration_x": -5.533196160827572
+    },
+    {
+      "file": "recoil-right.png",
+      "phase_frame": 33,
+      "ground": 904,
+      "soles": [
+        [
+          396.3954154727794,
+          904
+        ],
+        [
+          697.3284313725491,
+          882
+        ]
+      ],
+      "root_registration_x": -6.223013306305745
+    },
+    {
+      "file": "passing-right-color-only.png",
+      "phase_frame": 45,
+      "ground": 895,
+      "soles": [
+        [
+          369.15263157894736,
+          895
+        ],
+        [
+          701.8544303797469,
+          865
+        ]
+      ],
+      "root_registration_x": -11.827009035599588
+    },
+    {
+      "file": "reach-right-fix.png",
+      "phase_frame": 53,
+      "ground": 881,
+      "soles": [
+        [
+          370.5041322314049,
+          881
+        ],
+        [
+          728.6143497757847,
+          874
+        ]
+      ],
+      "root_registration_x": -35.07636277014103
+    }
+  ],
+  "source_gait_review": {
+    "support_intervals": [
+      {
+        "source_interval": [
+          0,
+          3
+        ],
+        "runtime_interval": [
+          30,
+          33
+        ],
+        "support": 1,
+        "source_travel": 6.243488235777704,
+        "expected_travel": 8.21169490578147
+      },
+      {
+        "source_interval": [
+          3,
+          15
+        ],
+        "runtime_interval": [
+          33,
+          45
+        ],
+        "support": 1,
+        "source_travel": 32.23956159342379,
+        "expected_travel": 32.84677962312588
+      },
+      {
+        "source_interval": [
+          15,
+          23
+        ],
+        "runtime_interval": [
+          45,
+          53
+        ],
+        "support": 1,
+        "source_travel": 38.80117454512458,
+        "expected_travel": 21.897853082083923
+      },
+      {
+        "source_interval": [
+          23,
+          30
+        ],
+        "runtime_interval": [
+          53,
+          0
+        ],
+        "support": 1,
+        "source_travel": -0.6690522964537422,
+        "expected_travel": 19.16062144682343
+      },
+      {
+        "source_interval": [
+          30,
+          33
+        ],
+        "runtime_interval": [
+          0,
+          3
+        ],
+        "support": 0,
+        "source_travel": 7.589538658328877,
+        "expected_travel": 8.21169490578147
+      },
+      {
+        "source_interval": [
+          33,
+          45
+        ],
+        "runtime_interval": [
+          3,
+          15
+        ],
+        "support": 0,
+        "source_travel": 27.81236212275627,
+        "expected_travel": 32.84677962312588
+      },
+      {
+        "source_interval": [
+          45,
+          53
+        ],
+        "runtime_interval": [
+          15,
+          23
+        ],
+        "support": 0,
+        "source_travel": -1.7639576642703219,
+        "expected_travel": 21.897853082083923
+      },
+      {
+        "source_interval": [
+          53,
+          0
+        ],
+        "runtime_interval": [
+          23,
+          30
+        ],
+        "support": 0,
+        "source_travel": 53.98078292094226,
+        "expected_travel": 19.16062144682343
+      }
+    ],
+    "contact_travel_source_px": [
+      87.61872603775709,
+      76.61517207787233
+    ],
+    "contact_ratio": 1.14362108263231,
+    "passing_clearance": [
+      35,
+      30
+    ],
+    "issues": [
+      "Nonforward support at source phase 23..30",
+      "Nonforward support at source phase 45..53",
+      "Uneven support at source phase 53..0: 53.98 vs 19.16"
+    ],
+    "limits": "Silhouette and sole proxies only. Whole-image visual and native runtime review are required."
+  }
+}

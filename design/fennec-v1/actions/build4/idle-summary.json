@@ -1,0 +1,71 @@
+{
+  "idle_only": {
+    "adult": [
+      "album/idle",
+      "state/ball_flight",
+      "state/home_use",
+      "state/idle",
+      "state/react",
+      "state/wave",
+      "reaction/no",
+      "reaction/hurt",
+      "reaction/love",
+      "reaction/curious",
+      "reaction/catch",
+      "reaction/win",
+      "reaction/miss",
+      "reaction/tired",
+      "hold/pointer_grab",
+      "hold/release",
+      "outfit/1",
+      "outfit/2",
+      "outfit/3"
+    ],
+    "baby": [
+      "album/idle",
+      "state/ball_flight",
+      "state/home_use",
+      "state/idle",
+      "state/react",
+      "state/wave",
+      "reaction/no",
+      "reaction/hurt",
+      "reaction/love",
+      "reaction/curious",
+      "reaction/catch",
+      "reaction/win",
+      "reaction/miss",
+      "reaction/tired",
+      "hold/pointer_grab",
+      "hold/release",
+      "outfit/1",
+      "outfit/2",
+      "outfit/3"
+    ]
+  },
+  "normal_idle_probes": [
+    "album/idle",
+    "state/idle",
+    "outfit/1",
+    "outfit/2",
+    "outfit/3"
+  ],
+  "remaining_fallback": [
+    "state/ball_flight",
+    "state/home_use",
+    "state/react",
+    "state/wave",
+    "reaction/no",
+    "reaction/hurt",
+    "reaction/love",
+    "reaction/curious",
+    "reaction/catch",
+    "reaction/win",
+    "reaction/miss",
+    "reaction/tired",
+    "hold/pointer_grab",
+    "hold/release"
+  ],
+  "fallback_count": 14,
+  "candidate_sha256": "a53a8ca90f5bb27b6feee8843cc4595410e62bfb746491c9aeca70e68bd679aa"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "passing-09-matched-source",
+  "source": "https://3d.varco.ai/api/objects/de17166c43f8d227c7d1d1f9fb45fcb9.png",
+  "reference": "https://3d.varco.ai/api/objects/2a01b003f994c41b4ad2eaa1ff10a7b8.png",
+  "node": "1f22724e-ede5-4630-b05f-fed4bab73cb2",
+  "prompt": "Animate the SOURCE raccoon into the opposite step using the REFERENCE for LEG POSE ONLY. Preserve the SOURCE colors, shading, outline contrast, face, eyes, head, ears, arms, scarf, tail and body width exactly. Replace only the hind-leg pose: plant the VIEWER-LEFT paw beside the tail BACK LEFT at x=395,y=910; lift the VIEWER-RIGHT paw below the far arm to x=685,y=865, matching the reference. Both legs stay short. Exactly two hind feet, no extra feet. Do NOT transfer reference color or warmer lighting. The unchanged upper body MUST retain source's exact taupe, cream, brown and blue. Full body same canvas and cyan background.",
+  "model": "nano-banana-pro",
+  "run": {
+    "kind": "runStarted",
+    "executionId": "ed91af6e-03c3-4990-afbe-50d6dc11f168"
+  },
+  "outputs": [
+    {
+      "nodeId": "1f22724e-ede5-4630-b05f-fed4bab73cb2",
+      "outputIndex": 0,
+      "type": "image",
+      "url": "/api/objects/7b61d6335999c262d567efe61ace0679.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    },
+    {
+      "nodeId": "1f22724e-ede5-4630-b05f-fed4bab73cb2",
+      "outputIndex": 1,
+      "type": "image",
+      "url": "/api/objects/3a6c6efc1174b46cccfa1908c7ff17d7.png",
+      "taskId": null,
+      "exportType": null,
+      "error": null
+    }
+  ],
+  "status": "success"
+}

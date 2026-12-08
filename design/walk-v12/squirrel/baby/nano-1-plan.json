@@ -1,0 +1,116 @@
+{
+  "allow_trial_bake": false,
+  "review": "Whole-image visual review AND source support progression required; numeric checks do not validate anatomy or final naturalness.",
+  "master_file": "../../../all-species-v3/masters/squirrel/baby.png",
+  "master_height": 737,
+  "master_ground": 898,
+  "sole_regions": [
+    [
+      360,
+      640
+    ],
+    [
+      640,
+      960
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 899,
+      "soles": [
+        [
+          427.0118577075099,
+          901
+        ],
+        [
+          740.9658703071673,
+          899
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03-support-balanced-1.png",
+      "ground": 876,
+      "soles": [
+        [
+          505.5454545454545,
+          852
+        ],
+        [
+          716.375,
+          876
+        ]
+      ],
+      "root_registration_x": -10.450389587376549
+    },
+    {
+      "file": "contact-nano-1.png",
+      "ground": 897,
+      "soles": [
+        [
+          531.7587301587301,
+          897
+        ],
+        [
+          705.547703180212,
+          895
+        ]
+      ],
+      "root_registration_x": -34.664352662132444
+    },
+    {
+      "file": "passing-09-nano-balanced-0.png",
+      "ground": 864,
+      "soles": [
+        [
+          471.1862348178138,
+          864
+        ],
+        [
+          705.2781456953643,
+          838
+        ]
+      ],
+      "root_registration_x": -9.133117215759967
+    }
+  ],
+  "source_gait_review": {
+    "support_progress_source_px": [
+      26.86149613099576,
+      9.151675484982093,
+      63.52896978571334,
+      40.62289817648434
+    ],
+    "runtime_intervals": [
+      "30-45",
+      "45-60",
+      "0-15",
+      "15-30"
+    ],
+    "issues": [],
+    "contact_travel_source_px": {
+      "near": 104.15186796219768,
+      "far": 36.01317161597785
+    },
+    "contact_travel_ratio": 2.89204930553767,
+    "passing_clearance_source_px": [
+      24,
+      26
+    ],
+    "ground_to_top_source_px": [
+      738,
+      754,
+      737,
+      746
+    ],
+    "passing_silhouette_rise_source_px": [
+      16.5,
+      8.5
+    ],
+    "warnings": [
+      "Opposite contact travel is strongly unequal. Inspect the contact drawings before repeatedly correcting passing poses; projection can affect the ratio, so this is not a universal rejection threshold."
+    ]
+  }
+}

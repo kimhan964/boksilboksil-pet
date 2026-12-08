@@ -1,0 +1,169 @@
+{
+  "date": "2026-10-04",
+  "jobs": [
+    {
+      "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+      "prompt": "Use case: precise-object-edit. Correct the contact pose of this EXACT complete cute baby fox animation drawing. Move BOTH short hind paws together toward the LEFT image edge by18pixels on the1024canvas, keeping their current spacing and widths. Target left sole center x475 and right sole center x642. Both soles rest on the same y913 floor; lower the right sole by5pixels if needed. Preserve two separate rounded brown paws, stubby legs with natural connections below the broad tummy. No crossing, extra paws or thinning. Change only these small foot positions, leaving the head, big eyes, cheeks, wide round body, front arms, pink bow, scarf and fluffy tail in their exact original positions and scale. Preserve the exact orange, ivory, brown and pink colors, shading and dark outlines, cyan background. No new pose for upper body, no recentering or scaling. Return one intact complete full-body cel.",
+      "src": {
+        "kind": "nodeCreated",
+        "nodeId": "2e3b4e69-3ef9-45a1-9f40-c00ec2720242"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "de957edf-148e-4bda-b633-eae69ed47322"
+      },
+      "edit": {
+        "kind": "nodeCreated",
+        "nodeId": "c7eac75b-4c39-4494-8e75-a25aae42dfd5"
+      },
+      "run": {
+        "kind": "runStarted",
+        "executionId": "5be4c97d-ac81-4bb0-9d35-94b26017b099"
+      },
+      "downloads": [
+        {
+          "nodeId": "c7eac75b-4c39-4494-8e75-a25aae42dfd5",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/7c98ce904b387ae8b1ceb4b9fda5d156.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "c7eac75b-4c39-4494-8e75-a25aae42dfd5",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/be01d2970212ca45e0622a7f7aea90de.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+      "prompt": "Use case: precise-object-edit. Correct the contact pose of this EXACT complete cute baby fox animation drawing. Move BOTH short hind paws together toward the LEFT image edge by18pixels on the1024canvas, keeping their current spacing and widths. Target left sole center x475 and right sole center x642. Both soles rest on the same y913 floor; lower the right sole by5pixels if needed. Preserve two separate rounded brown paws, stubby legs with natural connections below the broad tummy. No crossing, extra paws or thinning. Change only these small foot positions, leaving the head, big eyes, cheeks, wide round body, front arms, pink bow, scarf and fluffy tail in their exact original positions and scale. Preserve the exact orange, ivory, brown and pink colors, shading and dark outlines, cyan background. No new pose for upper body, no recentering or scaling. Return one intact complete full-body cel.",
+      "src": {
+        "kind": "nodeCreated",
+        "nodeId": "2e3b4e69-3ef9-45a1-9f40-c00ec2720242"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "de957edf-148e-4bda-b633-eae69ed47322"
+      },
+      "edit": {
+        "kind": "nodeCreated",
+        "nodeId": "7f1d11a6-9bb8-4dca-a11f-d40aff65be07"
+      },
+      "run": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"kind\": \"runStarted\",\n  \"executionId\": \"40ab89a6-6938-4ad4-8791-913ef9d86740\"\n}"
+          }
+        ]
+      },
+      "downloads": [
+        {
+          "nodeId": "7f1d11a6-9bb8-4dca-a11f-d40aff65be07",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/ad120c9d026428780bb8bd47b8ccc1e6.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "7f1d11a6-9bb8-4dca-a11f-d40aff65be07",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/a1ee7d39eb00bb47e873163bd32340ef.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+      "prompt": "Draw the opposite CONTACT phase of this exact baby fox walk, as one intact full-body animation cel. The current feet are spread wide. Bring BOTH feet closer together by an EQUAL amount: slide the image-left brown paw RIGHT by about HALF its width, and slide the image-right brown paw LEFT by about HALF its width. Both entire soles stay flat on the existing ground. The final two paws still have a small visible gap and remain on their respective sides; no crossing. Preserve the original paw size and short thick leg anatomy. Keep the same chubby tummy, huge round head, big eyes, orange fur, ivory patches, pink bow, fluffy tail, camera, cyan backdrop and outline style. Do not move or resize the head/torso. No extra parts or text. This is an animation pose change, not a redesign.",
+      "src": {
+        "kind": "nodeCreated",
+        "nodeId": "7f62cde7-efcd-436d-8523-b479a15fe001"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "3ea6cfcf-5408-4b45-9794-a0a4bed5f3b6"
+      },
+      "edit": {
+        "kind": "nodeCreated",
+        "nodeId": "02d9452c-52a5-4886-baac-9bf1ec3bc1ce"
+      },
+      "run": {
+        "kind": "runStarted",
+        "executionId": "d81e9a59-394b-4ae0-8b36-54df7c88e610"
+      },
+      "downloads": [
+        {
+          "nodeId": "02d9452c-52a5-4886-baac-9bf1ec3bc1ce",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/32df31bdaeb68bb5a57a0922ba85ba22.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "02d9452c-52a5-4886-baac-9bf1ec3bc1ce",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/bd733b2647dda8f171c392451e903d01.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+      "prompt": "Edit this exact whole baby fox walking cel. Shift only the PLANTED LEFT brown hind paw (below the tail) backward LEFT by about ONE QUARTER of its own width, from center x460 to x439 on this1024canvas. Keep its flat sole at y907 and same width/height. The short thick ankle angles gently backward to join the same chubby tummy. The RIGHT paw remains raised exactly where it is. Keep head, eyes, cheeks, ears, round wide torso, bow, arms and fluffy tail unchanged in size and position. Same orange/ivory/brown/pink colors, gradient and outlines, cyan background. Two paws only, no crossing, no thinning, no detached parts. Return the complete character, not a cropped foot.",
+      "src": {
+        "kind": "nodeCreated",
+        "nodeId": "581598b5-a48d-4df9-94d3-186fa2bf9d42"
+      },
+      "txt": {
+        "kind": "nodeCreated",
+        "nodeId": "4f079e9a-244c-43e7-b3b5-84a7f36b18fd"
+      },
+      "edit": {
+        "kind": "nodeCreated",
+        "nodeId": "1b1fe805-b5d8-40d6-ae13-a607be1a46cc"
+      },
+      "run": {
+        "kind": "runStarted",
+        "executionId": "3d9f3f73-4253-4711-8b55-1c97c46cfb5d"
+      },
+      "downloads": [
+        {
+          "nodeId": "1b1fe805-b5d8-40d6-ae13-a607be1a46cc",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/8fd9820d05d559d24bfe60bbd9aa2323.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "1b1fe805-b5d8-40d6-ae13-a607be1a46cc",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/4af7279d9b4e00d60efedbae9672c942.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

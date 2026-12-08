@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "candidate_sha256": "62ba48384e3d50f07abe7bf762f4db436f8833c6c1f58e637eec1e6d2e98bc1e",
+  "tests": [
+    {
+      "name": "actions9",
+      "passed": true
+    },
+    {
+      "name": "render",
+      "passed": true
+    },
+    {
+      "name": "walk",
+      "passed": true
+    }
+  ],
+  "gpu": {
+    "method": "gl_compatibility",
+    "renderer": "NVIDIA GeForce RTX 3070",
+    "save_access": "No PetState instantiated; isolated APPDATA",
+    "viewport": [
+      320,
+      256
+    ]
+  },
+  "source_build_sha256": "936b12a15c9dd3cdf484a60f666fddc0427fb08e90f5a23f81cb0e2cafde028d",
+  "structural_checks": "PASS",
+  "measurements": {
+    "eat": {
+      "maximum_identical_cels": 2,
+      "maximum_ghost_pixels": 17,
+      "ground_range": 0,
+      "source_unique": 14
+    },
+    "drink": {
+      "maximum_identical_cels": 2,
+      "maximum_ghost_pixels": 11,
+      "ground_range": 0,
+      "source_unique": 14
+    },
+    "sleep": {
+      "maximum_identical_cels": 2,
+      "maximum_ghost_pixels": 9,
+      "ground_range": 1,
+      "source_unique": 14
+    },
+    "pet": {
+      "maximum_identical_cels": 2,
+      "maximum_ghost_pixels": 18,
+      "ground_range": 0,
+      "source_unique": 14
+    }
+  },
+  "artifact_sha256": {
+    "review_idle.png": "1f5c62c810147d6fa5a9bf2a077ebd516d5631fdd17911d032f3c39604dc7fde",
+    "review_jump.png": "2f100180bbae4ef29461522cd0cb091851277a0101e17b4ba0359cad7042a39b",
+    "review_eat.png": "4826a4a3f675328128115fa839dc32055b8edf6dfff5c46f73706d3a1269cbdd",
+    "review_drink.png": "8148edc85dcef3d13d1d34a1fa53368be1db479f387548f7290f39840bf5b3f8",
+    "review_sleep.png": "0d128cee059775494aa7c928222077732b7c6d6244240634d8e6a6c64d323367",
+    "review_pet.png": "05c90840f3f1fe55d6625eb8cab16eba0428034a70b01999fcad1d1334ef7fa3",
+    "render_idle.png": "46c788422863bdc51ab57a55da39a4688c0ae2100333a37828f256566cc668f8",
+    "render_jump.png": "47300c5f654f592e2980dfd0ba7e6bdb192fcd6bd9817561b96b9636c0a4a3df",
+    "render_eat.png": "1d6b82a247af9fb2f3303616cbe7ff1cf331c0a5cf843f4902233f4e9fe865c7",
+    "render_drink.png": "7e5dda2aa0534c09e985e5990851e65a1acabac04311423dcf765dbf400a8780",
+    "render_sleep.png": "6b25f04866c00289e84819b6ad5be35725cc9fcc123389bfa559cd1be24311d9",
+    "render_pet.png": "4ea014ed42064ef6ea561e23b6ae059e54a0e6ba5224081d9c61a2ecfe11ecee",
+    "render-records.json": "73fefc76176933a30748c744db0a4771b4da938001d2b40b48b2cd91e2d02a63",
+    "actions9-test.log": "917b5a5412566cf6d63440191781db71faf9131ab13ba666ccd78bb80a88eb75",
+    "render-test.log": "af66d60759879f139154fe0b577284cf0f9d1686148e096405f024ec84465a63",
+    "walk-test.log": "0bb4de97f0d24f44401f9e30fef41f61e84f985e328a34744acdf7c9607b6c03",
+    "test-results.json": "1f8b4a5c16e33cc091884afe51aac7fdaf77b867fa5447ddfa7cc6d81bd3a304"
+  },
+  "source_sha256": {
+    "tests/fennec_actions9_test.gd": "d18d013dfe7d1e568e54db33d88ba0619796c202b11b4f7027dbf66ce5a9625f",
+    "tests/walk_gait_v1_test.gd": "d454345918dc36cc5fa2128d3b914fee85311f9f7310a8a1cc52123ae92aa22d",
+    "design/fennec-v1/actions/render_actions9.gd": "d6f61917f107b9a3ff088c65c56583a0e65ac22146f0b41076fe35f88453aa1f",
+    "design/fennec-v1/actions/build_actions9.py": "32a8dd50fa33779e780072e8f8d6028b096af799199d28d8f36cfb99c6710f93",
+    "design/fennec-v1/actions/install_prepared9.py": "cb6d6ea66649a5e653f55acd110eab7b57bc29e6bd6edb7ee1f83df8d9d620e1"
+  },
+  "visual_review": "PASS"
+}

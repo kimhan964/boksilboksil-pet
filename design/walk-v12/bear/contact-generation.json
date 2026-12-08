@@ -1,0 +1,66 @@
+{
+  "jobs": [
+    {
+      "name": "contact-wide",
+      "edit": "Double-support contact A: screen-LEFT hind paw takes a short step backward to center x350, screen-RIGHT hind paw takes a short step forward to center x710. Both compact paws flat on the same y923 ground. Move the whole short legs naturally with the paws. Wide but gentle walking stance, not a split.",
+      "source": "https://3d.varco.ai/api/objects/d19f6ad70777ea82815e13b05ff49a6a.png",
+      "prompt": "Use the supplied adult bear as the exact design reference for ONE complete hand-drawn 2D game walking cel, facing RIGHT at the same three-quarter camera. Double-support contact A: screen-LEFT hind paw takes a short step backward to center x350, screen-RIGHT hind paw takes a short step forward to center x710. Both compact paws flat on the same y923 ground. Move the whole short legs naturally with the paws. Wide but gentle walking stance, not a split. Slow adorable heavy little toddle. Slight natural knee compression and coherent weight settling through the broad round torso; preserve the huge round head, soft cheeks, glossy eyes, smile, ear size, broad belly and short thick limbs. The little front arms stay close to the body with a tiny natural counter-swing. Preserve the olive-green crossbody satchel, complete strap and yellow details, attached naturally to the torso. Same warm tan fur and cream muzzle/belly tones, same clean dark brown outline and soft shading. Never make the bear slim, long-legged, realistic or stern. Exactly two arms and two feet. One full intact image, no cutout rigging. Match the source canvas, camera and overall character size, leave all features uncropped, pure cyan #00FFFF background without floor/shadow/text.",
+      "input": "1ca7d719-86eb-4b89-ba53-37223f4352d3",
+      "text": "f0e4814b-add2-43b6-a6b2-a5bd24b36ad1",
+      "node": "5d0c2bc9-8ec4-4fd6-ace4-7205306e3dbf",
+      "downloads": [
+        {
+          "nodeId": "5d0c2bc9-8ec4-4fd6-ace4-7205306e3dbf",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/e554040edffa4ac993d32a103a8a046a.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "5d0c2bc9-8ec4-4fd6-ace4-7205306e3dbf",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/617c4be5423baf46112445d90f6d9b24.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "contact-narrow",
+      "edit": "Opposite double-support contact B: screen-LEFT hind paw takes a short step forward to center x445, screen-RIGHT hind paw takes a short step backward to center x620. Both compact paws flat on the same y923 ground. Keep both feet separately visible and a small gap; no crossing or fusion. Move the whole short legs naturally with the paws.",
+      "source": "https://3d.varco.ai/api/objects/d19f6ad70777ea82815e13b05ff49a6a.png",
+      "prompt": "Use the supplied adult bear as the exact design reference for ONE complete hand-drawn 2D game walking cel, facing RIGHT at the same three-quarter camera. Opposite double-support contact B: screen-LEFT hind paw takes a short step forward to center x445, screen-RIGHT hind paw takes a short step backward to center x620. Both compact paws flat on the same y923 ground. Keep both feet separately visible and a small gap; no crossing or fusion. Move the whole short legs naturally with the paws. Slow adorable heavy little toddle. Slight natural knee compression and coherent weight settling through the broad round torso; preserve the huge round head, soft cheeks, glossy eyes, smile, ear size, broad belly and short thick limbs. The little front arms stay close to the body with a tiny natural counter-swing. Preserve the olive-green crossbody satchel, complete strap and yellow details, attached naturally to the torso. Same warm tan fur and cream muzzle/belly tones, same clean dark brown outline and soft shading. Never make the bear slim, long-legged, realistic or stern. Exactly two arms and two feet. One full intact image, no cutout rigging. Match the source canvas, camera and overall character size, leave all features uncropped, pure cyan #00FFFF background without floor/shadow/text.",
+      "input": "1b3acbbe-dc68-4f05-99ac-de0a4e6aba9e",
+      "text": "679f999b-ceb1-47e9-826d-896a74664683",
+      "node": "c2dfd9d7-1a1c-4f30-b4bf-0791f7f96f6d",
+      "downloads": [
+        {
+          "nodeId": "c2dfd9d7-1a1c-4f30-b4bf-0791f7f96f6d",
+          "outputIndex": 0,
+          "type": "image",
+          "url": "/api/objects/2b911fa0e290d9f8d4acfbd331fdffe9.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        },
+        {
+          "nodeId": "c2dfd9d7-1a1c-4f30-b4bf-0791f7f96f6d",
+          "outputIndex": 1,
+          "type": "image",
+          "url": "/api/objects/17e3855f6afa57a2170350defb34defb.png",
+          "taskId": null,
+          "exportType": null,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "run": {
+    "kind": "runStarted",
+    "executionId": "0cc5ab1f-6d5e-4b2c-a3ba-8d1f8bbe85bd"
+  }
+}

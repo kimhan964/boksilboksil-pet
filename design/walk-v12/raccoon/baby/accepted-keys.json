@@ -1,0 +1,79 @@
+{
+  "allow_trial_bake": false,
+  "review": "Low-lift whole-image candidate: ankle interpolation improved but lift is only ~0.6 screen px; unequal stride and head motion still require new source poses. Excluded from runtime.",
+  "master_file": "../baby-master.png",
+  "master_height": 756,
+  "master_ground": 912,
+  "sole_regions": [
+    [
+      250,
+      580
+    ],
+    [
+      625,
+      945
+    ]
+  ],
+  "keys": [
+    {
+      "file": "strong-00.png",
+      "ground": 912,
+      "soles": [
+        [
+          393.6336206896552,
+          909
+        ],
+        [
+          721.8596112311016,
+          912
+        ]
+      ],
+      "root_registration_x": 0
+    },
+    {
+      "file": "passing-03-low-1.png",
+      "ground": 909,
+      "soles": [
+        [
+          453.176,
+          903
+        ],
+        [
+          687.5,
+          909
+        ]
+      ],
+      "root_registration_x": 7.4620136680304086
+    },
+    {
+      "file": "pose-06.png",
+      "ground": 910,
+      "soles": [
+        [
+          465.53061224489795,
+          910
+        ],
+        [
+          686.1662125340599,
+          909
+        ]
+      ],
+      "root_registration_x": -18.101796429100602
+    },
+    {
+      "file": "passing-09-matched-1.png",
+      "ground": 908,
+      "soles": [
+        [
+          443.76243093922653,
+          908
+        ],
+        [
+          732.2868217054264,
+          880
+        ]
+      ],
+      "root_registration_x": -23.23121268650027
+    }
+  ]
+}

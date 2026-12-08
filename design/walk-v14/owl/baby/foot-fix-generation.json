@@ -1,0 +1,7 @@
+{
+  "generator": "built-in image_gen",
+  "prompt": "Edit this complete transparent baby owl walking cel for our cute 2D desktop-pet game. Preserve EXACT owl body size, round silhouette, face, lavender-and-white plumage, orange/yellow toes, yellow check scarf, camera, position, all other shapes and colors. Correct only the raised foot on the viewer RIGHT: instead of rotating it sideways, show it from the SAME forward-facing view as the planted left foot, with three tiny rounded toes still pointing downward. Raise it only very slightly, about 12 pixels above the planted foot's bottom on this reference canvas. Keep the raised right foot slightly further right than the belly center, completely separate from the left foot, with a clear dark outline, no second ghost foot, no pink or purple outline, no foot turned edge-on. Deliver one complete whole-character RGBA cel centered on the same square canvas, generous transparent margins. No text, no shadow, no grid, no extra poses. This is the final swing phase just before landing, a tiny waddling step, not a kick.",
+  "source": "C:\\Users\\rlagk\\.codex\\generated_images\\01a0ce8c-8610-76d1-9980-15b2dcaa3342\\exec-95a29850-8446-4be4-a650-094ea2c8479c.png",
+  "target": "key-03.png",
+  "reason": "Far swing foot rotated edge-on and produced a duplicated toe in optical-flow frames 35–38; regenerate the complete cel with forward-facing toes."
+}

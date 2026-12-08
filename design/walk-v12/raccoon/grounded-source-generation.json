@@ -1,0 +1,26 @@
+{
+  "run": {
+    "kind": "runStarted",
+    "executionId": "5930c0d9-d289-4303-8708-0db8beb690e0"
+  },
+  "jobs": [
+    {
+      "stage": "adult",
+      "name": "passing-09-grounded-source",
+      "node": "cdf09e84-1fc5-4767-b049-450b509efcc8",
+      "prompt": "Edit only the hind paw on the VIEWER'S RIGHT (right edge of this picture, below the small far arm, opposite the striped tail). Lift that entire small paw UP and slightly INWARD toward the tummy, by about half its own height. Curl the short leg at knee. Paw stays small, toe tips point down slightly; DO NOT show an enlarged sole/paw pad facing the camera. Keep the OTHER hind foot at bottom LEFT beside the tail EXACTLY at its current back-left grounded position. Do not move, raise or redraw that planted left foot. Keep head, torso, tail, arms, scarf, color and canvas unchanged. Preserve full dark arm outlines. No extra limbs. One complete cute raccoon on same cyan.",
+      "source": "https://3d.varco.ai/api/objects/46e997578a924b71690d965c37121e42.png",
+      "url": "/api/objects/3b282a28d1188c1e90ff556d1ece6ea5.png",
+      "status": "success"
+    },
+    {
+      "stage": "baby",
+      "name": "passing-09-grounded-source",
+      "node": "b159006b-b9d4-49ff-a7ad-49f09f1ef8dc",
+      "prompt": "Edit only the hind paw on the VIEWER'S RIGHT (right edge of this picture, below the small far arm, opposite the striped tail). Lift that entire small paw UP and slightly INWARD toward the tummy, by about half its own height. Curl the short leg at knee. Paw stays small, toe tips point down slightly; DO NOT show an enlarged sole/paw pad facing the camera. Keep the OTHER hind foot at bottom LEFT beside the tail EXACTLY at its current back-left grounded position. Do not move, raise or redraw that planted left foot. Keep head, torso, tail, arms, scarf, color and canvas unchanged. Preserve full dark arm outlines. No extra limbs. One complete cute raccoon on same cyan.",
+      "source": "https://3d.varco.ai/api/objects/58938c47f4a9343c6bcc35056ba799ee.png",
+      "url": "/api/objects/2a01b003f994c41b4ad2eaa1ff10a7b8.png",
+      "status": "success"
+    }
+  ]
+}

@@ -1,0 +1,1366 @@
+{
+  "status": "PASS",
+  "images": [
+    {
+      "file": "main/assets/species-v3/raccoon/adult-jump-settle-installed.png",
+      "shape": [
+        256,
+        1024,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.02843734286833,
+        160.77373037599867,
+        142.4633219732946
+      ],
+      "fur_after_rgb": [
+        198.334879043522,
+        171.15118163025866,
+        139.61729705570144
+      ]
+    },
+    {
+      "file": "main/assets/species-v3/raccoon/adult-jump-settle.png",
+      "shape": [
+        256,
+        1024,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.04283241190595,
+        160.78918858546936,
+        142.47489808454793
+      ],
+      "fur_after_rgb": [
+        198.34863461216284,
+        171.1604958954599,
+        139.62534204501034
+      ]
+    },
+    {
+      "file": "main/assets/species-v3/raccoon/baby-jump-settle-installed.png",
+      "shape": [
+        256,
+        1024,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.14540096557778,
+        160.07034923819674,
+        142.13430309110288
+      ],
+      "fur_after_rgb": [
+        197.9228164775221,
+        170.52692958806196,
+        139.1373126841808
+      ]
+    },
+    {
+      "file": "main/assets/species-v3/raccoon/baby-jump-settle.png",
+      "shape": [
+        256,
+        1024,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.11345828370838,
+        160.0447564721369,
+        142.1119538644769
+      ],
+      "fur_after_rgb": [
+        197.8914937629286,
+        170.49802544975867,
+        139.11345828370838
+      ]
+    },
+    {
+      "file": "raccoon/assets/dizzy-v1/raccoon/adult.webp",
+      "shape": [
+        164,
+        900,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        175.5232342007435,
+        146.55204460966542,
+        129.46189591078067
+      ],
+      "fur_after_rgb": [
+        178.41449814126395,
+        151.8949814126394,
+        125.5278810408922
+      ]
+    },
+    {
+      "file": "raccoon/assets/dizzy-v1/raccoon/baby.webp",
+      "shape": [
+        200,
+        931,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        188.152798053528,
+        154.5625304136253,
+        133.2360097323601
+      ],
+      "fur_after_rgb": [
+        187.86666666666667,
+        160.52992700729928,
+        131.43503649635036
+      ]
+    },
+    {
+      "file": "raccoon/assets/emotions-v1/raccoon/adult.webp",
+      "shape": [
+        164,
+        930,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.82907049282596,
+        157.77448533998754,
+        136.13911416094822
+      ],
+      "fur_after_rgb": [
+        191.4862757330006,
+        164.34996880848408,
+        134.373986275733
+      ]
+    },
+    {
+      "file": "raccoon/assets/emotions-v1/raccoon/baby.webp",
+      "shape": [
+        200,
+        933,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        185.63824473778095,
+        152.26828398144843,
+        133.2789867998573
+      ],
+      "fur_after_rgb": [
+        184.25294327506242,
+        156.15733143061007,
+        128.0881198715662
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/adult/carry_entry.webp",
+      "shape": [
+        725,
+        2010,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.4367735156157,
+        158.87864934839834,
+        141.41649424228964
+      ],
+      "fur_after_rgb": [
+        198.5112933453218,
+        171.2893371320861,
+        139.70796546457086
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/adult/idle_entry.webp",
+      "shape": [
+        716,
+        2001,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.70617465854838,
+        159.3269846084953,
+        143.05940644117499
+      ],
+      "fur_after_rgb": [
+        200.4283764165457,
+        173.23457057629665,
+        141.20479874036675
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/adult/pickup.webp",
+      "shape": [
+        720,
+        2024,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.93736447270078,
+        160.25717660302843,
+        141.668219944082
+      ],
+      "fur_after_rgb": [
+        197.96664298303082,
+        170.59657848357062,
+        139.12147859706752
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/adult/recover.webp",
+      "shape": [
+        718,
+        2007,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.03328449725976,
+        160.2766726355201,
+        142.40354875468012
+      ],
+      "fur_after_rgb": [
+        198.11388572358783,
+        171.19992403277442,
+        139.59941396711704
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/adult/release0.webp",
+      "shape": [
+        720,
+        2048,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.7943922909543,
+        158.36938762822504,
+        141.79389493316754
+      ],
+      "fur_after_rgb": [
+        196.6079328566988,
+        170.40277276966117,
+        139.43454149829034
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/adult/release1.webp",
+      "shape": [
+        720,
+        2048,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.22733319330672,
+        158.62465868515017,
+        141.78305678078834
+      ],
+      "fur_after_rgb": [
+        196.92476370510397,
+        170.63387243576278,
+        139.68725057760975
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/adult/release2.webp",
+      "shape": [
+        719,
+        2048,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.6086559509663,
+        158.7931703045844,
+        141.99171930702357
+      ],
+      "fur_after_rgb": [
+        197.21073237851022,
+        170.91228969916818,
+        139.88763524923385
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/adult/release3.webp",
+      "shape": [
+        720,
+        2048,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.5676113035454,
+        158.86023029703236,
+        142.09780268278658
+      ],
+      "fur_after_rgb": [
+        196.8253380230832,
+        170.64722560282456,
+        139.67775801425648
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/baby/carry_entry.webp",
+      "shape": [
+        718,
+        2010,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.1585649295573,
+        159.1963583490301,
+        142.0488747893328
+      ],
+      "fur_after_rgb": [
+        198.1537512529879,
+        171.03703336527764,
+        139.4291001619246
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/baby/idle_entry.webp",
+      "shape": [
+        713,
+        2008,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.09151840646217,
+        159.1964779455406,
+        143.23731524775982
+      ],
+      "fur_after_rgb": [
+        199.5631740471055,
+        172.54949405752834,
+        140.62375685809002
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/baby/pickup.webp",
+      "shape": [
+        717,
+        2024,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        190.60975819636863,
+        158.4809683618736,
+        140.3490328810869
+      ],
+      "fur_after_rgb": [
+        196.0779909933167,
+        168.49010890246583,
+        137.76627561215807
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/baby/recover.webp",
+      "shape": [
+        722,
+        2018,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.18334627932268,
+        160.50960592408472,
+        142.03132929418467
+      ],
+      "fur_after_rgb": [
+        197.83038682616126,
+        170.87965408316504,
+        139.2375019418984
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/baby/release0.webp",
+      "shape": [
+        719,
+        2042,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.22547929362574,
+        159.64743561229483,
+        142.12928695342734
+      ],
+      "fur_after_rgb": [
+        196.9693518971576,
+        170.48181797962724,
+        139.2442507005916
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/baby/release1.webp",
+      "shape": [
+        720,
+        2042,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.88587850980002,
+        159.88584110518178,
+        141.90146376739315
+      ],
+      "fur_after_rgb": [
+        196.9834671587452,
+        170.2687272455239,
+        139.20596229614483
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/baby/release2.webp",
+      "shape": [
+        719,
+        2041,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.53701720568287,
+        160.0288070250589,
+        142.47978391756502
+      ],
+      "fur_after_rgb": [
+        196.37616905832797,
+        169.98852954475143,
+        138.95484400656815
+      ]
+    },
+    {
+      "file": "raccoon/assets/hold-transitions-v1/raccoon/baby/release3.webp",
+      "shape": [
+        720,
+        2042,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.25036188106375,
+        159.5552750894235,
+        142.07872857125767
+      ],
+      "fur_after_rgb": [
+        196.4867509660131,
+        169.8521132657822,
+        138.87106267421134
+      ]
+    },
+    {
+      "file": "raccoon/assets/home-v2/raccoon/adult.webp",
+      "shape": [
+        1303,
+        1130,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        186.6553724722014,
+        155.46444662095985,
+        136.15360373336406
+      ],
+      "fur_after_rgb": [
+        197.987866566803,
+        171.33954024312956,
+        139.80569222791956
+      ]
+    },
+    {
+      "file": "raccoon/assets/home-v2/raccoon/baby.webp",
+      "shape": [
+        1300,
+        1120,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        189.70157981455756,
+        158.437297407898,
+        141.34559385735363
+      ],
+      "fur_after_rgb": [
+        199.21392649070094,
+        171.88826608083224,
+        140.25066498670026
+      ]
+    },
+    {
+      "file": "raccoon/assets/slapstick-varco-v1/raccoon/adult-sneeze.webp",
+      "shape": [
+        1955,
+        1995,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.08562102875408,
+        158.3179638866334,
+        139.53070667233757
+      ],
+      "fur_after_rgb": [
+        199.49931369137377,
+        172.4312080320664,
+        140.79377875729807
+      ]
+    },
+    {
+      "file": "raccoon/assets/slapstick-varco-v1/raccoon/adult-stumble.webp",
+      "shape": [
+        1956,
+        2011,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.97959294680024,
+        158.66893731662287,
+        140.0314168791735
+      ],
+      "fur_after_rgb": [
+        199.17674594210644,
+        172.11420654702295,
+        140.33142743785575
+      ]
+    },
+    {
+      "file": "raccoon/assets/slapstick-varco-v1/raccoon/baby-sneeze.webp",
+      "shape": [
+        1945,
+        1988,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.1723777745539,
+        159.05180980705063,
+        141.3983679094734
+      ],
+      "fur_after_rgb": [
+        198.87439793993906,
+        171.69408095169013,
+        139.97596837371248
+      ]
+    },
+    {
+      "file": "raccoon/assets/slapstick-varco-v1/raccoon/baby-stumble.webp",
+      "shape": [
+        1951,
+        1997,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.7561060081313,
+        159.08602996536666,
+        141.59753802138232
+      ],
+      "fur_after_rgb": [
+        198.7765133263063,
+        171.71654494805,
+        140.0618205089595
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-carry.webp",
+      "shape": [
+        188,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        190.8214453562778,
+        156.92588843498066,
+        135.92917826542785
+      ],
+      "fur_after_rgb": [
+        192.0045913018329,
+        164.5885904341853,
+        134.22164780738223
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-drink.webp",
+      "shape": [
+        175,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        190.64068510716248,
+        156.70145631067962,
+        135.9514105147463
+      ],
+      "fur_after_rgb": [
+        189.58495145631068,
+        162.08797398790986,
+        132.14691335409415
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-eat.webp",
+      "shape": [
+        168,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        195.26850598646539,
+        161.284565330557,
+        139.25684539302446
+      ],
+      "fur_after_rgb": [
+        195.50161374284227,
+        168.1487246225924,
+        136.6439354502863
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-groom.webp",
+      "shape": [
+        174,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        175.4057761434533,
+        143.29719456265752,
+        124.20377639135644
+      ],
+      "fur_after_rgb": [
+        174.73544601908856,
+        146.16737594513077,
+        120.57112754617197
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-idle.webp",
+      "shape": [
+        167,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        189.4070781982768,
+        156.30357727124004,
+        135.65945032173627
+      ],
+      "fur_after_rgb": [
+        188.36890609662996,
+        160.69854946013743,
+        130.92927254880576
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-jump.webp",
+      "shape": [
+        170,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        189.83804587673833,
+        156.83989326217477,
+        135.47087802124494
+      ],
+      "fur_after_rgb": [
+        188.7918099245651,
+        161.25529840406423,
+        131.05742289731617
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-look.webp",
+      "shape": [
+        179,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        194.36114930674916,
+        159.98040563767617,
+        139.3484874527329
+      ],
+      "fur_after_rgb": [
+        194.37701959436234,
+        166.89707230434286,
+        135.86851151598486
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-pet.webp",
+      "shape": [
+        168,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.33333333333334,
+        158.58946139736534,
+        137.80982157745538
+      ],
+      "fur_after_rgb": [
+        191.83771052192762,
+        164.25917125229282,
+        133.75087543771886
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-rest.webp",
+      "shape": [
+        175,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        188.92908773678963,
+        155.46317298105683,
+        134.59421734795612
+      ],
+      "fur_after_rgb": [
+        187.69198654037885,
+        159.88677716849452,
+        130.38384845463608
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-rub.webp",
+      "shape": [
+        170,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        187.31589990276854,
+        154.3978813776163,
+        133.7450488716033
+      ],
+      "fur_after_rgb": [
+        186.4526892175426,
+        158.4043805332378,
+        129.19236477150608
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-sleep.webp",
+      "shape": [
+        168,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.74193455632872,
+        159.35470699867733,
+        138.48323652884008
+      ],
+      "fur_after_rgb": [
+        193.790672264075,
+        166.32879981597563,
+        135.3010236356317
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-sniff.webp",
+      "shape": [
+        178,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        190.4044671346522,
+        156.74265049989364,
+        135.578132312274
+      ],
+      "fur_after_rgb": [
+        189.16562433524783,
+        161.39387364390555,
+        131.5673261008296
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-stretch.webp",
+      "shape": [
+        181,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        194.05853059553857,
+        159.49658912613413,
+        137.66743979807626
+      ],
+      "fur_after_rgb": [
+        194.06535234327035,
+        166.85947199672557,
+        135.7029811037588
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-toy.webp",
+      "shape": [
+        176,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.12248153414018,
+        159.02247113083885,
+        137.7871831327808
+      ],
+      "fur_after_rgb": [
+        192.83420605472136,
+        165.38984637791725,
+        134.63099490238235
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-walk.webp",
+      "shape": [
+        173,
+        4051,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        194.1881020125819,
+        159.7684095121251,
+        138.5700749171213
+      ],
+      "fur_after_rgb": [
+        193.30217442376465,
+        165.66577044558719,
+        134.83317236158604
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/adult-wave.webp",
+      "shape": [
+        169,
+        4023,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.29059931370202,
+        158.18901125209482,
+        136.84195195914134
+      ],
+      "fur_after_rgb": [
+        191.18107094405875,
+        163.74714707525337,
+        133.3417125528689
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-carry.webp",
+      "shape": [
+        209,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        189.30156798167107,
+        156.23662919739385,
+        134.92263907782632
+      ],
+      "fur_after_rgb": [
+        187.73791794945228,
+        160.51417627264266,
+        129.953390133887
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-drink.webp",
+      "shape": [
+        212,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        180.18900433352476,
+        147.8539654362241,
+        127.86827128909309
+      ],
+      "fur_after_rgb": [
+        178.46890826502374,
+        149.914530360779,
+        122.7151882211664
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-eat.webp",
+      "shape": [
+        201,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        189.26651532349604,
+        156.4,
+        135.62465380249716
+      ],
+      "fur_after_rgb": [
+        187.87023836549375,
+        160.59178206583428,
+        130.41080590238366
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-groom.webp",
+      "shape": [
+        209,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        182.057876115541,
+        150.07424618471774,
+        129.78613296720707
+      ],
+      "fur_after_rgb": [
+        180.63404974388763,
+        152.84691344986007,
+        124.7693404446322
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-idle.webp",
+      "shape": [
+        207,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        183.42626043813982,
+        152.44855176269172,
+        131.5415953320988
+      ],
+      "fur_after_rgb": [
+        182.90615282484887,
+        156.1649837531882,
+        126.97865203871284
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-jump.webp",
+      "shape": [
+        200,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.297151251246,
+        158.14390640574996,
+        137.15387440323173
+      ],
+      "fur_after_rgb": [
+        190.11311053984576,
+        162.984365982897,
+        132.38151198782856
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-look.webp",
+      "shape": [
+        214,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        188.01298701298703,
+        155.13433877950007,
+        134.90462225946098
+      ],
+      "fur_after_rgb": [
+        186.29399990690314,
+        158.8577014383466,
+        129.14886189079738
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-pet.webp",
+      "shape": [
+        208,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.99807433082995,
+        159.63508569227807,
+        138.68646896463187
+      ],
+      "fur_after_rgb": [
+        192.66647409974965,
+        165.5655369407536,
+        134.71532190769625
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-rest.webp",
+      "shape": [
+        206,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        179.0306255430061,
+        147.70706631914277,
+        127.82001158412974
+      ],
+      "fur_after_rgb": [
+        175.95388068346367,
+        147.87583260932522,
+        120.61902693310165
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-rub.webp",
+      "shape": [
+        211,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        184.24714757190006,
+        151.16100895803865,
+        130.9013672795851
+      ],
+      "fur_after_rgb": [
+        181.55520980669496,
+        153.13036303630363,
+        124.79613389910419
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-sleep.webp",
+      "shape": [
+        207,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        179.41842255125286,
+        148.0498291571754,
+        128.04598519362187
+      ],
+      "fur_after_rgb": [
+        178.0363041002278,
+        150.07360478359908,
+        122.7248006833713
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-sniff.webp",
+      "shape": [
+        212,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        187.92494788047256,
+        155.23256891359742,
+        134.5418114431318
+      ],
+      "fur_after_rgb": [
+        186.1180796849664,
+        158.6424600416956,
+        129.04713921704888
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-stretch.webp",
+      "shape": [
+        225,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        193.60805794064729,
+        159.50258500922405,
+        138.24456237046485
+      ],
+      "fur_after_rgb": [
+        193.8061356959027,
+        166.7056733550459,
+        135.33477577607215
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-toy.webp",
+      "shape": [
+        215,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.13695288541956,
+        158.5523417897965,
+        137.28331474770002
+      ],
+      "fur_after_rgb": [
+        191.14385280178422,
+        164.07063702258154,
+        133.33597017005854
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-walk.webp",
+      "shape": [
+        205,
+        4062,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        180.5286413129241,
+        147.91888906422597,
+        128.73041923097153
+      ],
+      "fur_after_rgb": [
+        179.03745200147284,
+        150.60980484982377,
+        123.72610593866709
+      ]
+    },
+    {
+      "file": "raccoon/assets/species-v3/raccoon/baby-wave.webp",
+      "shape": [
+        207,
+        4037,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        187.32841379310344,
+        154.69972413793104,
+        134.06574712643678
+      ],
+      "fur_after_rgb": [
+        185.89475862068966,
+        158.47558620689657,
+        128.91852873563218
+      ]
+    },
+    {
+      "file": "raccoon/assets/struggle-v1/raccoon/adult.webp",
+      "shape": [
+        1956,
+        1968,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.97669207869328,
+        158.94883598216958,
+        143.77815143257675
+      ],
+      "fur_after_rgb": [
+        201.6242144060989,
+        174.868705404256,
+        142.38913084568495
+      ]
+    },
+    {
+      "file": "raccoon/assets/struggle-v1/raccoon/baby.webp",
+      "shape": [
+        1956,
+        1971,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.90323633561943,
+        159.3485048030758,
+        144.40157205372765
+      ],
+      "fur_after_rgb": [
+        201.30617093712164,
+        174.45850301923886,
+        141.99472060179826
+      ]
+    },
+    {
+      "file": "raccoon/assets/walk-v14/raccoon/adult-idle.webp",
+      "shape": [
+        160,
+        185,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        192.436656186425,
+        160.71074533012762,
+        143.42481967819492
+      ],
+      "fur_after_rgb": [
+        200.0146106898465,
+        172.8664693915295,
+        140.86443499167746
+      ]
+    },
+    {
+      "file": "raccoon/assets/walk-v14/raccoon/adult.webp",
+      "shape": [
+        1952,
+        1977,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.92443061475302,
+        160.05333002118036,
+        142.80535653583664
+      ],
+      "fur_after_rgb": [
+        199.44255157806657,
+        172.34805389221557,
+        140.55494142718928
+      ]
+    },
+    {
+      "file": "raccoon/assets/walk-v14/raccoon/baby-idle.webp",
+      "shape": [
+        151,
+        187,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.4525036060169,
+        160.147125489388,
+        143.1794766124047
+      ],
+      "fur_after_rgb": [
+        199.19225221512465,
+        172.02204821759736,
+        140.30620234906243
+      ]
+    },
+    {
+      "file": "raccoon/assets/walk-v14/raccoon/baby.webp",
+      "shape": [
+        1943,
+        1980,
+        4
+      ],
+      "alpha_identical": true,
+      "protected_rgb_identical": true,
+      "fur_before_rgb": [
+        191.42976793578865,
+        159.88181490869815,
+        142.89451825128106
+      ],
+      "fur_after_rgb": [
+        199.46134990744343,
+        172.19544163481436,
+        140.38662821356743
+      ]
+    }
+  ],
+  "count": 68
+}

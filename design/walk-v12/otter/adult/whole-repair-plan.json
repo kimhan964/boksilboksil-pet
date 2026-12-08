@@ -1,0 +1,52 @@
+{
+  "source_assets": "toe-repair-tta-assets",
+  "output_assets": "whole-repair-assets",
+  "screen_scale": 0.352,
+  "repairs": [
+    {
+      "source_phase": 34,
+      "runtime_frame": 4,
+      "source": "toe-repair-tta-build/interval-2-output/00000005.png",
+      "guide": "phase-34-final-guide.png",
+      "output_to_input_affine": [
+        0.544921875,
+        0,
+        -28.0,
+        0,
+        0.544921875,
+        -26.0
+      ],
+      "file": "phase-34-final-clean.png"
+    },
+    {
+      "source_phase": 35,
+      "runtime_frame": 5,
+      "source": "toe-repair-tta-build/interval-2-output/00000006.png",
+      "guide": "phase-35-final-guide.png",
+      "output_to_input_affine": [
+        0.544921875,
+        0,
+        -28.25,
+        0,
+        0.544921875,
+        -25.75
+      ],
+      "file": "phase-35-final-clean.png"
+    },
+    {
+      "source_phase": 22,
+      "runtime_frame": 52,
+      "source": "toe-repair-tta-build/interval-1-output/00000008.png",
+      "guide": "phase-22-final-guide.png",
+      "output_to_input_affine": [
+        0.544921875,
+        0,
+        -25.933333333333334,
+        0,
+        0.544921875,
+        -28.6
+      ],
+      "file": "phase-22-final-clean.png"
+    }
+  ]
+}

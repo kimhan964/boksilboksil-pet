@@ -1,0 +1,13 @@
+{
+  "tool": "built-in image_gen",
+  "reference": "design/all-species-v3/masters/koala/adult.png",
+  "output": "cadence-sheet-imagegen.png",
+  "status": "rejected_not_installed",
+  "review": [
+    "Transparent four complete-character key drawings, identity/palette broadly retained.",
+    "Top-right crossing/overlap of hind legs and elongated leg proportions remain inappropriate.",
+    "Opposite contact drawing does not demonstrate correct forward recovery in separate foot lanes.",
+    "Do not bake/install this candidate based on frame count."
+  ],
+  "prompt_file": "cadence-sheet-imagegen-prompt.txt"
+}

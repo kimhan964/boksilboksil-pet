@@ -1,0 +1,2362 @@
+{
+	"ages": 2,
+	"cases": 105,
+	"idle_hash": "3925bbbf25f064a160fa78d81c8f6cca",
+	"records": [
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "album/idle",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"walk"
+			],
+			"id": "album/walk",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 33
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"look"
+			],
+			"id": "album/look",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"stretch"
+			],
+			"id": "album/stretch",
+			"idle_only": false,
+			"idle_samples": 34,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"pet"
+			],
+			"id": "album/pet",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"hold-pickup"
+			],
+			"id": "album/carry",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"hold-carry_entry",
+				"struggle-v1"
+			],
+			"id": "album/struggle",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 35
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"eat"
+			],
+			"id": "album/eat",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"drink"
+			],
+			"id": "album/drink",
+			"idle_only": false,
+			"idle_samples": 12,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"sleep"
+			],
+			"id": "album/sleep",
+			"idle_only": false,
+			"idle_samples": 3,
+			"samples": 61,
+			"unique": 10
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest"
+			],
+			"id": "album/sofa",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 5
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"read"
+			],
+			"id": "album/read",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 7
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"music"
+			],
+			"id": "album/music",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 7
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"play"
+			],
+			"id": "album/play",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"silly"
+			],
+			"id": "album/stumble",
+			"idle_only": false,
+			"idle_samples": 31,
+			"samples": 61,
+			"unique": 31
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"silly"
+			],
+			"id": "album/sneeze",
+			"idle_only": false,
+			"idle_samples": 36,
+			"samples": 61,
+			"unique": 26
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"wave"
+			],
+			"id": "state/askplay",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "state/ball_flight",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"look"
+			],
+			"id": "state/ball_ready",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"walk"
+			],
+			"id": "state/chase",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 60
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"pet"
+			],
+			"id": "state/cuddle",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"dizzy",
+				"hold-recover"
+			],
+			"id": "state/dizzy",
+			"idle_only": false,
+			"idle_samples": 1,
+			"samples": 61,
+			"unique": 9
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"sleep"
+			],
+			"id": "state/doze",
+			"idle_only": false,
+			"idle_samples": 5,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"drink"
+			],
+			"id": "state/drink",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"carry"
+			],
+			"id": "state/drop",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"eat"
+			],
+			"id": "state/eat",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"wave"
+			],
+			"id": "state/greet",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"groom"
+			],
+			"id": "state/groom",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "state/home_use",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "state/idle",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"look"
+			],
+			"id": "state/inspect",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"look"
+			],
+			"id": "state/look",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"pet"
+			],
+			"id": "state/pet",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"jump"
+			],
+			"id": "state/playful",
+			"idle_only": false,
+			"idle_samples": 16,
+			"samples": 61,
+			"unique": 4
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest"
+			],
+			"id": "state/prop_use",
+			"idle_only": false,
+			"idle_samples": 4,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "state/react",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest"
+			],
+			"id": "state/relax",
+			"idle_only": false,
+			"idle_samples": 4,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"walk"
+			],
+			"id": "state/return",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 60
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rub"
+			],
+			"id": "state/rub",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"jump"
+			],
+			"id": "state/signature",
+			"idle_only": false,
+			"idle_samples": 17,
+			"samples": 61,
+			"unique": 4
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"silly"
+			],
+			"id": "state/silly",
+			"idle_only": false,
+			"idle_samples": 32,
+			"samples": 61,
+			"unique": 30
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"sniff"
+			],
+			"id": "state/sniff",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"stretch"
+			],
+			"id": "state/stretch",
+			"idle_only": false,
+			"idle_samples": 31,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"walk"
+			],
+			"id": "state/visit",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 60
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"walk"
+			],
+			"id": "state/wander",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 60
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "state/wave",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest"
+			],
+			"id": "furniture/home_sofa",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 5
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"tea"
+			],
+			"id": "furniture/home_tea",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"read"
+			],
+			"id": "furniture/home_shelf",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"nap"
+			],
+			"id": "furniture/home_lamp",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"read"
+			],
+			"id": "furniture/home_reading_chair",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"nap"
+			],
+			"id": "furniture/home_daybed",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"groom"
+			],
+			"id": "furniture/home_vanity",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"music"
+			],
+			"id": "furniture/home_record_player",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 7
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"play"
+			],
+			"id": "furniture/home_play_rug",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest"
+			],
+			"id": "furniture/home_window_seat",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 5
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest"
+			],
+			"id": "furniture/home_tv",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 5
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"music"
+			],
+			"id": "furniture/home_turntable",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 7
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"read"
+			],
+			"id": "furniture/home_wall_shelf",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest",
+				"groom"
+			],
+			"id": "furniture/home_dresser",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"rest"
+			],
+			"id": "furniture/home_fireplace",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 5
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle",
+				"expression-happy"
+			],
+			"id": "reaction/happy",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle",
+				"expression-surprised"
+			],
+			"id": "reaction/surprised",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle",
+				"expression-angry"
+			],
+			"id": "reaction/angry",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle",
+				"expression-sleepy"
+			],
+			"id": "reaction/sleepy",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"pet"
+			],
+			"id": "reaction/pet",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"pet"
+			],
+			"id": "reaction/yum",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"pet"
+			],
+			"id": "reaction/full",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"pet"
+			],
+			"id": "reaction/gift",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"pet"
+			],
+			"id": "reaction/nest",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"wave"
+			],
+			"id": "reaction/greet",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"wave"
+			],
+			"id": "reaction/askplay",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/no",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/hurt",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/love",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/curious",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/catch",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/win",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/miss",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/tired",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "hold/pointer_grab",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"pet"
+			],
+			"id": "hold/pet_hold",
+			"idle_only": false,
+			"idle_samples": 10,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"hold-pickup"
+			],
+			"id": "hold/pickup",
+			"idle_only": false,
+			"idle_samples": 1,
+			"samples": 61,
+			"unique": 16
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"hold-pickup"
+			],
+			"id": "hold/drag",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"struggle-v1"
+			],
+			"id": "hold/struggle",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 28
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"land"
+			],
+			"id": "hold/landing",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"carry"
+			],
+			"id": "hold/drop",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "hold/release",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "outfit/1",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "outfit/2",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle"
+			],
+			"id": "outfit/3",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"walk"
+			],
+			"id": "toy/ball_chase",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 25
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle",
+				"expression-happy"
+			],
+			"id": "toy/ball_catch",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"walk"
+			],
+			"id": "toy/mouse_chase",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 25
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"idle",
+				"expression-happy"
+			],
+			"id": "toy/mouse_catch",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"sniff"
+			],
+			"id": "toy/yarn",
+			"idle_only": false,
+			"idle_samples": 5,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"toy"
+			],
+			"id": "toy/plant",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"toy"
+			],
+			"id": "toy/acorn",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"eat"
+			],
+			"id": "dining/home_food",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"drink"
+			],
+			"id": "dining/home_water",
+			"idle_only": false,
+			"idle_samples": 12,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"sniff"
+			],
+			"id": "dining/water",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"eat"
+			],
+			"id": "dining/bowl",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"eat"
+			],
+			"id": "dining/meal",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"eat"
+			],
+			"id": "dining/snack",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "adult",
+			"banks": [
+				"eat"
+			],
+			"id": "dining/hand_feed",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "album/idle",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"walk"
+			],
+			"id": "album/walk",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 33
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"look"
+			],
+			"id": "album/look",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"stretch"
+			],
+			"id": "album/stretch",
+			"idle_only": false,
+			"idle_samples": 34,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"pet"
+			],
+			"id": "album/pet",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"hold-pickup"
+			],
+			"id": "album/carry",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"hold-carry_entry",
+				"struggle-v1"
+			],
+			"id": "album/struggle",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 35
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"eat"
+			],
+			"id": "album/eat",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"drink"
+			],
+			"id": "album/drink",
+			"idle_only": false,
+			"idle_samples": 12,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"sleep"
+			],
+			"id": "album/sleep",
+			"idle_only": false,
+			"idle_samples": 3,
+			"samples": 61,
+			"unique": 10
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest"
+			],
+			"id": "album/sofa",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 5
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"read"
+			],
+			"id": "album/read",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 7
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"music"
+			],
+			"id": "album/music",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 7
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"play"
+			],
+			"id": "album/play",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"silly"
+			],
+			"id": "album/stumble",
+			"idle_only": false,
+			"idle_samples": 31,
+			"samples": 61,
+			"unique": 31
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"silly"
+			],
+			"id": "album/sneeze",
+			"idle_only": false,
+			"idle_samples": 36,
+			"samples": 61,
+			"unique": 26
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"wave"
+			],
+			"id": "state/askplay",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "state/ball_flight",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"look"
+			],
+			"id": "state/ball_ready",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"walk"
+			],
+			"id": "state/chase",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 60
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"pet"
+			],
+			"id": "state/cuddle",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"dizzy",
+				"hold-recover"
+			],
+			"id": "state/dizzy",
+			"idle_only": false,
+			"idle_samples": 1,
+			"samples": 61,
+			"unique": 9
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"sleep"
+			],
+			"id": "state/doze",
+			"idle_only": false,
+			"idle_samples": 5,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"drink"
+			],
+			"id": "state/drink",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"carry"
+			],
+			"id": "state/drop",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"eat"
+			],
+			"id": "state/eat",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"wave"
+			],
+			"id": "state/greet",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"groom"
+			],
+			"id": "state/groom",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "state/home_use",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "state/idle",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"look"
+			],
+			"id": "state/inspect",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"look"
+			],
+			"id": "state/look",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"pet"
+			],
+			"id": "state/pet",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"jump"
+			],
+			"id": "state/playful",
+			"idle_only": false,
+			"idle_samples": 16,
+			"samples": 61,
+			"unique": 4
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest"
+			],
+			"id": "state/prop_use",
+			"idle_only": false,
+			"idle_samples": 4,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "state/react",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest"
+			],
+			"id": "state/relax",
+			"idle_only": false,
+			"idle_samples": 4,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"walk"
+			],
+			"id": "state/return",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 60
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rub"
+			],
+			"id": "state/rub",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"jump"
+			],
+			"id": "state/signature",
+			"idle_only": false,
+			"idle_samples": 17,
+			"samples": 61,
+			"unique": 4
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"silly"
+			],
+			"id": "state/silly",
+			"idle_only": false,
+			"idle_samples": 32,
+			"samples": 61,
+			"unique": 30
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"sniff"
+			],
+			"id": "state/sniff",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"stretch"
+			],
+			"id": "state/stretch",
+			"idle_only": false,
+			"idle_samples": 31,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"walk"
+			],
+			"id": "state/visit",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 60
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"walk"
+			],
+			"id": "state/wander",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 60
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "state/wave",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest"
+			],
+			"id": "furniture/home_sofa",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 5
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"tea"
+			],
+			"id": "furniture/home_tea",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"read"
+			],
+			"id": "furniture/home_shelf",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"nap"
+			],
+			"id": "furniture/home_lamp",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"read"
+			],
+			"id": "furniture/home_reading_chair",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"nap"
+			],
+			"id": "furniture/home_daybed",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"groom"
+			],
+			"id": "furniture/home_vanity",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"music"
+			],
+			"id": "furniture/home_record_player",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 7
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"play"
+			],
+			"id": "furniture/home_play_rug",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest"
+			],
+			"id": "furniture/home_window_seat",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 5
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest"
+			],
+			"id": "furniture/home_tv",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 5
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"music"
+			],
+			"id": "furniture/home_turntable",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 7
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"read"
+			],
+			"id": "furniture/home_wall_shelf",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest",
+				"groom"
+			],
+			"id": "furniture/home_dresser",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"rest"
+			],
+			"id": "furniture/home_fireplace",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 5
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle",
+				"expression-happy"
+			],
+			"id": "reaction/happy",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle",
+				"expression-surprised"
+			],
+			"id": "reaction/surprised",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle",
+				"expression-angry"
+			],
+			"id": "reaction/angry",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle",
+				"expression-sleepy"
+			],
+			"id": "reaction/sleepy",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"pet"
+			],
+			"id": "reaction/pet",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"pet"
+			],
+			"id": "reaction/yum",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"pet"
+			],
+			"id": "reaction/full",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"pet"
+			],
+			"id": "reaction/gift",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"pet"
+			],
+			"id": "reaction/nest",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"wave"
+			],
+			"id": "reaction/greet",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"wave"
+			],
+			"id": "reaction/askplay",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/no",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/hurt",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/love",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/curious",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/catch",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/win",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/miss",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "reaction/tired",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "hold/pointer_grab",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"pet"
+			],
+			"id": "hold/pet_hold",
+			"idle_only": false,
+			"idle_samples": 10,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"hold-pickup"
+			],
+			"id": "hold/pickup",
+			"idle_only": false,
+			"idle_samples": 1,
+			"samples": 61,
+			"unique": 16
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"hold-pickup"
+			],
+			"id": "hold/drag",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"struggle-v1"
+			],
+			"id": "hold/struggle",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 28
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"land"
+			],
+			"id": "hold/landing",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"carry"
+			],
+			"id": "hold/drop",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "hold/release",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "outfit/1",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "outfit/2",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle"
+			],
+			"id": "outfit/3",
+			"idle_only": true,
+			"idle_samples": 61,
+			"samples": 61,
+			"unique": 1
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"walk"
+			],
+			"id": "toy/ball_chase",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 25
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle",
+				"expression-happy"
+			],
+			"id": "toy/ball_catch",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"walk"
+			],
+			"id": "toy/mouse_chase",
+			"idle_only": false,
+			"idle_samples": 0,
+			"samples": 61,
+			"unique": 25
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"idle",
+				"expression-happy"
+			],
+			"id": "toy/mouse_catch",
+			"idle_only": false,
+			"idle_samples": 9,
+			"samples": 61,
+			"unique": 2
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"sniff"
+			],
+			"id": "toy/yarn",
+			"idle_only": false,
+			"idle_samples": 5,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"toy"
+			],
+			"id": "toy/plant",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"toy"
+			],
+			"id": "toy/acorn",
+			"idle_only": false,
+			"idle_samples": 7,
+			"samples": 61,
+			"unique": 8
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"eat"
+			],
+			"id": "dining/home_food",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"drink"
+			],
+			"id": "dining/home_water",
+			"idle_only": false,
+			"idle_samples": 12,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"sniff"
+			],
+			"id": "dining/water",
+			"idle_only": false,
+			"idle_samples": 8,
+			"samples": 61,
+			"unique": 15
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"eat"
+			],
+			"id": "dining/bowl",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"eat"
+			],
+			"id": "dining/meal",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"eat"
+			],
+			"id": "dining/snack",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		},
+		{
+			"age": "baby",
+			"banks": [
+				"eat"
+			],
+			"id": "dining/hand_feed",
+			"idle_only": false,
+			"idle_samples": 15,
+			"samples": 61,
+			"unique": 14
+		}
+	],
+	"samples_per_case": 61
+}

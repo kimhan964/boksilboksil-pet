@@ -1,0 +1,116 @@
+{
+  "decision": "hold_trial_not_installed",
+  "restored_source_assets": {
+    "adult.png": true,
+    "adult-idle.png": true,
+    "manifest.json": true
+  },
+  "candidate_assets": "trial-assets",
+  "authored_keys": 4,
+  "interpolated_unique_cels": 60,
+  "native_captures": 1340,
+  "adult_captures": 670,
+  "unchanged_baby_control_captures": 670,
+  "remaining": [
+    "Runtime frames7..11 show blue/gray toe contamination and outline morphing",
+    "Source half-swing distributions78/22 and35/65 percent remain asymmetric",
+    "Limited torso, shoulder and tail follow-through",
+    "Final age/action/outfit palette and identity integration pending"
+  ],
+  "directions": {
+    "right": {
+      "species": "otter",
+      "stage": "adult",
+      "captures": 289,
+      "head_band": [
+        119,
+        150
+      ],
+      "root_speed": 9.737038079401593,
+      "head_offset_range_px": 1.0025882856494945,
+      "head_100ms_travel_min_px": 0.7168657167525225,
+      "head_100ms_travel_max_px": 1.3100835538547244,
+      "head_100ms_speed_min": 7.168943925282239,
+      "head_100ms_speed_max": 13.101272247622113,
+      "reversal_windows_over_quarter_pixel": 0,
+      "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+      "slow_window_fraction": 0.0,
+      "fast_window_fraction": 0.0,
+      "vertical_review": {
+        "head_offset_range_px": 0.6968314701919098,
+        "max_adjacent_head_offset_jump_px": 0.07909979840485448,
+        "body_bbox_width_range_px": [
+          71,
+          74
+        ],
+        "body_bbox_height_range_px": [
+          71,
+          72
+        ],
+        "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+      },
+      "loop_head_jumps_px": [
+        0.010063788445108912,
+        0.01178718698861303
+      ],
+      "loop_head_y_jumps_px": [
+        0.03305160206537039,
+        0.03453359577054016
+      ],
+      "stop_head_jumps_px": [
+        0.005408152150721435
+      ],
+      "stop_head_y_jumps_px": [
+        0.03707582947708943
+      ],
+      "idle_captures": 46
+    },
+    "left": {
+      "species": "otter",
+      "stage": "adult",
+      "captures": 289,
+      "head_band": [
+        119,
+        150
+      ],
+      "root_speed": 9.7697457115842,
+      "head_offset_range_px": 1.0010399950668898,
+      "head_100ms_travel_min_px": 0.7173712675844399,
+      "head_100ms_travel_max_px": 1.308937150527413,
+      "head_100ms_speed_min": 7.173712675844393,
+      "head_100ms_speed_max": 13.089371505274134,
+      "reversal_windows_over_quarter_pixel": 0,
+      "limits": "Upper-head silhouette centroid; rotation/shape changes affect this proxy. Must inspect source images, soles, and actual displayed motion.",
+      "slow_window_fraction": 0.0,
+      "fast_window_fraction": 0.0,
+      "vertical_review": {
+        "head_offset_range_px": 0.6968314701917961,
+        "max_adjacent_head_offset_jump_px": 0.07909979840485448,
+        "body_bbox_width_range_px": [
+          71,
+          74
+        ],
+        "body_bbox_height_range_px": [
+          71,
+          72
+        ],
+        "limits": "Fixed upper-band alpha centroid and full silhouette bounds. Body pose, tail/ear motion and rasterization change these values; bounds are not sprite scale or skeletal landmarks. Inspect sequence before judging bob, stretch or jitter."
+      },
+      "loop_head_jumps_px": [
+        -0.1985647671302786,
+        -0.009760744732602689
+      ],
+      "loop_head_y_jumps_px": [
+        0.03146435191024466,
+        0.03481970618361174
+      ],
+      "stop_head_jumps_px": [
+        -0.0040202404882165865
+      ],
+      "stop_head_y_jumps_px": [
+        0.037081436941321044
+      ],
+      "idle_captures": 46
+    }
+  }
+}

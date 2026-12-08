@@ -1,0 +1,216 @@
+{
+  "workflowId": "192f6fd8-83a5-4fc5-a978-ddce23f18d72",
+  "first": {
+    "executionId": "ca3ab422-b7da-4210-8790-1b4d1d9afb7f",
+    "jobs": [
+      {
+        "stage": "adult",
+        "url": "https://3d.varco.ai/api/objects/5446f97a1d88c11c06673534cf5c5dc0.png",
+        "dx": 20,
+        "feet": "LEFT paw center from535 to515; RIGHT paw center from743 to723",
+        "floor": 917,
+        "prompt": "Edit this EXACT whole adult squirrel animation drawing. Correct the two hind-paw contact locations only. Move BOTH hind paws together toward the LEFT EDGE of the image by 20 pixels on the1024 canvas, keeping the same spacing between their centres. Target LEFT paw center from535 to515; RIGHT paw center from743 to723. This is a small horizontal shift of both short legs and feet, about one fifth of a paw width, NOT a change of the character position. Both entire soles stay flat at the original floor height near y917, both feet remain visible and separate. Keep the same paw dimensions and short thick leg connections; no lifted foot, third leg, crossed legs or long legs. Keep the HEAD and broad round BODY exactly where they are; preserve eyes, ears, face, huge curled tail, cream stripe and acorn bag and strap. Do not shift or resize the whole animal. Preserve the exact soft tan/caramel and ivory palette, no saturation increase, no new shadows. Keep the same square cyan background and framing. One intact full-body cel, no text or diagrams.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "0572b341-38f6-44ed-998d-774abc4a1f49"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "28f2ca88-1172-4fa0-88e8-e52927a06319"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "bc491465-4b32-424d-b7d5-3746559113df"
+        }
+      },
+      {
+        "stage": "baby",
+        "url": "https://3d.varco.ai/api/objects/502d25331b07c93870520d36f6cf1ee9.png",
+        "dx": 26,
+        "feet": "LEFT paw center from515 to489; RIGHT paw center from705 to679",
+        "floor": 898,
+        "prompt": "Edit this EXACT whole baby squirrel animation drawing. Correct the two hind-paw contact locations only. Move BOTH hind paws together toward the LEFT EDGE of the image by 26 pixels on the1024 canvas, keeping the same spacing between their centres. Target LEFT paw center from515 to489; RIGHT paw center from705 to679. This is a small horizontal shift of both short legs and feet, about one fifth of a paw width, NOT a change of the character position. Both entire soles stay flat at the original floor height near y898, both feet remain visible and separate. Keep the same paw dimensions and short thick leg connections; no lifted foot, third leg, crossed legs or long legs. Keep the HEAD and broad round BODY exactly where they are; preserve eyes, ears, face, huge curled tail, cream stripe and round baby proportions. Do not shift or resize the whole animal. Preserve the exact soft tan/caramel and ivory palette, no saturation increase, no new shadows. Keep the same square cyan background and framing. One intact full-body cel, no text or diagrams.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "0a213da6-7394-47dd-accf-35843e7764df"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "fabd758f-1c42-4b9c-af91-9f4013f56b1c"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "b208a855-36b2-4371-95f5-7056356e0713"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "stage": "adult",
+        "download": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"bc491465-4b32-424d-b7d5-3746559113df\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/45e8efbaedb378f8932734e90376c8e8.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"bc491465-4b32-424d-b7d5-3746559113df\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/463f484abdb9bbe7add0ab1572043ce6.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      },
+      {
+        "stage": "baby",
+        "download": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"b208a855-36b2-4371-95f5-7056356e0713\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/b4ca27acefbf8cdc9a1d5ad56fd656b0.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"b208a855-36b2-4371-95f5-7056356e0713\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/6f601fec901a505d9c6154bd54e672e3.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "second": {
+    "executionId": "fe0ffdb9-c086-40eb-85d9-e09f522a034c",
+    "jobs": [
+      {
+        "stage": "baby",
+        "name": "contact-nano",
+        "model": "nano-banana-pro",
+        "url": "https://3d.varco.ai/api/objects/502d25331b07c93870520d36f6cf1ee9.png",
+        "prompt": "Edit this exact complete baby squirrel cel. Move BOTH bottom hind paws and their short thick ankles a QUARTER OF ONE PAW WIDTH toward the LEFT IMAGE EDGE, visibly toward the big tail. Keep their spacing and sizes. The body and head stay exactly stationary. The bottom-left sole should be centred around x489 and bottom-right sole aroundx679 on1024 canvas, both flat at y898. No lifted paw, no crossing, no extra foot. Preserve the head/ears/round belly/arms/tail/cream stripe exactly, same camera and cyan backdrop. Keep the original muted tan fur RGB about225,153,104 and ivory, not brighter or more orange. Both paws must shift, do not simply redraw the same stance. One intact full-body cel; no slimming, no long legs, no new objects or text.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "3c205cd3-6bbd-41ab-8416-fe5af88bc4b3"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "6c1dc83c-1ac7-4336-bfe1-930e1416fc88"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "50d3615f-b0a8-42b6-88a1-808185611fcb"
+        },
+        "ref": null
+      },
+      {
+        "stage": "adult",
+        "name": "passing-balance-tone",
+        "model": "gpt-image-2.5-flare",
+        "url": "https://3d.varco.ai/api/objects/b2ba4cbdff1feea9c5a7b94fcf6e0aa2.png",
+        "ref": {
+          "kind": "nodeCreated",
+          "nodeId": "e730904b-0f2d-469c-8645-84ac70b515f2"
+        },
+        "prompt": "The sourceImage is the exact animation pose to edit. The additional reference is ONLY the original squirrel colour palette, not a pose to copy. Move the planted hind paw nearest the LEFT image edge slightly farther LEFT toward the tail, from sole centrex493 to478 at the SAME y900 on1024 canvas (about one eighth of a paw width). Preserve its short thick leg and paw size. Keep the raised hind paw nearest RIGHT image edge exactly at its existing place and height; do not lower it. Preserve all head/ears/face/body/arms/tail and acorn bag/strap geometry and position. Also restore the source's over-orange fur and cream to the reference's muted warm tan RGB227,153,104 and ivory RGB254,244,222, preserving shading. Do not slim, elongate, add limbs, recenter or rescale. Same cyan background, one complete full-body cel, no text.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "b137eda3-6ff5-4c7d-a069-1b89cd3fadc1"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "d67bbc73-ac9d-4a8e-a975-952ce9e3cff0"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "42a032d0-5fcd-48db-9489-e062c26ea44d"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "name": "contact-nano",
+        "stage": "baby",
+        "download": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"50d3615f-b0a8-42b6-88a1-808185611fcb\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/d0802c1291dd197c38524bc446a63b8b.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"50d3615f-b0a8-42b6-88a1-808185611fcb\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/46da631fec4c8762e686c43b909824a1.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      },
+      {
+        "name": "passing-balance-tone",
+        "stage": "adult",
+        "download": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\n  \"kind\": \"outputDownloads\",\n  \"downloads\": [\n    {\n      \"nodeId\": \"42a032d0-5fcd-48db-9489-e062c26ea44d\",\n      \"outputIndex\": 0,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/efa2826517ba55f1cb7ceb490d245c0b.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    },\n    {\n      \"nodeId\": \"42a032d0-5fcd-48db-9489-e062c26ea44d\",\n      \"outputIndex\": 1,\n      \"type\": \"image\",\n      \"url\": \"/api/objects/001126839cd92d56f0991f78d478774c.png\",\n      \"taskId\": null,\n      \"exportType\": null,\n      \"error\": null\n    }\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "third": {
+    "executionId": "cf6bae33-bc79-4bb7-9ae6-a01ded8b185f",
+    "jobs": [
+      {
+        "stage": "adult",
+        "name": "passing-position",
+        "url": "https://3d.varco.ai/api/objects/efa2826517ba55f1cb7ceb490d245c0b.png",
+        "prompt": "Change ONLY the planted bottom-left hind paw underneath the acorn bag in this exact entire squirrel illustration. Move that planted paw and its short ankle LEFT toward the tail by ONE EIGHTH OF THAT PAW'S WIDTH. The movement must be visible: the foot sole centre should move from x493 to aboutx475, remaining flat at y901 on1024 canvas. Keep its size and toes and thick ankle. The bottom-right raised foot remains exactly unchanged, same height, angle and size. Preserve the head, face, ears, round body, arms, huge tail, bag, strap, all colours and shading exactly. Do not translate or resize the whole picture or change the camera. One intact whole-body cel on identical cyan backdrop. No extra foot, no crossed legs, no thinning.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "690e8c16-6161-4572-b4bf-1d02bb85ea54"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "11a1edc6-9bcd-4a52-a29d-b85ff7a8d3d7"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "ec4041c7-b1d3-4029-932e-109d36016da5"
+        },
+        "ref": null
+      },
+      {
+        "stage": "baby",
+        "name": "contact-final",
+        "url": "https://3d.varco.ai/api/objects/6f601fec901a505d9c6154bd54e672e3.png",
+        "ref": {
+          "kind": "nodeCreated",
+          "nodeId": "508cee93-d3d6-4033-8ee0-2323ff2ec363"
+        },
+        "prompt": "Edit this exact sourceImage of the baby squirrel. Shift BOTH bottom hind paws and their very short thick ankles LEFT by another small step, roughly one eighth of each paw width. Target left sole centrex490 and right centrex679 on1024 canvas; both feet flat at y899. Maintain their existing spacing and shapes. Both feet move LEFT together; do not move the left foot rightward, do not squeeze the feet together. Head, broad round torso, arms, ears and huge curled tail stay exactly where they are. Match the original muted tan and ivory colours from the extra reference, which is a colour reference ONLY, never copy its stance. Keep huge glossy eyes, blush, short legs and chubby baby identity; no slimming, extra feet, lifted feet, whole-character shift, rescale, new shadows or text. Same full-body framing and solid cyan backdrop.",
+        "src": {
+          "kind": "nodeCreated",
+          "nodeId": "903700e7-2fdc-4ae2-b167-b4fb393f8392"
+        },
+        "txt": {
+          "kind": "nodeCreated",
+          "nodeId": "ebaaa8f5-113c-412e-8759-f0dc056533dd"
+        },
+        "edit": {
+          "kind": "nodeCreated",
+          "nodeId": "48551704-d824-47ae-af90-057ea57a77e1"
+        }
+      }
+    ],
+    "downloaded_outputs": [
+      {
+        "stage": "adult",
+        "files": [
+          "passing-position-0.png",
+          "passing-position-1.png"
+        ],
+        "urls": [
+          "https://3d.varco.ai/api/objects/471f28d9cb38c43ef076f00047d72e07.png",
+          "https://3d.varco.ai/api/objects/7198db37dce5fe0680f2e202fea45aa7.png"
+        ]
+      },
+      {
+        "stage": "baby",
+        "files": [
+          "contact-final-0.png",
+          "contact-final-1.png"
+        ],
+        "urls": [
+          "https://3d.varco.ai/api/objects/4e11395d534e6fd6461b1c237490a00b.png",
+          "https://3d.varco.ai/api/objects/f27e9de3347a89c6632133e4c6b22cf0.png"
+        ]
+      }
+    ]
+  }
+}
