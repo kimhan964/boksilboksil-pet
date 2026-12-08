@@ -4,6 +4,10 @@ const HEAD_TOP_PX := 132.0 # Regenerated asset silhouette minimum; updated with 
 const HEAD_GAP := 8.0
 const RIG_TOP_PAD := 32.0
 const WIDGET_WIDTH := 360.0
+const LIGHT_RAISE := 2 * preload("res://scripts/cozy_ui.gd").GRID
+const LIGHT_Y := 201.0 - LIGHT_RAISE
+const LIGHT_TRAY_Y := 196.0 - LIGHT_RAISE
+var lights_layout_visible := true
 var pet_root: Node2D
 var typing_rig
 const TYPING_CYCLE := .24
@@ -150,14 +154,14 @@ func _ready() -> void:
 	root.add_child(combo_fx)
 	var tray=Panel.new()
 	light_tray=tray
-	tray.position=Vector2(20,196)
+	tray.position=Vector2(20,LIGHT_TRAY_Y)
 	tray.size=Vector2(180,28)
 	tray.mouse_filter=Control.MOUSE_FILTER_IGNORE
 	tray.add_theme_stylebox_override("panel",StyleBoxEmpty.new())
 	root.add_child(tray)
 	for i in range(8):
 		var tile=Panel.new()
-		tile.position=Vector2(43.5+i*17,201)
+		tile.position=Vector2(43.5+i*17,LIGHT_Y)
 		tile.size=Vector2(14,12)
 		tile.mouse_filter=Control.MOUSE_FILTER_IGNORE
 		var style=box("fff7ec",3)
@@ -391,9 +395,9 @@ func load_friend() -> void:
 	sprite.material.set_shader_parameter("ears_droop",app.species in [9,13])
 	sprite.material.set_shader_parameter("rig_palette",typing_rig.available)
 	sprite.material.set_shader_parameter("rig_head_soft",app.species in [3,7,15])
-	var crown_x=Catalog.HATS[app.species].x
+	var crown_x=Catalog.HEAD_CROWNS[app.species].x
 	if rig_ready: crown_x=((typing_rig.eye_bounds[0].get_center().x+typing_rig.eye_bounds[1].get_center().x)*.5-10)/200
-	sprite.material.set_shader_parameter("head_crown",Vector2(crown_x,.32 if app.species==0 else Catalog.HATS[app.species].y))
+	sprite.material.set_shader_parameter("head_crown",Vector2(crown_x,.32 if app.species==0 else Catalog.HEAD_CROWNS[app.species].y))
 	sprite.material.set_shader_parameter("rig_body",Vector2.ZERO)
 	sprite.material.set_shader_parameter("rig_combo",Vector2.ZERO)
 	sprite.material.set_shader_parameter("rig_ears",Vector2.ZERO)
@@ -417,17 +421,25 @@ func apply_cosmetics() -> void:
 	sprite.material.set_shader_parameter("balance",Catalog.TONES[app.species])
 	action_sprite.material.set_shader_parameter("balance",Catalog.TONES[app.species])
 	pin.kind=app.collection.selected(app.species,"pin")
+	pin.rabbit_headphones=app.species==0 and pin.kind=="headphones"
 	pin.position=sprite.position+Catalog.accessory_anchor(app.species,pin.kind)*200
+	var fit=Catalog.accessory_fit(app.species,pin.kind)
+	pin.rotation=fit.z
+	pin.scale=Vector2.ONE*fit.w
+	pin.z_index=-1 if pin.is_hat(pin.kind) else 3
+	pin.material=null
+	if app.species==0 and pin.is_hat(pin.kind): pin.z_index=3
 	sprite.material.set_shader_parameter("shift",app.collection.TINTS.get(app.collection.selected(app.species,"skin"),Vector3.ZERO))
 	action_sprite.material.set_shader_parameter("shift",app.collection.TINTS.get(app.collection.selected(app.species,"skin"),Vector3.ZERO))
 	typing_rig.cosmetics(Catalog.TONES[app.species],app.collection.TINTS.get(app.collection.selected(app.species,"skin"),Vector3.ZERO))
 	update_input_region()
 func place() -> void:
+	lights_layout_visible=app.show_lights
 	var zoom_=app.scale_factor if app.scale_factor>0 else [.85,1.0,1.2][app.zoom]
 	root.scale=Vector2.ONE*zoom_
 	root.position=Vector2((WIDGET_WIDTH-220)/2,animal_root_y()+RIG_TOP_PAD)*zoom_
 	header_root.scale=Vector2.ONE*maxf(1.0,zoom_)
-	size=Vector2i(Vector2(WIDGET_WIDTH,232+animal_root_y()+RIG_TOP_PAD)*zoom_)
+	size=Vector2i(Vector2(WIDGET_WIDTH,232-LIGHT_RAISE-hidden_light_space()+animal_root_y()+RIG_TOP_PAD)*zoom_)
 	var footprint=footprint_for(zoom_)
 	var saved_bounds=Rect2i(app.saved_position,footprint) if app.custom_position else Rect2i()
 	screen_rect=screen_for_bounds(saved_bounds,usable_screens(),DisplayServer.get_primary_screen())
@@ -468,6 +480,7 @@ func on_input(event: InputEvent) -> void:
 			else:
 				finish_drag()
 func advance(delta: float,count: int) -> void:
+	if lights_layout_visible!=app.show_lights: place()
 	if moving:
 		var footprint=footprint_for(root.scale.x)
 		var pointer=DisplayServer.mouse_get_position()
@@ -488,7 +501,7 @@ func advance(delta: float,count: int) -> void:
 	combo_fx.eye_centers=Catalog.EYES[app.species]
 	combo_fx.advance(delta,app.report.tier,app.bridge.key_delta>0 and count>0,COMBO_REACTIONS and app.combo_effects and not app.paused and app.bridge.connected)
 	combo_bar.advance_shimmer(delta,app.report.tier,combo_fx.activity)
-	combo_fx.origin=Vector2(110,maxf(HEAD_TOP_PX*200/1024+22,Catalog.HATS[app.species].y*200+20))
+	combo_fx.origin=Vector2(110,maxf(HEAD_TOP_PX*200/1024+22,Catalog.HEAD_CROWNS[app.species].y*200+20))
 	var t=1-combo_fx.hop_remaining/.4
 	var lift=10*sin(t*PI) if combo_fx.hop_remaining>0 else 0.0
 	var squash=.05*sin(PI*clampf(t/.25,0,1)) if combo_fx.hop_remaining>0 else 0.0
@@ -517,8 +530,8 @@ func advance(delta: float,count: int) -> void:
 		sprite.material.set_shader_parameter("rig_combo",Vector2(typing_rig.combo_lift/200,typing_rig.combo_squash))
 		sprite.material.set_shader_parameter("tail_angle",typing_rig.body_angle*.6)
 		pin.position=typing_rig.body_point(sprite.position+accessory_anchor*200)
-		pin.rotation=typing_rig.body_angle
-		pin.scale=typing_rig.face_transform().get_scale()
+		var fit=Catalog.accessory_fit(app.species,pin.kind)
+		pin.transform=typing_rig.face_transform()*Transform2D(fit.z,Vector2.ONE*fit.w,0,sprite.position+accessory_anchor*200)
 		combo_fx.cheeks=[typing_rig.cheek_bounds[0].get_center(),typing_rig.cheek_bounds[1].get_center()]
 		combo_fx.face_transform=pet_root.transform*typing_rig.face_transform()
 		combo_fx.origin=pet_root.transform*typing_rig.body_point(combo_fx.origin)
@@ -530,7 +543,7 @@ func advance(delta: float,count: int) -> void:
 		levels[light_index]=1
 	for i in range(8):
 		var fill=Color("fff7ec").lerp((Color("f7c6c7") if app.collection.light_style.is_empty() else app.collection.light_color()),levels[i])
-		light_nodes[i].position.y=201+2*levels[i]
+		light_nodes[i].position.y=LIGHT_Y+2*levels[i]
 		lights[i].shadow_offset=Vector2(0,2*(1-levels[i]))
 		if lights[i].bg_color!=fill: lights[i].bg_color=fill
 		light_nodes[i].visible=app.show_lights
@@ -611,8 +624,10 @@ func apply_text_size() -> void:
 
 func animal_root_y() -> float:
 	return HEAD_GAP-HEAD_TOP_PX*200.0/1024.0
+func hidden_light_space() -> float:
+	return 0.0 if app.show_lights else LIGHT_RAISE
 func footprint_for(zoom_: float) -> Vector2i:
-	return Vector2i(ceil(maxf(WIDGET_WIDTH*zoom_,header_width()*maxf(1,zoom_))),ceil((216+animal_root_y())*zoom_+(72+footer_height())*maxf(1,zoom_)))
+	return Vector2i(ceil(maxf(WIDGET_WIDTH*zoom_,header_width()*maxf(1,zoom_))),ceil((216-LIGHT_RAISE-hidden_light_space()+animal_root_y())*zoom_+(72+maxf(footer_height(),(footer_height()+38)*.5))*maxf(1,zoom_)))
 func resize_pivot_offset(zoom_: float) -> Vector2:
 	var bounds=Vector2(footprint_for(zoom_))
 	return Vector2(bounds.x/2,bounds.y)

@@ -69,9 +69,10 @@ func run() -> void:
 	for species in range(16):
 		var frames=Catalog.frames(species)
 		check(frames.size()==3,"three full cels per species")
-		var anchor=Catalog.PINS[species]*frames[0].get_size()
-		for frame in frames:
-			check(frame.get_image().get_pixelv(Vector2i(anchor)).a>.8,"pin must rest on opaque fur in every pose")
+		# Detailed alpha coverage/contact and animated ear clearance: pin_all.gd.
+		for kind in ["ribbon","clover","daisy","star","friedegg"]:
+			var fit=Catalog.accessory_fit(species,kind)
+			check(fit.x>0 and fit.x<1 and fit.y>0 and fit.y<1 and fit.w>0,"pin fit stays within normalized asset coordinates")
 	if failures==0: print("PASS: APMAlert rate/decay/stable numeric start; activity/pause; permanent claims/save/equip; 48 cels and pin anchors")
 	var cached=Catalog.frames(0)
 	check(cached[0]==Catalog.frames(0)[0],"reopening same pet reuses texture")

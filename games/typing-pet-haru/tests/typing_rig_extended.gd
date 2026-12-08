@@ -42,8 +42,9 @@ func run():
       var pin=app.widget.pin
       var anchor=C.accessory_anchor(species,accessory)*200+Vector2(10,0)
       check(pin.position.distance_to(rig.body_point(anchor))<.01,"attachment position")
-      check(pin.scale.distance_to(rig.face_transform().get_scale())<.001,"attachment squash")
-      check(abs(pin.rotation-rig.body_angle)<.001,"attachment tilt")
+      var fit=C.accessory_fit(species,accessory)
+      var expected=rig.face_transform()*Transform2D(fit.z,Vector2.ONE*fit.w,0,anchor)
+      check(pin.transform.x.distance_to(expected.x)<.001 and pin.transform.y.distance_to(expected.y)<.001,"attachment tilt/squash/fit")
       if accessory!="":
        var bounds=pin.transform*pin.asset_rect()
        check(Rect2(Vector2.ZERO,Vector2(app.widget.size)).encloses(pin.get_global_transform()*pin.asset_rect()),"clip "+C.IDS[species]+" "+accessory)

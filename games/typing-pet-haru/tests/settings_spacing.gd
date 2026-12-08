@@ -34,6 +34,8 @@ func run():
  app.widget=preload("res://scripts/widget.gd").new()
  app.widget.app=app
  app.add_child(app.widget)
+ app.widget.advance(0,0)
+ preload("res://tests/light_gap.gd").verify_widget(app.widget)
  var settings=preload("res://scripts/settings.gd").new()
  settings.app=app
  app.settings=settings
