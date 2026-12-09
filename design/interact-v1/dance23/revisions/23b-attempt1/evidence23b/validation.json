@@ -1,0 +1,1530 @@
+{
+  "status": "FAIL",
+  "comparisons": [
+    {
+      "name": "fennec_short13_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "fennec_outfits13_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "fennec_actions12_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "fennec_actions12_previous_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "fennec_actions11_hold_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "fennec_actions10_boundaries_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "walk_gait_v1_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "commerce_access_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "cozy_furniture_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "furniture_drop_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "furniture_placement_test",
+      "equivalent": false,
+      "json_equal": null
+    },
+    {
+      "name": "furniture_styles_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "home_progression_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "living_space_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "toy_play_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "unlock_progression_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "context_reactions_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "pointer_carry_stability_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "outfit_current_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "package_config_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "menu_organization_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "smooth18_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "idle19_test",
+      "equivalent": true,
+      "json_equal": true
+    },
+    {
+      "name": "interact20_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "interact20_revision_test",
+      "equivalent": true,
+      "json_equal": true
+    },
+    {
+      "name": "pointer_carry_stability20_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "pointer_timing20_test",
+      "equivalent": true,
+      "json_equal": true
+    },
+    {
+      "name": "request21_test",
+      "equivalent": true,
+      "json_equal": null
+    },
+    {
+      "name": "request21_policy_test",
+      "equivalent": true,
+      "json_equal": null
+    }
+  ],
+  "tests": [
+    {
+      "name": "fennec_short13_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "SHORT13_TEST PASS checks=781"
+      ],
+      "log": "fennec_short13_test-22.log"
+    },
+    {
+      "name": "fennec_short13_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "SHORT13_TEST PASS checks=781"
+      ],
+      "log": "fennec_short13_test-23b.log"
+    },
+    {
+      "name": "fennec_outfits13_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "OUTFITS13_TEST PASS checks=168"
+      ],
+      "log": "fennec_outfits13_test-22.log"
+    },
+    {
+      "name": "fennec_outfits13_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "OUTFITS13_TEST PASS checks=168"
+      ],
+      "log": "fennec_outfits13_test-23b.log"
+    },
+    {
+      "name": "fennec_actions12_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "ACTIONS12_HOME PASS checks=264"
+      ],
+      "log": "fennec_actions12_test-22.log"
+    },
+    {
+      "name": "fennec_actions12_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "ACTIONS12_HOME PASS checks=264"
+      ],
+      "log": "fennec_actions12_test-23b.log"
+    },
+    {
+      "name": "fennec_actions12_previous_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "ACTIONS12_PREVIOUS_TEST PASS checks=830"
+      ],
+      "log": "fennec_actions12_previous_test-22.log"
+    },
+    {
+      "name": "fennec_actions12_previous_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "ACTIONS12_PREVIOUS_TEST PASS checks=830"
+      ],
+      "log": "fennec_actions12_previous_test-23b.log"
+    },
+    {
+      "name": "fennec_actions11_hold_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "ACTIONS11_HOLD_TEST PASS checks=330"
+      ],
+      "log": "fennec_actions11_hold_test-22.log"
+    },
+    {
+      "name": "fennec_actions11_hold_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "ACTIONS11_HOLD_TEST PASS checks=330"
+      ],
+      "log": "fennec_actions11_hold_test-23b.log"
+    },
+    {
+      "name": "fennec_actions10_boundaries_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "FENNEC_BOUNDARIES_TEST release_boundaries=50 banks=2 failures=0"
+      ],
+      "log": "fennec_actions10_boundaries_test-22.log"
+    },
+    {
+      "name": "fennec_actions10_boundaries_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "FENNEC_BOUNDARIES_TEST release_boundaries=50 banks=2 failures=0"
+      ],
+      "log": "fennec_actions10_boundaries_test-23b.log"
+    },
+    {
+      "name": "walk_gait_v1_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "WALK_GAIT_V1 PASS banks=32 contacts=8 checks=100077 failures=0"
+      ],
+      "log": "walk_gait_v1_test-22.log"
+    },
+    {
+      "name": "walk_gait_v1_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "WALK_GAIT_V1 PASS banks=32 contacts=8 checks=100077 failures=0"
+      ],
+      "log": "walk_gait_v1_test-23b.log"
+    },
+    {
+      "name": "commerce_access_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "COMMERCE_ACCESS_TESTS_PASSED"
+      ],
+      "log": "commerce_access_test-22.log"
+    },
+    {
+      "name": "commerce_access_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "COMMERCE_ACCESS_TESTS_PASSED"
+      ],
+      "log": "commerce_access_test-23b.log"
+    },
+    {
+      "name": "cozy_furniture_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "COZY FURNITURE: PASS"
+      ],
+      "log": "cozy_furniture_test-22.log"
+    },
+    {
+      "name": "cozy_furniture_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "COZY FURNITURE: PASS"
+      ],
+      "log": "cozy_furniture_test-23b.log"
+    },
+    {
+      "name": "furniture_drop_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "FURNITURE_DROP cases=1344 failures=[]"
+      ],
+      "log": "furniture_drop_test-22.log"
+    },
+    {
+      "name": "furniture_drop_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "FURNITURE_DROP cases=1344 failures=[]"
+      ],
+      "log": "furniture_drop_test-23b.log"
+    },
+    {
+      "name": "furniture_placement_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: 1 RID allocations of type 'N16RendererViewport8ViewportE' were leaked at exit.",
+        "ERROR: 1 RID allocations of type 'PN13RendererDummy14TextureStorage12DummyTextureE' were leaked at exit.",
+        "ERROR: 1 RID allocations of type 'PN18TextServerAdvanced12FontAdvancedE' were leaked at exit.",
+        "ERROR: 11 resources still in use at exit (run with --verbose for details).",
+        "SCRIPT ERROR: Invalid access to property or key 'window_seat' on a base object of type 'Dictionary'.",
+        "WARNING: 1 RID of type \"Canvas\" was leaked.",
+        "WARNING: 36 ObjectDB instances were leaked at exit (run with `--verbose` for details)."
+      ],
+      "summaries": [],
+      "log": "furniture_placement_test-22.log"
+    },
+    {
+      "name": "furniture_placement_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: 1 RID allocations of type 'N16RendererViewport8ViewportE' were leaked at exit.",
+        "ERROR: 1 RID allocations of type 'PN13RendererDummy14TextureStorage12DummyTextureE' were leaked at exit.",
+        "ERROR: 1 RID allocations of type 'PN18TextServerAdvanced12FontAdvancedE' were leaked at exit.",
+        "ERROR: 11 resources still in use at exit (run with --verbose for details).",
+        "SCRIPT ERROR: Invalid access to property or key 'window_seat' on a base object of type 'Dictionary'.",
+        "WARNING: 1 RID of type \"Canvas\" was leaked.",
+        "WARNING: 37 ObjectDB instances were leaked at exit (run with `--verbose` for details)."
+      ],
+      "summaries": [],
+      "log": "furniture_placement_test-23b.log"
+    },
+    {
+      "name": "furniture_styles_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "FURNITURE STYLES: PASS"
+      ],
+      "log": "furniture_styles_test-22.log"
+    },
+    {
+      "name": "furniture_styles_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "FURNITURE STYLES: PASS"
+      ],
+      "log": "furniture_styles_test-23b.log"
+    },
+    {
+      "name": "home_progression_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: missing prominent furniture button",
+        "SCRIPT ERROR: Invalid access to property or key 'pressed' on a base object of type 'null instance'."
+      ],
+      "summaries": [],
+      "log": "home_progression_test-22.log"
+    },
+    {
+      "name": "home_progression_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: missing prominent furniture button",
+        "SCRIPT ERROR: Invalid access to property or key 'pressed' on a base object of type 'null instance'."
+      ],
+      "summaries": [],
+      "log": "home_progression_test-23b.log"
+    },
+    {
+      "name": "living_space_test",
+      "version": 22,
+      "returncode": 1,
+      "passed": false,
+      "diagnostics": [],
+      "summaries": [
+        "LIVING_SPACE species=16 ages=2 monitors=3 failures=[\"furniture ground\", \"original layout lost\"]"
+      ],
+      "log": "living_space_test-22.log"
+    },
+    {
+      "name": "living_space_test",
+      "version": "23b",
+      "returncode": 1,
+      "passed": false,
+      "diagnostics": [],
+      "summaries": [
+        "LIVING_SPACE species=16 ages=2 monitors=3 failures=[\"furniture ground\", \"original layout lost\"]"
+      ],
+      "log": "living_space_test-23b.log"
+    },
+    {
+      "name": "toy_play_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: interaction stuck 0toy_mouse",
+        "ERROR: interaction stuck 10toy_mouse",
+        "ERROR: interaction stuck 11toy_mouse",
+        "ERROR: interaction stuck 12toy_mouse",
+        "ERROR: interaction stuck 13toy_mouse",
+        "ERROR: interaction stuck 14toy_mouse",
+        "ERROR: interaction stuck 15toy_mouse",
+        "ERROR: interaction stuck 1toy_mouse",
+        "ERROR: interaction stuck 2toy_mouse",
+        "ERROR: interaction stuck 3toy_mouse",
+        "ERROR: interaction stuck 4toy_mouse",
+        "ERROR: interaction stuck 5toy_mouse",
+        "ERROR: interaction stuck 6toy_mouse",
+        "ERROR: interaction stuck 7toy_mouse",
+        "ERROR: interaction stuck 8toy_mouse",
+        "ERROR: interaction stuck 9toy_mouse",
+        "ERROR: no pursuit 0toy_mouse",
+        "ERROR: no pursuit 10toy_mouse",
+        "ERROR: no pursuit 11toy_mouse",
+        "ERROR: no pursuit 12toy_mouse",
+        "ERROR: no pursuit 13toy_mouse",
+        "ERROR: no pursuit 14toy_mouse",
+        "ERROR: no pursuit 15toy_mouse",
+        "ERROR: no pursuit 1toy_mouse",
+        "ERROR: no pursuit 2toy_mouse",
+        "ERROR: no pursuit 3toy_mouse",
+        "ERROR: no pursuit 4toy_mouse",
+        "ERROR: no pursuit 5toy_mouse",
+        "ERROR: no pursuit 6toy_mouse",
+        "ERROR: no pursuit 7toy_mouse",
+        "ERROR: no pursuit 8toy_mouse",
+        "ERROR: no pursuit 9toy_mouse",
+        "ERROR: user toy did not move independently",
+        "SCRIPT ERROR: Invalid access to property or key 'settled' on a base object of type 'Dictionary'."
+      ],
+      "summaries": [],
+      "log": "toy_play_test-22.log"
+    },
+    {
+      "name": "toy_play_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: interaction stuck 0toy_mouse",
+        "ERROR: interaction stuck 10toy_mouse",
+        "ERROR: interaction stuck 11toy_mouse",
+        "ERROR: interaction stuck 12toy_mouse",
+        "ERROR: interaction stuck 13toy_mouse",
+        "ERROR: interaction stuck 14toy_mouse",
+        "ERROR: interaction stuck 15toy_mouse",
+        "ERROR: interaction stuck 1toy_mouse",
+        "ERROR: interaction stuck 2toy_mouse",
+        "ERROR: interaction stuck 3toy_mouse",
+        "ERROR: interaction stuck 4toy_mouse",
+        "ERROR: interaction stuck 5toy_mouse",
+        "ERROR: interaction stuck 6toy_mouse",
+        "ERROR: interaction stuck 7toy_mouse",
+        "ERROR: interaction stuck 8toy_mouse",
+        "ERROR: interaction stuck 9toy_mouse",
+        "ERROR: no pursuit 0toy_mouse",
+        "ERROR: no pursuit 10toy_mouse",
+        "ERROR: no pursuit 11toy_mouse",
+        "ERROR: no pursuit 12toy_mouse",
+        "ERROR: no pursuit 13toy_mouse",
+        "ERROR: no pursuit 14toy_mouse",
+        "ERROR: no pursuit 15toy_mouse",
+        "ERROR: no pursuit 1toy_mouse",
+        "ERROR: no pursuit 2toy_mouse",
+        "ERROR: no pursuit 3toy_mouse",
+        "ERROR: no pursuit 4toy_mouse",
+        "ERROR: no pursuit 5toy_mouse",
+        "ERROR: no pursuit 6toy_mouse",
+        "ERROR: no pursuit 7toy_mouse",
+        "ERROR: no pursuit 8toy_mouse",
+        "ERROR: no pursuit 9toy_mouse",
+        "ERROR: user toy did not move independently",
+        "SCRIPT ERROR: Invalid access to property or key 'settled' on a base object of type 'Dictionary'."
+      ],
+      "summaries": [],
+      "log": "toy_play_test-23b.log"
+    },
+    {
+      "name": "unlock_progression_test",
+      "version": 22,
+      "returncode": 1,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: Failed to load script \"C:/Users/rlagk/Documents/\ubc14\ud0d5\ud654\uba74 \uce5c\uad6c/design/interact-v1/dance23/tests/unlock_progression_test.gd\" with error \"Parse error\".",
+        "SCRIPT ERROR: Parse Error: Cannot find member \"ACTION_ROUTES\" in base \"res://scripts/pet_state.gd\".",
+        "SCRIPT ERROR: Parse Error: Cannot find member \"ACTION_ROUTES\" in base \"res://scripts/pet_state.gd\"."
+      ],
+      "summaries": [],
+      "log": "unlock_progression_test-22.log"
+    },
+    {
+      "name": "unlock_progression_test",
+      "version": "23b",
+      "returncode": 1,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: Failed to load script \"C:/Users/rlagk/Documents/\ubc14\ud0d5\ud654\uba74 \uce5c\uad6c/design/interact-v1/dance23/tests/unlock_progression_test.gd\" with error \"Parse error\".",
+        "SCRIPT ERROR: Parse Error: Cannot find member \"ACTION_ROUTES\" in base \"res://scripts/pet_state.gd\".",
+        "SCRIPT ERROR: Parse Error: Cannot find member \"ACTION_ROUTES\" in base \"res://scripts/pet_state.gd\"."
+      ],
+      "summaries": [],
+      "log": "unlock_progression_test-23b.log"
+    },
+    {
+      "name": "context_reactions_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "CONTEXT_REACTIONS cases=640 failures=[]"
+      ],
+      "log": "context_reactions_test-22.log"
+    },
+    {
+      "name": "context_reactions_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "CONTEXT_REACTIONS cases=640 failures=[]"
+      ],
+      "log": "context_reactions_test-23b.log"
+    },
+    {
+      "name": "pointer_carry_stability_test",
+      "version": 22,
+      "returncode": 1,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: pre-lift rub replaced calibrated pose 0/0",
+        "ERROR: pre-lift rub replaced calibrated pose 0/2",
+        "ERROR: pre-lift rub replaced calibrated pose 1/0",
+        "ERROR: pre-lift rub replaced calibrated pose 1/2",
+        "ERROR: pre-lift rub replaced calibrated pose 2/0",
+        "ERROR: pre-lift rub replaced calibrated pose 2/2",
+        "ERROR: pre-lift rub replaced calibrated pose 3/0",
+        "ERROR: pre-lift rub replaced calibrated pose 3/2",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'."
+      ],
+      "summaries": [
+        "POINTER_CARRY_STABILITY samples=11520 min_size_ratio=1.0 activation_jump_px=2.0 cursor_error_px=0.00004315837214 failures=32"
+      ],
+      "log": "pointer_carry_stability_test-22.log"
+    },
+    {
+      "name": "pointer_carry_stability_test",
+      "version": "23b",
+      "returncode": 1,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: pre-lift rub replaced calibrated pose 0/0",
+        "ERROR: pre-lift rub replaced calibrated pose 0/2",
+        "ERROR: pre-lift rub replaced calibrated pose 1/0",
+        "ERROR: pre-lift rub replaced calibrated pose 1/2",
+        "ERROR: pre-lift rub replaced calibrated pose 2/0",
+        "ERROR: pre-lift rub replaced calibrated pose 2/2",
+        "ERROR: pre-lift rub replaced calibrated pose 3/0",
+        "ERROR: pre-lift rub replaced calibrated pose 3/2",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'."
+      ],
+      "summaries": [
+        "POINTER_CARRY_STABILITY samples=11520 min_size_ratio=1.0 activation_jump_px=2.0 cursor_error_px=0.00004315837214 failures=32"
+      ],
+      "log": "pointer_carry_stability_test-23b.log"
+    },
+    {
+      "name": "outfit_current_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "OUTFIT_CURRENT checks=10752 failures=[]"
+      ],
+      "log": "outfit_current_test-22.log"
+    },
+    {
+      "name": "outfit_current_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "OUTFIT_CURRENT checks=10752 failures=[]"
+      ],
+      "log": "outfit_current_test-23b.log"
+    },
+    {
+      "name": "package_config_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "PACKAGE_CONFIG scene=res://scenes/main.tscn user=DesktopFriends pass=true"
+      ],
+      "log": "package_config_test-22.log"
+    },
+    {
+      "name": "package_config_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "PACKAGE_CONFIG scene=res://scenes/main.tscn user=DesktopFriends pass=true"
+      ],
+      "log": "package_config_test-23b.log"
+    },
+    {
+      "name": "menu_organization_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: section action count",
+        "SCRIPT ERROR: Invalid access of index '-1' on a base object of type: 'Array'."
+      ],
+      "summaries": [],
+      "log": "menu_organization_test-22.log"
+    },
+    {
+      "name": "menu_organization_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: section action count",
+        "SCRIPT ERROR: Invalid access of index '-1' on a base object of type: 'Array'."
+      ],
+      "summaries": [],
+      "log": "menu_organization_test-23b.log"
+    },
+    {
+      "name": "smooth18_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "SMOOTH18_TEST PASS checks=2412 continuous_60hz_ticks=2400"
+      ],
+      "log": "smooth18_test-22.log"
+    },
+    {
+      "name": "smooth18_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "SMOOTH18_TEST PASS checks=2412 continuous_60hz_ticks=2400"
+      ],
+      "log": "smooth18_test-23b.log"
+    },
+    {
+      "name": "idle19_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file"
+      ],
+      "summaries": [
+        "IDLE19_TEST PASS checks=4446 failures=0"
+      ],
+      "log": "idle19_test-22.log"
+    },
+    {
+      "name": "idle19_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"!success\" is true. Returning: ERR_FILE_CORRUPT",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"err\" is true. Returning: Ref<Image>()",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "ERROR: Condition \"image.is_null()\" is true. Returning: ERR_PARSE_ERROR",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file",
+        "WARNING: Not a PNG file"
+      ],
+      "summaries": [
+        "IDLE19_TEST PASS checks=4446 failures=0"
+      ],
+      "log": "idle19_test-23b.log"
+    },
+    {
+      "name": "interact20_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "INTERACT20_TEST checks=177 failures=0"
+      ],
+      "log": "interact20_test-22.log"
+    },
+    {
+      "name": "interact20_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "INTERACT20_TEST checks=177 failures=0"
+      ],
+      "log": "interact20_test-23b.log"
+    },
+    {
+      "name": "interact20_revision_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "INTERACT20_REVISION checks=1262 failures=0"
+      ],
+      "log": "interact20_revision_test-22.log"
+    },
+    {
+      "name": "interact20_revision_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "INTERACT20_REVISION checks=1262 failures=0"
+      ],
+      "log": "interact20_revision_test-23b.log"
+    },
+    {
+      "name": "pointer_carry_stability20_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'."
+      ],
+      "summaries": [
+        "POINTER_CARRY_STABILITY samples=11520 min_size_ratio=1.0 activation_jump_px=2.0 cursor_error_px=0.00004315837214 failures=0"
+      ],
+      "log": "pointer_carry_stability20_test-22.log"
+    },
+    {
+      "name": "pointer_carry_stability20_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": false,
+      "diagnostics": [
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 0 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "ERROR: Lambda capture at index 1 was freed. Passed \"null\" instead.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'.",
+        "SCRIPT ERROR: Invalid call. Nonexistent function 'get_global_rect' in base 'Nil'."
+      ],
+      "summaries": [
+        "POINTER_CARRY_STABILITY samples=11520 min_size_ratio=1.0 activation_jump_px=2.0 cursor_error_px=0.00004315837214 failures=0"
+      ],
+      "log": "pointer_carry_stability20_test-23b.log"
+    },
+    {
+      "name": "pointer_timing20_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "POINTER_TIMING20 PASS samples=3756"
+      ],
+      "log": "pointer_timing20_test-22.log"
+    },
+    {
+      "name": "pointer_timing20_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "POINTER_TIMING20 PASS samples=3756"
+      ],
+      "log": "pointer_timing20_test-23b.log"
+    },
+    {
+      "name": "request21_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "REQUEST21_TEST checks=66567 failures=0"
+      ],
+      "log": "request21_test-22.log"
+    },
+    {
+      "name": "request21_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "REQUEST21_TEST checks=66567 failures=0"
+      ],
+      "log": "request21_test-23b.log"
+    },
+    {
+      "name": "request21_policy_test",
+      "version": 22,
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "REQUEST21_POLICY PASS checks=85 failures=0"
+      ],
+      "log": "request21_policy_test-22.log"
+    },
+    {
+      "name": "request21_policy_test",
+      "version": "23b",
+      "returncode": 0,
+      "passed": true,
+      "diagnostics": [],
+      "summaries": [
+        "REQUEST21_POLICY PASS checks=85 failures=0"
+      ],
+      "log": "request21_policy_test-23b.log"
+    }
+  ]
+}

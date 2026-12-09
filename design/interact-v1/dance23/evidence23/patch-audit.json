@@ -1,0 +1,19 @@
+{
+  "candidate_sha256": "cd77ec386c91fbed59be99388def12873b53752863aa0ec3af282a36f8947999",
+  "baseline_sha256": "a7a8265aeb5e8dda7c5a4b131a6995b993b8d06391f8e4e47f842cd6f08fca46",
+  "changed": [
+    "scripts/desktop_pet.gd",
+    "scripts/desktop_pet_motion.gd",
+    "scripts/desktop_pet_view.gd",
+    "scripts/friend_menu.gd"
+  ],
+  "added": [],
+  "unchanged_entries": 952,
+  "assets_unchanged": true,
+  "resources": {
+    "scripts/desktop_pet.gd": "8daa5c6c58a6c90f6850fa129c9782c3c3937b5616f2bf4552231e57c3299184",
+    "scripts/desktop_pet_motion.gd": "e5cc973492f3266a0ffc372e6d2807ed7a3b037d89063903e9bdd9414a7ae0a3",
+    "scripts/desktop_pet_view.gd": "0b4eb15648e45424b59fee52e48428f081913e668ab808fe30f70d358343ad76",
+    "scripts/friend_menu.gd": "3d046f50e75d0fa2c17884df1de9f5341bb0ad47cbcc5c2185b78835808a3780"
+  }
+}
